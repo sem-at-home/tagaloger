@@ -1,0 +1,50 @@
+{
+  "id": "b2-lesson-001",
+  "tier": "B2",
+  "sequence": 1,
+  "type": "vocabulary",
+  "title": "Formal Register and Academic Vocabulary",
+  "content": {
+    "introduction": "At the B2 level, you will learn to use formal Tagalog (Filipino) as used in academic writing, news media, and official communication. Formal Tagalog uses different vocabulary and structures from everyday speech.",
+    "exercises": [
+      {
+        "id": "b2-001-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the formal equivalent of 'dahil' (because)?",
+        "options": ["Kaya", "Sapagkat", "Kahit", "Habang"],
+        "correctAnswer": "Sapagkat",
+        "explanation": "'Sapagkat' is the formal/literary equivalent of 'dahil' (because). It is used in formal writing, speeches, and academic texts. Example: 'Nagtagumpay siya sapagkat nagsumikap siya.'"
+      },
+      {
+        "id": "b2-001-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is the formal equivalent of 'pero' (but)?",
+        "options": ["Bagaman", "Subalit", "Upang", "Habang"],
+        "correctAnswer": "Subalit",
+        "explanation": "'Subalit' is the formal equivalent of 'pero' (but/however). It is used in formal writing. 'Bagaman' means 'although'. Example: 'Gusto niyang pumunta, subalit wala siyang oras.'"
+      },
+      {
+        "id": "b2-001-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the formal conjunction: 'Nagtagumpay siya _____ nagsumikap siya.' (She succeeded because she worked hard.)",
+        "correctAnswer": "sapagkat",
+        "explanation": "'Sapagkat' is the formal word for 'because'. This is the type of language used in formal essays, news articles, and official documents."
+      },
+      {
+        "id": "b2-001-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Bagaman mahirap ang buhay, masaya pa rin siya.'",
+        "correctAnswer": "Although life is difficult, she is still happy.",
+        "explanation": "'Bagaman' is the formal equivalent of 'kahit' (even though/although). 'Mahirap' means difficult/hard. 'Pa rin' means still."
+      },
+      {
+        "id": "b2-001-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a formal sentence: 'The government implemented new policies in order to improve education.'",
+        "options": ["upang", "ang", "Nagpatupad", "pamahalaan", "ng", "bagong", "patakaran", "mapabuti", "ang", "edukasyon"],
+        "correctAnswer": ["Nagpatupad", "ang", "pamahalaan", "ng", "bagong", "patakaran", "upang", "mapabuti", "ang", "edukasyon"],
+        "explanation": "'Nagpatupad ang pamahalaan ng bagong patakaran upang mapabuti ang edukasyon' — formal sentence using 'upang' (in order to) and formal vocabulary like 'pamahalaan' (government) and 'patakaran' (policy)."
+      }
+    ]
+  }
+}

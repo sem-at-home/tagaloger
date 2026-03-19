@@ -1,0 +1,166 @@
+/* ── Reset & base ─────────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f8f9fa;
+  color: #212529;
+  min-height: 100vh;
+}
+
+/* ── App shell ────────────────────────────────────────────────────────────── */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-content {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+/* ── NavBar ───────────────────────────────────────────────────────────────── */
+.navbar {
+  background: #1a1a2e;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  height: 56px;
+}
+
+.navbar-brand {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #e2b96f;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.navbar-links {
+  display: flex;
+  list-style: none;
+  gap: 0.25rem;
+}
+
+.navbar-links a {
+  display: block;
+  padding: 0.5rem 0.875rem;
+  color: #cdd3de;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: background 0.15s, color 0.15s;
+}
+
+.navbar-links a:hover,
+.navbar-links a:focus-visible {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  outline: 2px solid #e2b96f;
+  outline-offset: 2px;
+}
+
+.navbar-links a.active {
+  background: rgba(226, 185, 111, 0.2);
+  color: #e2b96f;
+  font-weight: 600;
+}
+
+/* Hamburger button (mobile only) */
+.navbar-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  padding: 0.5rem;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.navbar-toggle:focus-visible {
+  outline: 2px solid #e2b96f;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ── Responsive: mobile (< 768px) ────────────────────────────────────────── */
+@media (max-width: 767px) {
+  .navbar-toggle {
+    display: block;
+  }
+
+  .navbar-links {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    position: absolute;
+    top: 56px;
+    left: 0;
+    right: 0;
+    background: #1a1a2e;
+    padding: 0.5rem 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  }
+
+  .navbar-links.open {
+    display: flex;
+  }
+
+  .navbar-links a {
+    border-radius: 0;
+    padding: 0.75rem 1.5rem;
+  }
+
+  .app-content {
+    padding: 1rem 0.75rem;
+  }
+}
+
+/* ── Responsive: tablet / desktop (768px – 1920px) ───────────────────────── */
+@media (min-width: 768px) {
+  .navbar-links {
+    display: flex !important; /* override JS-toggled open class */
+  }
+}
+
+/* ── Stub page styles ─────────────────────────────────────────────────────── */
+.stub-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 40vh;
+  gap: 0.75rem;
+  color: #6c757d;
+}
+
+.stub-page h1 {
+  font-size: 1.75rem;
+  color: #343a40;
+}
+
+.stub-page p {
+  font-size: 1rem;
+}

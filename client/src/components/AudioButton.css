@@ -1,0 +1,29 @@
+.audio-button-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.audio-btn {
+  background: none;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 0.2rem 0.4rem;
+  line-height: 1;
+  transition: background 0.15s;
+}
+
+.audio-btn:hover,
+.audio-btn:focus {
+  background: #f0f0f0;
+  outline: 2px solid #4a90e2;
+  outline-offset: 1px;
+}
+
+.audio-phonetic-inline {
+  font-size: 0.85rem;
+  color: #666;
+  font-style: italic;
+}

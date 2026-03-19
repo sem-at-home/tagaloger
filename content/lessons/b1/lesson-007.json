@@ -1,0 +1,55 @@
+{
+  "id": "b1-lesson-007",
+  "tier": "B1",
+  "sequence": 7,
+  "type": "vocabulary",
+  "title": "Emotions and Feelings",
+  "content": {
+    "introduction": "Expressing emotions is an important part of communication. In this lesson, you will learn vocabulary for emotions and how to describe how you feel in Tagalog.",
+    "exercises": [
+      {
+        "id": "b1-007-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'nalungkot' mean?",
+        "options": ["Became happy", "Became angry", "Became sad", "Became scared"],
+        "correctAnswer": "Became sad",
+        "explanation": "'Nalungkot' is the completed aspect of 'malungkot' (to become sad). The 'na-' prefix on adjectives often indicates a change of state. 'Masaya' means happy, 'galit' means angry, 'takot' means scared."
+      },
+      {
+        "id": "b1-007-ex-02",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'I am worried about you' in Tagalog?",
+        "options": [
+          "Naiinggit ako sa iyo.",
+          "Nag-aalala ako sa iyo.",
+          "Nagagalit ako sa iyo.",
+          "Natutuwa ako sa iyo."
+        ],
+        "correctAnswer": "Nag-aalala ako sa iyo.",
+        "explanation": "'Nag-aalala' is the ongoing aspect of 'mag-alala' (to worry). 'Sa iyo' means about you/for you. 'Naiinggit' means jealous, 'nagagalit' means angry, 'natutuwa' means pleased."
+      },
+      {
+        "id": "b1-007-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Natuwa siya dahil _____ siya sa trabaho.' (She was happy because she was promoted at work.)",
+        "correctAnswer": "na-promote",
+        "explanation": "'Na-promote' means was promoted (using the English loanword with Tagalog passive prefix 'na-'). 'Natuwa' means became happy/was pleased."
+      },
+      {
+        "id": "b1-007-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Nahihiya siya na magsalita sa harap ng maraming tao.'",
+        "correctAnswer": "She is shy/embarrassed to speak in front of many people.",
+        "explanation": "'Nahihiya' means shy/embarrassed (ongoing). 'Magsalita' means to speak. 'Sa harap ng' means in front of. 'Maraming tao' means many people."
+      },
+      {
+        "id": "b1-007-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'He was surprised when he heard the news.'",
+        "options": ["nang", "Nagulat", "balita", "marinig", "ang", "siya", "niya"],
+        "correctAnswer": ["Nagulat", "siya", "nang", "marinig", "niya", "ang", "balita"],
+        "explanation": "'Nagulat siya nang marinig niya ang balita' means 'He was surprised when he heard the news.' 'Nagulat' is completed aspect of 'magulat' (to be surprised). 'Nang' here means 'when'."
+      }
+    ]
+  }
+}

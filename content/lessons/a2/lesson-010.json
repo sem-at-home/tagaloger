@@ -1,0 +1,55 @@
+{
+  "id": "a2-lesson-010",
+  "tier": "A2",
+  "sequence": 10,
+  "type": "conversation",
+  "title": "Asking for Directions",
+  "content": {
+    "introduction": "In this lesson, you will learn how to ask for and give directions in Tagalog. This is an essential skill for navigating Filipino cities and towns.",
+    "exercises": [
+      {
+        "id": "a2-010-ex-01",
+        "type": "multiple_choice",
+        "prompt": "How do you ask 'Where is the hospital?' in Tagalog?",
+        "options": [
+          "Magkano ang ospital?",
+          "Saan ang ospital?",
+          "Sino ang ospital?",
+          "Kailan ang ospital?"
+        ],
+        "correctAnswer": "Saan ang ospital?",
+        "explanation": "'Saan' is the question word for 'where'. 'Ospital' means hospital. So 'Saan ang ospital?' means 'Where is the hospital?'"
+      },
+      {
+        "id": "a2-010-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'Diretso lang' mean?",
+        "options": ["Turn left", "Turn right", "Go straight", "Go back"],
+        "correctAnswer": "Go straight",
+        "explanation": "'Diretso' means straight (from Spanish 'directo'). 'Lang' is a softening particle meaning 'just'. So 'Diretso lang' means 'Just go straight.'"
+      },
+      {
+        "id": "a2-010-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Complete the direction: 'Kumanan ka sa _____ na kanto.' (Turn right at the second corner.)",
+        "correctAnswer": "ikalawang",
+        "explanation": "'Kumanan' means turn right, 'ikalawang' means second (ordinal), 'kanto' means corner. 'Kumaliwa' means turn left."
+      },
+      {
+        "id": "a2-010-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Malapit lang ang simbahan mula dito.'",
+        "correctAnswer": "The church is just nearby from here.",
+        "explanation": "'Malapit' means near/close, 'lang' means just, 'simbahan' means church, 'mula dito' means from here. 'Malayo' means far."
+      },
+      {
+        "id": "a2-010-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to ask: 'How do I get to the train station?'",
+        "options": ["makakarating", "sa", "Paano", "estasyon", "ng", "tren", "ako"],
+        "correctAnswer": ["Paano", "ako", "makakarating", "sa", "estasyon", "ng", "tren"],
+        "explanation": "'Paano ako makakarating sa estasyon ng tren?' means 'How do I get to the train station?' 'Paano' means how, 'makakarating' means will be able to reach/get to."
+      }
+    ]
+  }
+}

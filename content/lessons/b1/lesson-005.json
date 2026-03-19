@@ -1,0 +1,55 @@
+{
+  "id": "b1-lesson-005",
+  "tier": "B1",
+  "sequence": 5,
+  "type": "vocabulary",
+  "title": "Health and the Body",
+  "content": {
+    "introduction": "In this lesson, you will learn vocabulary related to health, the human body, and common ailments. This vocabulary is useful for medical situations and everyday conversations about well-being.",
+    "exercises": [
+      {
+        "id": "b1-005-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'masakit ang ulo ko' mean?",
+        "options": ["My stomach hurts", "My head hurts", "My back hurts", "My foot hurts"],
+        "correctAnswer": "My head hurts",
+        "explanation": "'Ulo' means head. 'Masakit' means painful/hurts. 'Masakit ang ulo ko' literally means 'My head is painful.' Other body parts: 'tiyan' (stomach), 'likod' (back), 'paa' (foot)."
+      },
+      {
+        "id": "b1-005-ex-02",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'I have a fever' in Tagalog?",
+        "options": [
+          "Mayroon akong sipon.",
+          "Mayroon akong lagnat.",
+          "Mayroon akong ubo.",
+          "Mayroon akong sugat."
+        ],
+        "correctAnswer": "Mayroon akong lagnat.",
+        "explanation": "'Lagnat' means fever. 'Sipon' means cold/runny nose, 'ubo' means cough, 'sugat' means wound. 'Mayroon akong' means 'I have'."
+      },
+      {
+        "id": "b1-005-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Pumunta siya sa _____ dahil may sakit siya.' (She went to the doctor because she was sick.)",
+        "correctAnswer": "doktor",
+        "explanation": "'Doktor' means doctor. 'Dahil' means because. 'May sakit' means sick/has an illness. 'Ospital' is hospital, 'klinika' is clinic."
+      },
+      {
+        "id": "b1-005-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kailangan mong uminom ng gamot tuwing umaga.'",
+        "correctAnswer": "You need to take medicine every morning.",
+        "explanation": "'Kailangan' means need/must, 'mong' is 'you' (genitive), 'uminom' means to drink/take, 'gamot' means medicine, 'tuwing umaga' means every morning."
+      },
+      {
+        "id": "b1-005-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The doctor said I need to rest.'",
+        "options": ["na", "Sinabi", "kailangan", "ng", "doktor", "magpahinga", "ako"],
+        "correctAnswer": ["Sinabi", "ng", "doktor", "na", "kailangan", "akong", "magpahinga"],
+        "explanation": "'Sinabi ng doktor na kailangan akong magpahinga' means 'The doctor said I need to rest.' 'Sinabi' is completed aspect of 'sabihin' (to say). 'Magpahinga' means to rest."
+      }
+    ]
+  }
+}

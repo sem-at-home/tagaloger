@@ -1,0 +1,105 @@
+{
+  "id": "a2-lesson-009",
+  "tier": "A2",
+  "sequence": 9,
+  "type": "reading",
+  "title": "Reading: At the Market",
+  "content": {
+    "introduction": "Read this short dialogue at a Filipino market. Practice understanding everyday Tagalog conversations.",
+    "exercises": [
+      {
+        "id": "a2-009-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does the customer want to buy?",
+        "options": ["Fish and vegetables", "Fruit and bread", "Meat and rice", "Eggs and milk"],
+        "correctAnswer": "Fish and vegetables",
+        "explanation": "The passage shows the customer asking 'Magkano ang isda?' (How much is the fish?) and 'Gusto ko rin ng gulay' (I also want vegetables)."
+      },
+      {
+        "id": "a2-009-ex-02",
+        "type": "multiple_choice",
+        "prompt": "How much does the vendor say the fish costs per kilo?",
+        "options": ["Fifty pesos", "One hundred pesos", "Eighty pesos", "Two hundred pesos"],
+        "correctAnswer": "One hundred pesos",
+        "explanation": "The vendor says 'Isang daan ang isang kilo' — one hundred (pesos) for one kilo. 'Isang daan' means one hundred."
+      },
+      {
+        "id": "a2-009-ex-03",
+        "type": "translation",
+        "prompt": "Translate from the passage: 'Magkano ang isda?'",
+        "correctAnswer": "How much is the fish?",
+        "explanation": "'Magkano' means 'how much (does it cost)?' and 'isda' means fish. This is a very useful phrase for shopping."
+      },
+      {
+        "id": "a2-009-ex-04",
+        "type": "fill_in_blank",
+        "prompt": "The customer says 'Dalawang kilo _____.' (Two kilos please.) Fill in the polite word.",
+        "correctAnswer": "po",
+        "explanation": "'Po' is a respectful particle used in Filipino culture when speaking to strangers, elders, or in formal situations. It shows politeness."
+      },
+      {
+        "id": "a2-009-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'How much are the vegetables?'",
+        "options": ["gulay", "ang", "Magkano"],
+        "correctAnswer": ["Magkano", "ang", "gulay"],
+        "explanation": "'Magkano ang gulay?' means 'How much are the vegetables?' 'Magkano' is the question word for price."
+      }
+    ]
+  },
+  "readingPassage": {
+    "text": "Mamimili: Magkano ang isda, ate?\nTindero: Isang daan ang isang kilo, ate.\nMamimili: Dalawang kilo po. At magkano ang gulay?\nTindero: Tatlumpung piso ang isang tali ng kangkong.\nMamimili: Sige, dalawa rin. Magkano lahat?\nTindero: Dalawang daan at animnapung piso po.\nMamimili: Heto po. Salamat!\nTindero: Salamat din po. Bumalik kayo!",
+    "wordMap": {
+      "Mamimili": {
+        "id": "word-r2-01",
+        "tagalog": "Mamimili",
+        "english": "customer / shopper",
+        "exampleSentence": "Maraming mamimili sa palengke.",
+        "exampleSentenceTranslation": "There are many shoppers at the market.",
+        "cefr": "A2",
+        "topic": "shopping",
+        "phoneticTranscription": "ma-mi-MI-li"
+      },
+      "Tindero": {
+        "id": "word-r2-02",
+        "tagalog": "Tindero",
+        "english": "vendor / seller (male)",
+        "exampleSentence": "Ang tindero ay nagbebenta ng isda.",
+        "exampleSentenceTranslation": "The vendor is selling fish.",
+        "cefr": "A2",
+        "topic": "shopping",
+        "phoneticTranscription": "tin-DE-ro"
+      },
+      "Magkano": {
+        "id": "word-r2-03",
+        "tagalog": "Magkano",
+        "english": "How much (price)?",
+        "exampleSentence": "Magkano ang mansanas?",
+        "exampleSentenceTranslation": "How much are the apples?",
+        "cefr": "A2",
+        "topic": "shopping",
+        "phoneticTranscription": "mag-KA-no"
+      },
+      "kangkong": {
+        "id": "word-r2-04",
+        "tagalog": "kangkong",
+        "english": "water spinach (Filipino vegetable)",
+        "exampleSentence": "Masustansya ang kangkong.",
+        "exampleSentenceTranslation": "Water spinach is nutritious.",
+        "cefr": "A2",
+        "topic": "food",
+        "phoneticTranscription": "kang-KONG"
+      },
+      "Salamat": {
+        "id": "word-r2-05",
+        "tagalog": "Salamat",
+        "english": "Thank you",
+        "exampleSentence": "Salamat sa tulong mo.",
+        "exampleSentenceTranslation": "Thank you for your help.",
+        "cefr": "A2",
+        "topic": "greetings",
+        "phoneticTranscription": "sa-LA-mat"
+      }
+    }
+  }
+}

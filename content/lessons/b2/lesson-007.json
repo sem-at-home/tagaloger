@@ -1,0 +1,80 @@
+{
+  "id": "b2-lesson-007",
+  "tier": "B2",
+  "sequence": 7,
+  "type": "grammar",
+  "title": "Formal Register: Passive Voice and Nominalization",
+  "content": {
+    "introduction": "Formal Tagalog writing frequently uses passive constructions and nominalization (turning verbs into nouns). These structures are common in academic writing, news articles, and official documents.",
+    "exercises": [
+      {
+        "id": "b2-007-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which sentence uses a nominalized verb (verb turned into a noun)?",
+        "options": [
+          "Nag-aral siya nang husto.",
+          "Ang pag-aaral ay mahalaga.",
+          "Mag-aral ka nang mabuti.",
+          "Nag-aaral pa siya ngayon."
+        ],
+        "correctAnswer": "Ang pag-aaral ay mahalaga.",
+        "explanation": "'Pag-aaral' is the nominalized form of 'mag-aral' (to study). The prefix 'pag-' nominalizes verbs. 'Ang pag-aaral ay mahalaga' = 'Studying is important.' This is common in formal writing."
+      },
+      {
+        "id": "b2-007-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is the nominalized form of 'magtrabaho' (to work)?",
+        "options": ["Trabaho", "Pagtratrabaho", "Nagtatrabaho", "Magtratrabaho"],
+        "correctAnswer": "Pagtratrabaho",
+        "explanation": "'Pagtratrabaho' is the nominalized ongoing form of 'magtrabaho'. The prefix 'pag-' + reduplication creates the nominalized ongoing form. 'Trabaho' is the root noun (job), while 'pagtratrabaho' means 'the act of working'."
+      },
+      {
+        "id": "b2-007-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the nominalized form: 'Ang _____ ng batas ay responsibilidad ng lahat.' (The following of the law is everyone's responsibility.)",
+        "correctAnswer": "pagsunod",
+        "explanation": "'Pagsunod' is the nominalized form of 'sumunod' (to follow/obey). 'Ang pagsunod ng batas' = 'The following/obeying of the law.' 'Responsibilidad' means responsibility."
+      },
+      {
+        "id": "b2-007-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pagbabago ng lipunan ay nangangailangan ng pagtutulungan ng lahat.'",
+        "correctAnswer": "The change of society requires the cooperation of everyone.",
+        "explanation": "'Pagbabago' (nominalized: change/changing), 'lipunan' (society), 'nangangailangan' (requires/needs), 'pagtutulungan' (nominalized: cooperation/working together), 'lahat' (everyone)."
+      },
+      {
+        "id": "b2-007-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a formal sentence: 'The implementation of the program was successful.'",
+        "options": ["ng", "Ang", "programa", "matagumpay", "pagpapatupad", "ay"],
+        "correctAnswer": ["Ang", "pagpapatupad", "ng", "programa", "ay", "matagumpay"],
+        "explanation": "'Ang pagpapatupad ng programa ay matagumpay' — 'pagpapatupad' is the nominalized form of 'ipatupad' (to implement). 'Matagumpay' means successful."
+      },
+      {
+        "id": "b2-007-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which is the correct nominalized form of 'magsalita' (to speak)?",
+        "options": ["Salita", "Pagsasalita", "Nagsasalita", "Magsasalita"],
+        "correctAnswer": "Pagsasalita",
+        "explanation": "'Pagsasalita' is the nominalized form of 'magsalita' (to speak). 'Salita' is the root noun (word/speech). 'Ang pagsasalita ng katotohanan ay mahalaga' = 'Speaking the truth is important.'"
+      },
+      {
+        "id": "b2-007-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ng kalikasan ay responsibilidad ng bawat isa.' (The protection of nature is everyone's responsibility.)",
+        "correctAnswer": "pangangalaga",
+        "explanation": "'Pangangalaga' is the nominalized form of 'mangalaga' (to protect/care for). 'Ang pangangalaga ng kalikasan' = 'The protection of nature.' This is formal register."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Nominalization in Tagalog converts verbs into nouns using the prefix 'pag-' (for mag- verbs) or 'pag-' + '-in' (for -in verbs). Nominalized forms are common in formal writing and allow verbs to function as subjects or objects. The nominalized form can be in completed (pag-), ongoing (pag- + reduplication), or general (pag-) aspect.",
+    "examples": [
+      "mag-aral → pag-aaral (studying) — Ang pag-aaral ay mahalaga. (Studying is important.)",
+      "magtrabaho → pagtratrabaho (working) — Ang pagtratrabaho ay pagpapala. (Working is a blessing.)",
+      "magsalita → pagsasalita (speaking) — Ang pagsasalita ng katotohanan ay mahalaga. (Speaking the truth is important.)",
+      "mangalaga → pangangalaga (protecting/caring) — Ang pangangalaga ng kalikasan ay responsibilidad ng lahat.",
+      "ipatupad → pagpapatupad (implementing) — Ang pagpapatupad ng batas ay kailangan."
+    ]
+  }
+}

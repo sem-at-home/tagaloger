@@ -1,0 +1,182 @@
+.lesson-list {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+.lesson-list h1 {
+  margin-bottom: 1.25rem;
+  font-size: 1.75rem;
+}
+
+/* Tier tabs */
+.tier-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.tier-tab {
+  padding: 0.5rem 1.25rem;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.tier-tab.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #fff;
+}
+
+.tier-tab.locked {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.tier-tab:not(.locked):hover {
+  border-color: #2563eb;
+}
+
+/* Lesson list */
+.lessons-ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.lesson-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fff;
+  gap: 1rem;
+}
+
+.lesson-item.status-complete {
+  border-left: 4px solid #16a34a;
+}
+
+.lesson-item.status-in_progress {
+  border-left: 4px solid #d97706;
+}
+
+.lesson-item.status-not_started {
+  border-left: 4px solid #9ca3af;
+}
+
+.lesson-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.lesson-seq {
+  font-size: 0.85rem;
+  color: #6b7280;
+  min-width: 2rem;
+}
+
+.lesson-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+}
+
+.lesson-title {
+  font-weight: 600;
+  font-size: 1rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lesson-type {
+  font-size: 0.8rem;
+  color: #6b7280;
+  text-transform: capitalize;
+}
+
+.lesson-right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+/* Status badges */
+.status-badge {
+  font-size: 0.75rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badge-complete {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.badge-in_progress {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.badge-not_started {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.lesson-link {
+  padding: 0.35rem 0.85rem;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.lesson-link:hover {
+  background: #1d4ed8;
+}
+
+.lesson-locked {
+  font-size: 1.1rem;
+}
+
+.loading-msg,
+.error-msg {
+  padding: 1rem;
+  text-align: center;
+  color: #6b7280;
+}
+
+.error-msg {
+  color: #dc2626;
+}
+
+@media (max-width: 480px) {
+  .lesson-title {
+    font-size: 0.9rem;
+  }
+  .tier-tab {
+    padding: 0.4rem 0.75rem;
+    font-size: 0.9rem;
+  }
+}

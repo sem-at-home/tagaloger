@@ -1,0 +1,80 @@
+{
+  "id": "b2-lesson-005",
+  "tier": "B2",
+  "sequence": 5,
+  "type": "grammar",
+  "title": "Complex Clause Construction: Habang, Nang, Kung",
+  "content": {
+    "introduction": "At the B2 level, you will master complex temporal and conditional clauses using 'habang' (while/as long as), 'nang' (when — past), and 'kung' (if/whether). These structures allow you to express nuanced relationships between events.",
+    "exercises": [
+      {
+        "id": "b2-005-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which conjunction means 'while' (simultaneous actions)?",
+        "options": ["Nang", "Kung", "Habang", "Upang"],
+        "correctAnswer": "Habang",
+        "explanation": "'Habang' means 'while' for simultaneous actions. Example: 'Habang nagluluto siya, nakikinig siya ng musika.' (While she is cooking, she is listening to music.)"
+      },
+      {
+        "id": "b2-005-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which conjunction introduces a past temporal clause ('when' in the past)?",
+        "options": ["Habang", "Nang", "Kung", "Upang"],
+        "correctAnswer": "Nang",
+        "explanation": "'Nang' introduces a past temporal clause meaning 'when'. Example: 'Nang dumating siya, natutulog na ako.' (When she arrived, I was already sleeping.) Note: 'Nang' for past 'when'; 'kapag' for future/habitual 'when'."
+      },
+      {
+        "id": "b2-005-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: '_____ maaga kang gumising, makakarating ka sa oras.' (If you wake up early, you will arrive on time.)",
+        "correctAnswer": "Kung",
+        "explanation": "'Kung' introduces conditional clauses meaning 'if'. 'Kung maaga kang gumising, makakarating ka sa oras.' — If you wake up early, you will arrive on time."
+      },
+      {
+        "id": "b2-005-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Habang naglalakad siya, nag-iisip siya ng solusyon sa problema.'",
+        "correctAnswer": "While she was walking, she was thinking of a solution to the problem.",
+        "explanation": "'Habang' introduces the simultaneous action. 'Naglalakad' is ongoing aspect of 'maglakad' (to walk). 'Nag-iisip' is ongoing aspect of 'mag-isip' (to think). 'Solusyon sa problema' means solution to the problem."
+      },
+      {
+        "id": "b2-005-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'When she heard the news, she cried.'",
+        "options": ["narinig", "Nang", "niya", "balita", "ang", "umiyak", "siya"],
+        "correctAnswer": ["Nang", "narinig", "niya", "ang", "balita", "umiyak", "siya"],
+        "explanation": "'Nang narinig niya ang balita, umiyak siya' means 'When she heard the news, she cried.' 'Narinig' is completed aspect of 'marinig' (to hear). 'Umiyak' means cried."
+      },
+      {
+        "id": "b2-005-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses 'habang'?",
+        "options": [
+          "Habang dumating siya, natutulog na ako.",
+          "Habang nagluluto siya, nakikinig siya ng musika.",
+          "Habang maaga kang gumising, makakarating ka.",
+          "Habang narinig niya ang balita, umiyak siya."
+        ],
+        "correctAnswer": "Habang nagluluto siya, nakikinig siya ng musika.",
+        "explanation": "'Habang' is used for simultaneous ongoing actions. Both verbs should be in ongoing aspect. 'Nagluluto' (is cooking) and 'nakikinig' (is listening) are both ongoing — this is correct."
+      },
+      {
+        "id": "b2-005-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: '_____ siya ay bata pa, mahirap ang kanilang buhay.' (When she was still young, their life was difficult.)",
+        "correctAnswer": "Nang",
+        "explanation": "'Nang' introduces a past temporal clause. 'Nang siya ay bata pa' means 'When she was still young.' This refers to a specific past time, so 'nang' is used (not 'kapag' which is for habitual/future)."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Tagalog uses different conjunctions for temporal and conditional clauses: 'habang' (while — simultaneous actions, both ongoing), 'nang' (when — specific past event), 'kapag' (when/whenever — habitual or future), and 'kung' (if — conditional). Choosing the correct conjunction depends on the time reference and whether the action is specific, habitual, or hypothetical.",
+    "examples": [
+      "Habang nagluluto siya, nakikinig siya ng musika. (While she is cooking, she is listening to music.)",
+      "Nang dumating siya, natutulog na ako. (When she arrived, I was already sleeping.)",
+      "Kapag umuulan, hindi siya lumalabas. (Whenever it rains, she doesn't go out.)",
+      "Kung maaga kang gumising, makakarating ka sa oras. (If you wake up early, you will arrive on time.)",
+      "Habang buhay siya, lagi siyang nagmamahal sa pamilya. (As long as she lived, she always loved her family.)"
+    ]
+  }
+}

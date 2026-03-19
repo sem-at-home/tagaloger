@@ -1,0 +1,50 @@
+{
+  "id": "a2-lesson-005",
+  "tier": "A2",
+  "sequence": 5,
+  "type": "vocabulary",
+  "title": "Food and Eating",
+  "content": {
+    "introduction": "Filipino cuisine is rich and diverse. In this lesson, you will learn vocabulary for common foods and how to talk about eating in Tagalog.",
+    "exercises": [
+      {
+        "id": "a2-005-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'kanin' mean?",
+        "options": ["Bread", "Cooked rice", "Noodles", "Soup"],
+        "correctAnswer": "Cooked rice",
+        "explanation": "'Kanin' means cooked rice, which is a staple of Filipino meals. 'Bigas' refers to uncooked rice. Rice is central to Filipino culture and most meals."
+      },
+      {
+        "id": "a2-005-ex-02",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'I am hungry' in Tagalog?",
+        "options": ["Nauuhaw ako.", "Pagod ako.", "Gutom ako.", "Busog ako."],
+        "correctAnswer": "Gutom ako.",
+        "explanation": "'Gutom' means hungry. 'Nauuhaw' means thirsty, 'pagod' means tired, and 'busog' means full/satiated."
+      },
+      {
+        "id": "a2-005-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Gusto ko ang _____.' (I like adobo.) — a popular Filipino dish",
+        "correctAnswer": "adobo",
+        "explanation": "'Adobo' is a popular Filipino dish made with meat marinated in vinegar, soy sauce, garlic, and bay leaves. 'Gusto ko' means 'I like'."
+      },
+      {
+        "id": "a2-005-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kumain kami ng almusal.'",
+        "correctAnswer": "We ate breakfast.",
+        "explanation": "'Kumain' means ate, 'kami' means we (exclusive), and 'almusal' means breakfast. 'Tanghalian' is lunch and 'hapunan' is dinner."
+      },
+      {
+        "id": "a2-005-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I want to drink water.'",
+        "options": ["tubig", "Gusto", "uminom", "ko", "ng"],
+        "correctAnswer": ["Gusto", "ko", "ng", "uminom", "ng", "tubig"],
+        "explanation": "'Gusto ko ng uminom ng tubig' means 'I want to drink water.' 'Gusto ko' (I want) + 'ng uminom' (to drink) + 'ng tubig' (water)."
+      }
+    ]
+  }
+}

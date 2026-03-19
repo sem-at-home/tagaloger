@@ -1,0 +1,105 @@
+{
+  "id": "a2-lesson-006",
+  "tier": "A2",
+  "sequence": 6,
+  "type": "reading",
+  "title": "Reading: A Day in the Life",
+  "content": {
+    "introduction": "Read the following short passage about a typical day in the Philippines. Click on any word to see its translation.",
+    "exercises": [
+      {
+        "id": "a2-006-ex-01",
+        "type": "multiple_choice",
+        "prompt": "According to the passage, what does Ana do first in the morning?",
+        "options": ["She eats breakfast", "She wakes up and washes her face", "She goes to school", "She drinks coffee"],
+        "correctAnswer": "She wakes up and washes her face",
+        "explanation": "The passage states 'Gumigising si Ana nang alas-siyete at naghuhugas ng mukha' — Ana wakes up at seven o'clock and washes her face."
+      },
+      {
+        "id": "a2-006-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does Ana eat for breakfast?",
+        "options": ["Bread and coffee", "Rice and eggs", "Noodles and juice", "Fruit and milk"],
+        "correctAnswer": "Rice and eggs",
+        "explanation": "The passage says 'Kumakain siya ng kanin at itlog sa umaga' — She eats rice and eggs in the morning. A typical Filipino breakfast includes rice."
+      },
+      {
+        "id": "a2-006-ex-03",
+        "type": "translation",
+        "prompt": "Translate the sentence from the passage: 'Masaya si Ana sa kanyang trabaho.'",
+        "correctAnswer": "Ana is happy in her work.",
+        "explanation": "'Masaya' means happy, 'si Ana' refers to Ana (proper noun marker 'si'), 'sa kanyang trabaho' means 'in her work/job'."
+      },
+      {
+        "id": "a2-006-ex-04",
+        "type": "fill_in_blank",
+        "prompt": "Based on the passage, Ana goes home at _____ o'clock. (Hint: 'alas-singko')",
+        "correctAnswer": "five",
+        "explanation": "'Alas-singko' comes from the Spanish 'a las cinco' meaning 'at five o'clock'. Spanish-derived time expressions are commonly used in Tagalog."
+      },
+      {
+        "id": "a2-006-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a sentence from the passage: 'Ana goes to work by jeepney.'",
+        "options": ["jeepney", "sa", "Pumupunta", "trabaho", "si", "Ana", "sa"],
+        "correctAnswer": ["Pumupunta", "si", "Ana", "sa", "trabaho", "sa", "jeepney"],
+        "explanation": "'Pumupunta si Ana sa trabaho sa jeepney' means 'Ana goes to work by jeepney.' The jeepney is a popular mode of public transportation in the Philippines."
+      }
+    ]
+  },
+  "readingPassage": {
+    "text": "Gumigising si Ana nang alas-siyete tuwing umaga. Naghuhugas siya ng mukha at nagsisipilyo ng ngipin. Pagkatapos, kumakain siya ng kanin at itlog sa almusal. Pumupunta siya sa trabaho sa jeepney. Masaya si Ana sa kanyang trabaho bilang guro. Bumabalik siya sa bahay nang alas-singko ng hapon. Sa gabi, nagluluto siya ng hapunan para sa kanyang pamilya.",
+    "wordMap": {
+      "Gumigising": {
+        "id": "word-r1-01",
+        "tagalog": "Gumigising",
+        "english": "wakes up (ongoing)",
+        "exampleSentence": "Gumigising siya nang maaga.",
+        "exampleSentenceTranslation": "She wakes up early.",
+        "cefr": "A2",
+        "topic": "daily routine",
+        "phoneticTranscription": "gu-mi-GI-sing"
+      },
+      "naghuhugas": {
+        "id": "word-r1-02",
+        "tagalog": "naghuhugas",
+        "english": "is washing (ongoing)",
+        "exampleSentence": "Naghuhugas siya ng kamay.",
+        "exampleSentenceTranslation": "She is washing her hands.",
+        "cefr": "A2",
+        "topic": "daily routine",
+        "phoneticTranscription": "nag-hu-HU-gas"
+      },
+      "nagsisipilyo": {
+        "id": "word-r1-03",
+        "tagalog": "nagsisipilyo",
+        "english": "is brushing teeth (ongoing)",
+        "exampleSentence": "Nagsisipilyo siya pagkatapos kumain.",
+        "exampleSentenceTranslation": "She brushes her teeth after eating.",
+        "cefr": "A2",
+        "topic": "daily routine",
+        "phoneticTranscription": "nag-si-SIP-lyo"
+      },
+      "jeepney": {
+        "id": "word-r1-04",
+        "tagalog": "jeepney",
+        "english": "jeepney (Filipino public transport)",
+        "exampleSentence": "Sumakay siya sa jeepney papunta sa opisina.",
+        "exampleSentenceTranslation": "She rode the jeepney going to the office.",
+        "cefr": "A2",
+        "topic": "transportation",
+        "phoneticTranscription": "JEEP-ni"
+      },
+      "guro": {
+        "id": "word-r1-05",
+        "tagalog": "guro",
+        "english": "teacher",
+        "exampleSentence": "Ang guro ay nagtuturo ng Matematika.",
+        "exampleSentenceTranslation": "The teacher teaches Mathematics.",
+        "cefr": "A2",
+        "topic": "professions",
+        "phoneticTranscription": "GU-ro"
+      }
+    }
+  }
+}

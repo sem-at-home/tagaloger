@@ -1,0 +1,115 @@
+.reading-passage {
+  background: #f9f7f2;
+  border: 1px solid #e0d9cc;
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.9;
+  font-size: 1.05rem;
+}
+
+.reading-passage h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #555;
+  margin: 0 0 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.passage-text {
+  position: relative;
+}
+
+.passage-sentence {
+  display: inline;
+}
+
+.passage-sentence.highlighted {
+  background-color: #fff176;
+  border-radius: 3px;
+  padding: 1px 2px;
+}
+
+.passage-word {
+  display: inline;
+  cursor: pointer;
+  border-bottom: 1px dashed #aaa;
+  transition: background 0.15s;
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+.passage-word:hover {
+  background: #e8f4fd;
+  border-bottom-color: #4a90d9;
+}
+
+.passage-word.clickable-word {
+  color: #2c6fad;
+}
+
+/* Popover */
+.word-popover {
+  position: absolute;
+  z-index: 100;
+  background: #fff;
+  border: 1px solid #d0d0d0;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  padding: 0.75rem 1rem;
+  min-width: 180px;
+  max-width: 260px;
+}
+
+.word-popover .popover-tagalog {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #1a1a1a;
+  margin-bottom: 0.2rem;
+}
+
+.word-popover .popover-phonetic {
+  font-size: 0.8rem;
+  color: #888;
+  margin-bottom: 0.35rem;
+}
+
+.word-popover .popover-english {
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 0.5rem;
+}
+
+.word-popover .popover-audio-btn {
+  background: #4a90d9;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.word-popover .popover-audio-btn:hover {
+  background: #2c6fad;
+}
+
+.word-popover .popover-close {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.5rem;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #999;
+  line-height: 1;
+}
+
+.word-popover .popover-close:hover {
+  color: #333;
+}

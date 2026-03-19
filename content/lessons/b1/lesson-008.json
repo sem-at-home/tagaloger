@@ -1,0 +1,115 @@
+{
+  "id": "b1-lesson-008",
+  "tier": "B1",
+  "sequence": 8,
+  "type": "reading",
+  "title": "Reading: A News Article About Filipino Festivals",
+  "content": {
+    "introduction": "Read this short news article about Filipino festivals. Notice the use of aspect markers and conjunctions to describe events.",
+    "exercises": [
+      {
+        "id": "b1-008-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the Sinulog festival celebrating?",
+        "options": [
+          "The harvest season",
+          "The Santo Niño (Holy Child)",
+          "The founding of Cebu City",
+          "The arrival of the Spanish"
+        ],
+        "correctAnswer": "The Santo Niño (Holy Child)",
+        "explanation": "The article states 'Ipinagdiriwang ang Sinulog bilang pagpupugay sa Santo Niño' — The Sinulog is celebrated as a tribute to the Santo Niño (Holy Child Jesus)."
+      },
+      {
+        "id": "b1-008-ex-02",
+        "type": "multiple_choice",
+        "prompt": "When is the Sinulog festival held?",
+        "options": [
+          "Every December",
+          "Every January",
+          "Every June",
+          "Every March"
+        ],
+        "correctAnswer": "Every January",
+        "explanation": "The article says 'Ginaganap ito tuwing Enero' — It is held every January. 'Enero' is January (from Spanish)."
+      },
+      {
+        "id": "b1-008-ex-03",
+        "type": "translation",
+        "prompt": "Translate from the article: 'Libu-libong turista ang bumibisita sa Cebu tuwing Sinulog.'",
+        "correctAnswer": "Thousands of tourists visit Cebu every Sinulog.",
+        "explanation": "'Libu-libo' means thousands (reduplicated form of 'libo'). 'Turista' means tourist. 'Bumibisita' is ongoing aspect of 'bumisita' (to visit). 'Tuwing' means every."
+      },
+      {
+        "id": "b1-008-ex-04",
+        "type": "fill_in_blank",
+        "prompt": "The article says the festival includes street dancing and _____ competitions. (Hint: 'sayaw')",
+        "correctAnswer": "dance",
+        "explanation": "'Sayaw' means dance. The article mentions 'mga sayaw at kanta' (dances and songs) as part of the festival activities."
+      },
+      {
+        "id": "b1-008-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The festival is one of the biggest in the Philippines.'",
+        "options": ["pinakamalaking", "Isa", "ito", "sa", "Pilipinas", "sa", "mga", "pista", "ng"],
+        "correctAnswer": ["Isa", "ito", "sa", "mga", "pinakamalaking", "pista", "sa", "Pilipinas"],
+        "explanation": "'Isa ito sa mga pinakamalaking pista sa Pilipinas' means 'This is one of the biggest festivals in the Philippines.' 'Pinaka-' is the superlative prefix meaning 'most'."
+      }
+    ]
+  },
+  "readingPassage": {
+    "text": "Ang Sinulog ay isa sa mga pinakamalaking pista sa Pilipinas. Ginaganap ito tuwing Enero sa lungsod ng Cebu. Ipinagdiriwang ang Sinulog bilang pagpupugay sa Santo Niño, ang imahe ng Batang Hesus.\n\nSa panahon ng Sinulog, libu-libong turista ang bumibisita sa Cebu mula sa iba't ibang panig ng mundo. Kasama sa pagdiriwang ang mga sayaw sa kalye, kanta, at mga prusisyon. Ang mga mananayaw ay nagsusuot ng makulay na kasuotan habang sumasayaw sa ritmo ng tambol.\n\nDahil sa Sinulog, naging kilala ang Cebu sa buong mundo bilang isang lungsod ng kultura at tradisyon.",
+    "wordMap": {
+      "pista": {
+        "id": "word-b1r2-01",
+        "tagalog": "pista",
+        "english": "festival / feast",
+        "exampleSentence": "Masaya ang pista sa aming bayan.",
+        "exampleSentenceTranslation": "The festival in our town is joyful.",
+        "cefr": "B1",
+        "topic": "culture",
+        "phoneticTranscription": "PIS-ta"
+      },
+      "pagpupugay": {
+        "id": "word-b1r2-02",
+        "tagalog": "pagpupugay",
+        "english": "tribute / homage",
+        "exampleSentence": "Nagbigay sila ng pagpupugay sa bayani.",
+        "exampleSentenceTranslation": "They paid tribute to the hero.",
+        "cefr": "B1",
+        "topic": "culture",
+        "phoneticTranscription": "pag-pu-PU-gay"
+      },
+      "prusisyon": {
+        "id": "word-b1r2-03",
+        "tagalog": "prusisyon",
+        "english": "procession",
+        "exampleSentence": "Mahabang prusisyon ang ginanap sa simbahan.",
+        "exampleSentenceTranslation": "A long procession was held at the church.",
+        "cefr": "B1",
+        "topic": "culture",
+        "phoneticTranscription": "pru-SIS-yon"
+      },
+      "mananayaw": {
+        "id": "word-b1r2-04",
+        "tagalog": "mananayaw",
+        "english": "dancer",
+        "exampleSentence": "Magagaling ang mga mananayaw sa Sinulog.",
+        "exampleSentenceTranslation": "The dancers at Sinulog are skilled.",
+        "cefr": "B1",
+        "topic": "arts",
+        "phoneticTranscription": "ma-na-NA-yaw"
+      },
+      "kasuotan": {
+        "id": "word-b1r2-05",
+        "tagalog": "kasuotan",
+        "english": "costume / clothing",
+        "exampleSentence": "Makulay ang kasuotan ng mga mananayaw.",
+        "exampleSentenceTranslation": "The dancers' costumes are colorful.",
+        "cefr": "B1",
+        "topic": "clothing",
+        "phoneticTranscription": "ka-su-O-tan"
+      }
+    }
+  }
+}

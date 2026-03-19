@@ -1,0 +1,55 @@
+{
+  "id": "a2-lesson-007",
+  "tier": "A2",
+  "sequence": 7,
+  "type": "vocabulary",
+  "title": "Colors and Descriptions",
+  "content": {
+    "introduction": "In this lesson, you will learn Tagalog color words and how to describe objects. Many Tagalog color words come from Spanish.",
+    "exercises": [
+      {
+        "id": "a2-007-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the Tagalog word for 'red'?",
+        "options": ["Asul", "Pula", "Berde", "Dilaw"],
+        "correctAnswer": "Pula",
+        "explanation": "'Pula' means red. Other colors: 'asul' (blue), 'berde' (green), 'dilaw' (yellow), 'puti' (white), 'itim' (black), 'kulay-abo' (gray)."
+      },
+      {
+        "id": "a2-007-ex-02",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'The sky is blue' in Tagalog?",
+        "options": [
+          "Pula ang langit.",
+          "Asul ang langit.",
+          "Dilaw ang langit.",
+          "Berde ang langit."
+        ],
+        "correctAnswer": "Asul ang langit.",
+        "explanation": "'Asul' means blue (from Spanish 'azul'). 'Langit' means sky. In Tagalog, adjective sentences often follow the pattern: Adjective + ang + Noun."
+      },
+      {
+        "id": "a2-007-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ang damit niya ay _____.' (Her dress is white.)",
+        "correctAnswer": "puti",
+        "explanation": "'Puti' means white. 'Damit' means clothing/dress. 'Niya' means her/his."
+      },
+      {
+        "id": "a2-007-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Malaki at itim ang aso nila.'",
+        "correctAnswer": "Their dog is big and black.",
+        "explanation": "'Malaki' means big, 'itim' means black, 'aso' means dog, 'nila' means their. The adjectives come before 'ang' + noun in predicate position."
+      },
+      {
+        "id": "a2-007-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I want a yellow bag.'",
+        "options": ["bag", "dilaw", "Gusto", "ko", "na", "ng"],
+        "correctAnswer": ["Gusto", "ko", "ng", "dilaw", "na", "bag"],
+        "explanation": "'Gusto ko ng dilaw na bag' means 'I want a yellow bag.' The linker 'na' connects the adjective 'dilaw' to the noun 'bag'."
+      }
+    ]
+  }
+}

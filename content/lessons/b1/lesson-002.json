@@ -1,0 +1,81 @@
+{
+  "id": "b1-lesson-002",
+  "tier": "B1",
+  "sequence": 2,
+  "type": "grammar",
+  "title": "Aspect Markers: Completed, Ongoing, and Contemplated",
+  "content": {
+    "introduction": "Tagalog verbs do not conjugate for tense (past, present, future) the way English verbs do. Instead, they use 'aspect' to show whether an action is completed, ongoing, or contemplated (not yet started). This is one of the most important grammar concepts in Tagalog.",
+    "exercises": [
+      {
+        "id": "b1-002-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which aspect of 'magluto' (to cook) indicates a COMPLETED action?",
+        "options": ["Magluluto", "Nagluluto", "Nagluto", "Magluto"],
+        "correctAnswer": "Nagluto",
+        "explanation": "'Nagluto' is the completed aspect — the action is finished. 'Nagluluto' is ongoing (currently happening). 'Magluluto' is contemplated (will happen). The pattern: nag- = completed, nag-...-luto (reduplication) = ongoing, mag-...-luto = contemplated."
+      },
+      {
+        "id": "b1-002-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'Kumakain siya' mean?",
+        "options": ["She ate.", "She will eat.", "She is eating.", "She has not eaten."],
+        "correctAnswer": "She is eating.",
+        "explanation": "'Kumakain' is the ongoing aspect of 'kumain' (to eat). The ongoing aspect is formed by reduplicating the first syllable of the root: ka- + kain = kakain → kumakain (with -um- infix)."
+      },
+      {
+        "id": "b1-002-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the contemplated aspect: 'Bukas, _____ siya ng liham.' (Tomorrow, she will write a letter.)",
+        "correctAnswer": "susulat",
+        "explanation": "'Susulat' is the contemplated aspect of 'sumulat' (to write). Contemplated aspect: s- + reduplication of first syllable + root = su-sulat → susulat."
+      },
+      {
+        "id": "b1-002-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Nagtrabaho na siya kahapon.'",
+        "correctAnswer": "She already worked yesterday.",
+        "explanation": "'Nagtrabaho' is completed aspect of 'magtrabaho' (to work). 'Na' here means 'already'. 'Kahapon' means yesterday."
+      },
+      {
+        "id": "b1-002-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She is still studying right now.'",
+        "options": ["pa", "siya", "Nag-aaral", "ngayon"],
+        "correctAnswer": ["Nag-aaral", "pa", "siya", "ngayon"],
+        "explanation": "'Nag-aaral pa siya ngayon' means 'She is still studying right now.' 'Nag-aaral' is ongoing aspect of 'mag-aral' (to study). 'Pa' means still."
+      },
+      {
+        "id": "b1-002-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which sentence uses the CONTEMPLATED aspect correctly?",
+        "options": [
+          "Pumunta na siya sa Maynila.",
+          "Pumupunta siya sa Maynila.",
+          "Pupunta siya sa Maynila bukas.",
+          "Pumunta siya sa Maynila kahapon."
+        ],
+        "correctAnswer": "Pupunta siya sa Maynila bukas.",
+        "explanation": "'Pupunta' is the contemplated aspect of 'pumunta' (to go). 'Bukas' (tomorrow) confirms the future/contemplated meaning. Completed: pumunta, Ongoing: pumupunta, Contemplated: pupunta."
+      },
+      {
+        "id": "b1-002-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the ongoing aspect: 'Ano ang _____ mo?' (What are you doing?)",
+        "correctAnswer": "ginagawa",
+        "explanation": "'Ginagawa' is the ongoing aspect of 'gawin' (to do). 'Ano ang ginagawa mo?' is a very common question meaning 'What are you doing?'"
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Tagalog verbs use aspect (not tense) to indicate the state of an action. The three aspects are: (1) Completed — the action is finished (uses nag-/um-/in- forms); (2) Ongoing — the action is in progress (uses reduplication of the first syllable); (3) Contemplated — the action has not yet started (uses mag-/future forms). The aspect is determined by the verb's affixes and reduplication patterns.",
+    "examples": [
+      "Nagluto siya ng adobo. (Completed: She cooked adobo.)",
+      "Nagluluto siya ng adobo. (Ongoing: She is cooking adobo.)",
+      "Magluluto siya ng adobo bukas. (Contemplated: She will cook adobo tomorrow.)",
+      "Kumain na siya. (Completed: She already ate.)",
+      "Kumakain pa siya. (Ongoing: She is still eating.)",
+      "Kakain pa siya mamaya. (Contemplated: She will still eat later.)"
+    ]
+  }
+}

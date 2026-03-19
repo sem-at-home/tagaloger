@@ -1,0 +1,55 @@
+{
+  "id": "b2-lesson-009",
+  "tier": "B2",
+  "sequence": 9,
+  "type": "vocabulary",
+  "title": "Abstract Concepts and Philosophy",
+  "content": {
+    "introduction": "At the B2 level, you can discuss abstract ideas, philosophy, and complex concepts in Tagalog. This lesson introduces vocabulary for discussing values, ethics, and abstract ideas.",
+    "exercises": [
+      {
+        "id": "b2-009-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'katarungan' mean?",
+        "options": ["Freedom", "Justice", "Truth", "Equality"],
+        "correctAnswer": "Justice",
+        "explanation": "'Katarungan' means justice. Related words: 'kalayaan' (freedom), 'katotohanan' (truth), 'pagkakapantay-pantay' (equality). These are important concepts in Filipino philosophy and society."
+      },
+      {
+        "id": "b2-009-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is the Filipino concept of 'bayanihan'?",
+        "options": [
+          "Individual achievement",
+          "Community spirit and mutual help",
+          "Respect for elders",
+          "Loyalty to family"
+        ],
+        "correctAnswer": "Community spirit and mutual help",
+        "explanation": "'Bayanihan' is a core Filipino value referring to community spirit and mutual assistance. It comes from 'bayan' (community/nation). Traditionally, it referred to neighbors helping each other move a house."
+      },
+      {
+        "id": "b2-009-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ang _____ ay isang mahalagang haligi ng lipunang Pilipino.' (Respect is an important pillar of Filipino society.)",
+        "correctAnswer": "paggalang",
+        "explanation": "'Paggalang' means respect (nominalized form of 'gumalang'). 'Haligi' means pillar/column. 'Ang paggalang ay isang mahalagang haligi ng lipunang Pilipino.'"
+      },
+      {
+        "id": "b2-009-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pagmamahal sa kapwa ay pundasyon ng isang maayos na lipunan.'",
+        "correctAnswer": "Love for one's fellow human beings is the foundation of a well-ordered society.",
+        "explanation": "'Pagmamahal sa kapwa' means love for one's fellow human beings. 'Kapwa' is a uniquely Filipino concept meaning 'shared identity' or 'fellow person'. 'Pundasyon' means foundation. 'Maayos' means orderly/well-organized."
+      },
+      {
+        "id": "b2-009-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Truth and justice are the foundations of a good society.'",
+        "options": ["at", "Ang", "katarungan", "katotohanan", "pundasyon", "ng", "mabuting", "lipunan", "ay"],
+        "correctAnswer": ["Ang", "katotohanan", "at", "katarungan", "ay", "pundasyon", "ng", "mabuting", "lipunan"],
+        "explanation": "'Ang katotohanan at katarungan ay pundasyon ng mabuting lipunan' — 'katotohanan' (truth), 'katarungan' (justice), 'pundasyon' (foundation), 'mabuting lipunan' (good society)."
+      }
+    ]
+  }
+}

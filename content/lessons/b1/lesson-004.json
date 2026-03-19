@@ -1,0 +1,110 @@
+{
+  "id": "b1-lesson-004",
+  "tier": "B1",
+  "sequence": 4,
+  "type": "reading",
+  "title": "Reading: A Letter from a Friend",
+  "content": {
+    "introduction": "Read this letter written by a Filipino student to a friend. Notice how aspect markers are used to describe past, present, and future events.",
+    "exercises": [
+      {
+        "id": "b1-004-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Where is the letter writer currently studying?",
+        "options": ["In Cebu", "In Manila", "In Davao", "In Iloilo"],
+        "correctAnswer": "In Manila",
+        "explanation": "The letter says 'Nag-aaral ako ngayon sa Maynila' — I am currently studying in Manila. 'Nag-aaral' is the ongoing aspect of 'mag-aral' (to study)."
+      },
+      {
+        "id": "b1-004-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What did the writer do last weekend?",
+        "options": [
+          "Visited family",
+          "Went to the beach",
+          "Studied at the library",
+          "Watched a movie"
+        ],
+        "correctAnswer": "Visited family",
+        "explanation": "The letter says 'Noong nakaraang Sabado, bumisita ako sa aking pamilya' — Last Saturday, I visited my family. 'Bumisita' is completed aspect of 'bumisita' (to visit)."
+      },
+      {
+        "id": "b1-004-ex-03",
+        "type": "translation",
+        "prompt": "Translate from the letter: 'Sana ay makita kita sa susunod na buwan.'",
+        "correctAnswer": "I hope to see you next month.",
+        "explanation": "'Sana' expresses hope/wish. 'Makita' means to see (object focus). 'Kita' is a special pronoun meaning 'I (to) you'. 'Sa susunod na buwan' means next month."
+      },
+      {
+        "id": "b1-004-ex-04",
+        "type": "fill_in_blank",
+        "prompt": "The writer says she will graduate _____ year. (Hint: 'sa susunod na taon')",
+        "correctAnswer": "next",
+        "explanation": "'Sa susunod na taon' means 'next year'. 'Susunod' means next, 'taon' means year. The writer uses the contemplated aspect 'magtatapos' (will finish/graduate)."
+      },
+      {
+        "id": "b1-004-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a sentence from the letter: 'I miss you very much.'",
+        "options": ["kita", "Namimiss", "na", "talaga"],
+        "correctAnswer": ["Namimiss", "na", "talaga", "kita"],
+        "explanation": "'Namimiss na talaga kita' means 'I really miss you already.' 'Namimiss' is ongoing aspect of 'i-miss' (to miss). 'Talaga' means really/truly."
+      }
+    ]
+  },
+  "readingPassage": {
+    "text": "Mahal kong Kaibigan,\n\nKumusta ka na? Nag-aaral ako ngayon sa Maynila at masaya naman dito. Noong nakaraang Sabado, bumisita ako sa aking pamilya sa probinsya. Masarap ang pagkain ng nanay ko at natulog ako nang maaga.\n\nNgayon, abala na naman ako sa pag-aaral. Magtatapos na ako sa susunod na taon at excited na ako. Pagkatapos ng graduation, magtatrabaho na ako sa isang kumpanya dito sa Maynila.\n\nNamimiss na talaga kita. Sana ay makita kita sa susunod na buwan. Sumulat ka rin sa akin!\n\nAng iyong kaibigan,\nMaria",
+    "wordMap": {
+      "abala": {
+        "id": "word-b1r1-01",
+        "tagalog": "abala",
+        "english": "busy",
+        "exampleSentence": "Abala siya sa trabaho.",
+        "exampleSentenceTranslation": "She is busy with work.",
+        "cefr": "B1",
+        "topic": "daily life",
+        "phoneticTranscription": "a-BA-la"
+      },
+      "probinsya": {
+        "id": "word-b1r1-02",
+        "tagalog": "probinsya",
+        "english": "province / countryside",
+        "exampleSentence": "Tahimik ang buhay sa probinsya.",
+        "exampleSentenceTranslation": "Life in the province is peaceful.",
+        "cefr": "B1",
+        "topic": "places",
+        "phoneticTranscription": "pro-BIN-sya"
+      },
+      "graduation": {
+        "id": "word-b1r1-03",
+        "tagalog": "graduation",
+        "english": "graduation",
+        "exampleSentence": "Masaya ang kanyang graduation.",
+        "exampleSentenceTranslation": "Her graduation was joyful.",
+        "cefr": "B1",
+        "topic": "education",
+        "phoneticTranscription": "gra-du-EY-shon"
+      },
+      "excited": {
+        "id": "word-b1r1-04",
+        "tagalog": "excited",
+        "english": "excited",
+        "exampleSentence": "Excited siya sa bagong trabaho.",
+        "exampleSentenceTranslation": "She is excited about the new job.",
+        "cefr": "B1",
+        "topic": "emotions",
+        "phoneticTranscription": "ek-SAY-ted"
+      },
+      "Namimiss": {
+        "id": "word-b1r1-05",
+        "tagalog": "Namimiss",
+        "english": "misses / is missing (someone)",
+        "exampleSentence": "Namimiss niya ang kanyang pamilya.",
+        "exampleSentenceTranslation": "She misses her family.",
+        "cefr": "B1",
+        "topic": "emotions",
+        "phoneticTranscription": "na-mi-MISS"
+      }
+    }
+  }
+}

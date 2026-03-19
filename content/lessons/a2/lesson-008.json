@@ -1,0 +1,81 @@
+{
+  "id": "a2-lesson-008",
+  "tier": "A2",
+  "sequence": 8,
+  "type": "grammar",
+  "title": "The Verb Focus System: Actor Focus vs. Object Focus",
+  "content": {
+    "introduction": "One of the most distinctive features of Tagalog is its verb focus system. The verb changes form to indicate which noun is the 'topic' (focus) of the sentence. In this lesson, we cover actor focus and object focus.",
+    "exercises": [
+      {
+        "id": "a2-008-ex-01",
+        "type": "multiple_choice",
+        "prompt": "In 'Kumain ang bata ng mansanas', which noun is the topic?",
+        "options": ["mansanas (apple)", "bata (child)", "kumain (ate)", "None of them"],
+        "correctAnswer": "bata (child)",
+        "explanation": "'Ang bata' is the topic because it is marked with 'ang'. The verb 'kumain' (actor focus form) indicates the actor is the topic."
+      },
+      {
+        "id": "a2-008-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which verb form makes the OBJECT the topic?",
+        "options": ["kumain", "kinain", "kakain", "magkain"],
+        "correctAnswer": "kinain",
+        "explanation": "'Kinain' is the object focus form (completed aspect). When the object is the topic, the verb uses the -in- infix or -in suffix. Example: 'Kinain ng bata ang mansanas' (The apple was eaten by the child)."
+      },
+      {
+        "id": "a2-008-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct verb: '_____ ng bata ang mansanas.' (The apple was eaten by the child.) — use object focus",
+        "correctAnswer": "Kinain",
+        "explanation": "'Kinain' is the completed object-focus form of 'kain' (eat). The -in- infix signals object focus and completed aspect."
+      },
+      {
+        "id": "a2-008-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Binili ng nanay ang isda sa palengke.'",
+        "correctAnswer": "The fish was bought by mother at the market.",
+        "explanation": "'Binili' is object focus (completed) of 'bili' (buy). 'Ng nanay' marks the actor (mother), 'ang isda' is the topic (fish), 'sa palengke' is the location."
+      },
+      {
+        "id": "a2-008-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form an actor-focus sentence: 'The boy read the book.'",
+        "prompt": "Arrange the words: actor focus — 'The boy read the book.'",
+        "options": ["ng", "ang", "libro", "Bumasa", "batang", "lalaki"],
+        "correctAnswer": ["Bumasa", "ang", "batang", "lalaki", "ng", "libro"],
+        "explanation": "'Bumasa ang batang lalaki ng libro' — actor focus: 'ang batang lalaki' (the boy) is the topic, 'ng libro' (the book) is the non-topic object."
+      },
+      {
+        "id": "a2-008-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which sentence uses OBJECT focus correctly?",
+        "options": [
+          "Kumain ang bata ng mansanas.",
+          "Kinain ng bata ang mansanas.",
+          "Kakain ang bata ng mansanas.",
+          "Magkain ang bata ng mansanas."
+        ],
+        "correctAnswer": "Kinain ng bata ang mansanas.",
+        "explanation": "In object focus, the object is marked with 'ang' and the actor with 'ng'. 'Kinain ng bata ang mansanas' = 'The apple was eaten by the child.'"
+      },
+      {
+        "id": "a2-008-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank with the actor-focus verb: '_____ siya ng liham.' (She wrote a letter.)",
+        "correctAnswer": "Sumulat",
+        "explanation": "'Sumulat' is the actor-focus completed form of 'sulat' (write). The -um- infix signals actor focus."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "The Tagalog verb focus system determines which noun is the 'topic' (marked with 'ang'). In actor focus, the actor performs the action and is marked with 'ang'; the verb uses the -um- infix or mag- prefix. In object focus, the object receives the action and is marked with 'ang'; the verb uses the -in- infix or -in suffix. The focus system is one of the most important grammatical features of Tagalog.",
+    "examples": [
+      "Kumain ang bata ng mansanas. (Actor focus: The child ate an apple — child is topic)",
+      "Kinain ng bata ang mansanas. (Object focus: The apple was eaten by the child — apple is topic)",
+      "Bumili ang babae ng damit. (Actor focus: The woman bought clothes — woman is topic)",
+      "Binili ng babae ang damit. (Object focus: The clothes were bought by the woman — clothes is topic)",
+      "Sumulat siya ng liham. (Actor focus: She wrote a letter — she is topic)"
+    ]
+  }
+}
