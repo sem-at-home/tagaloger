@@ -1,0 +1,73 @@
+{
+  "id": "dutch-b1-lesson-001",
+  "tier": "B1",
+  "sequence": 1,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Work and Career",
+  "content": {
+    "introduction": "At B1 level, you need vocabulary to discuss your professional life in more detail — describing your job, workplace, ambitions, and work experiences. This lesson covers essential career-related vocabulary.",
+    "exercises": [
+      {
+        "id": "dutch-b1-001-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'solliciteren' mean?",
+        "options": ["to resign", "to apply for a job", "to get promoted", "to retire"],
+        "correctAnswer": "to apply for a job",
+        "explanation": "'Solliciteren' means to apply for a job. 'Ik ga solliciteren naar een nieuwe baan' = I am going to apply for a new job."
+      },
+      {
+        "id": "dutch-b1-001-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'salary'?",
+        "options": ["de vergadering", "het salaris", "de functie", "het contract"],
+        "correctAnswer": "het salaris",
+        "explanation": "'Het salaris' means salary. 'Mijn salaris is goed' = My salary is good. 'De vergadering' = meeting, 'de functie' = position/role, 'het contract' = contract."
+      },
+      {
+        "id": "dutch-b1-001-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Na tien jaar bij het bedrijf werd hij _____.' (After ten years at the company he was promoted.)",
+        "correctAnswer": "gepromoveerd",
+        "explanation": "'Gepromoveerd' means promoted (in a job context). 'Promoveren' = to get promoted. Note: in academic contexts 'promoveren' means to obtain a PhD."
+      },
+      {
+        "id": "dutch-b1-001-ex-04",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She has a lot of work experience.'",
+        "correctAnswer": "Zij heeft veel werkervaring.",
+        "explanation": "'Werkervaring' = work experience. 'Veel' = a lot of. 'Zij heeft veel werkervaring' is a natural B1-level sentence about professional background."
+      },
+      {
+        "id": "dutch-b1-001-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'de vergadering' mean?",
+        "options": ["the office", "the meeting", "the deadline", "the colleague"],
+        "correctAnswer": "the meeting",
+        "explanation": "'De vergadering' means the meeting. 'De vergadering begint om negen uur' = The meeting starts at nine o'clock."
+      },
+      {
+        "id": "dutch-b1-001-ex-06",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'He is looking for a new job.'",
+        "options": ["Hij", "zoekt", "naar", "een", "nieuwe", "baan"],
+        "correctAnswer": ["Hij", "zoekt", "naar", "een", "nieuwe", "baan"],
+        "explanation": "'Hij zoekt naar een nieuwe baan.' — 'zoeken naar' = to look for, 'baan' = job. This is a common phrase when discussing career changes."
+      },
+      {
+        "id": "dutch-b1-001-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Mijn _____ is manager bij een groot bedrijf.' (My colleague is a manager at a large company.)",
+        "correctAnswer": "collega",
+        "explanation": "'De collega' means colleague. 'Mijn collega is manager' = My colleague is a manager. 'Collega' is used for both male and female colleagues."
+      },
+      {
+        "id": "dutch-b1-001-ex-08",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The deadline is next Friday.'",
+        "correctAnswer": "De deadline is volgende vrijdag.",
+        "explanation": "'De deadline' is borrowed from English and used in Dutch. 'Volgende vrijdag' = next Friday. This is common in professional Dutch communication."
+      }
+    ]
+  }
+}

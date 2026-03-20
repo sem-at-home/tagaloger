@@ -1,0 +1,98 @@
+{
+  "id": "dutch-b1-lesson-005",
+  "tier": "B1",
+  "sequence": 5,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Modal Verbs: kunnen, mogen, moeten, willen",
+  "content": {
+    "introduction": "Dutch modal verbs express ability, permission, obligation, and desire. The four main modals — 'kunnen' (can/be able to), 'mogen' (may/be allowed to), 'moeten' (must/have to), and 'willen' (want to) — are essential for expressing nuanced meaning at B1 level.",
+    "exercises": [
+      {
+        "id": "dutch-b1-005-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which sentence expresses permission?",
+        "options": [
+          "Ik kan zwemmen.",
+          "Ik moet werken.",
+          "Ik mag hier parkeren.",
+          "Ik wil koffie."
+        ],
+        "correctAnswer": "Ik mag hier parkeren.",
+        "explanation": "'Mogen' expresses permission. 'Ik mag hier parkeren' = I am allowed to park here. 'Kunnen' = ability, 'moeten' = obligation, 'willen' = desire."
+      },
+      {
+        "id": "dutch-b1-005-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses 'moeten' (must/have to)?",
+        "options": [
+          "Zij moeten morgen vroeg opstaan.",
+          "Zij mogen morgen vroeg opstaan.",
+          "Zij kunnen morgen vroeg opstaan.",
+          "Zij willen morgen vroeg opstaan."
+        ],
+        "correctAnswer": "Zij moeten morgen vroeg opstaan.",
+        "explanation": "'Moeten' expresses obligation or necessity. 'Zij moeten morgen vroeg opstaan' = They have to get up early tomorrow. Note: 'opstaan' is a separable verb."
+      },
+      {
+        "id": "dutch-b1-005-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct modal verb: 'Hij _____ heel goed gitaar spelen.' (He can play guitar very well.)",
+        "correctAnswer": "kan",
+        "explanation": "'Kunnen' expresses ability. 'Hij kan gitaar spelen' = He can play guitar. The infinitive 'spelen' goes to the end of the clause."
+      },
+      {
+        "id": "dutch-b1-005-ex-04",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct modal verb: 'Wij _____ een nieuwe auto kopen.' (We want to buy a new car.)",
+        "correctAnswer": "willen",
+        "explanation": "'Willen' expresses desire or intention. 'Wij willen een nieuwe auto kopen' = We want to buy a new car. The infinitive 'kopen' goes to the end."
+      },
+      {
+        "id": "dutch-b1-005-ex-05",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'You must not smoke here.'",
+        "correctAnswer": "U mag hier niet roken.",
+        "explanation": "In Dutch, prohibition is expressed with 'mogen' + negation, not 'moeten' + negation. 'U mag hier niet roken' = You are not allowed to smoke here. 'Moeten niet' means 'don't have to' (no obligation), not prohibition."
+      },
+      {
+        "id": "dutch-b1-005-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'Ik hoef niet te werken morgen' mean?",
+        "options": [
+          "I must not work tomorrow",
+          "I don't have to work tomorrow",
+          "I cannot work tomorrow",
+          "I don't want to work tomorrow"
+        ],
+        "correctAnswer": "I don't have to work tomorrow",
+        "explanation": "'Hoeven' + 'niet te' expresses lack of obligation (don't have to). 'Ik hoef niet te werken' = I don't have to work. This is different from 'moeten niet' which is rarely used for prohibition."
+      },
+      {
+        "id": "dutch-b1-005-ex-07",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Can you help me with this problem?'",
+        "options": ["Kun", "jij", "mij", "helpen", "met", "dit", "probleem"],
+        "correctAnswer": ["Kun", "jij", "mij", "helpen", "met", "dit", "probleem"],
+        "explanation": "'Kun jij mij helpen met dit probleem?' — In questions, the modal verb comes first. 'Kun' is the question form of 'kunnen'. The infinitive 'helpen' goes to the end."
+      },
+      {
+        "id": "dutch-b1-005-ex-08",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She wants to travel to Japan next year.'",
+        "correctAnswer": "Zij wil volgend jaar naar Japan reizen.",
+        "explanation": "'Willen' = to want. 'Volgend jaar' = next year. 'Naar Japan reizen' = to travel to Japan. The infinitive 'reizen' goes to the end of the clause."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Dutch modal verbs are placed in the second position in a main clause, with the infinitive of the main verb at the end. The four main modals are: 'kunnen' (can/be able to — ability), 'mogen' (may/be allowed to — permission), 'moeten' (must/have to — obligation or necessity), and 'willen' (want to — desire). Important: prohibition in Dutch is expressed with 'mogen' + negation ('mag niet'), NOT 'moeten' + negation. 'Moeten niet' means 'don't have to'. For 'don't have to', Dutch also uses 'hoeven niet te' + infinitive.",
+    "examples": [
+      "Ik kan Nederlands spreken. (I can speak Dutch. — 'kunnen' for ability, infinitive at end)",
+      "Kinderen mogen hier niet spelen. (Children are not allowed to play here. — 'mogen' + negation for prohibition)",
+      "Wij moeten de trein halen. (We have to catch the train. — 'moeten' for obligation)",
+      "Hij wil een nieuwe baan vinden. (He wants to find a new job. — 'willen' for desire)",
+      "Je hoeft niet te betalen. (You don't have to pay. — 'hoeven niet te' for lack of obligation)"
+    ]
+  }
+}

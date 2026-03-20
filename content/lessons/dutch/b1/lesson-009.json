@@ -1,0 +1,78 @@
+{
+  "id": "dutch-b1-lesson-009",
+  "tier": "B1",
+  "sequence": 9,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Environment and Nature",
+  "content": {
+    "introduction": "Environmental topics are increasingly important in everyday conversation. At B1 level, you should be able to discuss climate, nature, and environmental issues in Dutch. This lesson covers key vocabulary for talking about the environment.",
+    "exercises": [
+      {
+        "id": "dutch-b1-009-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'klimaatverandering' mean?",
+        "options": ["air pollution", "climate change", "deforestation", "renewable energy"],
+        "correctAnswer": "climate change",
+        "explanation": "'Klimaatverandering' = climate change. 'Klimaat' = climate, 'verandering' = change. This is a key term in environmental discussions in Dutch."
+      },
+      {
+        "id": "dutch-b1-009-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to recycle'?",
+        "options": ["vervuilen", "recyclen", "verbranden", "besparen"],
+        "correctAnswer": "recyclen",
+        "explanation": "'Recyclen' = to recycle. 'Vervuilen' = to pollute, 'verbranden' = to burn, 'besparen' = to save/conserve. 'Wij recyclen ons afval' = We recycle our waste."
+      },
+      {
+        "id": "dutch-b1-009-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'De _____ van de oceanen is een groot probleem.' (The pollution of the oceans is a big problem.)",
+        "correctAnswer": "vervuiling",
+        "explanation": "'De vervuiling' = the pollution. 'Vervuilen' = to pollute, 'vervuiling' = pollution. 'De vervuiling van de oceanen' = the pollution of the oceans."
+      },
+      {
+        "id": "dutch-b1-009-ex-04",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We need to use more renewable energy.'",
+        "correctAnswer": "We moeten meer hernieuwbare energie gebruiken.",
+        "explanation": "'Hernieuwbare energie' = renewable energy. 'Moeten' = must/need to. 'Gebruiken' = to use. This is a common statement in environmental discussions."
+      },
+      {
+        "id": "dutch-b1-009-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'de uitstoot verminderen' mean?",
+        "options": [
+          "to increase emissions",
+          "to reduce emissions",
+          "to measure emissions",
+          "to ignore emissions"
+        ],
+        "correctAnswer": "to reduce emissions",
+        "explanation": "'De uitstoot' = emissions (of CO2, etc.). 'Verminderen' = to reduce/decrease. 'De uitstoot verminderen' = to reduce emissions. This phrase is common in climate policy discussions."
+      },
+      {
+        "id": "dutch-b1-009-ex-06",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The government wants to protect the forests.'",
+        "options": ["De", "overheid", "wil", "de", "bossen", "beschermen"],
+        "correctAnswer": ["De", "overheid", "wil", "de", "bossen", "beschermen"],
+        "explanation": "'De overheid wil de bossen beschermen.' — 'de overheid' = the government, 'willen' = to want, 'de bossen' = the forests, 'beschermen' = to protect."
+      },
+      {
+        "id": "dutch-b1-009-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Zonnepanelen zijn een vorm van _____ energie.' (Solar panels are a form of sustainable energy.)",
+        "correctAnswer": "duurzame",
+        "explanation": "'Duurzaam' = sustainable/durable. 'Duurzame energie' = sustainable energy. 'Zonnepanelen' = solar panels. 'Duurzaamheid' = sustainability — a key concept in Dutch environmental policy."
+      },
+      {
+        "id": "dutch-b1-009-ex-08",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Many species of animals are threatened with extinction.'",
+        "correctAnswer": "Veel diersoorten worden bedreigd met uitsterven.",
+        "explanation": "'Diersoorten' = animal species. 'Bedreigd worden' = to be threatened. 'Uitsterven' = extinction/to go extinct. This is a B1-level sentence about biodiversity."
+      }
+    ]
+  }
+}

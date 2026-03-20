@@ -1,5 +1,8 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { useLanguage } from '../context/LanguageContext';
+import LanguageSelector from './LanguageSelector';
+import { SUPPORTED_LANGUAGES } from '../config/languages';
 
 const NAV_LINKS = [
   { to: '/', label: 'Dashboard' },
@@ -11,16 +14,25 @@ const NAV_LINKS = [
 export default function NavBar() {
   const { pathname } = useLocation();
   const [open, setOpen] = useState(false);
+  const { activeLanguage, setActiveLanguage } = useLanguage();
 
   const isActive = (to: string) =>
     to === '/' ? pathname === '/' : pathname.startsWith(to);
+
+  const brandLabel = `${activeLanguage.flag ?? ''} ${activeLanguage.displayName} Learning`.trim();
 
   return (
     <nav className="navbar" aria-label="Main navigation">
       <div className="navbar-inner">
         <Link to="/" className="navbar-brand" onClick={() => setOpen(false)}>
-          🇵🇭 Tagalog Learning
+          {brandLabel}
         </Link>
+
+        <LanguageSelector
+          languages={SUPPORTED_LANGUAGES}
+          activeLanguage={activeLanguage}
+          onSelect={setActiveLanguage}
+        />
 
         <button
           className="navbar-toggle"

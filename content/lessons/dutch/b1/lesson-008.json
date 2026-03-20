@@ -1,0 +1,145 @@
+{
+  "id": "dutch-b1-lesson-008",
+  "tier": "B1",
+  "sequence": 8,
+  "type": "reading",
+  "languageCode": "dutch",
+  "title": "Reading: Dutch Culture and Traditions",
+  "content": {
+    "introduction": "Read the following passage about Dutch culture and traditions. This B1-level text introduces cultural aspects of the Netherlands, including typical customs, celebrations, and values. Pay attention to the vocabulary and how ideas are connected.",
+    "exercises": [
+      {
+        "id": "dutch-b1-008-ex-01",
+        "type": "multiple_choice",
+        "prompt": "According to the passage, what is Sinterklaas?",
+        "options": [
+          "A Dutch summer festival",
+          "A traditional winter celebration for children",
+          "A national sports event",
+          "A harvest festival in autumn"
+        ],
+        "correctAnswer": "A traditional winter celebration for children",
+        "explanation": "The passage describes Sinterklaas as 'een traditioneel winterfeest voor kinderen' — a traditional winter celebration for children, celebrated on 5 December."
+      },
+      {
+        "id": "dutch-b1-008-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does the passage say about the Dutch attitude towards directness?",
+        "options": [
+          "Dutch people are considered indirect and formal",
+          "Dutch people are known for being direct and honest",
+          "Dutch people avoid giving opinions",
+          "Dutch people prefer written communication"
+        ],
+        "correctAnswer": "Dutch people are known for being direct and honest",
+        "explanation": "The passage states 'Nederlanders staan bekend om hun directheid en eerlijkheid' — Dutch people are known for their directness and honesty. This is a well-known cultural characteristic."
+      },
+      {
+        "id": "dutch-b1-008-ex-03",
+        "type": "translation",
+        "prompt": "Translate from the passage: 'De fiets is een belangrijk onderdeel van de Nederlandse cultuur.'",
+        "correctAnswer": "The bicycle is an important part of Dutch culture.",
+        "explanation": "'De fiets' = the bicycle, 'belangrijk' = important, 'onderdeel' = part/component, 'de Nederlandse cultuur' = Dutch culture. The Netherlands has more bicycles than people."
+      },
+      {
+        "id": "dutch-b1-008-ex-04",
+        "type": "fill_in_blank",
+        "prompt": "According to the passage, what do Dutch people typically do on King's Day? (Hint: 'rommelmarkt')",
+        "correctAnswer": "sell second-hand goods at a flea market",
+        "explanation": "'Een rommelmarkt' = a flea market / jumble sale. On King's Day (Koningsdag, 27 April), Dutch people traditionally sell second-hand items on the street. 'Rommel' = junk/clutter, 'markt' = market."
+      },
+      {
+        "id": "dutch-b1-008-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does the passage say about 'gezelligheid'?",
+        "options": [
+          "It is a Dutch word for hard work",
+          "It is a concept of cosiness and togetherness central to Dutch social life",
+          "It is a traditional Dutch food",
+          "It is a Dutch word for cleanliness"
+        ],
+        "correctAnswer": "It is a concept of cosiness and togetherness central to Dutch social life",
+        "explanation": "The passage explains 'gezelligheid' as 'een concept van gezelschap en warmte dat centraal staat in het Nederlandse sociale leven' — a concept of company and warmth central to Dutch social life."
+      },
+      {
+        "id": "dutch-b1-008-ex-06",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a sentence: 'The Netherlands is famous for its tulips and windmills.'",
+        "options": ["Nederland", "staat", "bekend", "om", "zijn", "tulpen", "en", "molens"],
+        "correctAnswer": ["Nederland", "staat", "bekend", "om", "zijn", "tulpen", "en", "molens"],
+        "explanation": "'Nederland staat bekend om zijn tulpen en molens.' — 'staan bekend om' = to be known for, 'tulpen' = tulips, 'molens' = windmills. This is a fixed expression used to describe reputation."
+      }
+    ]
+  },
+  "readingPassage": {
+    "text": "Nederland heeft een rijke cultuur met veel unieke tradities. Een van de bekendste tradities is Sinterklaas, een traditioneel winterfeest voor kinderen dat op 5 december wordt gevierd. Kinderen ontvangen cadeaus en snoep van Sinterklaas en zijn helpers, de Pieten. Een andere belangrijke feestdag is Koningsdag op 27 april, de verjaardag van de koning. Op deze dag dragen veel mensen oranje kleding en organiseren zij rommelmarkten op straat. De fiets is een belangrijk onderdeel van de Nederlandse cultuur. Nederland heeft meer fietsen dan inwoners, en mensen fietsen naar hun werk, school en winkels. Nederlanders staan bekend om hun directheid en eerlijkheid. Zij zeggen wat zij denken, ook als dat soms onbeleefd lijkt voor mensen uit andere culturen. Een ander belangrijk concept in de Nederlandse cultuur is 'gezelligheid' — een gevoel van warmte, gezelschap en saamhorigheid dat centraal staat in het sociale leven. Gezelligheid vind je in een café met vrienden, bij een familiediner of tijdens een feestje. Tot slot is Nederland ook beroemd om zijn tulpen, molens en de schilderijen van Rembrandt en Vermeer.",
+    "wordMap": {
+      "tradities": {
+        "id": "dutch-b1-word-r2-01",
+        "languageCode": "dutch",
+        "targetWord": "tradities",
+        "english": "traditions",
+        "exampleSentence": "Elk land heeft zijn eigen tradities.",
+        "exampleSentenceTranslation": "Every country has its own traditions.",
+        "cefr": "B1",
+        "topic": "culture",
+        "phoneticTranscription": "tra-DEE-sees"
+      },
+      "gezelligheid": {
+        "id": "dutch-b1-word-r2-02",
+        "languageCode": "dutch",
+        "targetWord": "gezelligheid",
+        "english": "cosiness / conviviality / togetherness",
+        "exampleSentence": "De gezelligheid van een kaarslicht diner is heerlijk.",
+        "exampleSentenceTranslation": "The cosiness of a candlelit dinner is wonderful.",
+        "cefr": "B1",
+        "topic": "culture",
+        "phoneticTranscription": "ge-ZEL-lig-haid"
+      },
+      "inwoners": {
+        "id": "dutch-b1-word-r2-03",
+        "languageCode": "dutch",
+        "targetWord": "inwoners",
+        "english": "inhabitants / residents",
+        "exampleSentence": "Amsterdam heeft meer dan 800.000 inwoners.",
+        "exampleSentenceTranslation": "Amsterdam has more than 800,000 inhabitants.",
+        "cefr": "B1",
+        "topic": "society",
+        "phoneticTranscription": "IN-woh-ners"
+      },
+      "directheid": {
+        "id": "dutch-b1-word-r2-04",
+        "languageCode": "dutch",
+        "targetWord": "directheid",
+        "english": "directness",
+        "exampleSentence": "Zijn directheid wordt soms als onbeleefd ervaren.",
+        "exampleSentenceTranslation": "His directness is sometimes experienced as rude.",
+        "cefr": "B1",
+        "topic": "culture",
+        "phoneticTranscription": "di-REKT-haid"
+      },
+      "saamhorigheid": {
+        "id": "dutch-b1-word-r2-05",
+        "languageCode": "dutch",
+        "targetWord": "saamhorigheid",
+        "english": "solidarity / sense of community",
+        "exampleSentence": "Er is een groot gevoel van saamhorigheid in het dorp.",
+        "exampleSentenceTranslation": "There is a great sense of community in the village.",
+        "cefr": "B1",
+        "topic": "society",
+        "phoneticTranscription": "SAHM-hoh-rig-haid"
+      },
+      "rommelmarkt": {
+        "id": "dutch-b1-word-r2-06",
+        "languageCode": "dutch",
+        "targetWord": "rommelmarkt",
+        "english": "flea market / jumble sale",
+        "exampleSentence": "Op Koningsdag zijn er overal rommelmarkten.",
+        "exampleSentenceTranslation": "On King's Day there are flea markets everywhere.",
+        "cefr": "B1",
+        "topic": "culture",
+        "phoneticTranscription": "ROM-mel-markt"
+      }
+    }
+  }
+}

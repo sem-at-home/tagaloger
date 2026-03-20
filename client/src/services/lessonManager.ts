@@ -1,7 +1,7 @@
 import type { Lesson, LessonStatus, LessonManagerState, ProgressState } from '../types';
 
-export async function getLessonsForTier(tier: 'A2' | 'B1' | 'B2'): Promise<Lesson[]> {
-  const response = await fetch(`/api/content/lessons/${tier}`);
+export async function getLessonsForTier(tier: 'A2' | 'B1' | 'B2', languageCode: string): Promise<Lesson[]> {
+  const response = await fetch(`/api/content/${languageCode}/lessons/${tier}`);
   if (!response.ok) {
     throw new Error(`Failed to fetch lessons for tier ${tier}: ${response.statusText}`);
   }

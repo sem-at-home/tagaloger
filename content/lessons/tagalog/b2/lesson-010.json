@@ -1,0 +1,80 @@
+{
+  "id": "b2-lesson-010",
+  "tier": "B2",
+  "sequence": 10,
+  "type": "grammar",
+  "title": "Advanced Grammar: Sa Kabila Ng, Isinasaalang-alang, and Formal Discourse Markers",
+  "content": {
+    "introduction": "This lesson covers advanced discourse markers and formal expressions used in academic writing, formal speeches, and professional communication. These structures help you organize complex arguments and express nuanced relationships between ideas.",
+    "exercises": [
+      {
+        "id": "b2-010-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'sa kabila ng' mean?",
+        "options": ["Because of", "Despite / In spite of", "In addition to", "Instead of"],
+        "correctAnswer": "Despite / In spite of",
+        "explanation": "'Sa kabila ng' means 'despite' or 'in spite of'. It introduces a concessive phrase. Example: 'Sa kabila ng kahirapan, nagtagumpay siya.' (Despite the hardship, she succeeded.)"
+      },
+      {
+        "id": "b2-010-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which phrase means 'taking into consideration'?",
+        "options": [
+          "Sa kabila ng",
+          "Isinasaalang-alang",
+          "Bukod sa",
+          "Dahil sa"
+        ],
+        "correctAnswer": "Isinasaalang-alang",
+        "explanation": "'Isinasaalang-alang' means 'taking into consideration' or 'considering'. It is used in formal contexts. Example: 'Isinasaalang-alang ang lahat ng panig, ang desisyon ay tama.' (Taking all sides into consideration, the decision is correct.)"
+      },
+      {
+        "id": "b2-010-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: '_____ ng kahirapan, nagpatuloy siya sa pag-aaral.' (Despite the hardship, she continued studying.)",
+        "correctAnswer": "Sa kabila",
+        "explanation": "'Sa kabila ng' introduces a concessive phrase. 'Sa kabila ng kahirapan' = 'Despite the hardship.' 'Nagpatuloy' means continued (completed aspect of 'magpatuloy')."
+      },
+      {
+        "id": "b2-010-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Bukod sa pagiging matalino, siya ay masipag din.'",
+        "correctAnswer": "Besides being intelligent, she is also hardworking.",
+        "explanation": "'Bukod sa' means 'besides/in addition to'. 'Pagiging matalino' means 'being intelligent' (nominalized). 'Masipag' means hardworking/diligent. 'Din' means also."
+      },
+      {
+        "id": "b2-010-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a formal sentence: 'Despite the challenges, the project was completed successfully.'",
+        "options": ["ng", "Sa", "kabila", "hamon", "matagumpay", "natapos", "ang", "proyekto"],
+        "correctAnswer": ["Sa", "kabila", "ng", "mga", "hamon", "matagumpay", "na", "natapos", "ang", "proyekto"],
+        "explanation": "'Sa kabila ng mga hamon, matagumpay na natapos ang proyekto' — 'mga hamon' (challenges), 'matagumpay' (successfully), 'natapos' (was completed, completed aspect of 'matapos')."
+      },
+      {
+        "id": "b2-010-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which formal discourse marker means 'furthermore / in addition'?",
+        "options": ["Sa kabila ng", "Bukod dito", "Isinasaalang-alang", "Sa halip"],
+        "correctAnswer": "Bukod dito",
+        "explanation": "'Bukod dito' means 'furthermore' or 'in addition to this'. It is used to add information in formal writing. 'Sa halip' means 'instead'. 'Sa kabila ng' means 'despite'."
+      },
+      {
+        "id": "b2-010-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: '_____ ang lahat ng salik, ang pinakamahusay na solusyon ay ang makipagtulungan.' (Taking all factors into consideration, the best solution is to cooperate.)",
+        "correctAnswer": "Isinasaalang-alang",
+        "explanation": "'Isinasaalang-alang ang lahat ng salik' = 'Taking all factors into consideration.' 'Salik' means factor. 'Makipagtulungan' means to cooperate. This is formal academic language."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Advanced Tagalog discourse markers organize complex arguments and express nuanced logical relationships. Key formal discourse markers: 'sa kabila ng' (despite/in spite of), 'isinasaalang-alang' (taking into consideration), 'bukod sa/dito' (besides/furthermore), 'sa halip' (instead), 'gayunpaman' (nevertheless), 'kaugnay nito' (in relation to this). These are essential for formal writing and academic discourse.",
+    "examples": [
+      "Sa kabila ng kahirapan, nagtagumpay siya. (Despite the hardship, she succeeded.)",
+      "Isinasaalang-alang ang lahat ng salik, ang desisyon ay tama. (Taking all factors into consideration, the decision is correct.)",
+      "Bukod dito, kailangan din nating isaalang-alang ang epekto sa kalikasan. (Furthermore, we also need to consider the effect on nature.)",
+      "Sa halip na sumuko, nagpatuloy siya. (Instead of giving up, she continued.)",
+      "Gayunpaman, may mga pagkakataon pa rin. (Nevertheless, there are still opportunities.)"
+    ]
+  }
+}

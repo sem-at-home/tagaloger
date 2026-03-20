@@ -1,0 +1,165 @@
+{
+  "id": "dutch-b2-lesson-004",
+  "tier": "B2",
+  "sequence": 4,
+  "type": "reading",
+  "languageCode": "dutch",
+  "title": "Reading: A Newspaper Opinion Piece",
+  "content": {
+    "introduction": "Read the following opinion piece (opiniestuk) from a Dutch newspaper. Opinion pieces use formal, argumentative language and often contain complex sentence structures, rhetorical devices, and nuanced vocabulary. Pay attention to how the author builds an argument and uses connective language.",
+    "exercises": [
+      {
+        "id": "dutch-b2-004-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the main argument of the opinion piece?",
+        "options": [
+          "The Netherlands should invest more in renewable energy",
+          "Digital technology is undermining democratic participation",
+          "Social media algorithms threaten the quality of public debate",
+          "Traditional media is more reliable than online news"
+        ],
+        "correctAnswer": "Social media algorithms threaten the quality of public debate",
+        "explanation": "The passage argues that social media algorithms create filter bubbles that fragment public debate and undermine the shared informational foundation necessary for democracy. This is the central thesis of the opinion piece."
+      },
+      {
+        "id": "dutch-b2-004-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does the author mean by 'een filterbubbel'?",
+        "options": [
+          "a water filtration system",
+          "a personalised information environment that excludes opposing views",
+          "a type of media censorship",
+          "a bubble in the financial market"
+        ],
+        "correctAnswer": "a personalised information environment that excludes opposing views",
+        "explanation": "'Een filterbubbel' (filter bubble) refers to the phenomenon where algorithms show users only content that aligns with their existing views, creating an echo chamber that excludes alternative perspectives."
+      },
+      {
+        "id": "dutch-b2-004-ex-03",
+        "type": "translation",
+        "prompt": "Translate from the passage: 'Het publieke debat veronderstelt een gedeelde informatieruimte.'",
+        "correctAnswer": "Public debate presupposes a shared information space.",
+        "explanation": "'Veronderstelt' = presupposes/assumes. 'Gedeelde' = shared. 'Informatieruimte' = information space. This is a key philosophical claim in the argument about democracy and media."
+      },
+      {
+        "id": "dutch-b2-004-ex-04",
+        "type": "fill_in_blank",
+        "prompt": "According to the passage, what do algorithms optimise for? (Hint: 'betrokkenheid')",
+        "correctAnswer": "engagement / betrokkenheid",
+        "explanation": "'Betrokkenheid' = engagement. The passage states that algorithms are designed to maximise engagement, which leads them to promote emotionally charged and polarising content rather than balanced information."
+      },
+      {
+        "id": "dutch-b2-004-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What solution does the author propose?",
+        "options": [
+          "Banning social media platforms",
+          "Returning to print journalism",
+          "Regulating algorithms through democratic oversight",
+          "Educating children about media literacy only"
+        ],
+        "correctAnswer": "Regulating algorithms through democratic oversight",
+        "explanation": "The author argues for 'democratische regulering van algoritmen' — democratic regulation of algorithms. The author does not call for a ban but for transparent, accountable governance of how algorithms shape information flows."
+      },
+      {
+        "id": "dutch-b2-004-ex-06",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a sentence from the passage's argument: 'Polarisation undermines the foundations of democratic society.'",
+        "options": ["Polarisatie", "ondermijnt", "de", "grondslagen", "van", "de", "democratische", "samenleving"],
+        "correctAnswer": ["Polarisatie", "ondermijnt", "de", "grondslagen", "van", "de", "democratische", "samenleving"],
+        "explanation": "'Polarisatie' = polarisation. 'Ondermijnt' = undermines. 'Grondslagen' = foundations. 'Democratische samenleving' = democratic society."
+      },
+      {
+        "id": "dutch-b2-004-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The author argues that transparency is essential for a healthy democracy.'",
+        "correctAnswer": "De auteur betoogt dat transparantie essentieel is voor een gezonde democratie.",
+        "explanation": "'Betogen' = to argue/contend (formal). 'Transparantie' = transparency. 'Essentieel' = essential. 'Gezonde democratie' = healthy democracy. 'Betogen' is more formal than 'zeggen' and typical of academic/journalistic writing."
+      },
+      {
+        "id": "dutch-b2-004-ex-08",
+        "type": "multiple_choice",
+        "prompt": "What rhetorical technique does the author use when asking 'Kunnen wij ons een democratie veroorloven die haar burgers in informatiebubbels laat leven?'",
+        "options": [
+          "A rhetorical question to challenge the reader",
+          "A direct question to the government",
+          "A statistical claim",
+          "A personal anecdote"
+        ],
+        "correctAnswer": "A rhetorical question to challenge the reader",
+        "explanation": "This is a rhetorical question (retorische vraag) — a question asked for effect, not expecting a literal answer. The implied answer is 'no', challenging the reader to agree that such a situation is unacceptable."
+      }
+    ]
+  },
+  "readingPassage": {
+    "text": "De opkomst van sociale media heeft de manier waarop wij informatie consumeren fundamenteel veranderd. Algoritmen bepalen steeds vaker welke berichten wij te zien krijgen, en zij zijn ontworpen om onze betrokkenheid te maximaliseren — niet om ons goed te informeren. Het gevolg is de zogenaamde filterbubbel: een gepersonaliseerde informatieomgeving waarin wij voornamelijk worden blootgesteld aan standpunten die onze eigen overtuigingen bevestigen. Het publieke debat veronderstelt echter een gedeelde informatieruimte, een gemeenschappelijke basis van feiten en argumenten waarover burgers van mening kunnen verschillen. Wanneer die gedeelde ruimte fragmenteert, wordt zinvolle dialoog steeds moeilijker en neemt polarisatie toe. Polarisatie ondermijnt op haar beurt de grondslagen van de democratische samenleving, want democratie vereist niet alleen vrije meningsuiting, maar ook de bereidheid om naar andersdenkenden te luisteren. Kunnen wij ons een democratie veroorloven die haar burgers in informatiebubbels laat leven? De oplossing ligt niet in het verbieden van platforms, maar in democratische regulering van algoritmen: transparantie over hoe zij werken, en publieke verantwoording voor de maatschappelijke gevolgen van hun werking.",
+    "wordMap": {
+      "filterbubbel": {
+        "id": "dutch-b2-word-r1-01",
+        "languageCode": "dutch",
+        "targetWord": "filterbubbel",
+        "english": "filter bubble",
+        "exampleSentence": "Sociale media creëren een filterbubbel die ons wereldbeeld vernauwt.",
+        "exampleSentenceTranslation": "Social media create a filter bubble that narrows our worldview.",
+        "cefr": "B2",
+        "topic": "media and technology",
+        "phoneticTranscription": "FIL-ter-BUB-bel"
+      },
+      "betrokkenheid": {
+        "id": "dutch-b2-word-r1-02",
+        "languageCode": "dutch",
+        "targetWord": "betrokkenheid",
+        "english": "engagement / involvement",
+        "exampleSentence": "Het algoritme is ontworpen om de betrokkenheid van gebruikers te verhogen.",
+        "exampleSentenceTranslation": "The algorithm is designed to increase user engagement.",
+        "cefr": "B2",
+        "topic": "media and technology",
+        "phoneticTranscription": "be-TROK-ken-haid"
+      },
+      "polarisatie": {
+        "id": "dutch-b2-word-r1-03",
+        "languageCode": "dutch",
+        "targetWord": "polarisatie",
+        "english": "polarisation",
+        "exampleSentence": "Politieke polarisatie maakt samenwerking steeds moeilijker.",
+        "exampleSentenceTranslation": "Political polarisation makes cooperation increasingly difficult.",
+        "cefr": "B2",
+        "topic": "politics and society",
+        "phoneticTranscription": "po-la-ri-ZAH-tsie"
+      },
+      "ondermijnt": {
+        "id": "dutch-b2-word-r1-04",
+        "languageCode": "dutch",
+        "targetWord": "ondermijnen",
+        "english": "to undermine",
+        "exampleSentence": "Corruptie ondermijnt het vertrouwen in de overheid.",
+        "exampleSentenceTranslation": "Corruption undermines trust in the government.",
+        "cefr": "B2",
+        "topic": "politics and society",
+        "phoneticTranscription": "on-der-MAI-nen"
+      },
+      "verantwoording": {
+        "id": "dutch-b2-word-r1-05",
+        "languageCode": "dutch",
+        "targetWord": "verantwoording",
+        "english": "accountability / justification",
+        "exampleSentence": "Bedrijven moeten verantwoording afleggen over hun milieu-impact.",
+        "exampleSentenceTranslation": "Companies must be accountable for their environmental impact.",
+        "cefr": "B2",
+        "topic": "politics and society",
+        "phoneticTranscription": "ver-ANT-woor-ding"
+      },
+      "fragmenteert": {
+        "id": "dutch-b2-word-r1-06",
+        "languageCode": "dutch",
+        "targetWord": "fragmenteren",
+        "english": "to fragment / to break apart",
+        "exampleSentence": "De samenleving fragmenteert wanneer mensen geen gemeenschappelijke waarden meer delen.",
+        "exampleSentenceTranslation": "Society fragments when people no longer share common values.",
+        "cefr": "B2",
+        "topic": "society",
+        "phoneticTranscription": "frag-men-TAY-ren"
+      }
+    }
+  }
+}

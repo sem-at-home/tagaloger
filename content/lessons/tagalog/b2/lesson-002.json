@@ -1,0 +1,90 @@
+{
+  "id": "b2-lesson-002",
+  "tier": "B2",
+  "sequence": 2,
+  "type": "grammar",
+  "title": "Complex Clause Construction: Relative Clauses",
+  "content": {
+    "introduction": "B2 Tagalog involves constructing complex sentences with relative clauses. Tagalog uses 'na' (ligature) and 'kung saan' (where/in which) to form relative clauses. Understanding these structures allows you to express complex ideas precisely.",
+    "exercises": [
+      {
+        "id": "b2-002-ex-01",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'the book that I read' in Tagalog?",
+        "options": [
+          "ang libro na binasa ko",
+          "ang libro kung saan binasa ko",
+          "ang libro na binasa niya",
+          "ang libro upang binasa ko"
+        ],
+        "correctAnswer": "ang libro na binasa ko",
+        "explanation": "In Tagalog, relative clauses are formed with the ligature 'na'. 'Ang libro na binasa ko' = 'the book that I read'. The ligature 'na' connects the noun to the relative clause."
+      },
+      {
+        "id": "b2-002-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which phrase means 'the place where she was born'?",
+        "options": [
+          "ang lugar na ipinanganak siya",
+          "ang lugar kung saan siya ipinanganak",
+          "ang lugar na siya ipinanganak",
+          "ang lugar upang ipinanganak siya"
+        ],
+        "correctAnswer": "ang lugar kung saan siya ipinanganak",
+        "explanation": "'Kung saan' is used for relative clauses referring to places (where). 'Ang lugar kung saan siya ipinanganak' = 'the place where she was born'. 'Ipinanganak' means was born."
+      },
+      {
+        "id": "b2-002-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang tao _____ nagsalita ay kilala ko.' (The person who spoke is someone I know.)",
+        "correctAnswer": "na",
+        "explanation": "'Na' is the ligature used to introduce relative clauses. 'Ang tao na nagsalita ay kilala ko' = 'The person who spoke is someone I know.' 'Kilala ko' means I know (him/her)."
+      },
+      {
+        "id": "b2-002-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang estudyante na nanalo sa paligsahan ay aking kaklase.'",
+        "correctAnswer": "The student who won the competition is my classmate.",
+        "explanation": "'Ang estudyante na nanalo sa paligsahan' = 'the student who won the competition'. 'Nanalo' is completed aspect of 'manalo' (to win). 'Paligsahan' means competition. 'Kaklase' means classmate."
+      },
+      {
+        "id": "b2-002-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The city where I grew up is beautiful.'",
+        "options": ["lungsod", "Ang", "lumaki", "maganda", "saan", "kung", "ako", "ay"],
+        "correctAnswer": ["Ang", "lungsod", "kung", "saan", "ako", "lumaki", "ay", "maganda"],
+        "explanation": "'Ang lungsod kung saan ako lumaki ay maganda' means 'The city where I grew up is beautiful.' 'Lumaki' is completed aspect of 'lumaki' (to grow up)."
+      },
+      {
+        "id": "b2-002-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses a relative clause?",
+        "options": [
+          "Ang babae na nagsalita ay guro.",
+          "Ang babae kung saan nagsalita ay guro.",
+          "Ang babae upang nagsalita ay guro.",
+          "Ang babae dahil nagsalita ay guro."
+        ],
+        "correctAnswer": "Ang babae na nagsalita ay guro.",
+        "explanation": "'Ang babae na nagsalita ay guro' = 'The woman who spoke is a teacher.' For people and things (not places), use 'na' as the relative clause marker."
+      },
+      {
+        "id": "b2-002-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang ospital _____ siya ipinanganak ay nasa Maynila.' (The hospital where she was born is in Manila.)",
+        "correctAnswer": "kung saan",
+        "explanation": "'Kung saan' is used for place relative clauses. 'Ang ospital kung saan siya ipinanganak ay nasa Maynila' = 'The hospital where she was born is in Manila.'"
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Tagalog relative clauses are formed using the ligature 'na' (for people, things, and actions) or 'kung saan' (for places). The relative clause follows the noun it modifies. Unlike English, Tagalog does not use separate relative pronouns like 'who', 'which', or 'that' — the ligature 'na' serves all these functions for non-place referents.",
+    "examples": [
+      "ang libro na binasa ko (the book that I read)",
+      "ang tao na nagsalita (the person who spoke)",
+      "ang lugar kung saan siya ipinanganak (the place where she was born)",
+      "ang estudyante na nanalo sa paligsahan (the student who won the competition)",
+      "ang lungsod kung saan ako lumaki (the city where I grew up)"
+    ]
+  }
+}

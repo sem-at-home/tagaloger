@@ -1,0 +1,115 @@
+{
+  "id": "b2-lesson-008",
+  "tier": "B2",
+  "sequence": 8,
+  "type": "reading",
+  "title": "Reading: A Literary Excerpt",
+  "content": {
+    "introduction": "Read this excerpt adapted from Filipino literature. This passage uses literary language, complex sentence structures, and rich vocabulary. Practice understanding nuanced meaning in context.",
+    "exercises": [
+      {
+        "id": "b2-008-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the main theme of the passage?",
+        "options": [
+          "The beauty of the Philippine countryside",
+          "The longing for home and the pain of separation",
+          "The importance of education",
+          "The history of Filipino migration"
+        ],
+        "correctAnswer": "The longing for home and the pain of separation",
+        "explanation": "The passage describes a person far from home who longs for their homeland. Key phrases: 'pananabik sa sariling lupain' (longing for one's homeland) and 'ang sakit ng paghihiwalay' (the pain of separation)."
+      },
+      {
+        "id": "b2-008-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does the narrator compare their homeland to?",
+        "options": [
+          "A distant star",
+          "A warm embrace",
+          "A forgotten dream",
+          "A flowing river"
+        ],
+        "correctAnswer": "A warm embrace",
+        "explanation": "The passage says 'Ang aking lupain ay parang mainit na yakap ng isang mahal sa buhay' — My homeland is like the warm embrace of a loved one."
+      },
+      {
+        "id": "b2-008-ex-03",
+        "type": "translation",
+        "prompt": "Translate from the passage: 'Sa bawat gabi, nananaginip siya ng kanyang tahanan.'",
+        "correctAnswer": "Every night, she dreams of her home.",
+        "explanation": "'Sa bawat gabi' means every night. 'Nananaginip' is ongoing aspect of 'managinip' (to dream). 'Ng kanyang tahanan' means of her home. 'Tahanan' is a poetic/formal word for home."
+      },
+      {
+        "id": "b2-008-ex-04",
+        "type": "fill_in_blank",
+        "prompt": "The passage describes the narrator's homeland as a place of _____ and peace. (Hint: 'kagandahan')",
+        "correctAnswer": "beauty",
+        "explanation": "'Kagandahan' means beauty (from 'maganda'). The passage uses 'kagandahan at kapayapaan' (beauty and peace) to describe the homeland."
+      },
+      {
+        "id": "b2-008-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a sentence from the passage: 'The memory of home gives her strength.'",
+        "options": ["lakas", "Ang", "tahanan", "nagbibigay", "alaala", "ng", "sa", "kanya", "ng"],
+        "correctAnswer": ["Ang", "alaala", "ng", "tahanan", "ay", "nagbibigay", "ng", "lakas", "sa", "kanya"],
+        "explanation": "'Ang alaala ng tahanan ay nagbibigay ng lakas sa kanya' — 'alaala' means memory, 'nagbibigay' means gives (ongoing), 'lakas' means strength."
+      }
+    ]
+  },
+  "readingPassage": {
+    "text": "Malayo na siya sa kanyang lupain, subalit hindi niya ito malilimutan. Sa bawat gabi, nananaginip siya ng kanyang tahanan — ang mga bundok, ang mga ilog, ang amoy ng lupa pagkatapos ng ulan.\n\nAng kanyang lupain ay parang mainit na yakap ng isang mahal sa buhay. Bagaman matagal na siyang wala roon, nananatili pa rin ang pananabik sa kanyang puso. Ang alaala ng tahanan ay nagbibigay ng lakas sa kanya sa bawat araw na lumilipas.\n\nSapagkat ang taong nakalimot sa kanyang pinagmulan ay parang punong walang ugat — maaaring lumago, subalit hindi mananatiling matatag sa harap ng mga bagyo ng buhay.",
+    "wordMap": {
+      "pananabik": {
+        "id": "word-b2r2-01",
+        "tagalog": "pananabik",
+        "english": "longing / yearning",
+        "exampleSentence": "Puno ng pananabik ang kanyang puso.",
+        "exampleSentenceTranslation": "Her heart is full of longing.",
+        "cefr": "B2",
+        "topic": "emotions",
+        "phoneticTranscription": "pa-na-NA-bik"
+      },
+      "tahanan": {
+        "id": "word-b2r2-02",
+        "tagalog": "tahanan",
+        "english": "home (poetic/formal)",
+        "exampleSentence": "Ang tahanan ay kung saan naroon ang puso.",
+        "exampleSentenceTranslation": "Home is where the heart is.",
+        "cefr": "B2",
+        "topic": "home",
+        "phoneticTranscription": "ta-HA-nan"
+      },
+      "pinagmulan": {
+        "id": "word-b2r2-03",
+        "tagalog": "pinagmulan",
+        "english": "origin / roots",
+        "exampleSentence": "Huwag kalimutan ang iyong pinagmulan.",
+        "exampleSentenceTranslation": "Do not forget your origins.",
+        "cefr": "B2",
+        "topic": "identity",
+        "phoneticTranscription": "pi-nag-MU-lan"
+      },
+      "bagyo": {
+        "id": "word-b2r2-04",
+        "tagalog": "bagyo",
+        "english": "typhoon / storm",
+        "exampleSentence": "Malakas ang bagyo ngayong gabi.",
+        "exampleSentenceTranslation": "The typhoon is strong tonight.",
+        "cefr": "B2",
+        "topic": "weather",
+        "phoneticTranscription": "BAG-yo"
+      },
+      "ugat": {
+        "id": "word-b2r2-05",
+        "tagalog": "ugat",
+        "english": "root (literal and figurative)",
+        "exampleSentence": "Malalim ang ugat ng punong iyon.",
+        "exampleSentenceTranslation": "That tree has deep roots.",
+        "cefr": "B2",
+        "topic": "nature",
+        "phoneticTranscription": "U-gat"
+      }
+    }
+  }
+}

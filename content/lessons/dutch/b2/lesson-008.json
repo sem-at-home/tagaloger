@@ -1,0 +1,165 @@
+{
+  "id": "dutch-b2-lesson-008",
+  "tier": "B2",
+  "sequence": 8,
+  "type": "reading",
+  "languageCode": "dutch",
+  "title": "Reading: Dutch Literature Excerpt",
+  "content": {
+    "introduction": "Read the following excerpt inspired by Dutch literary prose. Dutch literature is known for its psychological depth, precise observation of everyday life, and understated emotional intensity. This passage is written in the style of contemporary Dutch literary fiction, featuring complex sentence structures, literary vocabulary, and subtle characterisation. Read carefully and pay attention to the narrator's perspective and the use of language.",
+    "exercises": [
+      {
+        "id": "dutch-b2-008-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the emotional tone of the passage?",
+        "options": [
+          "Joyful and celebratory",
+          "Melancholic and reflective",
+          "Angry and confrontational",
+          "Neutral and informative"
+        ],
+        "correctAnswer": "Melancholic and reflective",
+        "explanation": "The passage is characterised by a melancholic, introspective tone. The narrator reflects on the passage of time, the weight of memory, and the quiet sadness of returning to a familiar place that has changed. Words like 'vergankelijkheid', 'stilte', and 'onherkenbaar' contribute to this mood."
+      },
+      {
+        "id": "dutch-b2-008-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does the narrator notice about the house?",
+        "options": [
+          "It has been renovated and looks new",
+          "It has been demolished",
+          "It is almost unrecognisable but still standing",
+          "It is exactly as he remembered it"
+        ],
+        "correctAnswer": "It is almost unrecognisable but still standing",
+        "explanation": "The passage states 'het huis stond er nog, maar was bijna onherkenbaar geworden' — the house was still there, but had become almost unrecognisable. This contrast between persistence and change is central to the passage's theme."
+      },
+      {
+        "id": "dutch-b2-008-ex-03",
+        "type": "translation",
+        "prompt": "Translate from the passage: 'Herinneringen zijn bedrieglijk; zij kleuren het verleden met de emoties van het heden.'",
+        "correctAnswer": "Memories are deceptive; they colour the past with the emotions of the present.",
+        "explanation": "'Bedrieglijk' = deceptive/treacherous. 'Kleuren' = to colour. 'Het verleden' = the past. 'Het heden' = the present. This is a key philosophical observation in the passage about the unreliability of memory."
+      },
+      {
+        "id": "dutch-b2-008-ex-04",
+        "type": "fill_in_blank",
+        "prompt": "According to the passage, what did the narrator feel when he stood in front of the house? (Hint: 'een gevoel van vergankelijkheid')",
+        "correctAnswer": "a sense of transience / vergankelijkheid",
+        "explanation": "'Vergankelijkheid' = transience, impermanence — the quality of being fleeting or temporary. The narrator feels the weight of time passing and the impermanence of all things. This is a recurring theme in Dutch literary prose."
+      },
+      {
+        "id": "dutch-b2-008-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What literary device is used in 'De stilte had een gewicht dat hij niet had verwacht'?",
+        "options": [
+          "Simile",
+          "Personification / synaesthesia",
+          "Alliteration",
+          "Hyperbole"
+        ],
+        "correctAnswer": "Personification / synaesthesia",
+        "explanation": "'De stilte had een gewicht' (The silence had a weight) is an example of synaesthesia — attributing a physical sensation (weight) to something non-physical (silence). It is also a form of personification, giving silence a tangible quality."
+      },
+      {
+        "id": "dutch-b2-008-ex-06",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a sentence about the passage's theme: 'Time changes everything, but memory preserves what was.'",
+        "options": ["De", "tijd", "verandert", "alles", "maar", "de", "herinnering", "bewaart", "wat", "was"],
+        "correctAnswer": ["De", "tijd", "verandert", "alles", "maar", "de", "herinnering", "bewaart", "wat", "was"],
+        "explanation": "'De tijd verandert alles, maar de herinnering bewaart wat was.' = Time changes everything, but memory preserves what was. 'Bewaart' = preserves/keeps. 'Wat was' = what was (relative clause with 'wat')."
+      },
+      {
+        "id": "dutch-b2-008-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He stood there for a long time, unable to reconcile the image in his memory with what he saw before him.'",
+        "correctAnswer": "Hij stond er lang, niet in staat het beeld in zijn herinnering te verzoenen met wat hij voor zich zag.",
+        "explanation": "'Niet in staat' = unable to. 'Verzoenen' = to reconcile. 'Het beeld in zijn herinnering' = the image in his memory. 'Voor zich zien' = to see before oneself. This complex sentence uses an infinitive construction typical of literary Dutch."
+      },
+      {
+        "id": "dutch-b2-008-ex-08",
+        "type": "multiple_choice",
+        "prompt": "What does 'onherkenbaar' mean?",
+        "options": [
+          "unforgettable",
+          "unrecognisable",
+          "unremarkable",
+          "uncomfortable"
+        ],
+        "correctAnswer": "unrecognisable",
+        "explanation": "'Onherkenbaar' = unrecognisable. 'Herkennen' = to recognise, 'herkenbaar' = recognisable, 'on-' = negative prefix. 'Het huis was bijna onherkenbaar geworden' = The house had become almost unrecognisable."
+      }
+    ]
+  },
+  "readingPassage": {
+    "text": "Hij had niet verwacht dat het zo zou voelen. Twintig jaar was een lange tijd, lang genoeg om een stad te vergeten, of misschien om te vergeten hoe je een stad herinnert. Hij liep door de straten van zijn jeugd en merkte dat alles kleiner was geworden — de huizen, de pleinen, zelfs de bomen leken te zijn gekrompen onder het gewicht van de jaren. Het huis stond er nog, maar was bijna onherkenbaar geworden: een nieuwe voordeur, andere ramen, een tuin die iemand anders had aangelegd met andere bloemen en andere bedoelingen. De stilte had een gewicht dat hij niet had verwacht. Hij bleef staan voor het hek en probeerde het beeld voor hem te verzoenen met het beeld dat hij al die jaren in zijn herinnering had bewaard. Herinneringen zijn bedrieglijk; zij kleuren het verleden met de emoties van het heden, zodat je nooit zeker weet of je je iets herinnert zoals het werkelijk was, of zoals je het wilde dat het was. Hij voelde een gevoel van vergankelijkheid dat hem niet losliet — het besef dat niets blijft, dat alles wat wij liefhebben uiteindelijk verandert in iets wat wij niet meer herkennen.",
+    "wordMap": {
+      "vergankelijkheid": {
+        "id": "dutch-b2-word-r2-01",
+        "languageCode": "dutch",
+        "targetWord": "vergankelijkheid",
+        "english": "transience / impermanence",
+        "exampleSentence": "De vergankelijkheid van het leven maakt elk moment kostbaar.",
+        "exampleSentenceTranslation": "The transience of life makes every moment precious.",
+        "cefr": "B2",
+        "topic": "philosophy and literature",
+        "phoneticTranscription": "ver-GANG-ke-lik-haid"
+      },
+      "onherkenbaar": {
+        "id": "dutch-b2-word-r2-02",
+        "languageCode": "dutch",
+        "targetWord": "onherkenbaar",
+        "english": "unrecognisable",
+        "exampleSentence": "Na de renovatie was het gebouw onherkenbaar veranderd.",
+        "exampleSentenceTranslation": "After the renovation, the building had changed beyond recognition.",
+        "cefr": "B2",
+        "topic": "description",
+        "phoneticTranscription": "on-HER-ken-baar"
+      },
+      "bedrieglijk": {
+        "id": "dutch-b2-word-r2-03",
+        "languageCode": "dutch",
+        "targetWord": "bedrieglijk",
+        "english": "deceptive / treacherous",
+        "exampleSentence": "De rust van het oppervlak was bedrieglijk; eronder woedde een storm.",
+        "exampleSentenceTranslation": "The calm of the surface was deceptive; beneath it a storm raged.",
+        "cefr": "B2",
+        "topic": "description",
+        "phoneticTranscription": "be-DRIEG-lik"
+      },
+      "verzoenen": {
+        "id": "dutch-b2-word-r2-04",
+        "languageCode": "dutch",
+        "targetWord": "verzoenen",
+        "english": "to reconcile",
+        "exampleSentence": "Het is moeilijk om idealen te verzoenen met de werkelijkheid.",
+        "exampleSentenceTranslation": "It is difficult to reconcile ideals with reality.",
+        "cefr": "B2",
+        "topic": "psychology and philosophy",
+        "phoneticTranscription": "ver-ZOO-nen"
+      },
+      "besef": {
+        "id": "dutch-b2-word-r2-05",
+        "languageCode": "dutch",
+        "targetWord": "besef",
+        "english": "realisation / awareness",
+        "exampleSentence": "Het besef dat hij oud werd, trof hem plotseling.",
+        "exampleSentenceTranslation": "The realisation that he was growing old struck him suddenly.",
+        "cefr": "B2",
+        "topic": "psychology",
+        "phoneticTranscription": "be-SEF"
+      },
+      "gekrompen": {
+        "id": "dutch-b2-word-r2-06",
+        "languageCode": "dutch",
+        "targetWord": "krimpen",
+        "english": "to shrink",
+        "exampleSentence": "De trui is gekrompen na het wassen.",
+        "exampleSentenceTranslation": "The sweater has shrunk after washing.",
+        "cefr": "B2",
+        "topic": "general",
+        "phoneticTranscription": "KRIM-pen"
+      }
+    }
+  }
+}

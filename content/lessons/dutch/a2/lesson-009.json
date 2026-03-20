@@ -1,0 +1,76 @@
+{
+  "id": "dutch-a2-lesson-009",
+  "tier": "A2",
+  "sequence": 9,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Colors and Descriptions",
+  "content": {
+    "introduction": "In this lesson you will learn Dutch color words and descriptive adjectives. You will also practise how adjectives change form when placed before a noun.",
+    "exercises": [
+      {
+        "id": "dutch-a2-009-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the Dutch word for 'blue'?",
+        "options": ["groen", "blauw", "geel", "rood"],
+        "correctAnswer": "blauw",
+        "explanation": "'Blauw' means blue. Other colors: 'rood' (red), 'geel' (yellow), 'groen' (green), 'wit' (white), 'zwart' (black), 'oranje' (orange)."
+      },
+      {
+        "id": "dutch-a2-009-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct color: 'De lucht is _____.' (The sky is blue.)",
+        "correctAnswer": "blauw",
+        "explanation": "'De lucht is blauw.' — The sky is blue. When an adjective follows the verb 'zijn' (to be), it does not take an extra '-e' ending."
+      },
+      {
+        "id": "dutch-a2-009-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses the adjective 'groot' (big) before a de-word noun?",
+        "options": [
+          "De groot hond loopt in het park.",
+          "De grote hond loopt in het park.",
+          "De groote hond loopt in het park.",
+          "De groten hond loopt in het park."
+        ],
+        "correctAnswer": "De grote hond loopt in het park.",
+        "explanation": "Adjectives before de-words (and before het-words with a definite article) add '-e': 'groot' → 'grote'. 'De grote hond' = the big dog."
+      },
+      {
+        "id": "dutch-a2-009-ex-04",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I have a red car.'",
+        "correctAnswer": "Ik heb een rode auto.",
+        "explanation": "'Auto' is a de-word. Adjectives before indefinite de-words also add '-e': 'rood' → 'rode'. 'Ik heb een rode auto.' Note: 'rood' → 'rode' (double vowel shortened before -e)."
+      },
+      {
+        "id": "dutch-a2-009-ex-05",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct form: 'Zij draagt een _____ (wit) jurk.' (She is wearing a white dress.)",
+        "correctAnswer": "witte",
+        "explanation": "'Jurk' (dress) is a de-word. Before an indefinite de-word, adjectives add '-e': 'wit' → 'witte' (consonant doubled to keep the short vowel sound). 'Een witte jurk' = a white dress."
+      },
+      {
+        "id": "dutch-a2-009-ex-06",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The small yellow house is very old.'",
+        "options": ["Het", "kleine", "gele", "huis", "is", "heel", "oud"],
+        "correctAnswer": ["Het", "kleine", "gele", "huis", "is", "heel", "oud"],
+        "explanation": "'Het kleine gele huis is heel oud.' — 'Huis' is a het-word. Both adjectives before a definite het-word add '-e': 'klein' → 'kleine', 'geel' → 'gele'. 'Heel' means very."
+      },
+      {
+        "id": "dutch-a2-009-ex-07",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'a beautiful green garden' in Dutch?",
+        "options": [
+          "een mooi groen tuin",
+          "een mooie groene tuin",
+          "een mooi groene tuin",
+          "een mooie groen tuin"
+        ],
+        "correctAnswer": "een mooie groene tuin",
+        "explanation": "'Tuin' (garden) is a de-word. Before an indefinite de-word, all adjectives add '-e': 'mooi' → 'mooie', 'groen' → 'groene'. So: 'een mooie groene tuin'."
+      }
+    ]
+  }
+}

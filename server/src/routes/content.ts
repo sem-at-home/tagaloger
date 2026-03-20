@@ -6,13 +6,14 @@ const router = Router();
 
 const CONTENT_DIR = path.join(__dirname, '../../../content');
 
-// GET /api/content/lessons/:tier — returns all lessons for a tier as a JSON array
-router.get('/lessons/:tier', (req: Request, res: Response) => {
+// GET /api/content/:lang/lessons/:tier — returns all lessons for a language+tier as a JSON array
+router.get('/:lang/lessons/:tier', (req: Request, res: Response) => {
+  const lang = req.params.lang.toLowerCase();
   const tier = req.params.tier.toLowerCase();
-  const tierDir = path.join(CONTENT_DIR, 'lessons', tier);
+  const tierDir = path.join(CONTENT_DIR, 'lessons', lang, tier);
 
   if (!fs.existsSync(tierDir)) {
-    res.status(404).json({ error: `Tier '${tier}' not found` });
+    res.status(404).json({ error: `Tier '${tier}' not found for language '${lang}'` });
     return;
   }
 
@@ -28,14 +29,15 @@ router.get('/lessons/:tier', (req: Request, res: Response) => {
   }
 });
 
-// GET /api/content/lessons/:tier/:id — returns a single lesson by id field
-router.get('/lessons/:tier/:id', (req: Request, res: Response) => {
+// GET /api/content/:lang/lessons/:tier/:id — returns a single lesson by id field
+router.get('/:lang/lessons/:tier/:id', (req: Request, res: Response) => {
+  const lang = req.params.lang.toLowerCase();
   const tier = req.params.tier.toLowerCase();
   const id = req.params.id;
-  const tierDir = path.join(CONTENT_DIR, 'lessons', tier);
+  const tierDir = path.join(CONTENT_DIR, 'lessons', lang, tier);
 
   if (!fs.existsSync(tierDir)) {
-    res.status(404).json({ error: `Tier '${tier}' not found` });
+    res.status(404).json({ error: `Tier '${tier}' not found for language '${lang}'` });
     return;
   }
 
@@ -49,18 +51,19 @@ router.get('/lessons/:tier/:id', (req: Request, res: Response) => {
         return;
       }
     }
-    res.status(404).json({ error: `Lesson '${id}' not found in tier '${tier}'` });
+    res.status(404).json({ error: `Lesson '${id}' not found in tier '${tier}' for language '${lang}'` });
   } catch (err) {
     res.status(500).json({ error: 'Failed to read lesson' });
   }
 });
 
-// GET /api/content/vocabulary — returns master-word-list.json
-router.get('/vocabulary', (_req: Request, res: Response) => {
-  const vocabPath = path.join(CONTENT_DIR, 'vocabulary', 'master-word-list.json');
+// GET /api/content/:lang/vocabulary — returns master-word-list.json for a language
+router.get('/:lang/vocabulary', (req: Request, res: Response) => {
+  const lang = req.params.lang.toLowerCase();
+  const vocabPath = path.join(CONTENT_DIR, 'vocabulary', lang, 'master-word-list.json');
 
   if (!fs.existsSync(vocabPath)) {
-    res.status(404).json({ error: 'Vocabulary file not found' });
+    res.status(404).json({ error: `Vocabulary not found for language '${lang}'` });
     return;
   }
 
@@ -70,6 +73,17 @@ router.get('/vocabulary', (_req: Request, res: Response) => {
   } catch (err) {
     res.status(500).json({ error: 'Failed to read vocabulary' });
   }
+});
+
+// Legacy redirect: GET /api/content/lessons/:tier → /api/content/tagalog/lessons/:tier
+router.get('/lessons/:tier', (req: Request, res: Response) => {
+  const tier = req.params.tier.toLowerCase();
+  res.redirect(301, `/api/content/tagalog/lessons/${tier}`);
+});
+
+// Legacy redirect: GET /api/content/vocabulary → /api/content/tagalog/vocabulary
+router.get('/vocabulary', (_req: Request, res: Response) => {
+  res.redirect(301, '/api/content/tagalog/vocabulary');
 });
 
 export default router;

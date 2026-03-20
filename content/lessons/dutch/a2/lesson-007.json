@@ -1,0 +1,91 @@
+{
+  "id": "dutch-a2-lesson-007",
+  "tier": "A2",
+  "sequence": 7,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Negation with 'niet' and 'geen'",
+  "content": {
+    "introduction": "Dutch uses two main words for negation: 'niet' (not) and 'geen' (no / not a / not any). Choosing the right one depends on what you are negating. This lesson explains the rules and gives you plenty of practice.",
+    "exercises": [
+      {
+        "id": "dutch-a2-007-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly negates 'Ik heb een auto.' (I have a car.)?",
+        "options": [
+          "Ik heb niet een auto.",
+          "Ik heb geen auto.",
+          "Ik niet heb een auto.",
+          "Ik heb een auto niet."
+        ],
+        "correctAnswer": "Ik heb geen auto.",
+        "explanation": "Use 'geen' to negate an indefinite noun (a/an or any). 'Een auto' → 'geen auto'. 'Geen' replaces the article 'een'."
+      },
+      {
+        "id": "dutch-a2-007-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly negates 'Hij werkt vandaag.' (He works today.)?",
+        "options": [
+          "Hij geen werkt vandaag.",
+          "Hij werkt geen vandaag.",
+          "Hij werkt niet vandaag.",
+          "Niet hij werkt vandaag."
+        ],
+        "correctAnswer": "Hij werkt niet vandaag.",
+        "explanation": "Use 'niet' to negate a verb or adverb. 'Niet' is placed after the verb and its direct object, often at the end or before the element being negated."
+      },
+      {
+        "id": "dutch-a2-007-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in 'niet' or 'geen': 'Ik drink _____ koffie.' (I don't drink coffee.)",
+        "correctAnswer": "geen",
+        "explanation": "'Koffie' here is an uncountable noun without an article, so use 'geen'. 'Ik drink geen koffie' = I don't drink coffee / I drink no coffee."
+      },
+      {
+        "id": "dutch-a2-007-ex-04",
+        "type": "fill_in_blank",
+        "prompt": "Fill in 'niet' or 'geen': 'De film is _____ interessant.' (The film is not interesting.)",
+        "correctAnswer": "niet",
+        "explanation": "Use 'niet' to negate an adjective. 'De film is niet interessant' = The film is not interesting. 'Niet' comes directly before the adjective."
+      },
+      {
+        "id": "dutch-a2-007-ex-05",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She does not speak German.'",
+        "correctAnswer": "Zij spreekt geen Duits.",
+        "explanation": "'Duits' (German) is a language name used without an article, so negate with 'geen'. 'Zij spreekt geen Duits' = She speaks no German / She does not speak German."
+      },
+      {
+        "id": "dutch-a2-007-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which sentence means 'I do not like this restaurant'?",
+        "options": [
+          "Ik vind dit restaurant geen leuk.",
+          "Ik vind dit restaurant niet leuk.",
+          "Ik geen vind dit restaurant leuk.",
+          "Ik vind geen dit restaurant leuk."
+        ],
+        "correctAnswer": "Ik vind dit restaurant niet leuk.",
+        "explanation": "'Niet' negates the adjective 'leuk' (nice/fun). 'Ik vind dit restaurant niet leuk' = I don't find this restaurant nice. 'Niet' comes before the adjective at the end."
+      },
+      {
+        "id": "dutch-a2-007-ex-07",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'We do not have any time today.'",
+        "options": ["Wij", "hebben", "vandaag", "geen", "tijd"],
+        "correctAnswer": ["Wij", "hebben", "vandaag", "geen", "tijd"],
+        "explanation": "'Wij hebben vandaag geen tijd.' — 'Tijd' (time) is an uncountable noun, so use 'geen'. The time adverb 'vandaag' comes before 'geen tijd'."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Dutch has two negation words: 'niet' and 'geen'. Use 'geen' to negate: (1) a noun preceded by 'een' (indefinite article), (2) an uncountable noun with no article, or (3) a plural noun with no article. Use 'niet' to negate: (1) a verb, (2) an adjective, (3) an adverb, or (4) a noun preceded by a definite article ('de'/'het'). 'Niet' is usually placed at the end of the clause, or directly before the word it negates.",
+    "examples": [
+      "Ik heb geen fiets. (I don't have a bike. — 'geen' replaces 'een' before an indefinite noun)",
+      "Hij werkt niet. (He doesn't work. — 'niet' negates the verb, placed at the end)",
+      "Zij is niet moe. (She is not tired. — 'niet' negates the adjective 'moe')",
+      "Wij drinken geen water. (We don't drink water. — 'geen' negates an uncountable noun without article)",
+      "Ik vind de film niet goed. (I don't find the film good. — 'niet' before adjective when definite article is used)"
+    ]
+  }
+}

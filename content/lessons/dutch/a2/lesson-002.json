@@ -1,0 +1,81 @@
+{
+  "id": "dutch-a2-lesson-002",
+  "tier": "A2",
+  "sequence": 2,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "De and Het: Dutch Noun Gender",
+  "content": {
+    "introduction": "Dutch nouns have two grammatical genders: common gender (using 'de') and neuter gender (using 'het'). Learning which article goes with which noun is one of the most important steps in Dutch grammar.",
+    "exercises": [
+      {
+        "id": "dutch-a2-002-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which article goes with 'boek' (book)?",
+        "options": ["de", "het", "een", "den"],
+        "correctAnswer": "het",
+        "explanation": "'Het boek' — 'boek' (book) is a neuter noun and takes 'het'. Diminutives always take 'het': het boekje (the little book)."
+      },
+      {
+        "id": "dutch-a2-002-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which article goes with 'auto' (car)?",
+        "options": ["het", "de", "een", "den"],
+        "correctAnswer": "de",
+        "explanation": "'De auto' — 'auto' (car) is a common-gender noun and takes 'de'. Most nouns in Dutch are common gender and take 'de'."
+      },
+      {
+        "id": "dutch-a2-002-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct article: '_____ huis is groot.' (The house is big.)",
+        "correctAnswer": "Het",
+        "explanation": "'Het huis' — 'huis' (house) is a neuter noun. 'Het huis is groot' means 'The house is big'."
+      },
+      {
+        "id": "dutch-a2-002-ex-04",
+        "type": "multiple_choice",
+        "prompt": "Which sentence uses the correct article?",
+        "options": [
+          "De kind speelt buiten.",
+          "Het kind speelt buiten.",
+          "Een kind speelt buiten.",
+          "De kind speelt buiten."
+        ],
+        "correctAnswer": "Het kind speelt buiten.",
+        "explanation": "'Het kind' — 'kind' (child) is a neuter noun. 'Het kind speelt buiten' means 'The child plays outside'."
+      },
+      {
+        "id": "dutch-a2-002-ex-05",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The woman reads the newspaper.'",
+        "correctAnswer": "De vrouw leest de krant.",
+        "explanation": "'Vrouw' (woman) and 'krant' (newspaper) are both common-gender nouns taking 'de'. 'Leest' is the third-person singular of 'lezen' (to read)."
+      },
+      {
+        "id": "dutch-a2-002-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct article: '_____ man werkt in de stad.' (The man works in the city.)",
+        "correctAnswer": "De",
+        "explanation": "'De man' — 'man' (man) is a common-gender noun. 'De man werkt in de stad' means 'The man works in the city'."
+      },
+      {
+        "id": "dutch-a2-002-ex-07",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The dog is in the garden.'",
+        "options": ["De", "hond", "is", "in", "de", "tuin"],
+        "correctAnswer": ["De", "hond", "is", "in", "de", "tuin"],
+        "explanation": "'De hond is in de tuin.' — 'hond' (dog) is common gender (de), 'tuin' (garden) is also common gender (de)."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Dutch has two definite articles: 'de' for common-gender nouns and 'het' for neuter nouns. About two-thirds of Dutch nouns are common gender (de-words) and one-third are neuter (het-words). The indefinite article 'een' (a/an) is used for both genders. All diminutives (-je/-tje) always take 'het'. In plural, all nouns use 'de'.",
+    "examples": [
+      "De man drinkt koffie. (The man drinks coffee. — 'man' is common gender, uses 'de')",
+      "Het kind slaapt. (The child sleeps. — 'kind' is neuter, uses 'het')",
+      "De boeken liggen op tafel. (The books are on the table. — plural always uses 'de')",
+      "Het meisje zingt een lied. (The girl sings a song. — 'meisje' is a diminutive, always 'het')",
+      "De auto staat voor het huis. (The car is in front of the house. — 'auto' is de-word, 'huis' is het-word)"
+    ]
+  }
+}

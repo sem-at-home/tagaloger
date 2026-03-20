@@ -1,0 +1,50 @@
+{
+  "id": "a2-lesson-001",
+  "tier": "A2",
+  "sequence": 1,
+  "type": "vocabulary",
+  "title": "Everyday Greetings and Introductions",
+  "content": {
+    "introduction": "In this lesson, you will learn common Tagalog greetings and how to introduce yourself. Tagalog greetings often depend on the time of day.",
+    "exercises": [
+      {
+        "id": "a2-001-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'Magandang umaga' mean?",
+        "options": ["Good evening", "Good morning", "Good afternoon", "Goodbye"],
+        "correctAnswer": "Good morning",
+        "explanation": "'Magandang umaga' literally means 'beautiful morning' and is used as a morning greeting."
+      },
+      {
+        "id": "a2-001-ex-02",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'What is your name?' in Tagalog?",
+        "options": ["Kumusta ka?", "Saan ka nakatira?", "Ano ang pangalan mo?", "Magkano ito?"],
+        "correctAnswer": "Ano ang pangalan mo?",
+        "explanation": "'Ano ang pangalan mo?' literally means 'What is your name?' — 'ano' means 'what', 'pangalan' means 'name', and 'mo' means 'your'."
+      },
+      {
+        "id": "a2-001-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Complete the greeting: 'Magandang _____, po.' (Good afternoon, sir/ma'am.)",
+        "correctAnswer": "hapon",
+        "explanation": "'Hapon' means afternoon. 'Po' is a respectful particle used when speaking to elders or strangers."
+      },
+      {
+        "id": "a2-001-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kumusta ka?'",
+        "correctAnswer": "How are you?",
+        "explanation": "'Kumusta' comes from the Spanish '¿Cómo está?' and means 'How are you?' It is one of the most common Tagalog greetings."
+      },
+      {
+        "id": "a2-001-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'My name is Maria.'",
+        "options": ["Maria", "Ako", "si", "pangalan", "ang"],
+        "correctAnswer": ["Ang", "pangalan", "ko", "ay", "Maria"],
+        "explanation": "'Ang pangalan ko ay Maria' means 'My name is Maria.' The structure is: Ang (topic marker) + pangalan (name) + ko (my) + ay (is) + Maria."
+      }
+    ]
+  }
+}

@@ -26,6 +26,8 @@ const srsEntryRep2Arb: fc.Arbitrary<SRSEntry> = fc.record({
 
 const wordEntryArb: fc.Arbitrary<WordEntry> = fc.record({
   id: fc.uuid(),
+  languageCode: fc.constant('tagalog'),
+  targetWord: fc.string({ minLength: 1, maxLength: 20 }),
   tagalog: fc.string({ minLength: 1, maxLength: 20 }),
   english: fc.string({ minLength: 1, maxLength: 20 }),
   exampleSentence: fc.string({ minLength: 1, maxLength: 50 }),

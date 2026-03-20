@@ -7,6 +7,8 @@ import type { WordEntry, VocabularyBankState } from '../types';
 
 const wordEntryArb: fc.Arbitrary<WordEntry> = fc.record({
   id: fc.uuid(),
+  languageCode: fc.constant('tagalog'),
+  targetWord: fc.string({ minLength: 1, maxLength: 50 }).filter(s => s.trim().length > 0),
   tagalog: fc.string({ minLength: 1, maxLength: 50 }).filter(s => s.trim().length > 0),
   english: fc.string({ minLength: 1, maxLength: 100 }).filter(s => s.trim().length > 0),
   exampleSentence: fc.string({ minLength: 1, maxLength: 200 }).filter(s => s.trim().length > 0),
@@ -25,7 +27,7 @@ describe('Vocabulary_Bank property tests', () => {
     fc.assert(
       fc.property(wordEntryArb, (entry) => {
         return (
-          entry.tagalog.trim().length > 0 &&
+          entry.targetWord.trim().length > 0 &&
           entry.english.trim().length > 0 &&
           entry.exampleSentence.trim().length > 0 &&
           (entry.cefr === 'A2' || entry.cefr === 'B1' || entry.cefr === 'B2') &&

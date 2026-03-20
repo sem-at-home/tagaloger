@@ -1,0 +1,135 @@
+{
+  "id": "dutch-b1-lesson-004",
+  "tier": "B1",
+  "sequence": 4,
+  "type": "reading",
+  "languageCode": "dutch",
+  "title": "Reading: A Job Interview",
+  "content": {
+    "introduction": "Read the following passage about a job interview. Pay attention to the formal language used in professional settings and the vocabulary related to work and career.",
+    "exercises": [
+      {
+        "id": "dutch-b1-004-ex-01",
+        "type": "multiple_choice",
+        "prompt": "According to the passage, what position is Emma applying for?",
+        "options": ["accountant", "marketing manager", "software developer", "project manager"],
+        "correctAnswer": "marketing manager",
+        "explanation": "The passage states 'Emma solliciteert naar de functie van marketingmanager' — Emma is applying for the position of marketing manager."
+      },
+      {
+        "id": "dutch-b1-004-ex-02",
+        "type": "multiple_choice",
+        "prompt": "How many years of experience does Emma have?",
+        "options": ["two years", "three years", "five years", "seven years"],
+        "correctAnswer": "five years",
+        "explanation": "The passage says 'Zij heeft vijf jaar werkervaring in de marketingsector' — She has five years of work experience in the marketing sector."
+      },
+      {
+        "id": "dutch-b1-004-ex-03",
+        "type": "translation",
+        "prompt": "Translate from the passage: 'Ik ben gemotiveerd en werk graag in teamverband.'",
+        "correctAnswer": "I am motivated and enjoy working in a team.",
+        "explanation": "'Gemotiveerd' = motivated, 'werk graag' = enjoy working, 'in teamverband' = in a team / as part of a team. This is a typical phrase used in Dutch job interviews."
+      },
+      {
+        "id": "dutch-b1-004-ex-04",
+        "type": "fill_in_blank",
+        "prompt": "According to the passage, Emma's greatest strength is her _____. (Hint: 'communicatieve vaardigheden')",
+        "correctAnswer": "communication skills",
+        "explanation": "'Communicatieve vaardigheden' = communication skills. 'Vaardigheden' = skills, 'communicatief' = communicative/communication-related."
+      },
+      {
+        "id": "dutch-b1-004-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does the interviewer ask Emma at the end of the interview?",
+        "options": [
+          "When she can start",
+          "What her salary expectations are",
+          "Whether she has any questions",
+          "Why she left her previous job"
+        ],
+        "correctAnswer": "whether she has any questions",
+        "explanation": "The passage ends with 'De interviewer vraagt of Emma nog vragen heeft' — The interviewer asks whether Emma still has any questions. This is a standard closing question in Dutch interviews."
+      },
+      {
+        "id": "dutch-b1-004-ex-06",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a sentence: 'Emma explains why she is suitable for this position.'",
+        "options": ["Emma", "legt", "uit", "waarom", "zij", "geschikt", "is", "voor", "deze", "functie"],
+        "correctAnswer": ["Emma", "legt", "uit", "waarom", "zij", "geschikt", "is", "voor", "deze", "functie"],
+        "explanation": "'Emma legt uit waarom zij geschikt is voor deze functie.' — 'uitleggen' is a separable verb (legt...uit), 'geschikt' = suitable, 'functie' = position/role."
+      }
+    ]
+  },
+  "readingPassage": {
+    "text": "Emma is vandaag op sollicitatiegesprek bij een groot marketingbedrijf in Rotterdam. Zij solliciteert naar de functie van marketingmanager. Emma heeft vijf jaar werkervaring in de marketingsector en heeft eerder bij twee andere bedrijven gewerkt. Tijdens het gesprek stelt de interviewer haar verschillende vragen over haar achtergrond en motivatie. Emma legt uit waarom zij geschikt is voor deze functie en noemt haar communicatieve vaardigheden als haar grootste kracht. Zij zegt: 'Ik ben gemotiveerd en werk graag in teamverband. Ik houd van uitdagingen en leer snel nieuwe dingen.' De interviewer is onder de indruk van haar antwoorden. Aan het einde van het gesprek vraagt de interviewer of Emma nog vragen heeft. Emma vraagt naar de mogelijkheden voor professionele ontwikkeling binnen het bedrijf. Na het gesprek voelt Emma zich zelfverzekerd en hoopt zij snel een positief antwoord te ontvangen.",
+    "wordMap": {
+      "sollicitatiegesprek": {
+        "id": "dutch-b1-word-r1-01",
+        "languageCode": "dutch",
+        "targetWord": "sollicitatiegesprek",
+        "english": "job interview",
+        "exampleSentence": "Morgen heb ik een sollicitatiegesprek.",
+        "exampleSentenceTranslation": "Tomorrow I have a job interview.",
+        "cefr": "B1",
+        "topic": "work",
+        "phoneticTranscription": "so-li-si-TAH-tsie-ge-sprek"
+      },
+      "werkervaring": {
+        "id": "dutch-b1-word-r1-02",
+        "languageCode": "dutch",
+        "targetWord": "werkervaring",
+        "english": "work experience",
+        "exampleSentence": "Zij heeft veel werkervaring in de financiële sector.",
+        "exampleSentenceTranslation": "She has a lot of work experience in the financial sector.",
+        "cefr": "B1",
+        "topic": "work",
+        "phoneticTranscription": "WERK-er-VAH-ring"
+      },
+      "vaardigheden": {
+        "id": "dutch-b1-word-r1-03",
+        "languageCode": "dutch",
+        "targetWord": "vaardigheden",
+        "english": "skills",
+        "exampleSentence": "Goede communicatieve vaardigheden zijn belangrijk.",
+        "exampleSentenceTranslation": "Good communication skills are important.",
+        "cefr": "B1",
+        "topic": "work",
+        "phoneticTranscription": "VAAR-dig-hay-den"
+      },
+      "zelfverzekerd": {
+        "id": "dutch-b1-word-r1-04",
+        "languageCode": "dutch",
+        "targetWord": "zelfverzekerd",
+        "english": "confident / self-assured",
+        "exampleSentence": "Hij presenteert zelfverzekerd voor de groep.",
+        "exampleSentenceTranslation": "He presents confidently in front of the group.",
+        "cefr": "B1",
+        "topic": "personality",
+        "phoneticTranscription": "ZELF-ver-ZAY-kerd"
+      },
+      "ontwikkeling": {
+        "id": "dutch-b1-word-r1-05",
+        "languageCode": "dutch",
+        "targetWord": "ontwikkeling",
+        "english": "development",
+        "exampleSentence": "Professionele ontwikkeling is belangrijk voor je carrière.",
+        "exampleSentenceTranslation": "Professional development is important for your career.",
+        "cefr": "B1",
+        "topic": "work",
+        "phoneticTranscription": "ont-WIK-ke-ling"
+      },
+      "uitdagingen": {
+        "id": "dutch-b1-word-r1-06",
+        "languageCode": "dutch",
+        "targetWord": "uitdagingen",
+        "english": "challenges",
+        "exampleSentence": "Ik hou van uitdagingen op het werk.",
+        "exampleSentenceTranslation": "I like challenges at work.",
+        "cefr": "B1",
+        "topic": "work",
+        "phoneticTranscription": "UIT-dah-ging-en"
+      }
+    }
+  }
+}

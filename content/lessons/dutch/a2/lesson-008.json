@@ -1,0 +1,130 @@
+{
+  "id": "dutch-a2-lesson-008",
+  "tier": "A2",
+  "sequence": 8,
+  "type": "reading",
+  "languageCode": "dutch",
+  "title": "Reading: My Family",
+  "content": {
+    "introduction": "Read the following passage about a Dutch family. Pay attention to family vocabulary and how relationships are described in Dutch.",
+    "exercises": [
+      {
+        "id": "dutch-a2-008-ex-01",
+        "type": "multiple_choice",
+        "prompt": "How many children does Emma have?",
+        "options": ["One", "Two", "Three", "Four"],
+        "correctAnswer": "Two",
+        "explanation": "The passage says 'Emma heeft twee kinderen: een zoon en een dochter.' — Emma has two children: a son and a daughter."
+      },
+      {
+        "id": "dutch-a2-008-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Where do Emma's parents live?",
+        "options": ["In Amsterdam", "In Utrecht", "In a village near Utrecht", "In Rotterdam"],
+        "correctAnswer": "In a village near Utrecht",
+        "explanation": "The passage states 'Haar ouders wonen in een dorp bij Utrecht.' — Her parents live in a village near Utrecht."
+      },
+      {
+        "id": "dutch-a2-008-ex-03",
+        "type": "translation",
+        "prompt": "Translate from the passage: 'Haar broer woont in België.'",
+        "correctAnswer": "Her brother lives in Belgium.",
+        "explanation": "'Broer' means brother, 'woont' is the third-person singular of 'wonen' (to live), 'België' means Belgium."
+      },
+      {
+        "id": "dutch-a2-008-ex-04",
+        "type": "fill_in_blank",
+        "prompt": "According to the passage, Emma's husband is called _____.",
+        "correctAnswer": "Thomas",
+        "explanation": "The passage says 'Haar man heet Thomas.' — Her husband is called Thomas. 'Man' can mean husband or man depending on context."
+      },
+      {
+        "id": "dutch-a2-008-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a sentence: 'Every Sunday the whole family eats together.'",
+        "options": ["eet", "de", "hele", "familie", "Elke", "zondag", "samen"],
+        "correctAnswer": ["Elke", "zondag", "eet", "de", "hele", "familie", "samen"],
+        "explanation": "'Elke zondag eet de hele familie samen.' — Time expression first, then verb-second rule applies: 'eet' comes before 'de hele familie'. 'Samen' (together) goes at the end."
+      },
+      {
+        "id": "dutch-a2-008-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'oma' mean in Dutch?",
+        "options": ["Mother", "Aunt", "Grandmother", "Sister"],
+        "correctAnswer": "Grandmother",
+        "explanation": "'Oma' means grandmother in Dutch. The corresponding word for grandfather is 'opa'. These informal terms are widely used in Dutch families."
+      }
+    ]
+  },
+  "readingPassage": {
+    "text": "Mijn naam is Emma. Ik woon in Den Haag met mijn man Thomas en onze twee kinderen. Onze zoon heet Liam en onze dochter heet Sophie. Liam is acht jaar oud en Sophie is vijf jaar oud. Mijn ouders wonen in een dorp bij Utrecht. Mijn vader heet Pieter en mijn moeder heet Anna. Ik heb ook een broer. Mijn broer woont in België met zijn vrouw en hun drie kinderen. Elke zondag eet de hele familie samen bij mijn ouders thuis. Mijn oma bakt altijd een taart voor de kinderen.",
+    "wordMap": {
+      "man": {
+        "id": "dutch-word-r2-01",
+        "languageCode": "dutch",
+        "targetWord": "man",
+        "english": "husband / man",
+        "exampleSentence": "Haar man werkt in Rotterdam.",
+        "exampleSentenceTranslation": "Her husband works in Rotterdam.",
+        "cefr": "A2",
+        "topic": "family",
+        "phoneticTranscription": "mahn"
+      },
+      "kinderen": {
+        "id": "dutch-word-r2-02",
+        "languageCode": "dutch",
+        "targetWord": "kinderen",
+        "english": "children",
+        "exampleSentence": "De kinderen spelen in de tuin.",
+        "exampleSentenceTranslation": "The children play in the garden.",
+        "cefr": "A2",
+        "topic": "family",
+        "phoneticTranscription": "KIN-der-en"
+      },
+      "ouders": {
+        "id": "dutch-word-r2-03",
+        "languageCode": "dutch",
+        "targetWord": "ouders",
+        "english": "parents",
+        "exampleSentence": "Mijn ouders wonen in Amsterdam.",
+        "exampleSentenceTranslation": "My parents live in Amsterdam.",
+        "cefr": "A2",
+        "topic": "family",
+        "phoneticTranscription": "OW-ders"
+      },
+      "broer": {
+        "id": "dutch-word-r2-04",
+        "languageCode": "dutch",
+        "targetWord": "broer",
+        "english": "brother",
+        "exampleSentence": "Mijn broer is ouder dan ik.",
+        "exampleSentenceTranslation": "My brother is older than me.",
+        "cefr": "A2",
+        "topic": "family",
+        "phoneticTranscription": "broor"
+      },
+      "oma": {
+        "id": "dutch-word-r2-05",
+        "languageCode": "dutch",
+        "targetWord": "oma",
+        "english": "grandmother",
+        "exampleSentence": "Oma bakt elke week een taart.",
+        "exampleSentenceTranslation": "Grandma bakes a cake every week.",
+        "cefr": "A2",
+        "topic": "family",
+        "phoneticTranscription": "OH-mah"
+      },
+      "taart": {
+        "id": "dutch-word-r2-06",
+        "languageCode": "dutch",
+        "targetWord": "taart",
+        "english": "cake / tart",
+        "exampleSentence": "De taart is erg lekker.",
+        "exampleSentenceTranslation": "The cake is very tasty.",
+        "cefr": "A2",
+        "topic": "food",
+        "phoneticTranscription": "tahrt"
+      }
+    }
+  }
+}

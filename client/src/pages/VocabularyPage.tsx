@@ -2,16 +2,18 @@ import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { loadVocabularyState } from '../services/vocabularyBank';
 import { getDueWords } from '../services/srs';
+import { useLanguage } from '../context/LanguageContext';
 import type { WordEntry, SRSEntry } from '../types';
 import AudioButton from '../components/AudioButton';
 import './VocabularyPage.css';
 
 export default function VocabularyPage() {
+  const { activeLanguage } = useLanguage();
   const [words, setWords] = useState<{ entry: WordEntry; srs: SRSEntry }[]>([]);
   const [dueCount, setDueCount] = useState(0);
 
   useEffect(() => {
-    const state = loadVocabularyState();
+    const state = loadVocabularyState(activeLanguage.code);
     const today = new Date().toISOString().split('T')[0];
     const due = getDueWords(state, today);
     setDueCount(due.length);
@@ -22,7 +24,7 @@ export default function VocabularyPage() {
     })).filter((item) => item.entry != null);
 
     setWords(combined);
-  }, []);
+  }, [activeLanguage]);
 
   return (
     <div className="vocabulary-page">
@@ -49,7 +51,7 @@ export default function VocabularyPage() {
         <table className="vocabulary-table">
           <thead>
             <tr>
-              <th>Tagalog</th>
+              <th>{activeLanguage.displayName}</th>
               <th>English</th>
               <th>Example Sentence</th>
               <th>Level</th>
@@ -60,7 +62,7 @@ export default function VocabularyPage() {
             {words.map(({ entry }) => (
               <tr key={entry.id}>
                 <td className="word-tagalog">
-                  <span>{entry.tagalog}</span>
+                  <span>{entry.targetWord ?? entry.tagalog}</span>
                   <span className="word-phonetic">{entry.phoneticTranscription}</span>
                 </td>
                 <td>{entry.english}</td>
@@ -70,7 +72,7 @@ export default function VocabularyPage() {
                 </td>
                 <td><span className={`cefr-badge cefr-${entry.cefr.toLowerCase()}`}>{entry.cefr}</span></td>
                 <td>
-                  <AudioButton entry={entry} />
+                  <AudioButton entry={entry} ttsLocale={activeLanguage.ttsLocale} />
                 </td>
               </tr>
             ))}

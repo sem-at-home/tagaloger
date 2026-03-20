@@ -24,7 +24,9 @@ app.get('*', (_req, res) => {
     const indexPath = path_1.default.join(__dirname, '../../client/dist/index.html');
     res.sendFile(indexPath);
 });
-app.listen(PORT, () => {
-    console.log(`Tagalog Learning App server running at http://localhost:${PORT}`);
-});
+if (require.main === module) {
+    app.listen(PORT, () => {
+        console.log(`Tagalog Learning App server running at http://localhost:${PORT}`);
+    });
+}
 exports.default = app;

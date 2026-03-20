@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { getLessonsForTier } from '../services/lessonManager';
 import { loadProgress } from '../services/progressTracker';
+import { useLanguage } from '../context/LanguageContext';
 import type { Lesson, LessonStatus, ProgressState } from '../types';
 import './LessonList.css';
 
@@ -15,6 +16,7 @@ const STATUS_LABELS: Record<LessonStatus, string> = {
 };
 
 export default function LessonList() {
+  const { activeLanguage } = useLanguage();
   const [progress, setProgress] = useState<ProgressState | null>(null);
   const [activeTier, setActiveTier] = useState<Tier>('A2');
   const [lessons, setLessons] = useState<Lesson[]>([]);
@@ -24,12 +26,12 @@ export default function LessonList() {
 
   // Load progress and determine current tier
   useEffect(() => {
-    const saved = loadProgress();
+    const saved = loadProgress(activeLanguage.code);
     if (saved) {
       setProgress(saved);
       setActiveTier(saved.learnerProfile.startingLevel);
     }
-  }, []);
+  }, [activeLanguage]);
 
   // Compute unlocked tiers whenever progress changes
   useEffect(() => {
@@ -52,7 +54,7 @@ export default function LessonList() {
   useEffect(() => {
     setLoading(true);
     setError(null);
-    getLessonsForTier(activeTier)
+    getLessonsForTier(activeTier, activeLanguage.code)
       .then((data) => {
         setLessons(data);
         setLoading(false);
@@ -61,7 +63,7 @@ export default function LessonList() {
         setError('Failed to load lessons. Please try again.');
         setLoading(false);
       });
-  }, [activeTier]);
+  }, [activeTier, activeLanguage]);
 
   function getStatus(lessonId: string): LessonStatus {
     return progress?.lessonStatuses[lessonId] ?? 'not_started';

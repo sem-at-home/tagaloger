@@ -1,0 +1,104 @@
+{
+  "id": "dutch-b2-lesson-002",
+  "tier": "B2",
+  "sequence": 2,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Conditional Sentences",
+  "content": {
+    "introduction": "Conditional sentences (voorwaardelijke zinnen) express hypothetical situations and their consequences. Dutch uses 'als' (if/when) and the more formal 'indien' (if) to introduce conditions. At B2 level, you must distinguish between real conditions (present/future) and unreal or counterfactual conditions (using the past tense or 'zou'). Mastering conditionals is essential for nuanced argumentation and formal writing.",
+    "exercises": [
+      {
+        "id": "dutch-b2-002-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which sentence expresses a real (open) condition about the future?",
+        "options": [
+          "Als ik rijk zou zijn, koop ik een huis.",
+          "Als ik rijk ben, koop ik een huis.",
+          "Als ik rijk was, zou ik een huis kopen.",
+          "Indien ik rijk geweest was, had ik een huis gekocht."
+        ],
+        "correctAnswer": "Als ik rijk ben, koop ik een huis.",
+        "explanation": "A real (open) condition uses the present tense in both clauses: 'Als ik rijk ben, koop ik een huis' = If I am rich, I will buy a house. This expresses a genuine possibility."
+      },
+      {
+        "id": "dutch-b2-002-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which sentence expresses an unreal (hypothetical) condition in the present?",
+        "options": [
+          "Als hij harder werkt, slaagt hij.",
+          "Als hij harder werkte, zou hij slagen.",
+          "Als hij harder heeft gewerkt, slaagt hij.",
+          "Indien hij harder werkt, zal hij slagen."
+        ],
+        "correctAnswer": "Als hij harder werkte, zou hij slagen.",
+        "explanation": "An unreal present condition uses the past tense ('werkte') in the if-clause and 'zou + infinitive' in the main clause: 'Als hij harder werkte, zou hij slagen' = If he worked harder, he would pass. This implies he is NOT working hard."
+      },
+      {
+        "id": "dutch-b2-002-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct form: 'Als ik meer tijd _____, zou ik vaker sporten.' (If I had more time, I would exercise more often.)",
+        "correctAnswer": "had",
+        "explanation": "For an unreal present condition, use the simple past tense in the 'als'-clause: 'had' (past tense of 'hebben'). 'Als ik meer tijd had, zou ik vaker sporten' = If I had more time, I would exercise more often."
+      },
+      {
+        "id": "dutch-b2-002-ex-04",
+        "type": "multiple_choice",
+        "prompt": "Which sentence expresses a counterfactual past condition (something that did not happen)?",
+        "options": [
+          "Als zij eerder was gekomen, had zij de trein gehaald.",
+          "Als zij eerder komt, haalt zij de trein.",
+          "Als zij eerder zou komen, haalt zij de trein.",
+          "Als zij eerder kwamen, zouden zij de trein halen."
+        ],
+        "correctAnswer": "Als zij eerder was gekomen, had zij de trein gehaald.",
+        "explanation": "A counterfactual past condition uses the past perfect ('was gekomen') in the if-clause and 'had + past participle' in the main clause. 'Als zij eerder was gekomen, had zij de trein gehaald' = If she had come earlier, she would have caught the train (but she didn't)."
+      },
+      {
+        "id": "dutch-b2-002-ex-05",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'If the government had invested more in education, the results would have been better.'",
+        "correctAnswer": "Als de regering meer in onderwijs had geïnvesteerd, zouden de resultaten beter zijn geweest.",
+        "explanation": "Counterfactual past: 'had geïnvesteerd' (past perfect) in the if-clause, 'zouden zijn geweest' (conditional perfect) in the main clause. 'Onderwijs' = education, 'resultaten' = results."
+      },
+      {
+        "id": "dutch-b2-002-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct form: 'Indien de wet _____ worden aangenomen, zou dat grote gevolgen hebben.' (If the law were to be passed, that would have major consequences.)",
+        "correctAnswer": "zou",
+        "explanation": "'Indien' is the formal equivalent of 'als'. 'Indien de wet zou worden aangenomen' = If the law were to be passed. 'Zou worden aangenomen' = would be passed (passive conditional). 'Gevolgen' = consequences."
+      },
+      {
+        "id": "dutch-b2-002-ex-07",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'If I were you, I would not accept that offer.'",
+        "options": ["Als", "ik", "jou", "was", "zou", "ik", "dat", "aanbod", "niet", "accepteren"],
+        "correctAnswer": ["Als", "ik", "jou", "was", "zou", "ik", "dat", "aanbod", "niet", "accepteren"],
+        "explanation": "'Als ik jou was, zou ik dat aanbod niet accepteren.' = If I were you, I would not accept that offer. 'Jou' = you (object form), 'aanbod' = offer, 'accepteren' = to accept."
+      },
+      {
+        "id": "dutch-b2-002-ex-08",
+        "type": "multiple_choice",
+        "prompt": "What is the difference between 'als' and 'indien' in conditional sentences?",
+        "options": [
+          "'Als' is for real conditions; 'indien' is for unreal conditions",
+          "'Indien' is more formal than 'als' but both introduce conditional clauses",
+          "'Als' is only used in spoken Dutch; 'indien' only in written Dutch",
+          "'Indien' requires 'zou' in the main clause; 'als' does not"
+        ],
+        "correctAnswer": "'Indien' is more formal than 'als' but both introduce conditional clauses",
+        "explanation": "Both 'als' and 'indien' mean 'if' and introduce conditional clauses. 'Indien' is more formal and is typically found in legal, official, or written contexts. 'Als' is used in everyday speech and writing."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Dutch conditional sentences have three main types: (1) Real/open conditions: 'Als + present tense, present/future tense' — expresses a genuine possibility. (2) Unreal present conditions: 'Als + simple past, zou + infinitive' — expresses a hypothetical situation contrary to present reality. (3) Counterfactual past conditions: 'Als + past perfect (had/was + participle), had/zou + perfect infinitive' — expresses something that did not happen in the past. 'Indien' is the formal equivalent of 'als' and is used in official and written registers. The word order in the main clause inverts when the conditional clause comes first.",
+    "examples": [
+      "Als het morgen regent, blijven we thuis. (If it rains tomorrow, we will stay home. — real condition, present tense)",
+      "Als ik meer geld had, zou ik een reis maken. (If I had more money, I would take a trip. — unreal present, past tense + zou)",
+      "Als zij harder had gestudeerd, zou zij geslaagd zijn. (If she had studied harder, she would have passed. — counterfactual past)",
+      "Indien de omstandigheden veranderen, herzien wij ons beleid. (If circumstances change, we will revise our policy. — formal register with 'indien')",
+      "Zou jij anders handelen als je in mijn positie was? (Would you act differently if you were in my position? — unreal present in a question)"
+    ]
+  }
+}

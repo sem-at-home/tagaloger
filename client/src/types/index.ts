@@ -1,3 +1,12 @@
+// ─── Language ────────────────────────────────────────────────────────────────
+
+export interface LanguageProfile {
+  code: string;        // e.g. 'tagalog', 'dutch'
+  displayName: string; // e.g. 'Tagalog', 'Dutch'
+  ttsLocale: string;   // e.g. 'fil-PH', 'nl-NL'
+  flag?: string;       // optional emoji flag for UI
+}
+
 // ─── Lesson Manager ──────────────────────────────────────────────────────────
 
 export interface GrammarRule {
@@ -7,7 +16,9 @@ export interface GrammarRule {
 
 export interface WordEntry {
   id: string;
-  tagalog: string;
+  languageCode: string;  // e.g. 'tagalog', 'dutch'
+  targetWord: string;    // the word in the target language
+  tagalog?: string;      // backward-compat alias for targetWord (Tagalog content)
   english: string;
   exampleSentence: string;
   exampleSentenceTranslation: string;

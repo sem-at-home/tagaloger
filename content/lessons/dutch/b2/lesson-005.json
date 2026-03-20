@@ -1,0 +1,104 @@
+{
+  "id": "dutch-b2-lesson-005",
+  "tier": "B2",
+  "sequence": 5,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Passive Voice (Lijdende Vorm)",
+  "content": {
+    "introduction": "The Dutch passive voice (lijdende vorm) is used when the action is more important than who performs it, or when the agent is unknown or irrelevant. Dutch has two passive constructions: the present/imperfect passive with 'worden' and the perfect passive with 'zijn'. At B2 level, you must also handle the agentive passive with 'door' and distinguish between the passive and the stative use of 'zijn'. The passive is common in formal, academic, and journalistic writing.",
+    "exercises": [
+      {
+        "id": "dutch-b2-005-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses the present passive?",
+        "options": [
+          "Het rapport is geschreven door de minister.",
+          "Het rapport wordt geschreven door de minister.",
+          "Het rapport heeft geschreven door de minister.",
+          "Het rapport schrijft door de minister."
+        ],
+        "correctAnswer": "Het rapport wordt geschreven door de minister.",
+        "explanation": "The present passive is formed with 'worden' + past participle: 'wordt geschreven' = is being written. 'Door de minister' = by the minister (agentive phrase). 'Is geschreven' is the perfect passive (already completed)."
+      },
+      {
+        "id": "dutch-b2-005-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses the perfect passive?",
+        "options": [
+          "De wet wordt aangenomen door het parlement.",
+          "De wet is aangenomen door het parlement.",
+          "De wet werd aangenomen door het parlement.",
+          "De wet heeft aangenomen door het parlement."
+        ],
+        "correctAnswer": "De wet is aangenomen door het parlement.",
+        "explanation": "The perfect passive is formed with 'zijn' + past participle: 'is aangenomen' = has been passed. 'Door het parlement' = by parliament. Note: 'werd aangenomen' is the imperfect passive (was passed), also correct but different tense."
+      },
+      {
+        "id": "dutch-b2-005-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Transform to passive: 'De architect ontwerpt het nieuwe gebouw.' → 'Het nieuwe gebouw _____ door de architect _____.'",
+        "correctAnswer": "wordt / ontworpen",
+        "explanation": "Active: 'De architect ontwerpt het nieuwe gebouw.' Passive: 'Het nieuwe gebouw wordt door de architect ontworpen.' Present passive = 'wordt' + past participle 'ontworpen'. The subject of the active ('de architect') becomes the agent with 'door'."
+      },
+      {
+        "id": "dutch-b2-005-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What is the difference between 'Het raam is gebroken' and 'Het raam wordt gebroken'?",
+        "options": [
+          "No difference — both mean the window is being broken",
+          "'Is gebroken' describes a state (the window is broken); 'wordt gebroken' describes an ongoing action (the window is being broken)",
+          "'Is gebroken' is more formal than 'wordt gebroken'",
+          "'Wordt gebroken' is the perfect passive; 'is gebroken' is the present passive"
+        ],
+        "correctAnswer": "'Is gebroken' describes a state (the window is broken); 'wordt gebroken' describes an ongoing action (the window is being broken)",
+        "explanation": "This is the stative vs. dynamic passive distinction. 'Het raam is gebroken' = The window is broken (current state — it was broken at some point). 'Het raam wordt gebroken' = The window is being broken (action in progress). Context determines which is appropriate."
+      },
+      {
+        "id": "dutch-b2-005-ex-05",
+        "type": "translation",
+        "prompt": "Translate to Dutch using the passive: 'The new bridge was opened by the mayor last year.'",
+        "correctAnswer": "De nieuwe brug werd vorig jaar door de burgemeester geopend.",
+        "explanation": "Imperfect passive: 'werd geopend' = was opened. 'Door de burgemeester' = by the mayor. 'Vorig jaar' = last year. The imperfect passive ('werd + participle') is used for completed past actions in narrative contexts."
+      },
+      {
+        "id": "dutch-b2-005-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct passive form: 'Er _____ veel kritiek geleverd op het nieuwe beleid.' (A lot of criticism was levelled at the new policy.)",
+        "correctAnswer": "werd",
+        "explanation": "'Er werd kritiek geleverd' = criticism was levelled (imperfect passive). The 'er' construction is used in Dutch passives when there is no specific subject. 'Beleid' = policy, 'kritiek leveren op' = to level criticism at."
+      },
+      {
+        "id": "dutch-b2-005-ex-07",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The letter has been sent to all employees.'",
+        "options": ["De", "brief", "is", "naar", "alle", "medewerkers", "gestuurd"],
+        "correctAnswer": ["De", "brief", "is", "naar", "alle", "medewerkers", "gestuurd"],
+        "explanation": "'De brief is naar alle medewerkers gestuurd.' = The letter has been sent to all employees. Perfect passive: 'is gestuurd'. 'Medewerkers' = employees/colleagues. No agent ('door') is needed here."
+      },
+      {
+        "id": "dutch-b2-005-ex-08",
+        "type": "multiple_choice",
+        "prompt": "In formal writing, which passive construction is most common for describing ongoing processes?",
+        "options": [
+          "zijn + past participle",
+          "worden + past participle",
+          "hebben + past participle",
+          "zijn + infinitive"
+        ],
+        "correctAnswer": "worden + past participle",
+        "explanation": "'Worden + past participle' is the standard dynamic passive in Dutch, used for ongoing or habitual actions. 'Zijn + past participle' is the perfect passive (completed action) or stative passive (resulting state). 'Worden' is the most common passive auxiliary."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Dutch passive voice (lijdende vorm) is formed as follows: (1) Present passive: 'worden' (conjugated) + past participle — describes an ongoing or habitual action. (2) Imperfect passive: 'werd/werden' + past participle — describes a completed past action in narrative. (3) Perfect passive: 'zijn' (conjugated) + past participle — describes a completed action with present relevance. (4) The agent (doer) is introduced with 'door'. (5) The 'er' construction is used when there is no specific subject: 'Er wordt hier Nederlands gesproken' (Dutch is spoken here). Note the distinction between the dynamic passive ('wordt gebouwd' = is being built) and the stative passive ('is gebouwd' = is built — resulting state).",
+    "examples": [
+      "Het boek wordt door miljoenen mensen gelezen. (The book is read by millions of people. — present passive)",
+      "De brug werd in 1990 gebouwd. (The bridge was built in 1990. — imperfect passive)",
+      "De beslissing is al genomen. (The decision has already been made. — perfect passive)",
+      "Er wordt in dit gebouw niet gerookt. (Smoking is not permitted in this building. — 'er' passive, no agent)",
+      "De deur is gesloten. (The door is closed. — stative passive, describes a resulting state)"
+    ]
+  }
+}

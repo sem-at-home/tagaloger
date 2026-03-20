@@ -1,0 +1,50 @@
+{
+  "id": "a2-lesson-003",
+  "tier": "A2",
+  "sequence": 3,
+  "type": "vocabulary",
+  "title": "Family Members",
+  "content": {
+    "introduction": "Family is central to Filipino culture. In this lesson, you will learn vocabulary for family members and how to talk about your family in Tagalog.",
+    "exercises": [
+      {
+        "id": "a2-003-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'nanay' mean?",
+        "options": ["Father", "Grandmother", "Mother", "Sister"],
+        "correctAnswer": "Mother",
+        "explanation": "'Nanay' is the informal Tagalog word for mother. The formal word is 'ina'. 'Tatay' means father."
+      },
+      {
+        "id": "a2-003-ex-02",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'older sibling' in Tagalog?",
+        "options": ["Bunso", "Ate / Kuya", "Kapatid", "Pinsan"],
+        "correctAnswer": "Ate / Kuya",
+        "explanation": "'Ate' is used for an older sister and 'Kuya' for an older brother. 'Bunso' means the youngest child, 'kapatid' means sibling, and 'pinsan' means cousin."
+      },
+      {
+        "id": "a2-003-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ang aking _____ ay si Lolo Pedro.' (My grandfather is Lolo Pedro.)",
+        "correctAnswer": "lolo",
+        "explanation": "'Lolo' means grandfather. 'Lola' means grandmother. These terms are also used respectfully for elderly people in general."
+      },
+      {
+        "id": "a2-003-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Tatlo kaming magkakapatid.'",
+        "correctAnswer": "We are three siblings.",
+        "explanation": "'Tatlo' means three, 'kaming' means 'we (inclusive)', and 'magkakapatid' means siblings. The prefix 'magkaka-' indicates a group relationship."
+      },
+      {
+        "id": "a2-003-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'My father works in Manila.'",
+        "options": ["sa", "tatay", "Ang", "nagtatrabaho", "ko", "Maynila"],
+        "correctAnswer": ["Ang", "tatay", "ko", "ay", "nagtatrabaho", "sa", "Maynila"],
+        "explanation": "'Ang tatay ko ay nagtatrabaho sa Maynila' means 'My father works in Manila.' 'Nagtatrabaho' is the ongoing aspect of 'magtrabaho' (to work)."
+      }
+    ]
+  }
+}

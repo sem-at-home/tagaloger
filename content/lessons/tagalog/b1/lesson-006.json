@@ -1,0 +1,80 @@
+{
+  "id": "b1-lesson-006",
+  "tier": "B1",
+  "sequence": 6,
+  "type": "grammar",
+  "title": "Ligatures and Linkers: Na / -ng",
+  "content": {
+    "introduction": "Tagalog uses ligatures (pang-ugnay) to connect words. The two forms are 'na' (used after words ending in a consonant) and '-ng' (a suffix added to words ending in a vowel). Ligatures connect adjectives to nouns, verbs to complements, and more.",
+    "exercises": [
+      {
+        "id": "b1-006-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which ligature connects 'malaki' (big) to 'bahay' (house) in 'a big house'?",
+        "options": ["na", "-ng", "Either na or -ng", "No ligature needed"],
+        "correctAnswer": "-ng",
+        "explanation": "'Malaki' ends in a vowel 'i', so the ligature '-ng' is attached: 'malaking bahay' (big house). If the word ends in a consonant, use 'na': 'mabait na bata' (good child)."
+      },
+      {
+        "id": "b1-006-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which is correct: 'mabait ___ bata' (good child)?",
+        "options": ["mabait-ng bata", "mabaitng bata", "mabait na bata", "mabait ng bata"],
+        "correctAnswer": "mabait na bata",
+        "explanation": "'Mabait' ends in the consonant 't', so the ligature 'na' is used (as a separate word): 'mabait na bata'. The rule: consonant ending → 'na'; vowel or 'n' ending → '-ng'."
+      },
+      {
+        "id": "b1-006-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the ligature: 'Bumili siya ng pula_____ damit.' (She bought a red dress.)",
+        "correctAnswer": "ng",
+        "explanation": "'Pula' ends in the vowel 'a', so the ligature '-ng' is attached: 'pulang damit' (red dress). The full sentence: 'Bumili siya ng pulang damit.'"
+      },
+      {
+        "id": "b1-006-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Gusto ko ng mainit na kape.'",
+        "correctAnswer": "I want hot coffee.",
+        "explanation": "'Mainit' (hot) ends in 't' (consonant), so 'na' is used: 'mainit na kape' (hot coffee). 'Gusto ko ng' means 'I want'."
+      },
+      {
+        "id": "b1-006-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She is a kind and intelligent woman.'",
+        "options": ["na", "at", "matalino", "babae", "Siya", "mabait", "ay", "na"],
+        "correctAnswer": ["Siya", "ay", "isang", "mabait", "at", "matalinong", "babae"],
+        "explanation": "'Siya ay isang mabait at matalinong babae' — 'mabait' (ends in t) uses 'na' but here 'at' (and) connects them; 'matalino' (ends in o) uses '-ng': 'matalinong babae'."
+      },
+      {
+        "id": "b1-006-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which phrase correctly uses the ligature?",
+        "options": [
+          "magandang babae",
+          "maganda na babae",
+          "maganda babae",
+          "magandang-babae"
+        ],
+        "correctAnswer": "magandang babae",
+        "explanation": "'Maganda' ends in the vowel 'a', so '-ng' is attached: 'magandang babae' (beautiful woman). This is the correct form."
+      },
+      {
+        "id": "b1-006-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the ligature: 'Mayroon siyang bago_____ kotse.' (She has a new car.)",
+        "correctAnswer": "ng",
+        "explanation": "'Bago' ends in the vowel 'o', so '-ng' is attached: 'bagong kotse' (new car). Full sentence: 'Mayroon siyang bagong kotse.'"
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Tagalog ligatures (pang-ugnay) connect modifiers to the words they modify. There are two forms: (1) 'na' — used when the preceding word ends in a consonant (except 'n'); (2) '-ng' — a suffix added when the preceding word ends in a vowel or the letter 'n'. Ligatures connect adjectives to nouns, adverbs to verbs, and clauses to main sentences.",
+    "examples": [
+      "malaking bahay (big house) — 'malaki' ends in 'i' (vowel) → -ng",
+      "mabait na bata (good child) — 'mabait' ends in 't' (consonant) → na",
+      "magandang babae (beautiful woman) — 'maganda' ends in 'a' (vowel) → -ng",
+      "mainit na kape (hot coffee) — 'mainit' ends in 't' (consonant) → na",
+      "bagong kotse (new car) — 'bago' ends in 'o' (vowel) → -ng"
+    ]
+  }
+}

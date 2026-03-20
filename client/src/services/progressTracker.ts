@@ -1,7 +1,5 @@
 import type { Lesson, LessonStatus, ProgressState } from '../types';
 
-const STORAGE_KEY = 'tla_progress';
-
 export function initProgressState(
   startingLevel: 'A2' | 'B1' | 'B2',
   lessons: Lesson[]
@@ -61,9 +59,10 @@ export function getTierCompletion(
   return getTierCompletionFromStatuses(state.lessonStatuses, tier, lessons);
 }
 
-export function persistProgress(state: ProgressState): void {
+export function persistProgress(state: ProgressState, languageCode: string): void {
+  const key = `tla_progress_${languageCode}`;
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    localStorage.setItem(key, JSON.stringify(state));
   } catch (e) {
     if (e instanceof DOMException && e.name === 'QuotaExceededError') {
       console.warn('Storage quota exceeded. Progress may not be saved.');
@@ -81,9 +80,9 @@ export function persistProgress(state: ProgressState): void {
   }
 }
 
-export function loadProgress(): ProgressState | null {
+export function loadProgress(languageCode: string): ProgressState | null {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const raw = localStorage.getItem(`tla_progress_${languageCode}`);
     if (raw === null) return null;
     return JSON.parse(raw) as ProgressState;
   } catch {

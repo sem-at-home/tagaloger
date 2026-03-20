@@ -1,0 +1,60 @@
+{
+  "id": "b2-lesson-003",
+  "tier": "B2",
+  "sequence": 3,
+  "type": "vocabulary",
+  "title": "Idiomatic Expressions",
+  "content": {
+    "introduction": "Every language has idiomatic expressions — phrases whose meaning cannot be understood from the individual words. In this lesson, you will learn common Filipino idiomatic expressions (salawikain at idyoma) used in everyday speech.",
+    "exercises": [
+      {
+        "id": "b2-003-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does the expression 'Nasa huli ang pagsisisi' mean?",
+        "options": [
+          "Regret comes at the end (it's too late to regret)",
+          "The last person always regrets",
+          "Regret is a good teacher",
+          "Never regret your decisions"
+        ],
+        "correctAnswer": "Regret comes at the end (it's too late to regret)",
+        "explanation": "'Nasa huli ang pagsisisi' literally means 'Regret is at the end.' It is equivalent to 'It's too late to cry over spilled milk.' 'Huli' means last/end, 'pagsisisi' means regret."
+      },
+      {
+        "id": "b2-003-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'Ang hindi marunong lumingon sa pinanggalingan ay hindi makararating sa paroroonan' mean?",
+        "options": [
+          "One who does not look back at where they came from will not reach their destination",
+          "Always look forward, never backward",
+          "The road behind is always longer than the road ahead",
+          "Forget the past and focus on the future"
+        ],
+        "correctAnswer": "One who does not look back at where they came from will not reach their destination",
+        "explanation": "This famous Filipino proverb emphasizes the importance of remembering one's roots and history. 'Lumingon' means to look back, 'pinanggalingan' means where one came from, 'paroroonan' means destination."
+      },
+      {
+        "id": "b2-003-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Complete the idiom: 'Ang _____ ay hindi nagkakamali.' (The wise person does not make mistakes.) — Hint: 'matalino'",
+        "correctAnswer": "matalino",
+        "explanation": "This is a common saying. 'Matalino' means wise/intelligent. However, the full proverb is often used ironically: 'Ang matalino ay hindi nagkakamali, ang nagkakamali ay natututo.' (The wise don't make mistakes; those who make mistakes learn.)"
+      },
+      {
+        "id": "b2-003-ex-04",
+        "type": "translation",
+        "prompt": "Translate the idiom: 'Magbigay ng kamay' (literally: to give a hand)",
+        "correctAnswer": "To help / to lend a hand",
+        "explanation": "'Magbigay ng kamay' literally means 'to give a hand' but idiomatically means 'to help'. This is similar to the English idiom 'to lend a hand'. 'Kamay' means hand."
+      },
+      {
+        "id": "b2-003-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form the proverb: 'A person who does not know how to look back at their origins will not reach their destination.'",
+        "options": ["lumingon", "hindi", "Ang", "marunong", "sa", "pinanggalingan", "makararating", "paroroonan", "sa", "hindi", "ay"],
+        "correctAnswer": ["Ang", "hindi", "marunong", "lumingon", "sa", "pinanggalingan", "ay", "hindi", "makararating", "sa", "paroroonan"],
+        "explanation": "This is one of the most famous Filipino proverbs, often attributed to Jose Rizal. It emphasizes the importance of knowing and honoring one's history and origins."
+      }
+    ]
+  }
+}

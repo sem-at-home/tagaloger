@@ -1,0 +1,79 @@
+{
+  "id": "a2-lesson-004",
+  "tier": "A2",
+  "sequence": 4,
+  "type": "grammar",
+  "title": "Basic Sentence Structure: Ang, Ng, Sa",
+  "content": {
+    "introduction": "Tagalog uses a topic-prominent sentence structure. The three core markers are 'ang' (topic marker), 'ng' (object/genitive marker), and 'sa' (location/direction marker). Understanding these is essential for forming correct sentences.",
+    "exercises": [
+      {
+        "id": "a2-004-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which marker is used to indicate the topic (subject) of a sentence?",
+        "options": ["ng", "sa", "ang", "na"],
+        "correctAnswer": "ang",
+        "explanation": "'Ang' is the topic marker in Tagalog. The topic is the noun that the verb focuses on. Example: 'Kumain ang bata' — 'The child ate' (the child is the topic)."
+      },
+      {
+        "id": "a2-004-ex-02",
+        "type": "multiple_choice",
+        "prompt": "In the sentence 'Bumili siya ng tinapay', what does 'ng' mark?",
+        "options": ["The topic", "The location", "The object (non-topic)", "The time"],
+        "correctAnswer": "The object (non-topic)",
+        "explanation": "'Ng' marks the non-topic object. In 'Bumili siya ng tinapay' (She bought bread), 'tinapay' (bread) is the object but not the topic of the sentence."
+      },
+      {
+        "id": "a2-004-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct marker: 'Pumunta siya _____ palengke.' (She went to the market.)",
+        "correctAnswer": "sa",
+        "explanation": "'Sa' is used to mark locations and directions. 'Pumunta siya sa palengke' means 'She went to the market.'"
+      },
+      {
+        "id": "a2-004-ex-04",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'The dog ate the food.'",
+        "correctAnswer": "Kumain ang aso ng pagkain.",
+        "explanation": "'Kumain' (ate) + 'ang aso' (the dog — topic) + 'ng pagkain' (the food — object). The verb 'kumain' uses actor focus, so the actor (aso) is marked with 'ang'."
+      },
+      {
+        "id": "a2-004-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The teacher is in the classroom.'",
+        "options": ["sa", "ang", "silid-aralan", "guro", "Nasa"],
+        "correctAnswer": ["Nasa", "silid-aralan", "ang", "guro"],
+        "explanation": "'Nasa silid-aralan ang guro' means 'The teacher is in the classroom.' 'Nasa' is a locative predicate meaning 'is at/in'."
+      },
+      {
+        "id": "a2-004-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses 'ang' as the topic marker?",
+        "options": [
+          "Kumain ng bata ang kanin.",
+          "Kumain ang bata ng kanin.",
+          "Kumain sa bata ng kanin.",
+          "Kumain na bata ang kanin."
+        ],
+        "correctAnswer": "Kumain ang bata ng kanin.",
+        "explanation": "'Kumain ang bata ng kanin' is correct: 'ang bata' (the child) is the topic, 'ng kanin' (rice) is the object. The topic marker 'ang' always precedes the topic noun."
+      },
+      {
+        "id": "a2-004-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Natutulog _____ bata sa kwarto.' (The child is sleeping in the room.)",
+        "correctAnswer": "ang",
+        "explanation": "'Ang' marks 'bata' (child) as the topic. 'Sa kwarto' marks the location. Full sentence: 'Natutulog ang bata sa kwarto.'"
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Tagalog uses three core case markers: 'ang' marks the topic (the noun the verb focuses on), 'ng' marks non-topic objects or possession, and 'sa' marks locations, directions, and indirect objects. Unlike English, the topic in Tagalog is not always the agent — it depends on the verb's focus.",
+    "examples": [
+      "Kumain ang bata ng kanin. (The child ate rice. — actor focus: 'ang' marks the actor)",
+      "Kinain ng bata ang kanin. (The child ate the rice. — object focus: 'ang' marks the object)",
+      "Pumunta siya sa Maynila. (She went to Manila. — 'sa' marks the destination)",
+      "Binili niya ng tinapay para sa nanay. (She bought bread for her mother. — 'ng' marks object, 'sa' marks beneficiary)"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "dutch-a2-lesson-001",
+  "tier": "A2",
+  "sequence": 1,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Greetings and Introductions",
+  "content": {
+    "introduction": "In this lesson you will learn common Dutch greetings and how to introduce yourself. Dutch greetings vary by time of day and level of formality.",
+    "exercises": [
+      {
+        "id": "dutch-a2-001-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'Goedemorgen' mean?",
+        "options": ["Good evening", "Good morning", "Good afternoon", "Goodbye"],
+        "correctAnswer": "Good morning",
+        "explanation": "'Goedemorgen' means 'Good morning'. It is used until around noon. 'Goede' means 'good' and 'morgen' means 'morning'."
+      },
+      {
+        "id": "dutch-a2-001-ex-02",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'What is your name?' in Dutch?",
+        "options": ["Hoe gaat het?", "Waar woon je?", "Hoe heet je?", "Hoe oud ben je?"],
+        "correctAnswer": "Hoe heet je?",
+        "explanation": "'Hoe heet je?' means 'What is your name?' — 'hoe' means 'how/what', 'heet' means 'are called', 'je' means 'you'. The formal version is 'Hoe heet u?'"
+      },
+      {
+        "id": "dutch-a2-001-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Complete the greeting: 'Goede_____, ik heet Anna.' (Good afternoon, my name is Anna.)",
+        "correctAnswer": "middag",
+        "explanation": "'Goedemiddag' means 'Good afternoon'. 'Middag' means afternoon. It is used from noon until about 6 pm."
+      },
+      {
+        "id": "dutch-a2-001-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Hoe gaat het met jou?'",
+        "correctAnswer": "How are you?",
+        "explanation": "'Hoe gaat het met jou?' means 'How are you?' — 'hoe' (how), 'gaat het' (is it going), 'met jou' (with you). A common reply is 'Goed, dank je' (Fine, thank you)."
+      },
+      {
+        "id": "dutch-a2-001-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'My name is Thomas and I am from Amsterdam.'",
+        "options": ["heet", "Ik", "Thomas", "en", "ik", "kom", "uit", "Amsterdam"],
+        "correctAnswer": ["Ik", "heet", "Thomas", "en", "ik", "kom", "uit", "Amsterdam"],
+        "explanation": "'Ik heet Thomas en ik kom uit Amsterdam.' — 'Ik heet' means 'My name is', 'ik kom uit' means 'I come from'."
+      }
+    ]
+  }
+}

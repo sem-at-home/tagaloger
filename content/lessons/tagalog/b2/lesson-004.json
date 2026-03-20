@@ -1,0 +1,115 @@
+{
+  "id": "b2-lesson-004",
+  "tier": "B2",
+  "sequence": 4,
+  "type": "reading",
+  "title": "Reading: An Opinion Essay on Environmental Issues",
+  "content": {
+    "introduction": "Read this formal opinion essay about environmental issues in the Philippines. This passage uses formal register, complex sentence structures, and advanced vocabulary.",
+    "exercises": [
+      {
+        "id": "b2-004-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the main argument of the essay?",
+        "options": [
+          "The Philippines should focus on economic development over environment",
+          "Environmental protection is essential for the Philippines' future",
+          "Climate change is not a serious problem in the Philippines",
+          "The government is doing enough to protect the environment"
+        ],
+        "correctAnswer": "Environmental protection is essential for the Philippines' future",
+        "explanation": "The essay argues 'Ang pangangalaga sa kalikasan ay hindi lamang isang pagpipilian kundi isang pangangailangan' — Environmental protection is not just a choice but a necessity."
+      },
+      {
+        "id": "b2-004-ex-02",
+        "type": "multiple_choice",
+        "prompt": "According to the essay, what is one major environmental problem mentioned?",
+        "options": [
+          "Air pollution from factories",
+          "Deforestation and loss of biodiversity",
+          "Water shortage in cities",
+          "Overpopulation in rural areas"
+        ],
+        "correctAnswer": "Deforestation and loss of biodiversity",
+        "explanation": "The essay mentions 'ang pagkawasak ng mga kagubatan at pagkawala ng biodiversity' — the destruction of forests and loss of biodiversity as a major environmental concern."
+      },
+      {
+        "id": "b2-004-ex-03",
+        "type": "translation",
+        "prompt": "Translate from the essay: 'Ang bawat mamamayan ay may responsibilidad sa pangangalaga ng kalikasan.'",
+        "correctAnswer": "Every citizen has a responsibility in protecting nature.",
+        "explanation": "'Bawat mamamayan' means every citizen, 'may responsibilidad' means has a responsibility, 'sa pangangalaga ng kalikasan' means in the protection of nature."
+      },
+      {
+        "id": "b2-004-ex-04",
+        "type": "fill_in_blank",
+        "prompt": "The essay concludes that environmental protection is not just a choice but a _____. (Hint: 'pangangailangan')",
+        "correctAnswer": "necessity",
+        "explanation": "'Pangangailangan' means necessity/need. The essay uses formal language to argue that environmental protection is essential, not optional."
+      },
+      {
+        "id": "b2-004-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a formal sentence: 'The government must implement stricter environmental laws.'",
+        "options": ["mas", "ang", "Kailangang", "pamahalaan", "mahigpit", "na", "batas", "ipatupad", "pangkalikasan"],
+        "correctAnswer": ["Kailangang", "ipatupad", "ng", "pamahalaan", "ang", "mas", "mahigpit", "na", "batas", "pangkalikasan"],
+        "explanation": "'Kailangang ipatupad ng pamahalaan ang mas mahigpit na batas pangkalikasan' — formal sentence using 'kailangan' (must/need), 'ipatupad' (to implement), 'mahigpit' (strict), 'batas' (law)."
+      }
+    ]
+  },
+  "readingPassage": {
+    "text": "Ang Pilipinas ay isa sa mga bansang pinaka-apektado ng pagbabago ng klima. Sapagkat archipelago ang ating bansa, lubos na nakasalalay ang ating kabuhayan sa kalusugan ng ating mga karagatan at kagubatan.\n\nSa kabila ng mga pagsisikap ng pamahalaan, patuloy pa rin ang pagkawasak ng mga kagubatan at pagkawala ng biodiversity. Ang mga ito ay nagdudulot ng malubhang kahihinatnan sa ating kalikasan at sa buhay ng mga mamamayan.\n\nAng bawat mamamayan ay may responsibilidad sa pangangalaga ng kalikasan. Kailangang ipatupad ng pamahalaan ang mas mahigpit na batas pangkalikasan. Ang pangangalaga sa kalikasan ay hindi lamang isang pagpipilian kundi isang pangangailangan para sa kinabukasan ng ating bansa.",
+    "wordMap": {
+      "archipelago": {
+        "id": "word-b2r1-01",
+        "tagalog": "archipelago",
+        "english": "archipelago (group of islands)",
+        "exampleSentence": "Ang Pilipinas ay isang archipelago na binubuo ng mahigit 7,000 pulo.",
+        "exampleSentenceTranslation": "The Philippines is an archipelago composed of more than 7,000 islands.",
+        "cefr": "B2",
+        "topic": "geography",
+        "phoneticTranscription": "ar-ki-PE-la-go"
+      },
+      "kabuhayan": {
+        "id": "word-b2r1-02",
+        "tagalog": "kabuhayan",
+        "english": "livelihood / way of life",
+        "exampleSentence": "Ang pangingisda ang kabuhayan ng mga mangingisda.",
+        "exampleSentenceTranslation": "Fishing is the livelihood of fishermen.",
+        "cefr": "B2",
+        "topic": "society",
+        "phoneticTranscription": "ka-bu-HA-yan"
+      },
+      "kahihinatnan": {
+        "id": "word-b2r1-03",
+        "tagalog": "kahihinatnan",
+        "english": "consequence / outcome",
+        "exampleSentence": "Malubha ang kahihinatnan ng polusyon.",
+        "exampleSentenceTranslation": "The consequences of pollution are severe.",
+        "cefr": "B2",
+        "topic": "environment",
+        "phoneticTranscription": "ka-hi-hi-NAT-nan"
+      },
+      "pangangailangan": {
+        "id": "word-b2r1-04",
+        "tagalog": "pangangailangan",
+        "english": "necessity / need",
+        "exampleSentence": "Ang tubig ay isang pangunahing pangangailangan.",
+        "exampleSentenceTranslation": "Water is a basic necessity.",
+        "cefr": "B2",
+        "topic": "society",
+        "phoneticTranscription": "pa-nga-nga-i-LA-ngan"
+      },
+      "kinabukasan": {
+        "id": "word-b2r1-05",
+        "tagalog": "kinabukasan",
+        "english": "future",
+        "exampleSentence": "Ang edukasyon ay susi sa kinabukasan.",
+        "exampleSentenceTranslation": "Education is the key to the future.",
+        "cefr": "B2",
+        "topic": "society",
+        "phoneticTranscription": "ki-na-bu-KA-san"
+      }
+    }
+  }
+}

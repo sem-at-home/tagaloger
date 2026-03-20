@@ -1,0 +1,111 @@
+{
+  "id": "dutch-a2-lesson-004",
+  "tier": "A2",
+  "sequence": 4,
+  "type": "reading",
+  "languageCode": "dutch",
+  "title": "Reading: A Day in Amsterdam",
+  "content": {
+    "introduction": "Read the following short passage about a typical day in Amsterdam. Pay attention to the vocabulary and sentence structure.",
+    "exercises": [
+      {
+        "id": "dutch-a2-004-ex-01",
+        "type": "multiple_choice",
+        "prompt": "According to the passage, what does Lars do every morning?",
+        "options": ["He drives to work", "He cycles to work", "He takes the tram", "He walks to work"],
+        "correctAnswer": "He cycles to work",
+        "explanation": "The passage states 'Lars fietst elke ochtend naar zijn werk' — Lars cycles to work every morning. Cycling is the most common way to get around in Amsterdam."
+      },
+      {
+        "id": "dutch-a2-004-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Where does Lars eat lunch?",
+        "options": ["At home", "In a restaurant", "At a café near his office", "In the park"],
+        "correctAnswer": "At a café near his office",
+        "explanation": "The passage says 'Hij eet zijn lunch in een café bij zijn kantoor' — He eats his lunch in a café near his office."
+      },
+      {
+        "id": "dutch-a2-004-ex-03",
+        "type": "translation",
+        "prompt": "Translate the sentence from the passage: 'Amsterdam is een mooie stad met veel grachten.'",
+        "correctAnswer": "Amsterdam is a beautiful city with many canals.",
+        "explanation": "'Mooi' means beautiful, 'stad' means city, 'veel' means many, 'grachten' means canals. Amsterdam is famous for its canal network."
+      },
+      {
+        "id": "dutch-a2-004-ex-04",
+        "type": "fill_in_blank",
+        "prompt": "Based on the passage, Lars goes home at _____ o'clock. (Hint: 'vijf uur')",
+        "correctAnswer": "five",
+        "explanation": "'Vijf uur' means five o'clock. 'Lars gaat om vijf uur naar huis' — Lars goes home at five o'clock."
+      },
+      {
+        "id": "dutch-a2-004-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a sentence from the passage: 'In the evening Lars cooks dinner for his family.'",
+        "options": ["kookt", "'s Avonds", "Lars", "voor", "zijn", "familie", "het", "avondeten"],
+        "correctAnswer": ["'s Avonds", "kookt", "Lars", "het", "avondeten", "voor", "zijn", "familie"],
+        "explanation": "\"'s Avonds kookt Lars het avondeten voor zijn familie.\" — \"'s Avonds\" means in the evening, 'kookt' means cooks, 'avondeten' means dinner."
+      }
+    ]
+  },
+  "readingPassage": {
+    "text": "Lars woont in Amsterdam. Hij fietst elke ochtend naar zijn werk. Amsterdam is een mooie stad met veel grachten en oude huizen. Lars werkt als programmeur in een kantoor in het centrum. Hij eet zijn lunch in een café bij zijn kantoor. Om vijf uur gaat Lars naar huis. 's Avonds kookt Lars het avondeten voor zijn familie. Hij houdt van zijn stad.",
+    "wordMap": {
+      "fietst": {
+        "id": "dutch-word-r1-01",
+        "languageCode": "dutch",
+        "targetWord": "fietst",
+        "english": "cycles (third person singular)",
+        "exampleSentence": "Hij fietst naar school.",
+        "exampleSentenceTranslation": "He cycles to school.",
+        "cefr": "A2",
+        "topic": "transportation",
+        "phoneticTranscription": "FEETS-t"
+      },
+      "grachten": {
+        "id": "dutch-word-r1-02",
+        "languageCode": "dutch",
+        "targetWord": "grachten",
+        "english": "canals",
+        "exampleSentence": "Amsterdam heeft veel grachten.",
+        "exampleSentenceTranslation": "Amsterdam has many canals.",
+        "cefr": "A2",
+        "topic": "city",
+        "phoneticTranscription": "GRACH-ten"
+      },
+      "programmeur": {
+        "id": "dutch-word-r1-03",
+        "languageCode": "dutch",
+        "targetWord": "programmeur",
+        "english": "programmer",
+        "exampleSentence": "Zij werkt als programmeur.",
+        "exampleSentenceTranslation": "She works as a programmer.",
+        "cefr": "A2",
+        "topic": "professions",
+        "phoneticTranscription": "pro-gra-MUR"
+      },
+      "centrum": {
+        "id": "dutch-word-r1-04",
+        "languageCode": "dutch",
+        "targetWord": "centrum",
+        "english": "city centre",
+        "exampleSentence": "Het kantoor is in het centrum.",
+        "exampleSentenceTranslation": "The office is in the city centre.",
+        "cefr": "A2",
+        "topic": "city",
+        "phoneticTranscription": "SEN-trum"
+      },
+      "avondeten": {
+        "id": "dutch-word-r1-05",
+        "languageCode": "dutch",
+        "targetWord": "avondeten",
+        "english": "dinner / evening meal",
+        "exampleSentence": "We eten het avondeten om zes uur.",
+        "exampleSentenceTranslation": "We eat dinner at six o'clock.",
+        "cefr": "A2",
+        "topic": "food",
+        "phoneticTranscription": "AH-vond-ay-ten"
+      }
+    }
+  }
+}

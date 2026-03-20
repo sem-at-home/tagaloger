@@ -6,13 +6,14 @@ import './AudioButton.css';
 interface AudioButtonProps {
   entry: WordEntry;
   label?: string; // optional accessible label
+  ttsLocale?: string; // optional TTS locale override
 }
 
-export default function AudioButton({ entry, label }: AudioButtonProps) {
+export default function AudioButton({ entry, label, ttsLocale = 'fil-PH' }: AudioButtonProps) {
   const [phonetic, setPhonetic] = useState<string | null>(null);
 
   const handleClick = () => {
-    const source = getAudioSource(entry);
+    const source = getAudioSource(entry, ttsLocale);
     if (source.type === 'phonetic') {
       setPhonetic(source.text);
     } else {

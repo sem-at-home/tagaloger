@@ -99,7 +99,7 @@ export default function ReadingPassageView({
   );
 
   function handleAudioPlay(entry: WordEntry) {
-    const source = getAudioSource(entry);
+    const source = getAudioSource(entry, 'fil-PH');
     playAudio(source);
   }
 

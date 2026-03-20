@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { loadProgress, getTierCompletion } from '../services/progressTracker';
 import { getLessonsForTier } from '../services/lessonManager';
+import { useLanguage } from '../context/LanguageContext';
 import type { Lesson, LessonStatus, ProgressState } from '../types';
 import './ProgressPage.css';
 
@@ -20,17 +21,18 @@ interface TierData {
 }
 
 export default function ProgressPage() {
+  const { activeLanguage } = useLanguage();
   const [progress, setProgress] = useState<ProgressState | null>(null);
   const [tierData, setTierData] = useState<TierData[]>([]);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    const saved = loadProgress();
+    const saved = loadProgress(activeLanguage.code);
     setProgress(saved);
 
     Promise.all(
       ALL_TIERS.map((tier) =>
-        getLessonsForTier(tier).then((lessons) => ({ tier, lessons }))
+        getLessonsForTier(tier, activeLanguage.code).then((lessons) => ({ tier, lessons }))
       )
     )
       .then((results) => {
@@ -44,7 +46,7 @@ export default function ProgressPage() {
         setTierData(data);
       })
       .finally(() => setLoading(false));
-  }, []);
+  }, [activeLanguage]);
 
   if (loading) {
     return (

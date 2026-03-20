@@ -1,0 +1,55 @@
+{
+  "id": "b1-lesson-001",
+  "tier": "B1",
+  "sequence": 1,
+  "type": "vocabulary",
+  "title": "Work and Daily Life",
+  "content": {
+    "introduction": "At the B1 level, you will expand your vocabulary to discuss work, daily routines, and life situations in more detail. This lesson covers common work-related vocabulary.",
+    "exercises": [
+      {
+        "id": "b1-001-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'opisina' mean?",
+        "options": ["Hospital", "School", "Office", "Store"],
+        "correctAnswer": "Office",
+        "explanation": "'Opisina' comes from the Spanish 'oficina' and means office. 'Ospital' is hospital, 'eskwela' is school, and 'tindahan' is store."
+      },
+      {
+        "id": "b1-001-ex-02",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'I am looking for a job' in Tagalog?",
+        "options": [
+          "Nagtatrabaho ako.",
+          "Naghahanap ako ng trabaho.",
+          "Mayroon akong trabaho.",
+          "Gusto ko ng trabaho."
+        ],
+        "correctAnswer": "Naghahanap ako ng trabaho.",
+        "explanation": "'Naghahanap' is the ongoing aspect of 'maghanap' (to look for/search). 'Naghahanap ako ng trabaho' means 'I am looking for a job.'"
+      },
+      {
+        "id": "b1-001-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ang kanyang _____ ay doktor.' (His/her profession is doctor.)",
+        "correctAnswer": "propesyon",
+        "explanation": "'Propesyon' means profession (from Spanish 'profesión'). Other professions: 'abogado' (lawyer), 'inhinyero' (engineer), 'nars' (nurse)."
+      },
+      {
+        "id": "b1-001-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Nagtatrabaho siya sa isang malaking kumpanya.'",
+        "correctAnswer": "She works at a big company.",
+        "explanation": "'Nagtatrabaho' (ongoing: is working), 'siya' (she/he), 'sa isang malaking kumpanya' (at a big company). 'Malaking' is the linker form of 'malaki' (big)."
+      },
+      {
+        "id": "b1-001-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'He has been working here for five years.'",
+        "options": ["na", "siya", "limang", "dito", "Nagtatrabaho", "taon"],
+        "correctAnswer": ["Nagtatrabaho", "na", "siya", "dito", "nang", "limang", "taon"],
+        "explanation": "'Nagtatrabaho na siya dito nang limang taon' means 'He has been working here for five years.' 'Nang' here marks duration of time."
+      }
+    ]
+  }
+}

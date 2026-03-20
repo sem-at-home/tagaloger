@@ -11,6 +11,7 @@ import {
   evaluateAnswer,
   calculateScore,
 } from '../services/quizEngine';
+import { useLanguage } from '../context/LanguageContext';
 import type { Lesson, Exercise, AnswerResult, QuizSession } from '../types';
 import MultipleChoice from '../components/exercises/MultipleChoice';
 import FillInBlank from '../components/exercises/FillInBlank';
@@ -47,6 +48,7 @@ function loadLessonState(): LessonState | null {
 
 export default function LessonPlayer() {
   const { tier, id } = useParams<{ tier: string; id: string }>();
+  const { activeLanguage } = useLanguage();
 
   const [lesson, setLesson] = useState<Lesson | null>(null);
   const [loading, setLoading] = useState(true);
@@ -65,7 +67,7 @@ export default function LessonPlayer() {
     if (!tier || !id) return;
     setLoading(true);
     setError(null);
-    fetch(`/api/content/lessons/${tier}/${id}`)
+    fetch(`/api/content/${activeLanguage.code}/lessons/${tier}/${id}`)
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.json() as Promise<Lesson>;
@@ -85,11 +87,11 @@ export default function LessonPlayer() {
         }
 
         // Mark as in_progress
-        const progress = loadProgress();
+        const progress = loadProgress(activeLanguage.code);
         if (progress) {
           const allLessons = [data]; // minimal — just need this lesson for status update
           const updated = updateLessonStatus(progress, data.id, 'in_progress', allLessons);
-          persistProgress(updated);
+          persistProgress(updated, activeLanguage.code);
         }
 
         setLoading(false);
@@ -98,7 +100,7 @@ export default function LessonPlayer() {
         setError('Failed to load lesson. Please try again.');
         setLoading(false);
       });
-  }, [tier, id]);
+  }, [tier, id, activeLanguage]);
 
   // Save position on unmount / navigation away
   const savePosition = useCallback(() => {
@@ -157,10 +159,10 @@ export default function LessonPlayer() {
 
       if ((finalSession.score ?? 0) >= 70) {
         // Mark complete
-        const progress = loadProgress();
+        const progress = loadProgress(activeLanguage.code);
         if (progress) {
           const updated = updateLessonStatus(progress, lesson.id, 'complete', [lesson]);
-          persistProgress(updated);
+          persistProgress(updated, activeLanguage.code);
         }
         // Clear saved position
         localStorage.removeItem(LESSON_STATE_KEY);
@@ -214,7 +216,7 @@ export default function LessonPlayer() {
           {passed ? (
             <div className="complete-actions">
               <p>Great work! You passed this lesson.</p>
-              <NextLessonButton lesson={lesson} tier={tier!} />
+              <NextLessonButton lesson={lesson} tier={tier!} languageCode={activeLanguage.code} />
               <Link to="/lessons" className="btn-secondary">Back to Lessons</Link>
             </div>
           ) : (
@@ -306,11 +308,11 @@ export default function LessonPlayer() {
 }
 
 // Helper component to show next lesson link after async lookup
-function NextLessonButton({ lesson, tier }: { lesson: Lesson; tier: string }) {
+function NextLessonButton({ lesson, tier, languageCode }: { lesson: Lesson; tier: string; languageCode: string }) {
   const [nextLink, setNextLink] = useState<string | null>(null);
 
   useEffect(() => {
-    getLessonsForTier(lesson.tier)
+    getLessonsForTier(lesson.tier, languageCode)
       .then((lessons) => {
         const idx = lessons.findIndex((l) => l.id === lesson.id);
         if (idx >= 0 && idx < lessons.length - 1) {
@@ -318,7 +320,7 @@ function NextLessonButton({ lesson, tier }: { lesson: Lesson; tier: string }) {
         }
       })
       .catch(() => {});
-  }, [lesson, tier]);
+  }, [lesson, tier, languageCode]);
 
   if (!nextLink) return null;
   return (

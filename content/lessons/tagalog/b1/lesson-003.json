@@ -1,0 +1,55 @@
+{
+  "id": "b1-lesson-003",
+  "tier": "B1",
+  "sequence": 3,
+  "type": "vocabulary",
+  "title": "Travel and Transportation",
+  "content": {
+    "introduction": "The Philippines is an archipelago with many islands. In this lesson, you will learn vocabulary for travel and transportation, including common modes of transport in the Philippines.",
+    "exercises": [
+      {
+        "id": "b1-003-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'eroplano' mean?",
+        "options": ["Bus", "Boat", "Airplane", "Train"],
+        "correctAnswer": "Airplane",
+        "explanation": "'Eroplano' comes from the Spanish 'aeroplano' and means airplane. 'Barko' means ship/boat, 'bus' is the same in Tagalog, and 'tren' means train."
+      },
+      {
+        "id": "b1-003-ex-02",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'I will travel to Cebu next month' in Tagalog?",
+        "options": [
+          "Naglakbay ako sa Cebu noong nakaraang buwan.",
+          "Naglalakbay ako sa Cebu ngayon.",
+          "Maglalakbay ako sa Cebu sa susunod na buwan.",
+          "Naglakbay na ako sa Cebu."
+        ],
+        "correctAnswer": "Maglalakbay ako sa Cebu sa susunod na buwan.",
+        "explanation": "'Maglalakbay' is the contemplated aspect of 'maglakbay' (to travel). 'Sa susunod na buwan' means 'next month'. 'Susunod' means next."
+      },
+      {
+        "id": "b1-003-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Bumili siya ng _____ para sa biyahe.' (She bought a ticket for the trip.)",
+        "correctAnswer": "tiket",
+        "explanation": "'Tiket' means ticket (from English). 'Biyahe' means trip/journey. 'Bumili' is the completed actor-focus form of 'bumili' (to buy)."
+      },
+      {
+        "id": "b1-003-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ilang oras ang biyahe mula Maynila hanggang Cebu?'",
+        "correctAnswer": "How many hours is the trip from Manila to Cebu?",
+        "explanation": "'Ilang oras' means how many hours, 'ang biyahe' means the trip, 'mula' means from, 'hanggang' means until/to. This is a useful travel question."
+      },
+      {
+        "id": "b1-003-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'We arrived in Davao yesterday.'",
+        "options": ["sa", "Dumating", "Davao", "kami", "kahapon"],
+        "correctAnswer": ["Dumating", "kami", "sa", "Davao", "kahapon"],
+        "explanation": "'Dumating kami sa Davao kahapon' means 'We arrived in Davao yesterday.' 'Dumating' is the completed actor-focus form of 'dumating' (to arrive)."
+      }
+    ]
+  }
+}

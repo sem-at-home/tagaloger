@@ -1,0 +1,108 @@
+{
+  "id": "dutch-b2-lesson-006",
+  "tier": "B2",
+  "sequence": 6,
+  "type": "conversation",
+  "languageCode": "dutch",
+  "title": "Formal Discussions and Debates",
+  "content": {
+    "introduction": "At B2 level, you need to participate effectively in formal discussions and debates in Dutch. This requires specific language for presenting arguments, conceding points, challenging views, and structuring your contribution. Dutch formal discourse has its own conventions — directness is valued, but so is the ability to acknowledge complexity and nuance.",
+    "exercises": [
+      {
+        "id": "dutch-b2-006-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which phrase is most appropriate for formally introducing your main argument?",
+        "options": [
+          "Ik denk dat...",
+          "Mijn standpunt is dat...",
+          "Ik vind eigenlijk...",
+          "Weet je wat ik denk?"
+        ],
+        "correctAnswer": "Mijn standpunt is dat...",
+        "explanation": "'Mijn standpunt is dat...' = My position/standpoint is that... This is the most formal and appropriate phrase for introducing an argument in a debate. 'Ik denk dat' is acceptable but less formal. The others are too colloquial."
+      },
+      {
+        "id": "dutch-b2-006-ex-02",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I understand your point, but I would like to add a nuance.'",
+        "correctAnswer": "Ik begrijp uw standpunt, maar ik zou een nuance willen toevoegen.",
+        "explanation": "'Uw standpunt' = your point/position (formal 'u'). 'Een nuance toevoegen' = to add a nuance. 'Zou willen' = would like to (polite conditional). Using 'u' instead of 'jij' signals formal register."
+      },
+      {
+        "id": "dutch-b2-006-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which phrase is used to concede a point while maintaining your overall argument?",
+        "options": [
+          "Dat klopt helemaal niet.",
+          "Toegegeven, maar desalniettemin...",
+          "Ik ben het er volledig mee eens.",
+          "Dat is een interessante vraag."
+        ],
+        "correctAnswer": "Toegegeven, maar desalniettemin...",
+        "explanation": "'Toegegeven, maar desalniettemin...' = Granted/Admittedly, but nevertheless... This is a classic concession-and-rebuttal structure. 'Desalniettemin' = nevertheless (formal). It acknowledges the opponent's point while maintaining your position."
+      },
+      {
+        "id": "dutch-b2-006-ex-04",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct formal phrase: 'Ik zou graag _____ op het argument van mijn collega.' (I would like to _____ on my colleague's argument.) — hint: to respond/react",
+        "correctAnswer": "reageren",
+        "explanation": "'Reageren op' = to respond to / to react to. 'Ik zou graag reageren op het argument van mijn collega' = I would like to respond to my colleague's argument. This is a standard phrase for taking the floor in a formal discussion."
+      },
+      {
+        "id": "dutch-b2-006-ex-05",
+        "type": "multiple_choice",
+        "prompt": "How do you formally ask for clarification in Dutch?",
+        "options": [
+          "Wat bedoel je precies?",
+          "Kunt u dat nader toelichten?",
+          "Snap ik niet, kun je dat uitleggen?",
+          "Huh, wat zei je?"
+        ],
+        "correctAnswer": "Kunt u dat nader toelichten?",
+        "explanation": "'Kunt u dat nader toelichten?' = Could you elaborate on that? / Could you clarify that further? 'Nader' = further/more closely. 'Toelichten' = to clarify/elucidate. This is the formal register appropriate for debates and professional settings."
+      },
+      {
+        "id": "dutch-b2-006-ex-06",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The evidence does not support this conclusion.'",
+        "options": ["Het", "bewijs", "ondersteunt", "deze", "conclusie", "niet"],
+        "correctAnswer": ["Het", "bewijs", "ondersteunt", "deze", "conclusie", "niet"],
+        "explanation": "'Het bewijs ondersteunt deze conclusie niet.' = The evidence does not support this conclusion. 'Bewijs' = evidence. 'Ondersteunt' = supports. 'Conclusie' = conclusion. Negation 'niet' goes at the end."
+      },
+      {
+        "id": "dutch-b2-006-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'On the contrary, the data shows that the situation is improving.'",
+        "correctAnswer": "Integendeel, de gegevens tonen aan dat de situatie verbetert.",
+        "explanation": "'Integendeel' = on the contrary. 'Gegevens' = data. 'Aantonen' = to demonstrate/show (separable verb: 'tonen...aan'). 'Verbetert' = is improving. 'Integendeel' is a strong formal counter-argument marker."
+      },
+      {
+        "id": "dutch-b2-006-ex-08",
+        "type": "multiple_choice",
+        "prompt": "Which phrase is most appropriate for summarising your argument at the end of a debate?",
+        "options": [
+          "Dus, ik heb gelijk.",
+          "Samenvattend kan ik stellen dat...",
+          "Oké, dat was het dan.",
+          "Ik hoop dat jullie het nu begrijpen."
+        ],
+        "correctAnswer": "Samenvattend kan ik stellen dat...",
+        "explanation": "'Samenvattend kan ik stellen dat...' = In summary, I can state that... 'Samenvattend' = summarising/in summary. 'Stellen' = to state/assert (formal). This is the standard closing formula for a formal argument in Dutch."
+      },
+      {
+        "id": "dutch-b2-006-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Ik wil _____ dat dit een complex vraagstuk is dat meerdere perspectieven vereist.' (I want to _____ that this is a complex issue that requires multiple perspectives.)",
+        "correctAnswer": "benadrukken",
+        "explanation": "'Benadrukken' = to emphasise/stress. 'Ik wil benadrukken dat...' = I want to emphasise that... This is a common phrase in formal Dutch discourse to highlight an important point. 'Vraagstuk' = issue/problem."
+      },
+      {
+        "id": "dutch-b2-006-ex-10",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Although I respect your opinion, I fundamentally disagree with your reasoning.'",
+        "correctAnswer": "Hoewel ik uw mening respecteer, ben ik het fundamenteel oneens met uw redenering.",
+        "explanation": "'Hoewel' = although (subordinating conjunction — verb goes to end of clause). 'Fundamenteel oneens zijn met' = to fundamentally disagree with. 'Redenering' = reasoning/argumentation. 'Uw' = your (formal)."
+      }
+    ]
+  }
+}

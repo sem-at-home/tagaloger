@@ -1,0 +1,50 @@
+{
+  "id": "b2-lesson-006",
+  "tier": "B2",
+  "sequence": 6,
+  "type": "vocabulary",
+  "title": "Politics and Society",
+  "content": {
+    "introduction": "At the B2 level, you will be able to discuss social and political topics in Tagalog. This lesson introduces vocabulary for discussing society, government, and current events.",
+    "exercises": [
+      {
+        "id": "b2-006-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'demokrasya' mean?",
+        "options": ["Dictatorship", "Democracy", "Monarchy", "Republic"],
+        "correctAnswer": "Democracy",
+        "explanation": "'Demokrasya' comes from the Greek/Spanish 'democracia' and means democracy. 'Republika' means republic, 'monarkiya' means monarchy."
+      },
+      {
+        "id": "b2-006-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is the Tagalog word for 'election'?",
+        "options": ["Halalan", "Batas", "Gobyerno", "Boto"],
+        "correctAnswer": "Halalan",
+        "explanation": "'Halalan' means election. 'Batas' means law, 'gobyerno' means government, 'boto' means vote. 'Bumoto' means to vote."
+      },
+      {
+        "id": "b2-006-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ang _____ ay nagtataguyod ng karapatan ng mga mamamayan.' (The organization advocates for the rights of citizens.)",
+        "correctAnswer": "organisasyon",
+        "explanation": "'Organisasyon' means organization. 'Nagtataguyod' means advocates/promotes (ongoing aspect). 'Karapatan' means rights. 'Mamamayan' means citizens."
+      },
+      {
+        "id": "b2-006-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang kalayaan ng pamamahayag ay isang mahalagang karapatan sa isang demokratikong lipunan.'",
+        "correctAnswer": "Freedom of the press is an important right in a democratic society.",
+        "explanation": "'Kalayaan ng pamamahayag' means freedom of the press. 'Mahalagang' means important (mahalaga + -ng). 'Demokratikong lipunan' means democratic society."
+      },
+      {
+        "id": "b2-006-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Citizens have the right to vote in elections.'",
+        "options": ["sa", "bumoto", "Ang", "karapatang", "mga", "mamamayan", "halalan", "ay", "may"],
+        "correctAnswer": ["Ang", "mga", "mamamayan", "ay", "may", "karapatang", "bumoto", "sa", "halalan"],
+        "explanation": "'Ang mga mamamayan ay may karapatang bumoto sa halalan' — 'karapatang' is 'karapatan' (right) + '-ng' ligature connecting to 'bumoto' (to vote)."
+      }
+    ]
+  }
+}

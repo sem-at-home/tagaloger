@@ -1,0 +1,60 @@
+{
+  "id": "b1-lesson-010",
+  "tier": "B1",
+  "sequence": 10,
+  "type": "conversation",
+  "title": "Making Plans and Arrangements",
+  "content": {
+    "introduction": "In this lesson, you will practice making plans, suggesting activities, and arranging meetings in Tagalog. You will use aspect markers and conjunctions from previous lessons.",
+    "exercises": [
+      {
+        "id": "b1-010-ex-01",
+        "type": "multiple_choice",
+        "prompt": "How do you suggest 'Let's go to the movies' in Tagalog?",
+        "options": [
+          "Pumunta tayo sa sine.",
+          "Pumunta kayo sa sine.",
+          "Pumunta sila sa sine.",
+          "Pumunta kami sa sine."
+        ],
+        "correctAnswer": "Pumunta tayo sa sine.",
+        "explanation": "'Tayo' is the inclusive 'we' (includes the person you're speaking to). 'Kayo' is plural 'you', 'sila' is 'they', 'kami' is exclusive 'we' (excludes the listener). 'Sine' means cinema/movies."
+      },
+      {
+        "id": "b1-010-ex-02",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'Are you free this Saturday?' in Tagalog?",
+        "options": [
+          "Libre ka ba ngayong Sabado?",
+          "Libre ka ba noong Sabado?",
+          "Libre ka ba sa nakaraang Sabado?",
+          "Libre ka ba sa susunod na linggo?"
+        ],
+        "correctAnswer": "Libre ka ba ngayong Sabado?",
+        "explanation": "'Libre' means free (available). 'Ka ba' is 'are you?' (question form). 'Ngayong Sabado' means this Saturday. 'Noong' refers to past time, 'susunod na linggo' means next week."
+      },
+      {
+        "id": "b1-010-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Sige, _____ tayo sa Jollibee nang alas-dose.' (Okay, let's meet at Jollibee at twelve o'clock.)",
+        "correctAnswer": "magkita",
+        "explanation": "'Magkita' means to meet (each other). 'Sige' means okay/alright. 'Alas-dose' means twelve o'clock (from Spanish 'a las doce'). Jollibee is a popular Filipino fast food chain."
+      },
+      {
+        "id": "b1-010-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Hindi ako makakapunta dahil may trabaho ako.'",
+        "correctAnswer": "I cannot go because I have work.",
+        "explanation": "'Hindi ako makakapunta' means 'I cannot go' — 'hindi' (not) + 'makakapunta' (will be able to go, contemplated ability form). 'Dahil may trabaho ako' means 'because I have work'."
+      },
+      {
+        "id": "b1-010-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'What time will you arrive tomorrow?'",
+        "options": ["darating", "Anong", "ka", "bukas", "oras"],
+        "correctAnswer": ["Anong", "oras", "ka", "darating", "bukas"],
+        "explanation": "'Anong oras ka darating bukas?' means 'What time will you arrive tomorrow?' 'Anong oras' means what time, 'darating' is contemplated aspect of 'dumating' (to arrive)."
+      }
+    ]
+  }
+}

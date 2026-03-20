@@ -1,0 +1,51 @@
+{
+  "id": "dutch-a2-lesson-003",
+  "tier": "A2",
+  "sequence": 3,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Numbers and Counting",
+  "content": {
+    "introduction": "In this lesson you will learn Dutch numbers from 1 to 100. Dutch numbers follow a logical pattern, though numbers 13–19 and the tens have their own forms.",
+    "exercises": [
+      {
+        "id": "dutch-a2-003-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the Dutch word for the number 7?",
+        "options": ["zes", "acht", "zeven", "negen"],
+        "correctAnswer": "zeven",
+        "explanation": "Dutch numbers 1–10: één (1), twee (2), drie (3), vier (4), vijf (5), zes (6), zeven (7), acht (8), negen (9), tien (10)."
+      },
+      {
+        "id": "dutch-a2-003-ex-02",
+        "type": "multiple_choice",
+        "prompt": "How do you say '15' in Dutch?",
+        "options": ["vijftien", "vijftig", "twintig", "dertig"],
+        "correctAnswer": "vijftien",
+        "explanation": "'Vijftien' is 15. Numbers 11–19: elf (11), twaalf (12), dertien (13), veertien (14), vijftien (15), zestien (16), zeventien (17), achttien (18), negentien (19)."
+      },
+      {
+        "id": "dutch-a2-003-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ik heb _____ (3) katten.' (I have three cats.)",
+        "correctAnswer": "drie",
+        "explanation": "'Drie' is the Dutch word for 3. 'Ik heb drie katten' means 'I have three cats'."
+      },
+      {
+        "id": "dutch-a2-003-ex-04",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'There are twenty students in the class.'",
+        "correctAnswer": "Er zijn twintig studenten in de klas.",
+        "explanation": "'Er zijn' means 'there are', 'twintig' is 20, 'studenten' is students, 'in de klas' is in the class."
+      },
+      {
+        "id": "dutch-a2-003-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I am thirty-two years old.'",
+        "options": ["Ik", "ben", "tweeëndertig", "jaar", "oud"],
+        "correctAnswer": ["Ik", "ben", "tweeëndertig", "jaar", "oud"],
+        "explanation": "'Ik ben tweeëndertig jaar oud.' — In Dutch, compound numbers like 32 are formed as 'twee-en-dertig' (two-and-thirty). 'Jaar oud' means 'years old'."
+      }
+    ]
+  }
+}

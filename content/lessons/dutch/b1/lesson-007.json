@@ -1,0 +1,98 @@
+{
+  "id": "dutch-b1-lesson-007",
+  "tier": "B1",
+  "sequence": 7,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Separable Verbs",
+  "content": {
+    "introduction": "Dutch has many separable verbs (scheidbare werkwoorden) — verbs made up of a prefix and a base verb. In main clauses, the prefix separates from the verb and moves to the end of the sentence. Mastering separable verbs is crucial for natural Dutch at B1 level.",
+    "exercises": [
+      {
+        "id": "dutch-b1-007-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses the separable verb 'opstaan' (to get up)?",
+        "options": [
+          "Ik opstaan vroeg.",
+          "Ik sta vroeg op.",
+          "Ik op sta vroeg.",
+          "Ik vroeg opstaan."
+        ],
+        "correctAnswer": "Ik sta vroeg op.",
+        "explanation": "In a main clause, the prefix 'op' separates and moves to the end. The conjugated verb 'sta' stays in second position. 'Ik sta vroeg op' = I get up early."
+      },
+      {
+        "id": "dutch-b1-007-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses 'aanzetten' (to turn on) in a main clause?",
+        "options": [
+          "Hij aanzet de televisie.",
+          "Hij zet de televisie aan.",
+          "Hij de televisie aanzet.",
+          "Hij aan zet de televisie."
+        ],
+        "correctAnswer": "Hij zet de televisie aan.",
+        "explanation": "'Aanzetten' separates into 'zet...aan'. The conjugated verb 'zet' is in second position, the prefix 'aan' goes to the end. 'Hij zet de televisie aan' = He turns on the television."
+      },
+      {
+        "id": "dutch-b1-007-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct form: 'Wij _____ morgen vroeg _____.' (We are leaving early tomorrow.) — verb: vertrekken",
+        "correctAnswer": "vertrekken / vertrekken morgen vroeg",
+        "explanation": "'Vertrekken' (to depart/leave) is NOT separable — 'ver-' is an inseparable prefix. 'Wij vertrekken morgen vroeg' = We are leaving early tomorrow. Inseparable prefixes (ver-, be-, ge-, ont-, her-) never separate."
+      },
+      {
+        "id": "dutch-b1-007-ex-04",
+        "type": "multiple_choice",
+        "prompt": "In a subordinate clause, where does the separable verb go?",
+        "options": [
+          "The prefix separates and goes to the end",
+          "The verb stays together at the end of the clause",
+          "The prefix goes to the beginning of the clause",
+          "The verb stays in second position"
+        ],
+        "correctAnswer": "The verb stays together at the end of the clause",
+        "explanation": "In subordinate clauses, separable verbs do NOT separate — they stay together at the end. E.g., '...omdat hij vroeg opstaat' (because he gets up early). Compare main clause: 'Hij staat vroeg op.'"
+      },
+      {
+        "id": "dutch-b1-007-ex-05",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She calls her mother every day.' (verb: opbellen)",
+        "correctAnswer": "Zij belt haar moeder elke dag op.",
+        "explanation": "'Opbellen' = to call (by phone). It separates: 'belt...op'. 'Zij belt haar moeder elke dag op' = She calls her mother every day. The prefix 'op' goes to the very end."
+      },
+      {
+        "id": "dutch-b1-007-ex-06",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'He picks up his children from school.' (verb: ophalen)",
+        "options": ["Hij", "haalt", "zijn", "kinderen", "van", "school", "op"],
+        "correctAnswer": ["Hij", "haalt", "zijn", "kinderen", "van", "school", "op"],
+        "explanation": "'Ophalen' = to pick up. It separates: 'haalt...op'. 'Hij haalt zijn kinderen van school op' = He picks up his children from school. 'Op' goes to the end."
+      },
+      {
+        "id": "dutch-b1-007-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct form: 'Kun jij het licht _____?' (Can you turn off the light?) — verb: uitdoen",
+        "correctAnswer": "uitdoen",
+        "explanation": "After a modal verb, the separable verb stays together as an infinitive: 'uitdoen'. 'Kun jij het licht uitdoen?' = Can you turn off the light? With modals, the infinitive is used and does not separate."
+      },
+      {
+        "id": "dutch-b1-007-ex-08",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I always wake up at seven o'clock.' (verb: wakker worden)",
+        "correctAnswer": "Ik word altijd om zeven uur wakker.",
+        "explanation": "'Wakker worden' = to wake up. 'Wakker' is the separable part. 'Ik word wakker' = I wake up. 'Altijd' = always, 'om zeven uur' = at seven o'clock."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Separable verbs (scheidbare werkwoorden) consist of a prefix + base verb (e.g., op + staan = opstaan). In main clauses, the conjugated verb goes to position 2 and the prefix moves to the end of the clause. In subordinate clauses (after conjunctions like 'omdat', 'dat', 'als'), the verb stays together at the end. After modal verbs (kunnen, moeten, willen, mogen), the separable verb stays together as an infinitive. Common separable prefixes include: op-, aan-, uit-, af-, mee-, terug-, neer-, door-. Inseparable prefixes (be-, ge-, ver-, ont-, her-, er-) never separate.",
+    "examples": [
+      "Ik sta elke ochtend om zeven uur op. (I get up every morning at seven. — main clause: 'op' at end)",
+      "Hij zet de computer aan. (He turns on the computer. — 'aan' separates to end)",
+      "Zij belt haar vriend op. (She calls her friend. — 'op' separates to end)",
+      "Ik weet dat hij vroeg opstaat. (I know that he gets up early. — subordinate clause: verb stays together)",
+      "Wij moeten morgen vroeg vertrekken. (We have to leave early tomorrow. — 'vertrekken' is inseparable, 'ver-' prefix)"
+    ]
+  }
+}

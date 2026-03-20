@@ -1,0 +1,50 @@
+{
+  "id": "a2-lesson-002",
+  "tier": "A2",
+  "sequence": 2,
+  "type": "vocabulary",
+  "title": "Numbers and Counting",
+  "content": {
+    "introduction": "Tagalog has its own native number system, though Spanish-derived numbers are also widely used. In this lesson, we focus on native Tagalog numbers 1–20.",
+    "exercises": [
+      {
+        "id": "a2-002-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the Tagalog word for the number 5?",
+        "options": ["Apat", "Anim", "Lima", "Pito"],
+        "correctAnswer": "Lima",
+        "explanation": "The native Tagalog numbers are: isa (1), dalawa (2), tatlo (3), apat (4), lima (5), anim (6), pito (7), walo (8), siyam (9), sampu (10)."
+      },
+      {
+        "id": "a2-002-ex-02",
+        "type": "multiple_choice",
+        "prompt": "How do you say '10' in Tagalog?",
+        "options": ["Labing-isa", "Sampu", "Dalawampu", "Siyam"],
+        "correctAnswer": "Sampu",
+        "explanation": "'Sampu' is the native Tagalog word for 10. 'Labing-isa' is 11, 'dalawampu' is 20, and 'siyam' is 9."
+      },
+      {
+        "id": "a2-002-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Mayroon akong _____ (3) aso.' (I have three dogs.)",
+        "correctAnswer": "tatlo",
+        "explanation": "'Tatlo' is the Tagalog word for 3. 'Mayroon akong' means 'I have' and 'aso' means 'dog'."
+      },
+      {
+        "id": "a2-002-ex-04",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'I have two brothers.'",
+        "correctAnswer": "Mayroon akong dalawang kapatid na lalaki.",
+        "explanation": "'Dalawang' is the linker form of 'dalawa' (two). 'Kapatid na lalaki' means 'male sibling/brother'. The '-ng' suffix links the number to the noun."
+      },
+      {
+        "id": "a2-002-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'There are seven students in the class.'",
+        "options": ["pitong", "Mayroon", "estudyante", "sa", "klase", "na"],
+        "correctAnswer": ["Mayroon", "pitong", "estudyante", "sa", "klase"],
+        "explanation": "'Mayroon pitong estudyante sa klase' means 'There are seven students in the class.' 'Pitong' is the linker form of 'pito' (seven)."
+      }
+    ]
+  }
+}

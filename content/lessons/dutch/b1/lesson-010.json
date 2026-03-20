@@ -1,0 +1,88 @@
+{
+  "id": "dutch-b1-lesson-010",
+  "tier": "B1",
+  "sequence": 10,
+  "type": "conversation",
+  "languageCode": "dutch",
+  "title": "Expressing Opinions and Agreeing/Disagreeing",
+  "content": {
+    "introduction": "At B1 level, you should be able to express your opinions, agree, disagree, and justify your views in Dutch. This lesson covers the language needed for discussions and debates on everyday topics.",
+    "exercises": [
+      {
+        "id": "dutch-b1-010-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which phrase means 'In my opinion...'?",
+        "options": [
+          "Naar mijn mening...",
+          "Volgens het nieuws...",
+          "In het algemeen...",
+          "Aan de andere kant..."
+        ],
+        "correctAnswer": "Naar mijn mening...",
+        "explanation": "'Naar mijn mening' = in my opinion. Other opinion phrases: 'Ik vind dat...' (I think that...), 'Ik ben van mening dat...' (I am of the opinion that...), 'Mijns inziens...' (In my view...)."
+      },
+      {
+        "id": "dutch-b1-010-ex-02",
+        "type": "multiple_choice",
+        "prompt": "How do you politely disagree in Dutch?",
+        "options": [
+          "Dat is helemaal fout!",
+          "Ik ben het daar niet mee eens.",
+          "Dat weet ik niet.",
+          "Dat is onmogelijk."
+        ],
+        "correctAnswer": "Ik ben het daar niet mee eens.",
+        "explanation": "'Ik ben het daar niet mee eens' = I don't agree with that. This is the standard polite way to disagree. 'Het ergens mee eens zijn' = to agree with something."
+      },
+      {
+        "id": "dutch-b1-010-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct phrase: 'Ik _____ dat meer mensen de fiets zouden moeten gebruiken.' (I think that more people should use the bicycle.)",
+        "correctAnswer": "vind",
+        "explanation": "'Ik vind dat...' = I think that... / I find that... This is one of the most common ways to express an opinion in Dutch. 'Vinden' is used for opinions and judgements."
+      },
+      {
+        "id": "dutch-b1-010-ex-04",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I completely agree with you.'",
+        "correctAnswer": "Ik ben het helemaal met je eens.",
+        "explanation": "'Het met iemand eens zijn' = to agree with someone. 'Helemaal' = completely/totally. 'Ik ben het helemaal met je eens' is the natural Dutch way to express full agreement."
+      },
+      {
+        "id": "dutch-b1-010-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which phrase introduces a contrasting point?",
+        "options": [
+          "Bovendien...",
+          "Aan de andere kant...",
+          "Daarom...",
+          "Dus..."
+        ],
+        "correctAnswer": "Aan de andere kant...",
+        "explanation": "'Aan de andere kant' = on the other hand. This introduces a contrasting viewpoint. 'Bovendien' = moreover/furthermore, 'Daarom' = therefore, 'Dus' = so/therefore."
+      },
+      {
+        "id": "dutch-b1-010-ex-06",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'That is an interesting point of view.'",
+        "options": ["Dat", "is", "een", "interessant", "standpunt"],
+        "correctAnswer": ["Dat", "is", "een", "interessant", "standpunt"],
+        "explanation": "'Dat is een interessant standpunt.' — 'standpunt' = point of view/standpoint. This is a useful phrase to acknowledge someone's opinion before responding."
+      },
+      {
+        "id": "dutch-b1-010-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Ik snap jouw _____, maar ik denk er anders over.' (I understand your point of view, but I think differently about it.)",
+        "correctAnswer": "standpunt",
+        "explanation": "'Het standpunt' = the point of view/standpoint. 'Ik snap jouw standpunt' = I understand your point of view. 'Er anders over denken' = to think differently about it."
+      },
+      {
+        "id": "dutch-b1-010-ex-08",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'On the one hand it is expensive, but on the other hand it is very effective.'",
+        "correctAnswer": "Enerzijds is het duur, maar anderzijds is het heel effectief.",
+        "explanation": "'Enerzijds...anderzijds' = on the one hand...on the other hand. This is a formal way to present two sides of an argument. 'Duur' = expensive, 'effectief' = effective."
+      }
+    ]
+  }
+}

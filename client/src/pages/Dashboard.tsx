@@ -7,6 +7,7 @@ import {
   getDashboardData,
 } from '../services/progressTracker';
 import { getLessonsForTier } from '../services/lessonManager';
+import { useLanguage } from '../context/LanguageContext';
 import type { ProgressState } from '../types';
 import './Dashboard.css';
 
@@ -19,16 +20,18 @@ const TIER_LABELS: Record<Tier, string> = {
 };
 
 export default function Dashboard() {
+  const { activeLanguage } = useLanguage();
   const [progress, setProgress] = useState<ProgressState | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [selecting, setSelecting] = useState(false);
 
   useEffect(() => {
-    const saved = loadProgress();
+    const saved = loadProgress(activeLanguage.code);
     if (saved) {
       setProgress(saved);
     } else {
+      setProgress(null);
       // null means missing or corrupted — notify learner per Req 6.5
       window.dispatchEvent(
         new CustomEvent('app-toast', {
@@ -40,20 +43,20 @@ export default function Dashboard() {
       );
     }
     setLoading(false);
-  }, []);
+  }, [activeLanguage]);
 
   async function handleSelectLevel(tier: Tier) {
     setSelecting(true);
     setError(null);
     try {
       const [a2, b1, b2] = await Promise.all([
-        getLessonsForTier('A2'),
-        getLessonsForTier('B1'),
-        getLessonsForTier('B2'),
+        getLessonsForTier('A2', activeLanguage.code),
+        getLessonsForTier('B1', activeLanguage.code),
+        getLessonsForTier('B2', activeLanguage.code),
       ]);
       const allLessons = [...a2, ...b1, ...b2];
       const newProgress = initProgressState(tier, allLessons);
-      persistProgress(newProgress);
+      persistProgress(newProgress, activeLanguage.code);
       setProgress(newProgress);
     } catch (e) {
       setError('Failed to load lessons. Please try again.');
@@ -73,7 +76,7 @@ export default function Dashboard() {
   if (!progress) {
     return (
       <div className="level-selection">
-        <h1>Welcome to Tagalog Learning</h1>
+        <h1>Welcome to {activeLanguage.displayName} Learning</h1>
         <p>Choose your starting CEFR level to begin your journey.</p>
         {error && <p style={{ color: '#dc3545' }}>{error}</p>}
         <div className="level-buttons">

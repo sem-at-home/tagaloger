@@ -3,6 +3,7 @@ import { loadVocabularyState, persistVocabularyState } from '../services/vocabul
 import { getDueWords, updateSRSEntry } from '../services/srs';
 import type { WordEntry, SRSEntry, RecallQuality, VocabularyBankState } from '../types';
 import AudioButton from '../components/AudioButton';
+import { useLanguage } from '../context/LanguageContext';
 import './ReviewSession.css';
 
 const QUALITY_LABELS: { quality: RecallQuality; label: string }[] = [
@@ -15,6 +16,7 @@ const QUALITY_LABELS: { quality: RecallQuality; label: string }[] = [
 ];
 
 export default function ReviewSession() {
+  const { activeLanguage } = useLanguage();
   const [state, setState] = useState<VocabularyBankState | null>(null);
   const [dueEntries, setDueEntries] = useState<SRSEntry[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -22,12 +24,12 @@ export default function ReviewSession() {
   const [reviewed, setReviewed] = useState(0);
 
   useEffect(() => {
-    const loaded = loadVocabularyState();
+    const loaded = loadVocabularyState(activeLanguage.code);
     const today = new Date().toISOString().split('T')[0];
     const due = getDueWords(loaded, today);
     setState(loaded);
     setDueEntries(due);
-  }, []);
+  }, [activeLanguage.code]);
 
   if (state === null) return null;
 
@@ -69,7 +71,7 @@ export default function ReviewSession() {
       ...state,
       learnerWords: { ...state.learnerWords, [currentSRS.wordId]: updated },
     };
-    persistVocabularyState(newState);
+    persistVocabularyState(newState, activeLanguage.code);
     setState(newState);
     setReviewed((r) => r + 1);
     setCurrentIndex((i) => i + 1);

@@ -1,0 +1,81 @@
+{
+  "id": "dutch-a2-lesson-010",
+  "tier": "A2",
+  "sequence": 10,
+  "type": "conversation",
+  "languageCode": "dutch",
+  "title": "Asking for Directions",
+  "content": {
+    "introduction": "In this lesson you will learn how to ask for and give directions in Dutch. You will practise key phrases for navigating streets, using public transport, and understanding location words.",
+    "exercises": [
+      {
+        "id": "dutch-a2-010-ex-01",
+        "type": "multiple_choice",
+        "prompt": "How do you ask 'Excuse me, where is the train station?' in Dutch?",
+        "options": [
+          "Pardon, waar is het treinstation?",
+          "Pardon, hoe laat is de trein?",
+          "Pardon, hoeveel kost het treinstation?",
+          "Pardon, wanneer gaat de trein?"
+        ],
+        "correctAnswer": "Pardon, waar is het treinstation?",
+        "explanation": "'Pardon' is used to politely get someone's attention. 'Waar is' means 'where is'. 'Het treinstation' = the train station (het-word)."
+      },
+      {
+        "id": "dutch-a2-010-ex-02",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Turn left at the traffic lights.'",
+        "correctAnswer": "Sla linksaf bij het stoplicht.",
+        "explanation": "'Sla ... af' means turn (imperative). 'Linksaf' = to the left, 'rechtsaf' = to the right. 'Bij het stoplicht' = at the traffic lights."
+      },
+      {
+        "id": "dutch-a2-010-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Complete the direction: 'Ga _____ rechtdoor en dan is het aan uw linkerhand.' (Go straight ahead and then it is on your left.)",
+        "correctAnswer": "eerst",
+        "explanation": "'Ga eerst rechtdoor' = Go straight ahead first. 'Rechtdoor' means straight ahead. 'Aan uw linkerhand' = on your left. 'Eerst' (first) is commonly used to sequence directions."
+      },
+      {
+        "id": "dutch-a2-010-ex-04",
+        "type": "multiple_choice",
+        "prompt": "Someone says 'Het is op vijf minuten lopen.' What does this mean?",
+        "options": [
+          "It is a five-minute drive.",
+          "It is a five-minute walk.",
+          "It is five streets away.",
+          "It opens in five minutes."
+        ],
+        "correctAnswer": "It is a five-minute walk.",
+        "explanation": "'Op ... minuten lopen' means 'a ... minute walk away'. 'Lopen' here refers to walking. You can also say 'op vijf minuten rijden' for a five-minute drive."
+      },
+      {
+        "id": "dutch-a2-010-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Go straight ahead and then turn right.'",
+        "options": ["Ga", "rechtdoor", "en", "sla", "dan", "rechtsaf"],
+        "correctAnswer": ["Ga", "rechtdoor", "en", "sla", "dan", "rechtsaf"],
+        "explanation": "'Ga rechtdoor en sla dan rechtsaf.' — 'Ga rechtdoor' = go straight ahead, 'sla dan rechtsaf' = then turn right. 'Dan' (then) links the two instructions."
+      },
+      {
+        "id": "dutch-a2-010-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which phrase means 'Is it far from here?'",
+        "options": [
+          "Is het ver van hier?",
+          "Is het dichtbij hier?",
+          "Hoe ver is het centrum?",
+          "Waar is het hier?"
+        ],
+        "correctAnswer": "Is het ver van hier?",
+        "explanation": "'Ver' means far, 'van hier' means from here. The opposite is 'dichtbij' (nearby). 'Is het ver van hier?' is a natural way to ask about distance."
+      },
+      {
+        "id": "dutch-a2-010-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Het museum is _____ de hoek.' (The museum is around the corner.)",
+        "correctAnswer": "om",
+        "explanation": "'Om de hoek' means around the corner. 'Het museum is om de hoek.' Other useful prepositions for directions: 'naast' (next to), 'tegenover' (opposite), 'naast' (beside)."
+      }
+    ]
+  }
+}

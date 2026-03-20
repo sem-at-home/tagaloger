@@ -1,0 +1,81 @@
+{
+  "id": "dutch-a2-lesson-006",
+  "tier": "A2",
+  "sequence": 6,
+  "type": "conversation",
+  "languageCode": "dutch",
+  "title": "At the Supermarket",
+  "content": {
+    "introduction": "In this lesson you will learn vocabulary and phrases for shopping at a Dutch supermarket. You will practise asking for items, quantities, and prices.",
+    "exercises": [
+      {
+        "id": "dutch-a2-006-ex-01",
+        "type": "multiple_choice",
+        "prompt": "How do you ask 'Where can I find the bread?' in Dutch?",
+        "options": [
+          "Waar kan ik het brood vinden?",
+          "Wat kost het brood?",
+          "Hoeveel brood heeft u?",
+          "Ik wil het brood kopen."
+        ],
+        "correctAnswer": "Waar kan ik het brood vinden?",
+        "explanation": "'Waar kan ik ... vinden?' means 'Where can I find ...?'. 'Brood' means bread. This is a useful phrase for asking where products are in a shop."
+      },
+      {
+        "id": "dutch-a2-006-ex-02",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'How much does this cost?'",
+        "correctAnswer": "Hoeveel kost dit?",
+        "explanation": "'Hoeveel' means how much/many, 'kost' is the third-person singular of 'kosten' (to cost), 'dit' means this. Together: 'Hoeveel kost dit?'"
+      },
+      {
+        "id": "dutch-a2-006-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ik wil graag een _____ melk.' (I would like a litre of milk.)",
+        "correctAnswer": "liter",
+        "explanation": "'Een liter melk' means a litre of milk. 'Ik wil graag' is a polite way to say 'I would like'. Other common quantities: een pak (a carton), een fles (a bottle), een zak (a bag)."
+      },
+      {
+        "id": "dutch-a2-006-ex-04",
+        "type": "multiple_choice",
+        "prompt": "A cashier says 'Dat is vijf euro twintig.' What does this mean?",
+        "options": [
+          "That is five twenty.",
+          "That is five euros and twenty cents.",
+          "That is twenty-five euros.",
+          "That is five items."
+        ],
+        "correctAnswer": "That is five euros and twenty cents.",
+        "explanation": "'Vijf euro twintig' = five euros and twenty cents (€5.20). In Dutch, the word 'cent' is often omitted when stating prices."
+      },
+      {
+        "id": "dutch-a2-006-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Do you have this in a larger size?'",
+        "options": ["Heeft", "u", "dit", "in", "een", "grotere", "maat"],
+        "correctAnswer": ["Heeft", "u", "dit", "in", "een", "grotere", "maat"],
+        "explanation": "'Heeft u dit in een grotere maat?' — 'Heeft u' is the polite form of 'do you have', 'grotere' is the comparative of 'groot' (big), 'maat' means size."
+      },
+      {
+        "id": "dutch-a2-006-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the phrase: 'Mag ik een _____ alstublieft?' (May I have a bag please?)",
+        "correctAnswer": "tas",
+        "explanation": "'Mag ik een tas alstublieft?' means 'May I have a bag please?'. 'Mag ik' = may I, 'alstublieft' = please (formal). In Dutch supermarkets you usually pay for bags."
+      },
+      {
+        "id": "dutch-a2-006-ex-07",
+        "type": "multiple_choice",
+        "prompt": "Which phrase means 'I am just looking, thank you'?",
+        "options": [
+          "Ik kijk alleen maar, dank u.",
+          "Ik wil alles kopen, dank u.",
+          "Ik zoek de kassa, dank u.",
+          "Ik heb geen geld, dank u."
+        ],
+        "correctAnswer": "Ik kijk alleen maar, dank u.",
+        "explanation": "'Ik kijk alleen maar' = I am just looking. 'Dank u' = thank you (formal). This is useful when a shop assistant asks if you need help."
+      }
+    ]
+  }
+}

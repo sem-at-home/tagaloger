@@ -1,0 +1,76 @@
+{
+  "id": "dutch-a2-lesson-005",
+  "tier": "A2",
+  "sequence": 5,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Present Tense Verb Conjugation",
+  "content": {
+    "introduction": "Dutch verbs in the present tense follow a regular pattern based on the verb stem. The stem is found by removing '-en' from the infinitive. Learning this pattern lets you conjugate most Dutch verbs correctly.",
+    "exercises": [
+      {
+        "id": "dutch-a2-005-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the correct conjugation of 'werken' (to work) for 'hij' (he)?",
+        "options": ["werk", "werken", "werkt", "werkten"],
+        "correctAnswer": "werkt",
+        "explanation": "For hij/zij/het (he/she/it), add '-t' to the stem. Stem of 'werken' = 'werk'. So: hij werkt (he works)."
+      },
+      {
+        "id": "dutch-a2-005-ex-02",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'We live in Rotterdam' in Dutch?",
+        "options": ["Wij woont in Rotterdam.", "Wij wonen in Rotterdam.", "Wij woon in Rotterdam.", "Wij woonde in Rotterdam."],
+        "correctAnswer": "Wij wonen in Rotterdam.",
+        "explanation": "For wij/jullie/zij (we/you plural/they), use the full infinitive form minus '-en' + '-en'. Stem of 'wonen' = 'woon', plural = 'wonen'. So: wij wonen."
+      },
+      {
+        "id": "dutch-a2-005-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct verb form: 'Ik _____ (lezen) een boek.' (I am reading a book.)",
+        "correctAnswer": "lees",
+        "explanation": "For 'ik' (I), use the bare stem. Stem of 'lezen' = 'lees' (the z becomes s at the end of a stem). So: ik lees (I read)."
+      },
+      {
+        "id": "dutch-a2-005-ex-04",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She speaks Dutch very well.'",
+        "correctAnswer": "Zij spreekt heel goed Nederlands.",
+        "explanation": "'Spreken' (to speak) → stem 'spreek' → zij spreekt. 'Heel goed' means very well, 'Nederlands' means Dutch (the language)."
+      },
+      {
+        "id": "dutch-a2-005-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which is the correct conjugation of 'schrijven' (to write) for 'jij' (you)?",
+        "options": ["schrijven", "schrijft", "schrijf", "schrijven"],
+        "correctAnswer": "schrijft",
+        "explanation": "For 'jij' (you singular), add '-t' to the stem. Stem of 'schrijven' = 'schrijf'. So: jij schrijft. Note: when 'jij' follows the verb (inversion), the '-t' is dropped: 'Schrijf jij een brief?'"
+      },
+      {
+        "id": "dutch-a2-005-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct verb form: 'Zij _____ (kopen) nieuwe schoenen.' (They are buying new shoes.)",
+        "correctAnswer": "kopen",
+        "explanation": "For 'zij' (they), use the full infinitive form. 'Kopen' stays 'kopen' for plural subjects. So: zij kopen (they buy)."
+      },
+      {
+        "id": "dutch-a2-005-ex-07",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Every day he drinks two cups of coffee.'",
+        "options": ["drinkt", "hij", "Elke", "dag", "twee", "kopjes", "koffie"],
+        "correctAnswer": ["Elke", "dag", "drinkt", "hij", "twee", "kopjes", "koffie"],
+        "explanation": "'Elke dag drinkt hij twee kopjes koffie.' — When a time expression starts the sentence, the verb comes second (verb-second rule), so 'drinkt' comes before 'hij'."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "To conjugate a Dutch verb in the present tense, first find the stem by removing '-en' from the infinitive. Then: ik (I) = bare stem; jij/u (you) = stem + t; hij/zij/het (he/she/it) = stem + t; wij/jullie/zij (we/you pl./they) = infinitive form. Exception: when 'jij' follows the verb in a question or inversion, the '-t' is dropped.",
+    "examples": [
+      "Ik werk in een winkel. (I work in a shop. — bare stem 'werk' for 'ik')",
+      "Hij werkt elke dag. (He works every day. — stem + t for hij/zij/het)",
+      "Wij werken samen. (We work together. — infinitive form for plural)",
+      "Spreek jij Nederlands? (Do you speak Dutch? — 't' dropped after inversion with 'jij')",
+      "Zij leest een boek. (She reads a book. — stem 'lees' + t for zij singular)"
+    ]
+  }
+}

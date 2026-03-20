@@ -165,8 +165,8 @@ describe('Progress_Tracker property tests', () => {
       fc.assert(
         fc.property(progressStateArb, (state) => {
           localStorage.clear();
-          persistProgress(state);
-          const loaded = loadProgress();
+          persistProgress(state, 'tagalog');
+          const loaded = loadProgress('tagalog');
 
           if (loaded === null) return false;
 
@@ -196,8 +196,8 @@ describe('Progress_Tracker property tests', () => {
       fc.assert(
         fc.property(invalidJsonArb, (invalidString) => {
           localStorage.clear();
-          localStorage.setItem('tla_progress', invalidString);
-          const result = loadProgress();
+          localStorage.setItem('tla_progress_tagalog', invalidString);
+          const result = loadProgress('tagalog');
           return result === null;
         }),
         { numRuns: 100 }

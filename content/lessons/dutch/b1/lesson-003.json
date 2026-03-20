@@ -1,0 +1,73 @@
+{
+  "id": "dutch-b1-lesson-003",
+  "tier": "B1",
+  "sequence": 3,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Health and the Body",
+  "content": {
+    "introduction": "Being able to describe health problems and body parts is essential at B1 level. This lesson covers medical and health vocabulary so you can communicate with doctors, pharmacists, and others about your wellbeing.",
+    "exercises": [
+      {
+        "id": "dutch-b1-003-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'hoofdpijn' mean?",
+        "options": ["stomachache", "headache", "backache", "toothache"],
+        "correctAnswer": "headache",
+        "explanation": "'Hoofdpijn' = headache. 'Hoofd' = head, 'pijn' = pain. Similarly: 'buikpijn' = stomachache, 'rugpijn' = backache, 'tandpijn' = toothache."
+      },
+      {
+        "id": "dutch-b1-003-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to make an appointment' (at the doctor)?",
+        "options": ["een afspraak maken", "een recept halen", "een operatie ondergaan", "een diagnose stellen"],
+        "correctAnswer": "een afspraak maken",
+        "explanation": "'Een afspraak maken' = to make an appointment. 'Ik wil een afspraak maken bij de dokter' = I would like to make an appointment with the doctor."
+      },
+      {
+        "id": "dutch-b1-003-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'De dokter heeft mij een _____ gegeven voor de apotheek.' (The doctor gave me a prescription for the pharmacy.)",
+        "correctAnswer": "recept",
+        "explanation": "'Het recept' = prescription (also means recipe in cooking context). 'De apotheek' = the pharmacy. 'Een recept krijgen' = to receive a prescription."
+      },
+      {
+        "id": "dutch-b1-003-ex-04",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I have had a fever since yesterday.'",
+        "correctAnswer": "Ik heb sinds gisteren koorts.",
+        "explanation": "'Koorts' = fever. 'Sinds' = since. 'Ik heb koorts' = I have a fever. Note: Dutch uses 'hebben' with 'koorts', not 'zijn'."
+      },
+      {
+        "id": "dutch-b1-003-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'zich beter voelen' mean?",
+        "options": ["to feel worse", "to feel better", "to feel sick", "to feel tired"],
+        "correctAnswer": "to feel better",
+        "explanation": "'Zich beter voelen' = to feel better. 'Ik voel me beter' = I feel better. 'Zich voelen' is a reflexive verb meaning to feel (in terms of health/mood)."
+      },
+      {
+        "id": "dutch-b1-003-ex-06",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She has been coughing for three days.'",
+        "options": ["Zij", "hoest", "al", "drie", "dagen"],
+        "correctAnswer": ["Zij", "hoest", "al", "drie", "dagen"],
+        "explanation": "'Zij hoest al drie dagen.' — 'hoesten' = to cough, 'al' = already/for (with duration), 'drie dagen' = three days. 'Al' + duration expresses how long something has been going on."
+      },
+      {
+        "id": "dutch-b1-003-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Hij heeft zijn _____ gebroken bij het voetballen.' (He broke his leg playing football.)",
+        "correctAnswer": "been",
+        "explanation": "'Het been' = leg. 'Zijn been breken' = to break one's leg. 'Bij het voetballen' = while playing football. Note: 'been' also means 'bone' in some contexts."
+      },
+      {
+        "id": "dutch-b1-003-ex-08",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The nurse gave him an injection.'",
+        "correctAnswer": "De verpleegkundige heeft hem een injectie gegeven.",
+        "explanation": "'De verpleegkundige' = the nurse (gender-neutral term). 'Een injectie geven' = to give an injection. Perfect tense used here: 'heeft gegeven'."
+      }
+    ]
+  }
+}

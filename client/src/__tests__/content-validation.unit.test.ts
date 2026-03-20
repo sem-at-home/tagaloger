@@ -2,11 +2,16 @@ import { describe, it, expect, beforeEach, vi } from 'vitest';
 import { getDashboardData, loadProgress, initProgressState } from '../services/progressTracker';
 import { loadVocabularyState } from '../services/vocabularyBank';
 import type { Lesson } from '../types';
+import dutchVocabulary from '../../../content/vocabulary/dutch/master-word-list.json';
 
 // Import all lesson JSON files via Vite's import.meta.glob
 const a2Modules = import.meta.glob('../../../content/lessons/a2/*.json', { eager: true });
 const b1Modules = import.meta.glob('../../../content/lessons/b1/*.json', { eager: true });
 const b2Modules = import.meta.glob('../../../content/lessons/b2/*.json', { eager: true });
+
+const dutchA2Modules = import.meta.glob('../../../content/lessons/dutch/a2/*.json', { eager: true });
+const dutchB1Modules = import.meta.glob('../../../content/lessons/dutch/b1/*.json', { eager: true });
+const dutchB2Modules = import.meta.glob('../../../content/lessons/dutch/b2/*.json', { eager: true });
 
 function getLessons(modules: Record<string, unknown>): Lesson[] {
   return Object.values(modules)
@@ -17,6 +22,10 @@ function getLessons(modules: Record<string, unknown>): Lesson[] {
 const a2Lessons = getLessons(a2Modules);
 const b1Lessons = getLessons(b1Modules);
 const b2Lessons = getLessons(b2Modules);
+
+const dutchA2Lessons = getLessons(dutchA2Modules);
+const dutchB1Lessons = getLessons(dutchB1Modules);
+const dutchB2Lessons = getLessons(dutchB2Modules);
 
 // ─── localStorage mock ───────────────────────────────────────────────────────
 
@@ -157,12 +166,12 @@ describe('Initial state with no localStorage keys', () => {
   });
 
   it('loadProgress returns null when no progress key exists', () => {
-    const result = loadProgress();
+    const result = loadProgress('tagalog');
     expect(result).toBeNull();
   });
 
   it('loadVocabularyState returns empty words and learnerWords when no key exists', () => {
-    const result = loadVocabularyState();
+    const result = loadVocabularyState('tagalog');
     expect(result).toEqual({ words: {}, learnerWords: {} });
   });
 
@@ -174,5 +183,86 @@ describe('Initial state with no localStorage keys', () => {
       expect(typeof state.vocabularyCount).toBe('number');
       expect(state.tierCompletion).toEqual({ A2: 0, B1: 0, B2: 0 });
     }).not.toThrow();
+  });
+});
+
+// ─── Dutch Content Validation ─────────────────────────────────────────────────
+
+// Validates: Requirements 4.1, 4.2, 2.5
+describe('Content validation — Dutch lessons', () => {
+  const REQUIRED_EXERCISE_TYPES = ['multiple_choice', 'fill_in_blank', 'translation', 'sentence_reorder'] as const;
+
+  function getExerciseTypes(lessons: Lesson[]): Set<string> {
+    const types = new Set<string>();
+    for (const lesson of lessons) {
+      for (const exercise of lesson.content.exercises) {
+        types.add(exercise.type);
+      }
+    }
+    return types;
+  }
+
+  // Validates: Requirement 4.1
+  describe('Dutch lesson count per tier', () => {
+    it('Dutch A2 tier has at least 10 lessons', () => {
+      expect(dutchA2Lessons.length).toBeGreaterThanOrEqual(10);
+    });
+
+    it('Dutch B1 tier has at least 10 lessons', () => {
+      expect(dutchB1Lessons.length).toBeGreaterThanOrEqual(10);
+    });
+
+    it('Dutch B2 tier has at least 10 lessons', () => {
+      expect(dutchB2Lessons.length).toBeGreaterThanOrEqual(10);
+    });
+  });
+
+  // Validates: Requirement 4.2
+  describe('Dutch vocabulary count', () => {
+    it('Dutch master word list has at least 30 entries', () => {
+      expect(Object.keys(dutchVocabulary).length).toBeGreaterThanOrEqual(30);
+    });
+  });
+
+  // Validates: Requirement 4.5
+  describe('Dutch reading passages per tier', () => {
+    it('Dutch A2 tier has at least 2 reading lessons', () => {
+      const count = dutchA2Lessons.filter((l) => l.type === 'reading').length;
+      expect(count).toBeGreaterThanOrEqual(2);
+    });
+
+    it('Dutch B1 tier has at least 2 reading lessons', () => {
+      const count = dutchB1Lessons.filter((l) => l.type === 'reading').length;
+      expect(count).toBeGreaterThanOrEqual(2);
+    });
+
+    it('Dutch B2 tier has at least 2 reading lessons', () => {
+      const count = dutchB2Lessons.filter((l) => l.type === 'reading').length;
+      expect(count).toBeGreaterThanOrEqual(2);
+    });
+  });
+
+  // Validates: Requirement 2.5
+  describe('Dutch exercise type coverage per tier', () => {
+    it('Dutch A2 tier contains all four exercise types across lessons', () => {
+      const types = getExerciseTypes(dutchA2Lessons);
+      for (const t of REQUIRED_EXERCISE_TYPES) {
+        expect(types.has(t), `Missing exercise type '${t}' in Dutch A2 tier`).toBe(true);
+      }
+    });
+
+    it('Dutch B1 tier contains all four exercise types across lessons', () => {
+      const types = getExerciseTypes(dutchB1Lessons);
+      for (const t of REQUIRED_EXERCISE_TYPES) {
+        expect(types.has(t), `Missing exercise type '${t}' in Dutch B1 tier`).toBe(true);
+      }
+    });
+
+    it('Dutch B2 tier contains all four exercise types across lessons', () => {
+      const types = getExerciseTypes(dutchB2Lessons);
+      for (const t of REQUIRED_EXERCISE_TYPES) {
+        expect(types.has(t), `Missing exercise type '${t}' in Dutch B2 tier`).toBe(true);
+      }
+    });
   });
 });

@@ -1,0 +1,109 @@
+{
+  "id": "dutch-b2-lesson-001",
+  "tier": "B2",
+  "sequence": 1,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Politics and Society",
+  "content": {
+    "introduction": "At B2 level, you need vocabulary to discuss civic life, political systems, and social issues. Dutch society has a rich tradition of democratic participation and social debate. This lesson introduces key terms used in newspapers, political discussions, and civic contexts.",
+    "exercises": [
+      {
+        "id": "dutch-b2-001-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'de volksvertegenwoordiging' mean?",
+        "options": [
+          "the government",
+          "the parliament / people's representation",
+          "the political party",
+          "the election campaign"
+        ],
+        "correctAnswer": "the parliament / people's representation",
+        "explanation": "'Volksvertegenwoordiging' literally means 'people's representation' — it refers to the elected body that represents citizens, i.e., parliament. 'Volk' = people, 'vertegenwoordiging' = representation."
+      },
+      {
+        "id": "dutch-b2-001-ex-02",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The government must be accountable to parliament.'",
+        "correctAnswer": "De regering moet verantwoording afleggen aan het parlement.",
+        "explanation": "'Verantwoording afleggen' = to be accountable / to account for. 'De regering' = the government, 'het parlement' = parliament. This is a key phrase in Dutch political discourse."
+      },
+      {
+        "id": "dutch-b2-001-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to abstain' in the context of a vote?",
+        "options": ["stemmen", "onthouding", "meerderheidsstemming", "motie"],
+        "correctAnswer": "onthouding",
+        "explanation": "'Onthouding' = abstention / abstaining from a vote. 'Stemmen' = to vote, 'meerderheidsstemming' = majority vote, 'motie' = motion (parliamentary)."
+      },
+      {
+        "id": "dutch-b2-001-ex-04",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'De _____ tussen de twee partijen leidde tot een coalitieakkoord.' (The _____ between the two parties led to a coalition agreement.) — hint: negotiations",
+        "correctAnswer": "onderhandelingen",
+        "explanation": "'Onderhandelingen' = negotiations. 'Coalitieakkoord' = coalition agreement. In Dutch politics, coalition negotiations (formatie) are a central feature of governance."
+      },
+      {
+        "id": "dutch-b2-001-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What is 'de rechtsstaat'?",
+        "options": [
+          "the right-wing state",
+          "the constitutional state / rule of law",
+          "the legal department",
+          "the court system"
+        ],
+        "correctAnswer": "the constitutional state / rule of law",
+        "explanation": "'De rechtsstaat' = the constitutional state, a state governed by the rule of law. It is a fundamental concept in Dutch and European political thought. 'Recht' = law/right, 'staat' = state."
+      },
+      {
+        "id": "dutch-b2-001-ex-06",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Freedom of speech is a fundamental right in a democracy.'",
+        "options": ["Vrijheid", "van", "meningsuiting", "is", "een", "grondrecht", "in", "een", "democratie"],
+        "correctAnswer": ["Vrijheid", "van", "meningsuiting", "is", "een", "grondrecht", "in", "een", "democratie"],
+        "explanation": "'Vrijheid van meningsuiting' = freedom of speech/expression. 'Grondrecht' = fundamental right / constitutional right. 'Democratie' = democracy."
+      },
+      {
+        "id": "dutch-b2-001-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Social inequality is a growing problem in many countries.'",
+        "correctAnswer": "Sociale ongelijkheid is een groeiend probleem in veel landen.",
+        "explanation": "'Sociale ongelijkheid' = social inequality. 'Groeiend' = growing (present participle used as adjective). 'Probleem' = problem, 'landen' = countries."
+      },
+      {
+        "id": "dutch-b2-001-ex-08",
+        "type": "multiple_choice",
+        "prompt": "What does 'het maatschappelijk middenveld' refer to?",
+        "options": [
+          "the middle class",
+          "civil society / the social middle field",
+          "the political centre",
+          "the welfare state"
+        ],
+        "correctAnswer": "civil society / the social middle field",
+        "explanation": "'Het maatschappelijk middenveld' = civil society — the network of organisations, associations, and institutions between the state and the individual. 'Maatschappelijk' = social/societal."
+      },
+      {
+        "id": "dutch-b2-001-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'De _____ van de grondwet beschermt de burgers tegen willekeur.' (The _____ of the constitution protects citizens against arbitrariness.)",
+        "correctAnswer": "bescherming",
+        "explanation": "'Bescherming' = protection. 'Grondwet' = constitution, 'willekeur' = arbitrariness/arbitrary power, 'burgers' = citizens."
+      },
+      {
+        "id": "dutch-b2-001-ex-10",
+        "type": "multiple_choice",
+        "prompt": "Which phrase best describes 'het poldermodel'?",
+        "options": [
+          "a system of water management",
+          "a Dutch consensus-based approach to governance and labour relations",
+          "a form of direct democracy",
+          "a type of agricultural policy"
+        ],
+        "correctAnswer": "a Dutch consensus-based approach to governance and labour relations",
+        "explanation": "'Het poldermodel' is a distinctly Dutch concept referring to the tradition of consensus-building between government, employers, and trade unions. It is named after the cooperative effort needed to manage Dutch polders (reclaimed land)."
+      }
+    ]
+  }
+}

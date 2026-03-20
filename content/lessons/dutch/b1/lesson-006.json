@@ -1,0 +1,88 @@
+{
+  "id": "dutch-b1-lesson-006",
+  "tier": "B1",
+  "sequence": 6,
+  "type": "conversation",
+  "languageCode": "dutch",
+  "title": "Making Appointments and Plans",
+  "content": {
+    "introduction": "At B1 level, you need to be able to make, confirm, change, and cancel appointments in Dutch. This lesson covers the language used for scheduling meetings, social plans, and professional appointments.",
+    "exercises": [
+      {
+        "id": "dutch-b1-006-ex-01",
+        "type": "multiple_choice",
+        "prompt": "How would you suggest meeting on Thursday afternoon in Dutch?",
+        "options": [
+          "Zullen we donderdagmiddag afspreken?",
+          "Kunnen we donderdagmiddag vergeten?",
+          "Moeten we donderdagmiddag werken?",
+          "Willen we donderdagmiddag slapen?"
+        ],
+        "correctAnswer": "Zullen we donderdagmiddag afspreken?",
+        "explanation": "'Zullen we...?' is used to make suggestions. 'Afspreken' = to arrange to meet. 'Donderdagmiddag' = Thursday afternoon. This is a natural way to propose a meeting time."
+      },
+      {
+        "id": "dutch-b1-006-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct phrase: 'Het spijt me, maar ik moet de afspraak _____.' (I'm sorry, but I have to cancel the appointment.)",
+        "correctAnswer": "afzeggen",
+        "explanation": "'Een afspraak afzeggen' = to cancel an appointment. 'Afzeggen' is a separable verb (zeg...af). 'Het spijt me' = I'm sorry."
+      },
+      {
+        "id": "dutch-b1-006-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'Schikt het jou om twee uur?' mean?",
+        "options": [
+          "Do you want to meet at two o'clock?",
+          "Does two o'clock suit you?",
+          "Can you come at two o'clock?",
+          "Are you free at two o'clock?"
+        ],
+        "correctAnswer": "Does two o'clock suit you?",
+        "explanation": "'Schikken' means to suit or be convenient. 'Schikt het jou?' = Does it suit you? This is a polite way to check if a proposed time works for someone."
+      },
+      {
+        "id": "dutch-b1-006-ex-04",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Can we reschedule the meeting to next week?'",
+        "correctAnswer": "Kunnen we de vergadering verzetten naar volgende week?",
+        "explanation": "'Verzetten' = to reschedule/move (an appointment). 'De vergadering' = the meeting. 'Naar volgende week' = to next week. 'Kunnen we...?' = Can we...?"
+      },
+      {
+        "id": "dutch-b1-006-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which phrase confirms an appointment?",
+        "options": [
+          "Ik bevestig de afspraak.",
+          "Ik vergeet de afspraak.",
+          "Ik maak de afspraak kapot.",
+          "Ik verander de afspraak."
+        ],
+        "correctAnswer": "Ik bevestig de afspraak.",
+        "explanation": "'Bevestigen' = to confirm. 'Ik bevestig de afspraak' = I confirm the appointment. This is used in both formal and informal contexts."
+      },
+      {
+        "id": "dutch-b1-006-ex-06",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I am free on Friday evening.'",
+        "options": ["Ik", "ben", "vrijdagavond", "vrij"],
+        "correctAnswer": ["Ik", "ben", "vrijdagavond", "vrij"],
+        "explanation": "'Ik ben vrijdagavond vrij.' — 'vrij zijn' = to be free/available. 'Vrijdagavond' = Friday evening. Time expressions typically come before the adjective in this structure."
+      },
+      {
+        "id": "dutch-b1-006-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'We hebben een _____ gemaakt voor volgende maandag.' (We have made an appointment for next Monday.)",
+        "correctAnswer": "afspraak",
+        "explanation": "'Een afspraak maken' = to make an appointment. 'Volgende maandag' = next Monday. 'Afspraak' can refer to both formal appointments and informal plans to meet."
+      },
+      {
+        "id": "dutch-b1-006-ex-08",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'What time works best for you?'",
+        "correctAnswer": "Welk tijdstip schikt jou het beste?",
+        "explanation": "'Welk tijdstip' = what time/which time slot. 'Schikken' = to suit/work for. 'Het beste' = the best. This is a polite and natural way to ask about availability."
+      }
+    ]
+  }
+}

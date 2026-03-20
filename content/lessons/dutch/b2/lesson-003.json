@@ -1,0 +1,114 @@
+{
+  "id": "dutch-b2-lesson-003",
+  "tier": "B2",
+  "sequence": 3,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Abstract Concepts and Emotions",
+  "content": {
+    "introduction": "B2 Dutch requires the ability to discuss abstract ideas, nuanced emotional states, and psychological concepts. This lesson focuses on vocabulary that goes beyond basic feelings to express complex inner experiences, philosophical notions, and interpersonal dynamics — essential for literature, psychology, and sophisticated conversation.",
+    "exercises": [
+      {
+        "id": "dutch-b2-003-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'de ambivalentie' mean?",
+        "options": [
+          "ambition",
+          "ambivalence / having mixed feelings",
+          "indifference",
+          "enthusiasm"
+        ],
+        "correctAnswer": "ambivalence / having mixed feelings",
+        "explanation": "'Ambivalentie' = ambivalence — the state of having contradictory feelings or attitudes toward something simultaneously. 'Ik voel ambivalentie over deze beslissing' = I feel ambivalent about this decision."
+      },
+      {
+        "id": "dutch-b2-003-ex-02",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She felt a deep sense of melancholy when she left her hometown.'",
+        "correctAnswer": "Ze voelde een diepe melancholie toen ze haar geboortestad verliet.",
+        "explanation": "'Melancholie' = melancholy. 'Diepe' = deep (adjective). 'Geboortestad' = hometown (literally: birth city). 'Verliet' = left (past tense of 'verlaten')."
+      },
+      {
+        "id": "dutch-b2-003-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word best describes the feeling of 'geborgenheid'?",
+        "options": [
+          "loneliness",
+          "a sense of safety, warmth, and belonging",
+          "nostalgia",
+          "anxiety"
+        ],
+        "correctAnswer": "a sense of safety, warmth, and belonging",
+        "explanation": "'Geborgenheid' is a distinctly Dutch/German concept describing a feeling of safety, warmth, and being sheltered — a sense of belonging and emotional security. It has no direct English equivalent."
+      },
+      {
+        "id": "dutch-b2-003-ex-04",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Zijn _____ voor zijn werk was bewonderenswaardig.' (His _____ for his work was admirable.) — hint: dedication/devotion",
+        "correctAnswer": "toewijding",
+        "explanation": "'Toewijding' = dedication, devotion, commitment. 'Bewonderenswaardig' = admirable. 'Zijn toewijding voor zijn werk' = his dedication to his work."
+      },
+      {
+        "id": "dutch-b2-003-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'de vervreemding' mean in a psychological context?",
+        "options": [
+          "reconciliation",
+          "alienation / estrangement",
+          "integration",
+          "empathy"
+        ],
+        "correctAnswer": "alienation / estrangement",
+        "explanation": "'Vervreemding' = alienation or estrangement — the feeling of being disconnected from society, others, or oneself. It is used in both psychological and sociological contexts. 'Vervreemding van de samenleving' = alienation from society."
+      },
+      {
+        "id": "dutch-b2-003-ex-06",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The tension between freedom and responsibility is a philosophical dilemma.'",
+        "options": ["De", "spanning", "tussen", "vrijheid", "en", "verantwoordelijkheid", "is", "een", "filosofisch", "dilemma"],
+        "correctAnswer": ["De", "spanning", "tussen", "vrijheid", "en", "verantwoordelijkheid", "is", "een", "filosofisch", "dilemma"],
+        "explanation": "'Spanning' = tension. 'Vrijheid' = freedom. 'Verantwoordelijkheid' = responsibility. 'Filosofisch' = philosophical. 'Dilemma' = dilemma."
+      },
+      {
+        "id": "dutch-b2-003-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'His resilience in the face of adversity was remarkable.'",
+        "correctAnswer": "Zijn veerkracht in het aangezicht van tegenspoed was opmerkelijk.",
+        "explanation": "'Veerkracht' = resilience (literally: spring-force). 'In het aangezicht van' = in the face of. 'Tegenspoed' = adversity/misfortune. 'Opmerkelijk' = remarkable/notable."
+      },
+      {
+        "id": "dutch-b2-003-ex-08",
+        "type": "multiple_choice",
+        "prompt": "What is the meaning of 'de ontnuchtering'?",
+        "options": [
+          "intoxication",
+          "disillusionment / sobering realisation",
+          "enlightenment",
+          "confusion"
+        ],
+        "correctAnswer": "disillusionment / sobering realisation",
+        "explanation": "'Ontnuchtering' = disillusionment, a sobering realisation, or the process of becoming disillusioned. From 'nuchter' (sober/clear-headed) + 'ont-' (prefix indicating removal). 'De ontnuchtering was groot' = The disillusionment was great."
+      },
+      {
+        "id": "dutch-b2-003-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Ze had moeite met het _____ van haar gevoelens.' (She had difficulty _____ her feelings.) — hint: expressing/articulating",
+        "correctAnswer": "uiten",
+        "explanation": "'Uiten' = to express, to articulate (feelings, opinions). 'Moeite hebben met' = to have difficulty with. 'Ze had moeite met het uiten van haar gevoelens' = She had difficulty expressing her feelings."
+      },
+      {
+        "id": "dutch-b2-003-ex-10",
+        "type": "multiple_choice",
+        "prompt": "Which word describes the feeling of 'schadenfreude' in Dutch?",
+        "options": [
+          "leedvermaak",
+          "medelijden",
+          "jaloezie",
+          "bewondering"
+        ],
+        "correctAnswer": "leedvermaak",
+        "explanation": "'Leedvermaak' = schadenfreude — pleasure derived from another's misfortune. 'Leed' = suffering/sorrow, 'vermaak' = entertainment/amusement. 'Medelijden' = compassion, 'jaloezie' = jealousy, 'bewondering' = admiration."
+      }
+    ]
+  }
+}

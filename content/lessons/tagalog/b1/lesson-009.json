@@ -1,0 +1,80 @@
+{
+  "id": "b1-lesson-009",
+  "tier": "B1",
+  "sequence": 9,
+  "type": "grammar",
+  "title": "Conjunctions and Linkers: Dahil, Kaya, Kahit, Upang",
+  "content": {
+    "introduction": "Tagalog conjunctions connect clauses and show relationships between ideas. In this lesson, you will learn the most common conjunctions: 'dahil' (because), 'kaya' (so/therefore), 'kahit' (even though), and 'upang' (in order to).",
+    "exercises": [
+      {
+        "id": "b1-009-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which conjunction means 'because' in Tagalog?",
+        "options": ["Kaya", "Kahit", "Dahil", "Upang"],
+        "correctAnswer": "Dahil",
+        "explanation": "'Dahil' means because. It introduces the reason for an action. Example: 'Hindi siya pumunta dahil may sakit siya.' (He didn't go because he was sick.)"
+      },
+      {
+        "id": "b1-009-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Complete the sentence: 'Nag-aral siya nang husto _____ pumasa sa eksamen.' (She studied hard in order to pass the exam.)",
+        "options": ["dahil", "kaya", "kahit", "upang"],
+        "correctAnswer": "upang",
+        "explanation": "'Upang' means 'in order to' and introduces a purpose clause. 'Nag-aral siya nang husto upang pumasa sa eksamen.' — She studied hard in order to pass the exam."
+      },
+      {
+        "id": "b1-009-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Pumunta siya _____ umuulan.' (She went even though it was raining.)",
+        "correctAnswer": "kahit",
+        "explanation": "'Kahit' means 'even though/although'. It introduces a concessive clause. 'Pumunta siya kahit umuulan' — She went even though it was raining."
+      },
+      {
+        "id": "b1-009-ex-04",
+        "type": "translation",
+        "prompt": "Translate to English: 'Maaga siyang gumising kaya hindi siya nahuli.'",
+        "correctAnswer": "She woke up early so she was not late.",
+        "explanation": "'Kaya' means 'so/therefore'. It shows a result or consequence. 'Maaga' means early, 'gumising' means woke up, 'nahuli' means was late."
+      },
+      {
+        "id": "b1-009-ex-05",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'He saved money because he wants to travel.'",
+        "options": ["maglakbay", "Nag-ipon", "dahil", "siya", "gusto", "niyang", "ng pera"],
+        "correctAnswer": ["Nag-ipon", "siya", "ng", "pera", "dahil", "gusto", "niyang", "maglakbay"],
+        "explanation": "'Nag-ipon siya ng pera dahil gusto niyang maglakbay' means 'He saved money because he wants to travel.' 'Nag-ipon' is completed aspect of 'mag-ipon' (to save/accumulate)."
+      },
+      {
+        "id": "b1-009-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses 'kahit'?",
+        "options": [
+          "Natulog siya kahit pagod.",
+          "Natulog siya dahil pagod.",
+          "Natulog siya kaya pagod.",
+          "Natulog siya upang pagod."
+        ],
+        "correctAnswer": "Natulog siya kahit pagod.",
+        "explanation": "'Natulog siya kahit pagod' means 'She slept even though (she was) tired.' 'Kahit' introduces a concessive clause. Note: 'kahit' can be followed by an adjective directly."
+      },
+      {
+        "id": "b1-009-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Nagpunta siya sa ospital _____ magpatingin.' (She went to the hospital to get checked.)",
+        "correctAnswer": "upang",
+        "explanation": "'Upang' introduces a purpose clause. 'Magpatingin' means to get examined/checked (by a doctor). Full sentence: 'Nagpunta siya sa ospital upang magpatingin.'"
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Tagalog conjunctions connect clauses and express logical relationships. Key conjunctions: 'dahil' (because — reason), 'kaya' (so/therefore — result), 'kahit' (even though/although — concession), 'upang' (in order to — purpose). These conjunctions can appear at the beginning of a clause or between two clauses.",
+    "examples": [
+      "Hindi siya pumunta dahil may sakit siya. (He didn't go because he was sick.)",
+      "Maaga siyang gumising kaya hindi siya nahuli. (She woke up early so she wasn't late.)",
+      "Pumunta siya kahit umuulan. (She went even though it was raining.)",
+      "Nag-aral siya nang husto upang pumasa. (She studied hard in order to pass.)",
+      "Gutom siya kaya kumain siya. (She was hungry so she ate.)"
+    ]
+  }
+}

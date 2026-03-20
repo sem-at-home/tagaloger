@@ -1,9 +1,7 @@
 import type { WordEntry, VocabularyBankState, SRSEntry } from '../types';
 
-const STORAGE_KEY = 'tla_vocabulary';
-
-export async function loadVocabulary(): Promise<Record<string, WordEntry>> {
-  const response = await fetch('/api/content/vocabulary');
+export async function loadVocabulary(languageCode: string): Promise<Record<string, WordEntry>> {
+  const response = await fetch(`/api/content/${languageCode}/vocabulary`);
   if (!response.ok) {
     throw new Error(`Failed to load vocabulary: ${response.statusText}`);
   }
@@ -34,13 +32,13 @@ export function getWordById(state: VocabularyBankState, id: string): WordEntry |
   return state.words[id];
 }
 
-export function persistVocabularyState(state: VocabularyBankState): void {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+export function persistVocabularyState(state: VocabularyBankState, languageCode: string): void {
+  localStorage.setItem(`tla_vocabulary_${languageCode}`, JSON.stringify(state));
 }
 
-export function loadVocabularyState(): VocabularyBankState {
+export function loadVocabularyState(languageCode: string): VocabularyBankState {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const raw = localStorage.getItem(`tla_vocabulary_${languageCode}`);
     if (raw === null) {
       return { words: {}, learnerWords: {} };
     }

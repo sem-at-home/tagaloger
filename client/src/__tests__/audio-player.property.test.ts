@@ -7,6 +7,8 @@ import type { WordEntry } from '../types';
 
 const wordEntryArb: fc.Arbitrary<WordEntry> = fc.record({
   id: fc.uuid(),
+  languageCode: fc.constant('tagalog'),
+  targetWord: fc.string({ minLength: 1, maxLength: 30 }).filter(s => s.trim().length > 0),
   tagalog: fc.string({ minLength: 1, maxLength: 30 }).filter(s => s.trim().length > 0),
   english: fc.string({ minLength: 1, maxLength: 50 }),
   exampleSentence: fc.string({ minLength: 1, maxLength: 100 }),
@@ -29,20 +31,20 @@ describe('Audio_Player property tests', () => {
 
       beforeEach(() => {
         // Ensure speechSynthesis is absent so we exercise the phonetic fallback
-        originalSpeechSynthesis = (window as Record<string, unknown>)['speechSynthesis'] as typeof window.speechSynthesis | undefined;
-        delete (window as Record<string, unknown>)['speechSynthesis'];
+        originalSpeechSynthesis = (window as unknown as Record<string, unknown>)['speechSynthesis'] as typeof window.speechSynthesis | undefined;
+        delete (window as unknown as Record<string, unknown>)['speechSynthesis'];
       });
 
       afterEach(() => {
         if (originalSpeechSynthesis !== undefined) {
-          (window as Record<string, unknown>)['speechSynthesis'] = originalSpeechSynthesis;
+          (window as unknown as Record<string, unknown>)['speechSynthesis'] = originalSpeechSynthesis;
         }
       });
 
       it('getAudioSource always returns a non-null object with a valid type', () => {
         fc.assert(
           fc.property(wordEntryArb, (entry) => {
-            const source = getAudioSource(entry);
+            const source = getAudioSource(entry, 'fil-PH');
             return source !== null && source !== undefined;
           }),
           { numRuns: 100 }
@@ -52,7 +54,7 @@ describe('Audio_Player property tests', () => {
       it('getAudioSource always returns one of the three valid types', () => {
         fc.assert(
           fc.property(wordEntryArb, (entry) => {
-            const source = getAudioSource(entry);
+            const source = getAudioSource(entry, 'fil-PH');
             return (
               source.type === 'prerecorded' ||
               source.type === 'tts' ||
@@ -66,7 +68,7 @@ describe('Audio_Player property tests', () => {
       it('prerecorded type always has a non-empty src', () => {
         fc.assert(
           fc.property(wordEntryArb, (entry) => {
-            const source = getAudioSource(entry);
+            const source = getAudioSource(entry, 'fil-PH');
             if (source.type === 'prerecorded') {
               return typeof source.src === 'string' && source.src.length > 0;
             }
@@ -79,7 +81,7 @@ describe('Audio_Player property tests', () => {
       it('phonetic type always has a non-empty text (phoneticTranscription)', () => {
         fc.assert(
           fc.property(wordEntryArb, (entry) => {
-            const source = getAudioSource(entry);
+            const source = getAudioSource(entry, 'fil-PH');
             if (source.type === 'phonetic') {
               return typeof source.text === 'string' && source.text.length > 0;
             }
@@ -93,7 +95,7 @@ describe('Audio_Player property tests', () => {
         const noAudioFileArb = wordEntryArb.filter(e => !e.audioFile);
         fc.assert(
           fc.property(noAudioFileArb, (entry) => {
-            const source = getAudioSource(entry);
+            const source = getAudioSource(entry, 'fil-PH');
             return source.type === 'phonetic' && source.text.length > 0;
           }),
           { numRuns: 100 }
@@ -105,14 +107,14 @@ describe('Audio_Player property tests', () => {
       beforeEach(() => {
         // Stub speechSynthesis so the TTS branch is reachable
         if (!('speechSynthesis' in window)) {
-          (window as Record<string, unknown>)['speechSynthesis'] = {};
+          (window as unknown as Record<string, unknown>)['speechSynthesis'] = {};
         }
       });
 
       it('getAudioSource always returns a non-null object with a valid type', () => {
         fc.assert(
           fc.property(wordEntryArb, (entry) => {
-            const source = getAudioSource(entry);
+            const source = getAudioSource(entry, 'fil-PH');
             return source !== null && source !== undefined;
           }),
           { numRuns: 100 }
@@ -122,7 +124,7 @@ describe('Audio_Player property tests', () => {
       it('getAudioSource always returns one of the three valid types', () => {
         fc.assert(
           fc.property(wordEntryArb, (entry) => {
-            const source = getAudioSource(entry);
+            const source = getAudioSource(entry, 'fil-PH');
             return (
               source.type === 'prerecorded' ||
               source.type === 'tts' ||
@@ -136,7 +138,7 @@ describe('Audio_Player property tests', () => {
       it('tts type always has a non-empty text', () => {
         fc.assert(
           fc.property(wordEntryArb, (entry) => {
-            const source = getAudioSource(entry);
+            const source = getAudioSource(entry, 'fil-PH');
             if (source.type === 'tts') {
               return typeof source.text === 'string' && source.text.length > 0;
             }
@@ -150,7 +152,7 @@ describe('Audio_Player property tests', () => {
         const noAudioFileArb = wordEntryArb.filter(e => !e.audioFile);
         fc.assert(
           fc.property(noAudioFileArb, (entry) => {
-            const source = getAudioSource(entry);
+            const source = getAudioSource(entry, 'fil-PH');
             return source.type === 'tts' && source.text.length > 0;
           }),
           { numRuns: 100 }
@@ -163,7 +165,7 @@ describe('Audio_Player property tests', () => {
         const withAudioFileArb = wordEntryArb.filter(e => !!e.audioFile);
         fc.assert(
           fc.property(withAudioFileArb, (entry) => {
-            const source = getAudioSource(entry);
+            const source = getAudioSource(entry, 'fil-PH');
             return (
               source.type === 'prerecorded' &&
               'src' in source &&
