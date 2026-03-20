@@ -1,0 +1,369 @@
+{
+  "id": "dutch-b1-lesson-027",
+  "tier": "B1",
+  "sequence": 27,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Technology and Internet",
+  "content": {
+    "introduction": "Learn Dutch vocabulary for discussing technology, computers, smartphones, social media, and the digital world — essential for modern communication at B1 level.",
+    "exercises": [
+      {
+        "id": "dutch-b1-027-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to download'?",
+        "options": [
+          "uploaden",
+          "downloaden",
+          "opslaan",
+          "verwijderen"
+        ],
+        "correctAnswer": "downloaden",
+        "explanation": "'Downloaden' means to download. 'Een bestand downloaden' = to download a file. 'Uploaden' = to upload."
+      },
+      {
+        "id": "dutch-b1-027-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'hernieuwbare energie' mean?",
+        "options": [
+          "nuclear energy",
+          "renewable energy",
+          "fossil fuel",
+          "solar panel"
+        ],
+        "correctAnswer": "renewable energy",
+        "explanation": "'Hernieuwbare energie' means renewable energy. 'Hernieuwbaar' = renewable. The Netherlands invests in wind and solar."
+      },
+      {
+        "id": "dutch-b1-027-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to recycle'?",
+        "options": [
+          "weggooien",
+          "recyclen",
+          "scheiden",
+          "vervuilen"
+        ],
+        "correctAnswer": "recyclen",
+        "explanation": "'Recyclen' means to recycle. Also: 'afval scheiden' = to separate waste. The Netherlands has extensive recycling."
+      },
+      {
+        "id": "dutch-b1-027-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'de rekening' mean?",
+        "options": [
+          "the receipt",
+          "the bill/account",
+          "the salary",
+          "the tax"
+        ],
+        "correctAnswer": "the bill/account",
+        "explanation": "'De rekening' can mean the bill or a bank account. 'De rekening betalen' = to pay the bill."
+      },
+      {
+        "id": "dutch-b1-027-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to save money'?",
+        "options": [
+          "uitgeven",
+          "sparen",
+          "lenen",
+          "betalen"
+        ],
+        "correctAnswer": "sparen",
+        "explanation": "'Sparen' means to save money. 'Een spaarrekening' = a savings account. 'Ik spaar voor een vakantie.'"
+      },
+      {
+        "id": "dutch-b1-027-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'de belasting' mean?",
+        "options": [
+          "the salary",
+          "the tax",
+          "the fine",
+          "the discount"
+        ],
+        "correctAnswer": "the tax",
+        "explanation": "'De belasting' means tax. 'Belasting betalen' = to pay tax. 'De Belastingdienst' = the Dutch Tax Authority."
+      },
+      {
+        "id": "dutch-b1-027-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Wij hebben een _____ gereserveerd in het restaurant. (We reserved a table at the restaurant.)",
+        "correctAnswer": "tafel",
+        "explanation": "'Een tafel reserveren' = to reserve a table. 'In het restaurant' = at the restaurant."
+      },
+      {
+        "id": "dutch-b1-027-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Hij studeert _____ aan de universiteit. (He studies law at the university.)",
+        "correctAnswer": "rechten",
+        "explanation": "'Rechten studeren' = to study law. 'Aan de universiteit' = at the university. Always plural."
+      },
+      {
+        "id": "dutch-b1-027-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Ik zoek een _____ met twee slaapkamers. (I am looking for an apartment with two bedrooms.)",
+        "correctAnswer": "appartement",
+        "explanation": "'Het appartement' = the apartment. 'Zoeken' = to look for. 'Slaapkamers' = bedrooms."
+      },
+      {
+        "id": "dutch-b1-027-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Zij heeft haar _____ gehaald met goede cijfers. (She obtained her diploma with good grades.)",
+        "correctAnswer": "diploma",
+        "explanation": "'Het diploma halen' = to obtain a diploma. 'Goede cijfers' = good grades."
+      },
+      {
+        "id": "dutch-b1-027-ex-11",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I have never been to Belgium.'",
+        "correctAnswer": "Ik ben nog nooit in België geweest.",
+        "explanation": "'Nog nooit' = never yet. 'Geweest' = been. 'Zijn' takes 'zijn' as auxiliary."
+      },
+      {
+        "id": "dutch-b1-027-ex-12",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He is too tired to go out tonight.'",
+        "correctAnswer": "Hij is te moe om vanavond uit te gaan.",
+        "explanation": "'Te moe om...te' = too tired to. 'Uitgaan' = to go out. 'Om...te' construction."
+      },
+      {
+        "id": "dutch-b1-027-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The neighbours complained about the noise.'",
+        "correctAnswer": "De buren hebben geklaagd over het lawaai.",
+        "explanation": "'Klagen over' = to complain about. 'Het lawaai' = the noise. 'De buren' = the neighbours."
+      },
+      {
+        "id": "dutch-b1-027-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I am interested in Dutch history.'",
+        "correctAnswer": "Ik ben geïnteresseerd in de Nederlandse geschiedenis.",
+        "explanation": "'Geïnteresseerd zijn in' = to be interested in. 'De geschiedenis' = history."
+      },
+      {
+        "id": "dutch-b1-027-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Could you repeat that, please?'",
+        "correctAnswer": "Zou u dat kunnen herhalen, alstublieft?",
+        "explanation": "'Zou u' = could you (formal). 'Herhalen' = to repeat. 'Alstublieft' = please. Very polite."
+      },
+      {
+        "id": "dutch-b1-027-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The train arrives at platform three.'",
+        "correctAnswer": "De trein komt aan op perron drie.",
+        "explanation": "'Aankomen' = to arrive (separable: 'komt...aan'). 'Op perron drie' = at platform three."
+      },
+      {
+        "id": "dutch-b1-027-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'We have to separate our waste for recycling.'",
+        "options": [
+          "Wij",
+          "moeten",
+          "ons",
+          "afval",
+          "scheiden",
+          "voor",
+          "recycling"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "moeten",
+          "ons",
+          "afval",
+          "scheiden",
+          "voor",
+          "recycling"
+        ],
+        "explanation": "'Afval scheiden' = to separate waste. 'Voor recycling' = for recycling."
+      },
+      {
+        "id": "dutch-b1-027-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I go to the gym three times a week.'",
+        "options": [
+          "Ik",
+          "ga",
+          "drie",
+          "keer",
+          "per",
+          "week",
+          "naar",
+          "de",
+          "sportschool"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "ga",
+          "drie",
+          "keer",
+          "per",
+          "week",
+          "naar",
+          "de",
+          "sportschool"
+        ],
+        "explanation": "'De sportschool' = the gym. 'Drie keer per week' = three times a week."
+      },
+      {
+        "id": "dutch-b1-027-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I need to call the plumber because the tap is leaking.'",
+        "options": [
+          "Ik",
+          "moet",
+          "de",
+          "loodgieter",
+          "bellen",
+          "omdat",
+          "de",
+          "kraan",
+          "lekt"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "moet",
+          "de",
+          "loodgieter",
+          "bellen",
+          "omdat",
+          "de",
+          "kraan",
+          "lekt"
+        ],
+        "explanation": "'De loodgieter' = the plumber. 'De kraan' = the tap. 'Lekken' = to leak."
+      },
+      {
+        "id": "dutch-b1-027-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I think that she is coming tomorrow.'",
+        "options": [
+          "Ik",
+          "denk",
+          "dat",
+          "zij",
+          "morgen",
+          "komt"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "denk",
+          "dat",
+          "zij",
+          "morgen",
+          "komt"
+        ],
+        "explanation": "Subordinate clause with 'dat': verb 'komt' goes to the end. 'Morgen' = tomorrow."
+      },
+      {
+        "id": "dutch-b1-027-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'He has lived in Utrecht for five years.'",
+        "options": [
+          "Hij",
+          "woont",
+          "al",
+          "vijf",
+          "jaar",
+          "in",
+          "Utrecht"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "woont",
+          "al",
+          "vijf",
+          "jaar",
+          "in",
+          "Utrecht"
+        ],
+        "explanation": "'Al vijf jaar' = for five years already. Dutch uses present tense with 'al' for ongoing situations."
+      },
+      {
+        "id": "dutch-b1-027-ex-22",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'We are going to the cinema this evening.'",
+        "options": [
+          "Wij",
+          "gaan",
+          "vanavond",
+          "naar",
+          "de",
+          "bioscoop"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "gaan",
+          "vanavond",
+          "naar",
+          "de",
+          "bioscoop"
+        ],
+        "explanation": "'Naar de bioscoop gaan' = to go to the cinema. 'Vanavond' = this evening."
+      },
+      {
+        "id": "dutch-b1-027-ex-23",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'She has to work overtime today.'",
+        "options": [
+          "Zij",
+          "moet",
+          "vandaag",
+          "overwerken"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "moet",
+          "vandaag",
+          "overwerken"
+        ],
+        "explanation": "'Overwerken' = to work overtime. 'Vandaag' = today. Infinitive at end after modal."
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "het wachtwoord",
+        "note": "The password for a computer or online account. 'Uw wachtwoord wijzigen' = to change your password.",
+        "relatedWords": [
+          "de gebruikersnaam",
+          "inloggen"
+        ]
+      },
+      {
+        "word": "downloaden",
+        "note": "To download a file from the internet. 'Een bestand downloaden' = to download a file. Borrowed from English.",
+        "relatedWords": [
+          "uploaden",
+          "opslaan"
+        ]
+      },
+      {
+        "word": "de zoekmachine",
+        "note": "A search engine like Google. 'Zoek' = search, 'machine' = machine. Used daily by most Dutch people.",
+        "relatedWords": [
+          "de browser",
+          "de website"
+        ]
+      },
+      {
+        "word": "het beeldscherm",
+        "note": "The screen or monitor of a computer or device. 'Het beeldscherm is kapot' = the screen is broken.",
+        "relatedWords": [
+          "het toetsenbord",
+          "de muis"
+        ]
+      },
+      {
+        "word": "de app",
+        "note": "A mobile application. 'Een app downloaden' = to download an app. Very common in modern Dutch vocabulary.",
+        "relatedWords": [
+          "de smartphone",
+          "het besturingssysteem"
+        ]
+      }
+    ]
+  }
+}

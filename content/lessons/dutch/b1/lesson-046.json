@@ -1,0 +1,327 @@
+{
+  "id": "dutch-b1-lesson-046",
+  "tier": "B1",
+  "sequence": 46,
+  "type": "conversation",
+  "languageCode": "dutch",
+  "title": "Parent-Teacher Meeting",
+  "content": {
+    "introduction": "Learn the language used in Dutch parent-teacher meetings — discussing a child's progress, behaviour, and educational goals at B1 level.",
+    "exercises": [
+      {
+        "id": "dutch-b1-046-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'de zoekmachine' mean?",
+        "options": [
+          "the social media",
+          "the search engine",
+          "the website",
+          "the browser"
+        ],
+        "correctAnswer": "the search engine",
+        "explanation": "'De zoekmachine' means the search engine. 'Zoek' = search, 'machine' = machine. Google is the most used one."
+      },
+      {
+        "id": "dutch-b1-046-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'de luchtvervuiling' mean?",
+        "options": [
+          "water pollution",
+          "air pollution",
+          "noise pollution",
+          "light pollution"
+        ],
+        "correctAnswer": "air pollution",
+        "explanation": "'De luchtvervuiling' means air pollution. 'Lucht' = air, 'vervuiling' = pollution. A concern in Dutch cities."
+      },
+      {
+        "id": "dutch-b1-046-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'zich zorgen maken' mean?",
+        "options": [
+          "to be happy",
+          "to worry",
+          "to be angry",
+          "to relax"
+        ],
+        "correctAnswer": "to worry",
+        "explanation": "'Zich zorgen maken' means to worry. 'Ik maak me zorgen over mijn examen' = I worry about my exam."
+      },
+      {
+        "id": "dutch-b1-046-ex-04",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'meeting' in a professional context?",
+        "options": [
+          "de vergadering",
+          "de afspraak",
+          "het gesprek",
+          "de bijeenkomst"
+        ],
+        "correctAnswer": "de vergadering",
+        "explanation": "'De vergadering' means a formal meeting. 'Een vergadering bijwonen' = to attend a meeting."
+      },
+      {
+        "id": "dutch-b1-046-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'het ziekteverzuim' mean?",
+        "options": [
+          "health insurance",
+          "sick leave/absenteeism",
+          "disability",
+          "retirement"
+        ],
+        "correctAnswer": "sick leave/absenteeism",
+        "explanation": "'Het ziekteverzuim' means sick leave or absenteeism. 'Ziekte' = illness, 'verzuim' = absence."
+      },
+      {
+        "id": "dutch-b1-046-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'recipe'?",
+        "options": [
+          "het menu",
+          "het recept",
+          "de bestelling",
+          "het gerecht"
+        ],
+        "correctAnswer": "het recept",
+        "explanation": "'Het recept' means recipe (cooking) or prescription (medical). 'Een recept volgen' = to follow a recipe."
+      },
+      {
+        "id": "dutch-b1-046-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Ik heb een _____ nodig voor mijn computer. (I need a charger for my computer.)",
+        "correctAnswer": "oplader",
+        "explanation": "'De oplader' = the charger. 'Nodig hebben' = to need. 'Opladen' = to charge."
+      },
+      {
+        "id": "dutch-b1-046-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Wij hebben een nieuwe _____ in ons team. (We have a new colleague in our team.)",
+        "correctAnswer": "collega",
+        "explanation": "'De collega' = the colleague. 'In ons team' = in our team. Used for both genders."
+      },
+      {
+        "id": "dutch-b1-046-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "De _____ is heel druk in de ochtendspits. (The highway is very busy during rush hour.)",
+        "correctAnswer": "snelweg",
+        "explanation": "'De snelweg' = the highway. 'De ochtendspits' = the morning rush hour. Traffic jams are common."
+      },
+      {
+        "id": "dutch-b1-046-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Ik wil graag een _____ openen bij deze bank. (I would like to open an account at this bank.)",
+        "correctAnswer": "rekening",
+        "explanation": "'Een rekening openen' = to open an account. 'Bij deze bank' = at this bank."
+      },
+      {
+        "id": "dutch-b1-046-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Het _____ van de film was heel spannend. (The ending of the film was very exciting.)",
+        "correctAnswer": "einde",
+        "explanation": "'Het einde' = the ending. 'Spannend' = exciting. 'Van de film' = of the film."
+      },
+      {
+        "id": "dutch-b1-046-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
+        "correctAnswer": "architectuur",
+        "explanation": "'De architectuur' = the architecture. 'Heel modern' = very modern. The Netherlands has innovative architecture."
+      },
+      {
+        "id": "dutch-b1-046-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The exam was more difficult than I expected.'",
+        "correctAnswer": "Het examen was moeilijker dan ik had verwacht.",
+        "explanation": "'Moeilijker dan' = more difficult than. 'Had verwacht' = had expected. Comparative with 'dan'."
+      },
+      {
+        "id": "dutch-b1-046-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She asked whether I could come to the party.'",
+        "correctAnswer": "Zij vroeg of ik naar het feest kon komen.",
+        "explanation": "'Vragen of' = to ask whether. 'Kon komen' = could come. Reported question with verb at end."
+      },
+      {
+        "id": "dutch-b1-046-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We need to save more energy.'",
+        "correctAnswer": "Wij moeten meer energie besparen.",
+        "explanation": "'Energie besparen' = to save energy. 'Meer' = more. 'Moeten' = need to. Environmental vocabulary."
+      },
+      {
+        "id": "dutch-b1-046-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I have never been to Belgium.'",
+        "correctAnswer": "Ik ben nog nooit in België geweest.",
+        "explanation": "'Nog nooit' = never yet. 'Geweest' = been. 'Zijn' takes 'zijn' as auxiliary."
+      },
+      {
+        "id": "dutch-b1-046-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He is too tired to go out tonight.'",
+        "correctAnswer": "Hij is te moe om vanavond uit te gaan.",
+        "explanation": "'Te moe om...te' = too tired to. 'Uitgaan' = to go out. 'Om...te' construction."
+      },
+      {
+        "id": "dutch-b1-046-ex-18",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The neighbours complained about the noise.'",
+        "correctAnswer": "De buren hebben geklaagd over het lawaai.",
+        "explanation": "'Klagen over' = to complain about. 'Het lawaai' = the noise. 'De buren' = the neighbours."
+      },
+      {
+        "id": "dutch-b1-046-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'He promised that he would be on time.'",
+        "options": [
+          "Hij",
+          "beloofde",
+          "dat",
+          "hij",
+          "op",
+          "tijd",
+          "zou",
+          "zijn"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "beloofde",
+          "dat",
+          "hij",
+          "op",
+          "tijd",
+          "zou",
+          "zijn"
+        ],
+        "explanation": "'Beloven dat' = to promise that. 'Op tijd zijn' = to be on time. 'Zou zijn' = would be."
+      },
+      {
+        "id": "dutch-b1-046-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'We have to separate our waste for recycling.'",
+        "options": [
+          "Wij",
+          "moeten",
+          "ons",
+          "afval",
+          "scheiden",
+          "voor",
+          "recycling"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "moeten",
+          "ons",
+          "afval",
+          "scheiden",
+          "voor",
+          "recycling"
+        ],
+        "explanation": "'Afval scheiden' = to separate waste. 'Voor recycling' = for recycling."
+      },
+      {
+        "id": "dutch-b1-046-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I go to the gym three times a week.'",
+        "options": [
+          "Ik",
+          "ga",
+          "drie",
+          "keer",
+          "per",
+          "week",
+          "naar",
+          "de",
+          "sportschool"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "ga",
+          "drie",
+          "keer",
+          "per",
+          "week",
+          "naar",
+          "de",
+          "sportschool"
+        ],
+        "explanation": "'De sportschool' = the gym. 'Drie keer per week' = three times a week."
+      },
+      {
+        "id": "dutch-b1-046-ex-22",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I need to call the plumber because the tap is leaking.'",
+        "options": [
+          "Ik",
+          "moet",
+          "de",
+          "loodgieter",
+          "bellen",
+          "omdat",
+          "de",
+          "kraan",
+          "lekt"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "moet",
+          "de",
+          "loodgieter",
+          "bellen",
+          "omdat",
+          "de",
+          "kraan",
+          "lekt"
+        ],
+        "explanation": "'De loodgieter' = the plumber. 'De kraan' = the tap. 'Lekken' = to leak."
+      },
+      {
+        "id": "dutch-b1-046-ex-23",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I think that she is coming tomorrow.'",
+        "options": [
+          "Ik",
+          "denk",
+          "dat",
+          "zij",
+          "morgen",
+          "komt"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "denk",
+          "dat",
+          "zij",
+          "morgen",
+          "komt"
+        ],
+        "explanation": "Subordinate clause with 'dat': verb 'komt' goes to the end. 'Morgen' = tomorrow."
+      },
+      {
+        "id": "dutch-b1-046-ex-24",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'He has lived in Utrecht for five years.'",
+        "options": [
+          "Hij",
+          "woont",
+          "al",
+          "vijf",
+          "jaar",
+          "in",
+          "Utrecht"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "woont",
+          "al",
+          "vijf",
+          "jaar",
+          "in",
+          "Utrecht"
+        ],
+        "explanation": "'Al vijf jaar' = for five years already. Dutch uses present tense with 'al' for ongoing situations."
+      }
+    ]
+  }
+}

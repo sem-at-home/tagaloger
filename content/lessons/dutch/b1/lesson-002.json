@@ -83,6 +83,113 @@
         ],
         "correctAnswer": "Ik heb geschreven.",
         "explanation": "'Schrijven' takes 'hebben'. Its past participle is 'geschreven' (irregular). 'Ik heb geschreven' = I have written."
+      },
+      {
+        "id": "dutch-b1-002-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct auxiliary: 'De kinderen _____ buiten gespeeld.' (The children have played outside.)",
+        "correctAnswer": "hebben",
+        "explanation": "'Spelen' takes 'hebben'. Regular past participle: 'gespeeld' (ge- + speel + d). 'De kinderen hebben buiten gespeeld' = The children have played outside."
+      },
+      {
+        "id": "dutch-b1-002-ex-10",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses the perfect tense of 'worden' (to become)?",
+        "options": [
+          "Hij heeft ziek geworden.",
+          "Hij is ziek geworden.",
+          "Hij heeft ziek worden.",
+          "Hij is ziek gewordt."
+        ],
+        "correctAnswer": "Hij is ziek geworden.",
+        "explanation": "'Worden' (to become) expresses a change of state and takes 'zijn'. Past participle: 'geworden'. 'Hij is ziek geworden' = He has become ill / He got sick."
+      },
+      {
+        "id": "dutch-b1-002-ex-11",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I have never been to Belgium.'",
+        "correctAnswer": "Ik ben nooit in België geweest.",
+        "explanation": "'Zijn' takes 'zijn' as auxiliary. 'Geweest' = been (past participle of zijn). 'Nooit' = never. 'In België' = in Belgium. Word order: negation 'nooit' comes before the past participle."
+      },
+      {
+        "id": "dutch-b1-002-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct past participle: 'Wij hebben gisteren veel _____ .' (We drank a lot yesterday.) — verb: drinken",
+        "correctAnswer": "gedronken",
+        "explanation": "'Drinken' is irregular. Past participle: 'gedronken'. 'Hebben' is the auxiliary. 'Wij hebben veel gedronken' = We drank a lot / We have drunk a lot."
+      },
+      {
+        "id": "dutch-b1-002-ex-13",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'He has lived in Amsterdam for five years.'",
+        "options": ["Hij", "heeft", "vijf", "jaar", "in", "Amsterdam", "gewoond"],
+        "correctAnswer": ["Hij", "heeft", "vijf", "jaar", "in", "Amsterdam", "gewoond"],
+        "explanation": "'Wonen' (to live/reside) takes 'hebben'. Regular past participle: 'gewoond'. 'Vijf jaar' = five years. 'Hij heeft vijf jaar in Amsterdam gewoond' = He has lived in Amsterdam for five years."
+      },
+      {
+        "id": "dutch-b1-002-ex-14",
+        "type": "multiple_choice",
+        "prompt": "What is the past participle of 'rijden' (to drive/ride)?",
+        "options": ["gereden", "gerijd", "gerijden", "gereden"],
+        "correctAnswer": "gereden",
+        "explanation": "'Rijden' is irregular. Past participle: 'gereden'. It takes 'zijn' when expressing movement: 'Hij is naar Utrecht gereden' = He drove to Utrecht."
+      },
+      {
+        "id": "dutch-b1-002-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We have bought a new house.'",
+        "correctAnswer": "Wij hebben een nieuw huis gekocht.",
+        "explanation": "'Kopen' (to buy) takes 'hebben'. Irregular past participle: 'gekocht'. 'Een nieuw huis' = a new house. 'Wij hebben gekocht' = We have bought."
+      },
+      {
+        "id": "dutch-b1-002-ex-16",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct auxiliary: 'Mijn zus _____ vorig jaar gestorven.' (My sister died last year.)",
+        "correctAnswer": "is",
+        "explanation": "'Sterven' (to die) expresses a change of state and takes 'zijn'. Past participle: 'gestorven'. 'Vorig jaar' = last year. 'Mijn zus is gestorven' = My sister has died / died."
+      },
+      {
+        "id": "dutch-b1-002-ex-17",
+        "type": "multiple_choice",
+        "prompt": "Which sentence is correct?",
+        "options": [
+          "Ik heb naar de winkel gelopen.",
+          "Ik ben naar de winkel gelopen.",
+          "Ik heb naar de winkel lopen.",
+          "Ik ben naar de winkel geloopt."
+        ],
+        "correctAnswer": "Ik ben naar de winkel gelopen.",
+        "explanation": "'Lopen' (to walk) takes 'zijn' when expressing movement from A to B. Past participle: 'gelopen'. 'Ik ben naar de winkel gelopen' = I walked to the shop."
+      },
+      {
+        "id": "dutch-b1-002-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Have you already eaten?'",
+        "options": ["Heb", "jij", "al", "gegeten"],
+        "correctAnswer": ["Heb", "jij", "al", "gegeten"],
+        "explanation": "'Heb jij al gegeten?' — In questions, the auxiliary comes first. 'Al' = already. 'Eten' takes 'hebben', past participle 'gegeten'. This is a common everyday question."
+      },
+      {
+        "id": "dutch-b1-002-ex-19",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The train has just arrived.'",
+        "correctAnswer": "De trein is net aangekomen.",
+        "explanation": "'Aankomen' (to arrive) takes 'zijn' — it is a movement verb. Past participle: 'aangekomen'. 'Net' = just. 'De trein is net aangekomen' = The train has just arrived."
+      },
+      {
+        "id": "dutch-b1-002-ex-20",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct past participle: 'Zij heeft de brief _____.' (She has sent the letter.) — verb: sturen",
+        "correctAnswer": "gestuurd",
+        "explanation": "'Sturen' is a regular verb. Stem: 'stuur'. Past participle: 'gestuurd' (ge- + stuur + d). 'Hebben' is the auxiliary. 'Zij heeft de brief gestuurd' = She has sent the letter."
+      },
+      {
+        "id": "dutch-b1-002-ex-21",
+        "type": "multiple_choice",
+        "prompt": "Which verb takes 'zijn' in the perfect tense?",
+        "options": ["koken", "groeien", "lezen", "betalen"],
+        "correctAnswer": "groeien",
+        "explanation": "'Groeien' (to grow) expresses a change of state and takes 'zijn': 'De boom is gegroeid' = The tree has grown. The others (koken, lezen, betalen) all take 'hebben'."
       }
     ]
   },

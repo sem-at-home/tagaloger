@@ -1,0 +1,291 @@
+{
+  "id": "dutch-b1-lesson-020",
+  "tier": "B1",
+  "sequence": 20,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Relative Clauses with 'die' and 'dat'",
+  "content": {
+    "introduction": "Relative clauses add information about a noun. In Dutch, you use 'die' for de-words and 'dat' for het-words. Mastering relative clauses is key to complex B1 sentences.",
+    "exercises": [
+      {
+        "id": "dutch-b1-020-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'de vakantiedagen' mean?",
+        "options": [
+          "sick days",
+          "holiday days",
+          "working days",
+          "weekends"
+        ],
+        "correctAnswer": "holiday days",
+        "explanation": "'De vakantiedagen' means holiday/vacation days. Dutch employees typically get 20-25 vakantiedagen per year."
+      },
+      {
+        "id": "dutch-b1-020-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'de magnetron' mean?",
+        "options": [
+          "the oven",
+          "the microwave",
+          "the fridge",
+          "the dishwasher"
+        ],
+        "correctAnswer": "the microwave",
+        "explanation": "'De magnetron' means the microwave. 'In de magnetron opwarmen' = to heat up in the microwave."
+      },
+      {
+        "id": "dutch-b1-020-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'de zoekmachine' mean?",
+        "options": [
+          "the social media",
+          "the search engine",
+          "the website",
+          "the browser"
+        ],
+        "correctAnswer": "the search engine",
+        "explanation": "'De zoekmachine' means the search engine. 'Zoek' = search, 'machine' = machine. Google is the most used one."
+      },
+      {
+        "id": "dutch-b1-020-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'de luchtvervuiling' mean?",
+        "options": [
+          "water pollution",
+          "air pollution",
+          "noise pollution",
+          "light pollution"
+        ],
+        "correctAnswer": "air pollution",
+        "explanation": "'De luchtvervuiling' means air pollution. 'Lucht' = air, 'vervuiling' = pollution. A concern in Dutch cities."
+      },
+      {
+        "id": "dutch-b1-020-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'zich zorgen maken' mean?",
+        "options": [
+          "to be happy",
+          "to worry",
+          "to be angry",
+          "to relax"
+        ],
+        "correctAnswer": "to worry",
+        "explanation": "'Zich zorgen maken' means to worry. 'Ik maak me zorgen over mijn examen' = I worry about my exam."
+      },
+      {
+        "id": "dutch-b1-020-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'meeting' in a professional context?",
+        "options": [
+          "de vergadering",
+          "de afspraak",
+          "het gesprek",
+          "de bijeenkomst"
+        ],
+        "correctAnswer": "de vergadering",
+        "explanation": "'De vergadering' means a formal meeting. 'Een vergadering bijwonen' = to attend a meeting."
+      },
+      {
+        "id": "dutch-b1-020-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Ik heb gisteren een nieuwe _____ gekocht. (I bought a new bicycle yesterday.)",
+        "correctAnswer": "fiets",
+        "explanation": "'De fiets' = the bicycle. 'Kopen' → 'gekocht'. Cycling is central to Dutch culture and daily life."
+      },
+      {
+        "id": "dutch-b1-020-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "De kinderen spelen in de _____. (The children are playing in the garden.)",
+        "correctAnswer": "tuin",
+        "explanation": "'De tuin' = the garden. 'Spelen in' = to play in. Many Dutch homes have a garden."
+      },
+      {
+        "id": "dutch-b1-020-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Zij werkt als _____ op een basisschool. (She works as a teacher at a primary school.)",
+        "correctAnswer": "lerares",
+        "explanation": "'De lerares' = the female teacher. 'De basisschool' = primary school. 'Als' = as (profession)."
+      },
+      {
+        "id": "dutch-b1-020-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Ik moet mijn _____ nog betalen. (I still have to pay my rent.)",
+        "correctAnswer": "huur",
+        "explanation": "'De huur' = the rent. 'Betalen' = to pay. 'Nog' = still. Important in the Dutch rental market."
+      },
+      {
+        "id": "dutch-b1-020-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "De _____ heeft mij een recept gegeven. (The doctor gave me a prescription.)",
+        "correctAnswer": "dokter",
+        "explanation": "'De dokter' = the doctor. 'Een recept geven' = to give a prescription. 'Gegeven' = past participle of 'geven'."
+      },
+      {
+        "id": "dutch-b1-020-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Wij hebben een _____ gereserveerd in het restaurant. (We reserved a table at the restaurant.)",
+        "correctAnswer": "tafel",
+        "explanation": "'Een tafel reserveren' = to reserve a table. 'In het restaurant' = at the restaurant."
+      },
+      {
+        "id": "dutch-b1-020-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I have been living in the Netherlands for two years.'",
+        "correctAnswer": "Ik woon al twee jaar in Nederland.",
+        "explanation": "'Al twee jaar' = for two years already. Dutch uses present tense with 'al' for ongoing situations."
+      },
+      {
+        "id": "dutch-b1-020-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She would like to work part-time.'",
+        "correctAnswer": "Zij wil graag parttime werken.",
+        "explanation": "'Parttime werken' = to work part-time. 'Wil graag' = would like to. Infinitive at end after modal."
+      },
+      {
+        "id": "dutch-b1-020-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We have to leave before eight o'clock.'",
+        "correctAnswer": "Wij moeten voor acht uur vertrekken.",
+        "explanation": "'Moeten' = must. 'Voor acht uur' = before eight. 'Vertrekken' = to leave. Infinitive at end."
+      },
+      {
+        "id": "dutch-b1-020-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The children are playing outside because the weather is nice.'",
+        "correctAnswer": "De kinderen spelen buiten omdat het mooi weer is.",
+        "explanation": "'Buiten spelen' = to play outside. 'Omdat' = because (subordinating). Verb at end in subordinate clause."
+      },
+      {
+        "id": "dutch-b1-020-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Can you help me with my homework?'",
+        "correctAnswer": "Kun je mij helpen met mijn huiswerk?",
+        "explanation": "'Kunnen' = can. 'Helpen met' = to help with. 'Huiswerk' = homework. Question: verb first."
+      },
+      {
+        "id": "dutch-b1-020-ex-18",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I think that he is right.'",
+        "correctAnswer": "Ik denk dat hij gelijk heeft.",
+        "explanation": "'Denken dat' = to think that. 'Gelijk hebben' = to be right. 'Heeft' goes to end in subordinate clause."
+      },
+      {
+        "id": "dutch-b1-020-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I am saving money to buy a new car.'",
+        "options": [
+          "Ik",
+          "spaar",
+          "geld",
+          "om",
+          "een",
+          "nieuwe",
+          "auto",
+          "te",
+          "kopen"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "spaar",
+          "geld",
+          "om",
+          "een",
+          "nieuwe",
+          "auto",
+          "te",
+          "kopen"
+        ],
+        "explanation": "'Sparen' = to save. 'Om...te kopen' = in order to buy. Purpose construction."
+      },
+      {
+        "id": "dutch-b1-020-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'She works at a hospital in Amsterdam.'",
+        "options": [
+          "Zij",
+          "werkt",
+          "in",
+          "een",
+          "ziekenhuis",
+          "in",
+          "Amsterdam"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "werkt",
+          "in",
+          "een",
+          "ziekenhuis",
+          "in",
+          "Amsterdam"
+        ],
+        "explanation": "'Werken in' = to work in/at. 'Een ziekenhuis' = a hospital."
+      },
+      {
+        "id": "dutch-b1-020-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Tomorrow I have an important meeting at work.'",
+        "options": [
+          "Morgen",
+          "heb",
+          "ik",
+          "een",
+          "belangrijke",
+          "vergadering",
+          "op",
+          "het",
+          "werk"
+        ],
+        "correctAnswer": [
+          "Morgen",
+          "heb",
+          "ik",
+          "een",
+          "belangrijke",
+          "vergadering",
+          "op",
+          "het",
+          "werk"
+        ],
+        "explanation": "Inversion after 'morgen': 'heb ik'. 'Belangrijke vergadering' = important meeting."
+      },
+      {
+        "id": "dutch-b1-020-ex-22",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'We have been waiting for the bus for half an hour.'",
+        "options": [
+          "Wij",
+          "wachten",
+          "al",
+          "een",
+          "half",
+          "uur",
+          "op",
+          "de",
+          "bus"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "wachten",
+          "al",
+          "een",
+          "half",
+          "uur",
+          "op",
+          "de",
+          "bus"
+        ],
+        "explanation": "'Wachten op' = to wait for. 'Al een half uur' = for half an hour already."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Dutch relative pronouns: use 'die' for de-words (common gender) and plural nouns, use 'dat' for het-words (neuter gender). In the relative clause, the verb goes to the end. For prepositions, use 'waar' + preposition: 'Het huis waar ik in woon' or 'Het huis waarin ik woon'. 'Wie' is used for people after prepositions: 'De man met wie ik sprak'.",
+    "examples": [
+      "De vrouw die naast mij woont, is lerares. (The woman who lives next to me is a teacher — 'die' for de-word)",
+      "Het boek dat op tafel ligt, is van mij. (The book that is on the table is mine — 'dat' for het-word)",
+      "De stad waar ik ben geboren, is klein. (The city where I was born is small — 'waar' for location)"
+    ]
+  }
+}

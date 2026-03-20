@@ -1,0 +1,225 @@
+{
+  "id": "a2-lesson-050",
+  "tier": "A2",
+  "sequence": 50,
+  "type": "conversation",
+  "title": "Asking About the Time",
+  "content": {
+    "introduction": "Telling time is an essential everyday skill. This lesson teaches you how to ask about and tell the time in Tagalog including both the Spanish-derived and native number systems.",
+    "exercises": [
+      {
+        "id": "a2-050-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'oras' mean in English?",
+        "explanation": "'oras' means time/hour. anong oras na means what time.",
+        "options": [
+          "eight o clock",
+          "twelve o clock",
+          "time/hour",
+          "o clock"
+        ],
+        "correctAnswer": "time/hour"
+      },
+      {
+        "id": "a2-050-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'o clock': 'Ang _____ ay importante.'",
+        "explanation": "'alas' means o clock in Tagalog. from Spanish a las.",
+        "correctAnswer": "alas"
+      },
+      {
+        "id": "a2-050-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'alas-otso'",
+        "explanation": "'alas-otso' translates to 'eight o clock' in English. Spanish number for time.",
+        "correctAnswer": "eight o clock"
+      },
+      {
+        "id": "a2-050-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'twelve o clock'.",
+        "explanation": "The correct arrangement means 'twelve o clock' in Tagalog. noon or midnight.",
+        "options": [
+          "alas",
+          "dose"
+        ],
+        "correctAnswer": [
+          "alas",
+          "dose"
+        ]
+      },
+      {
+        "id": "a2-050-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'tanghali' mean in English?",
+        "explanation": "'tanghali' means noon. middle of the day.",
+        "options": [
+          "noon",
+          "afternoon",
+          "evening/night",
+          "morning"
+        ],
+        "correctAnswer": "noon"
+      },
+      {
+        "id": "a2-050-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'morning': 'Ang _____ ay importante.'",
+        "explanation": "'umaga' means morning in Tagalog. magandang umaga means good morning.",
+        "correctAnswer": "umaga"
+      },
+      {
+        "id": "a2-050-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'afternoon'",
+        "explanation": "'afternoon' translates to 'hapon' in Tagalog. after noon.",
+        "correctAnswer": "hapon"
+      },
+      {
+        "id": "a2-050-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'evening/night'.",
+        "explanation": "The correct arrangement means 'evening/night' in Tagalog. magandang gabi means good evening.",
+        "options": [
+          "gabi",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "gabi",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-050-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'hatinggabi' mean in English?",
+        "explanation": "'hatinggabi' means midnight. middle of the night.",
+        "options": [
+          "midnight",
+          "half",
+          "second",
+          "minute"
+        ],
+        "correctAnswer": "midnight"
+      },
+      {
+        "id": "a2-050-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'minute': 'Ang _____ ay importante.'",
+        "explanation": "'minuto' means minute in Tagalog. from Spanish minuto.",
+        "correctAnswer": "minuto"
+      },
+      {
+        "id": "a2-050-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'segundo'",
+        "explanation": "'segundo' translates to 'second' in English. from Spanish segundo.",
+        "correctAnswer": "second"
+      },
+      {
+        "id": "a2-050-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'half'.",
+        "explanation": "The correct arrangement means 'half' in Tagalog. alas-dos y medya means two thirty.",
+        "options": [
+          "ito",
+          "ay",
+          "kalahati"
+        ],
+        "correctAnswer": [
+          "kalahati",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-050-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'maaga' mean in English?",
+        "explanation": "'maaga' means early. maaga pa means still early.",
+        "options": [
+          "exactly",
+          "approximately",
+          "early",
+          "late"
+        ],
+        "correctAnswer": "early"
+      },
+      {
+        "id": "a2-050-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'late': 'Ang _____ ay importante.'",
+        "explanation": "'huli' means late in Tagalog. nahuli means was late.",
+        "correctAnswer": "huli"
+      },
+      {
+        "id": "a2-050-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'exactly'",
+        "explanation": "'exactly' translates to 'eksaktong' in Tagalog. eksaktong alas-tres means exactly three.",
+        "correctAnswer": "eksaktong"
+      },
+      {
+        "id": "a2-050-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'approximately'.",
+        "explanation": "The correct arrangement means 'approximately' in Tagalog. mga alas-tres means around three.",
+        "options": [
+          "mga",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "mga",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-050-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'bago' mean in English?",
+        "explanation": "'bago' means before. bago mag-alas-tres means before three.",
+        "options": [
+          "before",
+          "now",
+          "later",
+          "after"
+        ],
+        "correctAnswer": "before"
+      },
+      {
+        "id": "a2-050-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'after': 'Ang _____ ay importante.'",
+        "explanation": "'pagkatapos' means after in Tagalog. pagkatapos ng alas-tres means after three.",
+        "correctAnswer": "pagkatapos"
+      },
+      {
+        "id": "a2-050-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'ngayon'",
+        "explanation": "'ngayon' translates to 'now' in English. anong oras ngayon means what time now.",
+        "correctAnswer": "now"
+      },
+      {
+        "id": "a2-050-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'later'.",
+        "explanation": "The correct arrangement means 'later' in Tagalog. mamaya na means later.",
+        "options": [
+          "mamaya",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "mamaya",
+          "ay",
+          "ito"
+        ]
+      }
+    ]
+  }
+}

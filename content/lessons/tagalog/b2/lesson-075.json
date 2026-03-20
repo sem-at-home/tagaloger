@@ -1,0 +1,362 @@
+{
+  "id": "b2-lesson-075",
+  "tier": "B2",
+  "sequence": 75,
+  "type": "vocabulary",
+  "title": "Ethics and Moral Philosophy",
+  "content": {
+    "introduction": "This lesson covers B2-level ethics and moral philosophy in Tagalog. You will learn formal vocabulary used in professional, academic, and official contexts. Understanding these terms is essential for advanced communication in Filipino.",
+    "vocabularyNotes": [
+      {
+        "word": "etika",
+        "note": "Ethics or the branch of philosophy that deals with moral principles governing human conduct and behavior",
+        "relatedWords": [
+          "moralidad",
+          "kabutihan",
+          "kagandahang-asal"
+        ]
+      },
+      {
+        "word": "tungkulin",
+        "note": "Duty or moral obligation to perform certain actions based on ethical principles and social responsibility",
+        "relatedWords": [
+          "obligasyon",
+          "responsibilidad",
+          "gawain"
+        ]
+      },
+      {
+        "word": "karapatan",
+        "note": "Right or a moral or legal entitlement to have or do something guaranteed by law or ethical principles",
+        "relatedWords": [
+          "pribilehiyo",
+          "kalayaan",
+          "kapangyarihan"
+        ]
+      },
+      {
+        "word": "konsensiya",
+        "note": "Conscience or the inner sense of right and wrong that guides moral decisions and ethical behavior",
+        "relatedWords": [
+          "budhi",
+          "puso",
+          "isip"
+        ]
+      },
+      {
+        "word": "integridad",
+        "note": "Integrity or the quality of being honest and having strong moral principles that guide all actions",
+        "relatedWords": [
+          "katapatan",
+          "dangal",
+          "kadalisayan"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "b2-075-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'etika' mean in formal Tagalog?",
+        "options": [
+          "Right",
+          "Duty",
+          "Conscience",
+          "Ethics"
+        ],
+        "correctAnswer": "Ethics",
+        "explanation": "'etika' — Ethics or the branch of philosophy that deals with moral principles governing human conduct and behavior"
+      },
+      {
+        "id": "b2-075-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'tungkulin' mean in formal Tagalog?",
+        "options": [
+          "Right",
+          "Ethics",
+          "Conscience",
+          "Duty"
+        ],
+        "correctAnswer": "Duty",
+        "explanation": "'tungkulin' — Duty or moral obligation to perform certain actions based on ethical principles and social responsibility"
+      },
+      {
+        "id": "b2-075-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'karapatan' mean in formal Tagalog?",
+        "options": [
+          "Right",
+          "Ethics",
+          "Duty",
+          "Conscience"
+        ],
+        "correctAnswer": "Right",
+        "explanation": "'karapatan' — Right or a moral or legal entitlement to have or do something guaranteed by law or ethical principles"
+      },
+      {
+        "id": "b2-075-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'konsensiya' mean in formal Tagalog?",
+        "options": [
+          "Right",
+          "Conscience",
+          "Duty",
+          "Ethics"
+        ],
+        "correctAnswer": "Conscience",
+        "explanation": "'konsensiya' — Conscience or the inner sense of right and wrong that guides moral decisions and ethical behavior"
+      },
+      {
+        "id": "b2-075-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'integridad' mean in formal Tagalog?",
+        "options": [
+          "Integrity",
+          "Duty",
+          "Ethics",
+          "Right"
+        ],
+        "correctAnswer": "Integrity",
+        "explanation": "'integridad' — Integrity or the quality of being honest and having strong moral principles that guide all actions"
+      },
+      {
+        "id": "b2-075-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay nagtuturo ng tamang pag-uugali sa lipunan.' (Ethics teaches proper behavior in society.)",
+        "correctAnswer": "etika",
+        "explanation": "'etika' — Ethics or the branch of philosophy that deals with moral principles governing hu. The complete sentence is: 'Ang etika ay nagtuturo ng tamang pag-uugali sa lipunan.'"
+      },
+      {
+        "id": "b2-075-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ng bawat mamamayan ay sumunod sa batas.' (The duty of every citizen is to follow the law.)",
+        "correctAnswer": "tungkulin",
+        "explanation": "'tungkulin' — Duty or moral obligation to perform certain actions based on ethical principles . The complete sentence is: 'Ang tungkulin ng bawat mamamayan ay sumunod sa batas.'"
+      },
+      {
+        "id": "b2-075-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ng tao ay dapat igalang ng lahat.' (Human rights must be respected by everyone.)",
+        "correctAnswer": "karapatan",
+        "explanation": "'karapatan' — Right or a moral or legal entitlement to have or do something guaranteed by law . The complete sentence is: 'Ang karapatan ng tao ay dapat igalang ng lahat.'"
+      },
+      {
+        "id": "b2-075-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay gabay sa paggawa ng tamang desisyon.' (Conscience is a guide in making the right decisions.)",
+        "correctAnswer": "konsensiya",
+        "explanation": "'konsensiya' — Conscience or the inner sense of right and wrong that guides moral decisions and. The complete sentence is: 'Ang konsensiya ay gabay sa paggawa ng tamang desisyon.'"
+      },
+      {
+        "id": "b2-075-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay mahalaga sa pagbuo ng tiwala sa lipunan.' (Integrity is important in building trust in society.)",
+        "correctAnswer": "integridad",
+        "explanation": "'integridad' — Integrity or the quality of being honest and having strong moral principles that. The complete sentence is: 'Ang integridad ay mahalaga sa pagbuo ng tiwala sa lipunan.'"
+      },
+      {
+        "id": "b2-075-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang etika ay nagtuturo ng tamang pag-uugali sa lipunan.'",
+        "correctAnswer": "Ethics teaches proper behavior in society.",
+        "explanation": "Translation: 'Ang etika ay nagtuturo ng tamang pag-uugali sa lipunan.' means 'Ethics teaches proper behavior in society.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-075-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang tungkulin ng bawat mamamayan ay sumunod sa batas.'",
+        "correctAnswer": "The duty of every citizen is to follow the law.",
+        "explanation": "Translation: 'Ang tungkulin ng bawat mamamayan ay sumunod sa batas.' means 'The duty of every citizen is to follow the law.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-075-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang karapatan ng tao ay dapat igalang ng lahat.'",
+        "correctAnswer": "Human rights must be respected by everyone.",
+        "explanation": "Translation: 'Ang karapatan ng tao ay dapat igalang ng lahat.' means 'Human rights must be respected by everyone.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-075-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang konsensiya ay gabay sa paggawa ng tamang desisyon.'",
+        "correctAnswer": "Conscience is a guide in making the right decisions.",
+        "explanation": "Translation: 'Ang konsensiya ay gabay sa paggawa ng tamang desisyon.' means 'Conscience is a guide in making the right decisions.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-075-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang integridad ay mahalaga sa pagbuo ng tiwala sa lipunan.'",
+        "correctAnswer": "Integrity is important in building trust in society.",
+        "explanation": "Translation: 'Ang integridad ay mahalaga sa pagbuo ng tiwala sa lipunan.' means 'Integrity is important in building trust in society.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-075-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Ethics teaches proper behavior in society.'",
+        "options": [
+          "ng",
+          "tamang",
+          "Ang",
+          "pag-uugali",
+          "ay",
+          "etika",
+          "lipunan",
+          "sa",
+          "nagtuturo"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "etika",
+          "ay",
+          "nagtuturo",
+          "ng",
+          "tamang",
+          "pag-uugali",
+          "sa",
+          "lipunan"
+        ],
+        "explanation": "The correct sentence is: 'Ang etika ay nagtuturo ng tamang pag-uugali sa lipunan.' — Ethics teaches proper behavior in society.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-075-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The duty of every citizen is to follow the law.'",
+        "options": [
+          "sa",
+          "tungkulin",
+          "batas",
+          "ay",
+          "sumunod",
+          "Ang",
+          "ng",
+          "mamamayan",
+          "bawat"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "tungkulin",
+          "ng",
+          "bawat",
+          "mamamayan",
+          "ay",
+          "sumunod",
+          "sa",
+          "batas"
+        ],
+        "explanation": "The correct sentence is: 'Ang tungkulin ng bawat mamamayan ay sumunod sa batas.' — The duty of every citizen is to follow the law.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-075-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Human rights must be respected by everyone.'",
+        "options": [
+          "ay",
+          "lahat",
+          "tao",
+          "Ang",
+          "karapatan",
+          "ng",
+          "igalang",
+          "dapat",
+          "ng"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "karapatan",
+          "ng",
+          "tao",
+          "ay",
+          "dapat",
+          "igalang",
+          "ng",
+          "lahat"
+        ],
+        "explanation": "The correct sentence is: 'Ang karapatan ng tao ay dapat igalang ng lahat.' — Human rights must be respected by everyone.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-075-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Conscience is a guide in making the right decisions.'",
+        "options": [
+          "desisyon",
+          "paggawa",
+          "gabay",
+          "sa",
+          "ay",
+          "ng",
+          "Ang",
+          "konsensiya",
+          "tamang"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "konsensiya",
+          "ay",
+          "gabay",
+          "sa",
+          "paggawa",
+          "ng",
+          "tamang",
+          "desisyon"
+        ],
+        "explanation": "The correct sentence is: 'Ang konsensiya ay gabay sa paggawa ng tamang desisyon.' — Conscience is a guide in making the right decisions.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-075-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Integrity is important in building trust in society.'",
+        "options": [
+          "Ang",
+          "integridad",
+          "sa",
+          "mahalaga",
+          "ng",
+          "sa",
+          "tiwala",
+          "ay",
+          "lipunan",
+          "pagbuo"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "integridad",
+          "ay",
+          "mahalaga",
+          "sa",
+          "pagbuo",
+          "ng",
+          "tiwala",
+          "sa",
+          "lipunan"
+        ],
+        "explanation": "The correct sentence is: 'Ang integridad ay mahalaga sa pagbuo ng tiwala sa lipunan.' — Integrity is important in building trust in society.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-075-ex-21",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'karapatan'?",
+        "options": [
+          "etika",
+          "tungkulin",
+          "pribilehiyo",
+          "konsensiya"
+        ],
+        "correctAnswer": "pribilehiyo",
+        "explanation": "'pribilehiyo' is related to 'karapatan'. Right or a moral or legal entitlement to have or do somethin. Related words include: pribilehiyo, kalayaan, kapangyarihan."
+      },
+      {
+        "id": "b2-075-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'konsensiya'?",
+        "options": [
+          "budhi",
+          "etika",
+          "karapatan",
+          "tungkulin"
+        ],
+        "correctAnswer": "budhi",
+        "explanation": "'budhi' is related to 'konsensiya'. Conscience or the inner sense of right and wrong that guides. Related words include: budhi, puso, isip."
+      }
+    ]
+  }
+}

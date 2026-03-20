@@ -1,0 +1,297 @@
+{
+  "id": "dutch-b1-lesson-032",
+  "tier": "B1",
+  "sequence": 32,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Passive Voice: worden and zijn",
+  "content": {
+    "introduction": "The Dutch passive voice is formed with 'worden' (present/imperfect) or 'zijn' (perfect). This lesson practises transforming active sentences into passive ones at B1 level.",
+    "exercises": [
+      {
+        "id": "dutch-b1-032-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'de belasting' mean?",
+        "options": [
+          "the salary",
+          "the tax",
+          "the fine",
+          "the discount"
+        ],
+        "correctAnswer": "the tax",
+        "explanation": "'De belasting' means tax. 'Belasting betalen' = to pay tax. 'De Belastingdienst' = the Dutch Tax Authority."
+      },
+      {
+        "id": "dutch-b1-032-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'het schilderij' mean?",
+        "options": [
+          "the sculpture",
+          "the painting",
+          "the photograph",
+          "the drawing"
+        ],
+        "correctAnswer": "the painting",
+        "explanation": "'Het schilderij' means the painting. The Netherlands is famous for paintings by Rembrandt and Vermeer."
+      },
+      {
+        "id": "dutch-b1-032-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'exhibition'?",
+        "options": [
+          "de tentoonstelling",
+          "de voorstelling",
+          "de verzameling",
+          "de galerie"
+        ],
+        "correctAnswer": "de tentoonstelling",
+        "explanation": "'De tentoonstelling' means exhibition. 'Een tentoonstelling bezoeken' = to visit an exhibition."
+      },
+      {
+        "id": "dutch-b1-032-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'gezellig' mean?",
+        "options": [
+          "boring",
+          "cosy/convivial",
+          "expensive",
+          "traditional"
+        ],
+        "correctAnswer": "cosy/convivial",
+        "explanation": "'Gezellig' is a uniquely Dutch concept meaning cosy, convivial, or pleasant. Untranslatable but essential!"
+      },
+      {
+        "id": "dutch-b1-032-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'teleurgesteld' mean?",
+        "options": [
+          "excited",
+          "disappointed",
+          "relieved",
+          "confused"
+        ],
+        "correctAnswer": "disappointed",
+        "explanation": "'Teleurgesteld' means disappointed. 'Ik ben teleurgesteld in het resultaat' = I am disappointed in the result."
+      },
+      {
+        "id": "dutch-b1-032-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'proud'?",
+        "options": [
+          "trots",
+          "boos",
+          "bang",
+          "blij"
+        ],
+        "correctAnswer": "trots",
+        "explanation": "'Trots' means proud. 'Ik ben trots op je' = I am proud of you. 'Trots zijn op' = to be proud of."
+      },
+      {
+        "id": "dutch-b1-032-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Ik heb gisteren een nieuwe _____ gekocht. (I bought a new bicycle yesterday.)",
+        "correctAnswer": "fiets",
+        "explanation": "'De fiets' = the bicycle. 'Kopen' → 'gekocht'. Cycling is central to Dutch culture and daily life."
+      },
+      {
+        "id": "dutch-b1-032-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "De kinderen spelen in de _____. (The children are playing in the garden.)",
+        "correctAnswer": "tuin",
+        "explanation": "'De tuin' = the garden. 'Spelen in' = to play in. Many Dutch homes have a garden."
+      },
+      {
+        "id": "dutch-b1-032-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Zij werkt als _____ op een basisschool. (She works as a teacher at a primary school.)",
+        "correctAnswer": "lerares",
+        "explanation": "'De lerares' = the female teacher. 'De basisschool' = primary school. 'Als' = as (profession)."
+      },
+      {
+        "id": "dutch-b1-032-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Ik moet mijn _____ nog betalen. (I still have to pay my rent.)",
+        "correctAnswer": "huur",
+        "explanation": "'De huur' = the rent. 'Betalen' = to pay. 'Nog' = still. Important in the Dutch rental market."
+      },
+      {
+        "id": "dutch-b1-032-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "De _____ heeft mij een recept gegeven. (The doctor gave me a prescription.)",
+        "correctAnswer": "dokter",
+        "explanation": "'De dokter' = the doctor. 'Een recept geven' = to give a prescription. 'Gegeven' = past participle of 'geven'."
+      },
+      {
+        "id": "dutch-b1-032-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Wij hebben een _____ gereserveerd in het restaurant. (We reserved a table at the restaurant.)",
+        "correctAnswer": "tafel",
+        "explanation": "'Een tafel reserveren' = to reserve a table. 'In het restaurant' = at the restaurant."
+      },
+      {
+        "id": "dutch-b1-032-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'They moved to Amsterdam last month.'",
+        "correctAnswer": "Zij zijn vorige maand naar Amsterdam verhuisd.",
+        "explanation": "'Verhuizen' = to move (house). Takes 'zijn'. Past participle: 'verhuisd'. 'Vorige maand' = last month."
+      },
+      {
+        "id": "dutch-b1-032-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I am looking for a job in marketing.'",
+        "correctAnswer": "Ik zoek een baan in de marketing.",
+        "explanation": "'Zoeken' = to look for. 'Een baan' = a job. 'In de marketing' = in marketing."
+      },
+      {
+        "id": "dutch-b1-032-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The meeting has been postponed to next week.'",
+        "correctAnswer": "De vergadering is uitgesteld naar volgende week.",
+        "explanation": "'Uitstellen' = to postpone. Passive: 'is uitgesteld'. 'Volgende week' = next week."
+      },
+      {
+        "id": "dutch-b1-032-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She speaks three languages fluently.'",
+        "correctAnswer": "Zij spreekt drie talen vloeiend.",
+        "explanation": "'Spreken' = to speak. 'Talen' = languages. 'Vloeiend' = fluently. Multilingualism is common."
+      },
+      {
+        "id": "dutch-b1-032-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I would like to make a reservation for two people.'",
+        "correctAnswer": "Ik wil graag een reservering maken voor twee personen.",
+        "explanation": "'Een reservering maken' = to make a reservation. 'Voor twee personen' = for two people."
+      },
+      {
+        "id": "dutch-b1-032-ex-18",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He has been working here since January.'",
+        "correctAnswer": "Hij werkt hier sinds januari.",
+        "explanation": "'Sinds' = since. Dutch uses present tense with 'sinds' for ongoing situations."
+      },
+      {
+        "id": "dutch-b1-032-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Because of the rain, the match has been cancelled.'",
+        "options": [
+          "Vanwege",
+          "de",
+          "regen",
+          "is",
+          "de",
+          "wedstrijd",
+          "afgelast"
+        ],
+        "correctAnswer": [
+          "Vanwege",
+          "de",
+          "regen",
+          "is",
+          "de",
+          "wedstrijd",
+          "afgelast"
+        ],
+        "explanation": "'Vanwege' = because of. 'Afgelasten' = to cancel (event). Passive: 'is afgelast'."
+      },
+      {
+        "id": "dutch-b1-032-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'She applied for a new position at the company.'",
+        "options": [
+          "Zij",
+          "heeft",
+          "gesolliciteerd",
+          "naar",
+          "een",
+          "nieuwe",
+          "functie",
+          "bij",
+          "het",
+          "bedrijf"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "heeft",
+          "gesolliciteerd",
+          "naar",
+          "een",
+          "nieuwe",
+          "functie",
+          "bij",
+          "het",
+          "bedrijf"
+        ],
+        "explanation": "'Solliciteren naar' = to apply for. 'Een nieuwe functie' = a new position."
+      },
+      {
+        "id": "dutch-b1-032-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Yesterday I met an old friend in the city centre.'",
+        "options": [
+          "Gisteren",
+          "heb",
+          "ik",
+          "een",
+          "oude",
+          "vriend",
+          "in",
+          "het",
+          "centrum",
+          "ontmoet"
+        ],
+        "correctAnswer": [
+          "Gisteren",
+          "heb",
+          "ik",
+          "een",
+          "oude",
+          "vriend",
+          "in",
+          "het",
+          "centrum",
+          "ontmoet"
+        ],
+        "explanation": "Inversion after 'gisteren'. 'Ontmoeten' = to meet. 'Het centrum' = city centre."
+      },
+      {
+        "id": "dutch-b1-032-ex-22",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'It is important to speak Dutch at work.'",
+        "options": [
+          "Het",
+          "is",
+          "belangrijk",
+          "om",
+          "op",
+          "het",
+          "werk",
+          "Nederlands",
+          "te",
+          "spreken"
+        ],
+        "correctAnswer": [
+          "Het",
+          "is",
+          "belangrijk",
+          "om",
+          "op",
+          "het",
+          "werk",
+          "Nederlands",
+          "te",
+          "spreken"
+        ],
+        "explanation": "'Het is belangrijk om...te' = it is important to. 'Nederlands spreken' = to speak Dutch."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Present passive: subject + 'worden' + past participle. 'Het huis wordt gebouwd'. Past passive: subject + 'werd/werden' + past participle. Perfect passive: subject + 'is/zijn' + past participle. 'Het huis is gebouwd'. The agent is introduced with 'door': 'Het boek werd geschreven door de auteur'. In subordinate clauses, word order changes accordingly.",
+    "examples": [
+      "De brief wordt morgen verstuurd. (The letter will be sent tomorrow — present passive)",
+      "Het museum werd in 1885 geopend. (The museum was opened in 1885 — past passive)",
+      "De auto is gerepareerd door de monteur. (The car has been repaired by the mechanic — perfect passive)"
+    ]
+  }
+}

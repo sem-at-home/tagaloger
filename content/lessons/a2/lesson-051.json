@@ -1,0 +1,264 @@
+{
+  "id": "a2-lesson-051",
+  "tier": "A2",
+  "sequence": 51,
+  "type": "vocabulary",
+  "title": "Days Months and Dates",
+  "content": {
+    "introduction": "Knowing days and months is essential for making plans and appointments. This lesson covers the Tagalog words for days of the week months of the year and how to express dates.",
+    "exercises": [
+      {
+        "id": "a2-051-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'Lunes' mean in English?",
+        "explanation": "'Lunes' means Monday. from Spanish lunes.",
+        "options": [
+          "Wednesday",
+          "Thursday",
+          "Monday",
+          "Tuesday"
+        ],
+        "correctAnswer": "Monday"
+      },
+      {
+        "id": "a2-051-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'Tuesday': 'Ang _____ ay importante.'",
+        "explanation": "'Martes' means Tuesday in Tagalog. from Spanish martes.",
+        "correctAnswer": "Martes"
+      },
+      {
+        "id": "a2-051-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'Miyerkules'",
+        "explanation": "'Miyerkules' translates to 'Wednesday' in English. from Spanish miercoles.",
+        "correctAnswer": "Wednesday"
+      },
+      {
+        "id": "a2-051-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'Thursday'.",
+        "explanation": "The correct arrangement means 'Thursday' in Tagalog. from Spanish jueves.",
+        "options": [
+          "Huwebes",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "Huwebes",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-051-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'Biyernes' mean in English?",
+        "explanation": "'Biyernes' means Friday. from Spanish viernes.",
+        "options": [
+          "Friday",
+          "Sunday",
+          "January",
+          "Saturday"
+        ],
+        "correctAnswer": "Friday"
+      },
+      {
+        "id": "a2-051-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'Saturday': 'Ang _____ ay importante.'",
+        "explanation": "'Sabado' means Saturday in Tagalog. from Spanish sabado.",
+        "correctAnswer": "Sabado"
+      },
+      {
+        "id": "a2-051-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'Sunday'",
+        "explanation": "'Sunday' translates to 'Linggo' in Tagalog. also means week.",
+        "correctAnswer": "Linggo"
+      },
+      {
+        "id": "a2-051-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'January'.",
+        "explanation": "The correct arrangement means 'January' in Tagalog. from Spanish enero.",
+        "options": [
+          "Enero",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "Enero",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-051-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'Pebrero' mean in English?",
+        "explanation": "'Pebrero' means February. from Spanish febrero.",
+        "options": [
+          "February",
+          "May",
+          "April",
+          "March"
+        ],
+        "correctAnswer": "February"
+      },
+      {
+        "id": "a2-051-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'March': 'Ang _____ ay importante.'",
+        "explanation": "'Marso' means March in Tagalog. from Spanish marzo.",
+        "correctAnswer": "Marso"
+      },
+      {
+        "id": "a2-051-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'Abril'",
+        "explanation": "'Abril' translates to 'April' in English. from Spanish abril.",
+        "correctAnswer": "April"
+      },
+      {
+        "id": "a2-051-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'May'.",
+        "explanation": "The correct arrangement means 'May' in Tagalog. from Spanish mayo.",
+        "options": [
+          "ito",
+          "ay",
+          "Mayo"
+        ],
+        "correctAnswer": [
+          "Mayo",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-051-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'Hunyo' mean in English?",
+        "explanation": "'Hunyo' means June. from Spanish junio.",
+        "options": [
+          "August",
+          "September",
+          "June",
+          "July"
+        ],
+        "correctAnswer": "June"
+      },
+      {
+        "id": "a2-051-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'July': 'Ang _____ ay importante.'",
+        "explanation": "'Hulyo' means July in Tagalog. from Spanish julio.",
+        "correctAnswer": "Hulyo"
+      },
+      {
+        "id": "a2-051-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'August'",
+        "explanation": "'August' translates to 'Agosto' in Tagalog. from Spanish agosto.",
+        "correctAnswer": "Agosto"
+      },
+      {
+        "id": "a2-051-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'September'.",
+        "explanation": "The correct arrangement means 'September' in Tagalog. from Spanish septiembre.",
+        "options": [
+          "Setyembre",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "Setyembre",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-051-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'Oktubre' mean in English?",
+        "explanation": "'Oktubre' means October. from Spanish octubre.",
+        "options": [
+          "October",
+          "December",
+          "date",
+          "November"
+        ],
+        "correctAnswer": "October"
+      },
+      {
+        "id": "a2-051-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'November': 'Ang _____ ay importante.'",
+        "explanation": "'Nobyembre' means November in Tagalog. from Spanish noviembre.",
+        "correctAnswer": "Nobyembre"
+      },
+      {
+        "id": "a2-051-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'Disyembre'",
+        "explanation": "'Disyembre' translates to 'December' in English. from Spanish diciembre.",
+        "correctAnswer": "December"
+      },
+      {
+        "id": "a2-051-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'date'.",
+        "explanation": "The correct arrangement means 'date' in Tagalog. from Spanish fecha.",
+        "options": [
+          "petsa",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "petsa",
+          "ay",
+          "ito"
+        ]
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "Lunes",
+        "note": "Means Monday from Spanish lunes. The days of the week in Tagalog are all borrowed from Spanish language.",
+        "relatedWords": [
+          "Martes",
+          "Miyerkules",
+          "Huwebes"
+        ]
+      },
+      {
+        "word": "buwan",
+        "note": "Means month or moon. Buwan can refer to both the celestial body and the calendar month depending on context.",
+        "relatedWords": [
+          "Enero",
+          "Pebrero",
+          "Marso"
+        ]
+      },
+      {
+        "word": "taon",
+        "note": "Means year. Bagong taon means new year. Ilang taon ka na means how old are you (how many years are you).",
+        "relatedWords": [
+          "bagong taon",
+          "dekada"
+        ]
+      },
+      {
+        "word": "petsa",
+        "note": "Means date from Spanish fecha. Anong petsa ngayon means what is the date today. Used for calendar dates.",
+        "relatedWords": [
+          "araw",
+          "buwan",
+          "taon"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "id": "dutch-a2-lesson-048",
+  "tier": "A2",
+  "sequence": 48,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Adjective Endings",
+  "content": {
+    "introduction": "In this lesson you will learn about Dutch adjective endings. Whether an adjective gets an -e ending depends on the article and the gender of the noun. This is one of the most important grammar rules in Dutch.",
+    "exercises": [
+      {
+        "id": "dutch-a2-048-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'friend' in Dutch?",
+        "options": [
+          "vriend",
+          "broer",
+          "buur",
+          "leraar"
+        ],
+        "correctAnswer": "vriend",
+        "explanation": "'Vriend' means friend (male). The female form is vriendin."
+      },
+      {
+        "id": "dutch-a2-048-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is 'stad' in English?",
+        "options": [
+          "Village",
+          "Country",
+          "City",
+          "Street"
+        ],
+        "correctAnswer": "City",
+        "explanation": "'Stad' means city. De stad uses the common article de. Amsterdam is the largest stad."
+      },
+      {
+        "id": "dutch-a2-048-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to sleep' in Dutch?",
+        "options": [
+          "eten",
+          "werken",
+          "slapen",
+          "lopen"
+        ],
+        "correctAnswer": "slapen",
+        "explanation": "'Slapen' means to sleep. Ik slaap, jij slaapt, hij slaapt."
+      },
+      {
+        "id": "dutch-a2-048-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'nieuw' mean?",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Small"
+        ],
+        "correctAnswer": "New",
+        "explanation": "'Nieuw' means new. The opposite is oud (old)."
+      },
+      {
+        "id": "dutch-a2-048-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'street' in Dutch?",
+        "options": [
+          "straat",
+          "plein",
+          "brug",
+          "gracht"
+        ],
+        "correctAnswer": "straat",
+        "explanation": "'Straat' means street. De straat uses the common article de."
+      },
+      {
+        "id": "dutch-a2-048-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What is 'ziekenhuis' in English?",
+        "options": [
+          "School",
+          "Hospital",
+          "Library",
+          "Museum"
+        ],
+        "correctAnswer": "Hospital",
+        "explanation": "'Ziekenhuis' means hospital. It is a compound word: ziek (sick) + huis (house)."
+      },
+      {
+        "id": "dutch-a2-048-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Zij kookt het _____' (dinner)",
+        "correctAnswer": "avondeten",
+        "explanation": "The correct answer is 'avondeten' which means dinner. Zij kookt het avondeten means 'She cooks dinner'."
+      },
+      {
+        "id": "dutch-a2-048-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Wij _____ naar school' (cycle)",
+        "correctAnswer": "fietsen",
+        "explanation": "The correct answer is 'fietsen' which means cycle. Wij fietsen naar school means 'We cycle to school'."
+      },
+      {
+        "id": "dutch-a2-048-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Het weer is _____ vandaag' (nice)",
+        "correctAnswer": "mooi",
+        "explanation": "The correct answer is 'mooi' which means nice. Het weer is mooi vandaag means 'The weather is nice today'."
+      },
+      {
+        "id": "dutch-a2-048-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ik heb twee _____' (cats)",
+        "correctAnswer": "katten",
+        "explanation": "The correct answer is 'katten' which means cats. Ik heb twee katten means 'I have two cats'."
+      },
+      {
+        "id": "dutch-a2-048-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'De trein _____ om drie uur' (departs)",
+        "correctAnswer": "vertrekt",
+        "explanation": "The correct answer is 'vertrekt' which means departs. De trein vertrekt om drie uur means 'The train departs at three o'clock'."
+      },
+      {
+        "id": "dutch-a2-048-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Mijn broer _____ in Leiden' (studies)",
+        "correctAnswer": "studeert",
+        "explanation": "The correct answer is 'studeert' which means studies. Mijn broer studeert in Leiden means 'My brother studies in Leiden'."
+      },
+      {
+        "id": "dutch-a2-048-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'De kinderen spelen buiten'",
+        "correctAnswer": "The children play outside",
+        "explanation": "'De kinderen spelen buiten' translates to 'The children play outside'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-048-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ik drink koffie in de ochtend'",
+        "correctAnswer": "I drink coffee in the morning",
+        "explanation": "'Ik drink koffie in de ochtend' translates to 'I drink coffee in the morning'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-048-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Zij kookt het avondeten'",
+        "correctAnswer": "She cooks dinner",
+        "explanation": "'Zij kookt het avondeten' translates to 'She cooks dinner'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-048-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Wij fietsen naar school'",
+        "correctAnswer": "We cycle to school",
+        "explanation": "'Wij fietsen naar school' translates to 'We cycle to school'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-048-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'He plays guitar in a band'",
+        "options": [
+          "Hij",
+          "gitaar",
+          "speelt",
+          "een",
+          "in",
+          "band"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "speelt",
+          "gitaar",
+          "in",
+          "een",
+          "band"
+        ],
+        "explanation": "'Hij speelt gitaar in een band' means 'He plays guitar in a band'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-048-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'We go to the beach'",
+        "options": [
+          "naar",
+          "gaan",
+          "het",
+          "strand",
+          "Wij"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "gaan",
+          "naar",
+          "het",
+          "strand"
+        ],
+        "explanation": "'Wij gaan naar het strand' means 'We go to the beach'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-048-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'She works as a nurse'",
+        "options": [
+          "Zij",
+          "als",
+          "verpleegkundige",
+          "werkt"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "werkt",
+          "als",
+          "verpleegkundige"
+        ],
+        "explanation": "'Zij werkt als verpleegkundige' means 'She works as a nurse'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-048-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'Winter is cold in the Netherlands'",
+        "options": [
+          "koud",
+          "Nederland",
+          "winter",
+          "is",
+          "in",
+          "De"
+        ],
+        "correctAnswer": [
+          "De",
+          "winter",
+          "is",
+          "koud",
+          "in",
+          "Nederland"
+        ],
+        "explanation": "'De winter is koud in Nederland' means 'Winter is cold in the Netherlands'. The verb takes the second position in Dutch main clauses."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Dutch adjectives take an -e ending when they come before a noun with de or plural nouns. With het-nouns and een, the adjective has no ending. This is called adjective inflection and depends on the article and noun gender.",
+    "examples": [
+      "De grote hond (The big dog) — de-word gets -e",
+      "Het grote huis (The big house) — het-word with de/het gets -e",
+      "Een groot huis (A big house) — het-word with een has no -e"
+    ]
+  }
+}

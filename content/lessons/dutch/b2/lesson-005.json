@@ -19,7 +19,7 @@
           "Het rapport schrijft door de minister."
         ],
         "correctAnswer": "Het rapport wordt geschreven door de minister.",
-        "explanation": "The present passive is formed with 'worden' + past participle: 'wordt geschreven' = is being written. 'Door de minister' = by the minister (agentive phrase). 'Is geschreven' is the perfect passive (already completed)."
+        "explanation": "The present passive is formed with 'worden' + past participle: 'wordt geschreven' = is being written. 'Door de minister' = by the minister (agentive phrase)."
       },
       {
         "id": "dutch-b2-005-ex-02",
@@ -32,14 +32,14 @@
           "De wet heeft aangenomen door het parlement."
         ],
         "correctAnswer": "De wet is aangenomen door het parlement.",
-        "explanation": "The perfect passive is formed with 'zijn' + past participle: 'is aangenomen' = has been passed. 'Door het parlement' = by parliament. Note: 'werd aangenomen' is the imperfect passive (was passed), also correct but different tense."
+        "explanation": "The perfect passive is formed with 'zijn' + past participle: 'is aangenomen' = has been passed. 'Door het parlement' = by parliament."
       },
       {
         "id": "dutch-b2-005-ex-03",
         "type": "fill_in_blank",
-        "prompt": "Transform to passive: 'De architect ontwerpt het nieuwe gebouw.' → 'Het nieuwe gebouw _____ door de architect _____.'",
-        "correctAnswer": "wordt / ontworpen",
-        "explanation": "Active: 'De architect ontwerpt het nieuwe gebouw.' Passive: 'Het nieuwe gebouw wordt door de architect ontworpen.' Present passive = 'wordt' + past participle 'ontworpen'. The subject of the active ('de architect') becomes the agent with 'door'."
+        "prompt": "Transform to passive: 'De architect ontwerpt het nieuwe gebouw.' → 'Het nieuwe gebouw _____ door de architect ontworpen.'",
+        "correctAnswer": "wordt",
+        "explanation": "Active: 'De architect ontwerpt het nieuwe gebouw.' Passive: 'Het nieuwe gebouw wordt door de architect ontworpen.' Present passive = 'wordt' + past participle."
       },
       {
         "id": "dutch-b2-005-ex-04",
@@ -52,21 +52,21 @@
           "'Wordt gebroken' is the perfect passive; 'is gebroken' is the present passive"
         ],
         "correctAnswer": "'Is gebroken' describes a state (the window is broken); 'wordt gebroken' describes an ongoing action (the window is being broken)",
-        "explanation": "This is the stative vs. dynamic passive distinction. 'Het raam is gebroken' = The window is broken (current state — it was broken at some point). 'Het raam wordt gebroken' = The window is being broken (action in progress). Context determines which is appropriate."
+        "explanation": "This is the stative vs. dynamic passive distinction. 'Het raam is gebroken' = The window is broken (current state). 'Het raam wordt gebroken' = The window is being broken (action in progress)."
       },
       {
         "id": "dutch-b2-005-ex-05",
         "type": "translation",
         "prompt": "Translate to Dutch using the passive: 'The new bridge was opened by the mayor last year.'",
         "correctAnswer": "De nieuwe brug werd vorig jaar door de burgemeester geopend.",
-        "explanation": "Imperfect passive: 'werd geopend' = was opened. 'Door de burgemeester' = by the mayor. 'Vorig jaar' = last year. The imperfect passive ('werd + participle') is used for completed past actions in narrative contexts."
+        "explanation": "Imperfect passive: 'werd geopend' = was opened. 'Door de burgemeester' = by the mayor. 'Vorig jaar' = last year."
       },
       {
         "id": "dutch-b2-005-ex-06",
         "type": "fill_in_blank",
         "prompt": "Fill in the correct passive form: 'Er _____ veel kritiek geleverd op het nieuwe beleid.' (A lot of criticism was levelled at the new policy.)",
         "correctAnswer": "werd",
-        "explanation": "'Er werd kritiek geleverd' = criticism was levelled (imperfect passive). The 'er' construction is used in Dutch passives when there is no specific subject. 'Beleid' = policy, 'kritiek leveren op' = to level criticism at."
+        "explanation": "'Er werd kritiek geleverd' = criticism was levelled (imperfect passive). The 'er' construction is used in Dutch passives when there is no specific subject."
       },
       {
         "id": "dutch-b2-005-ex-07",
@@ -74,7 +74,7 @@
         "prompt": "Arrange the words to say: 'The letter has been sent to all employees.'",
         "options": ["De", "brief", "is", "naar", "alle", "medewerkers", "gestuurd"],
         "correctAnswer": ["De", "brief", "is", "naar", "alle", "medewerkers", "gestuurd"],
-        "explanation": "'De brief is naar alle medewerkers gestuurd.' = The letter has been sent to all employees. Perfect passive: 'is gestuurd'. 'Medewerkers' = employees/colleagues. No agent ('door') is needed here."
+        "explanation": "'De brief is naar alle medewerkers gestuurd.' = The letter has been sent to all employees. Perfect passive: 'is gestuurd'."
       },
       {
         "id": "dutch-b2-005-ex-08",
@@ -87,7 +87,118 @@
           "zijn + infinitive"
         ],
         "correctAnswer": "worden + past participle",
-        "explanation": "'Worden + past participle' is the standard dynamic passive in Dutch, used for ongoing or habitual actions. 'Zijn + past participle' is the perfect passive (completed action) or stative passive (resulting state). 'Worden' is the most common passive auxiliary."
+        "explanation": "'Worden + past participle' is the standard dynamic passive in Dutch, used for ongoing or habitual actions. 'Zijn + past participle' is the perfect passive or stative passive."
+      },
+      {
+        "id": "dutch-b2-005-ex-09",
+        "type": "translation",
+        "prompt": "Translate to Dutch using the passive: 'Dutch is spoken in Belgium and the Netherlands.'",
+        "correctAnswer": "Er wordt Nederlands gesproken in België en Nederland.",
+        "explanation": "'Er wordt...gesproken' = ...is spoken (present passive with 'er' construction). The 'er' passive is used when there is no specific subject performing the action."
+      },
+      {
+        "id": "dutch-b2-005-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct form: 'De verdachte _____ gisteren door de politie _____.' (The suspect was arrested by the police yesterday.)",
+        "correctAnswer": "werd / gearresteerd",
+        "explanation": "Imperfect passive: 'werd gearresteerd' = was arrested. 'Door de politie' = by the police. 'De verdachte' = the suspect. The imperfect passive is used for past narrative."
+      },
+      {
+        "id": "dutch-b2-005-ex-11",
+        "type": "multiple_choice",
+        "prompt": "Which sentence uses the passive voice correctly with a modal verb?",
+        "options": [
+          "Het probleem moet worden opgelost.",
+          "Het probleem moet opgelost worden.",
+          "Both are correct.",
+          "Neither is correct."
+        ],
+        "correctAnswer": "Both are correct.",
+        "explanation": "Both word orders are correct with modal verbs in the passive. 'Het probleem moet worden opgelost' and 'Het probleem moet opgelost worden' both mean 'The problem must be solved.' The first is slightly more formal."
+      },
+      {
+        "id": "dutch-b2-005-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The decision was made without consulting the employees.'",
+        "options": ["De", "beslissing", "werd", "genomen", "zonder", "de", "medewerkers", "te", "raadplegen"],
+        "correctAnswer": ["De", "beslissing", "werd", "genomen", "zonder", "de", "medewerkers", "te", "raadplegen"],
+        "explanation": "'De beslissing werd genomen' = the decision was made (imperfect passive). 'Zonder...te raadplegen' = without consulting. 'Raadplegen' = to consult."
+      },
+      {
+        "id": "dutch-b2-005-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch using the passive: 'The results will be published next month.'",
+        "correctAnswer": "De resultaten zullen volgende maand worden gepubliceerd.",
+        "explanation": "Future passive: 'zullen worden gepubliceerd' = will be published. 'Volgende maand' = next month. The future passive combines 'zullen' + 'worden' + past participle."
+      },
+      {
+        "id": "dutch-b2-005-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct form: 'In dit gebouw _____ niet _____.' (Smoking is not permitted in this building.)",
+        "correctAnswer": "wordt / gerookt",
+        "explanation": "'Er wordt niet gerookt' or 'In dit gebouw wordt niet gerookt' = Smoking is not permitted. This is the impersonal 'er' passive, very common for rules and regulations."
+      },
+      {
+        "id": "dutch-b2-005-ex-15",
+        "type": "multiple_choice",
+        "prompt": "How do you form the past perfect passive in Dutch?",
+        "options": [
+          "was/waren + past participle",
+          "had/hadden + past participle",
+          "werd/werden + past participle",
+          "zou/zouden + past participle"
+        ],
+        "correctAnswer": "was/waren + past participle",
+        "explanation": "The past perfect passive uses 'was/waren' + past participle: 'Het huis was al verkocht' = The house had already been sold. This describes a completed action before another past event."
+      },
+      {
+        "id": "dutch-b2-005-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch using the passive: 'The building is being renovated at the moment.'",
+        "correctAnswer": "Het gebouw wordt op dit moment gerenoveerd.",
+        "explanation": "Present passive: 'wordt gerenoveerd' = is being renovated. 'Op dit moment' = at the moment. The present passive with 'worden' describes an ongoing action."
+      },
+      {
+        "id": "dutch-b2-005-ex-17",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct form: 'De patiënt _____ door een specialist _____.' (The patient was examined by a specialist.)",
+        "correctAnswer": "werd / onderzocht",
+        "explanation": "'Werd onderzocht' = was examined (imperfect passive). 'Door een specialist' = by a specialist. 'Onderzoeken' = to examine/investigate, past participle: 'onderzocht'."
+      },
+      {
+        "id": "dutch-b2-005-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The contract must be signed by both parties.'",
+        "options": ["Het", "contract", "moet", "door", "beide", "partijen", "worden", "ondertekend"],
+        "correctAnswer": ["Het", "contract", "moet", "door", "beide", "partijen", "worden", "ondertekend"],
+        "explanation": "'Het contract moet door beide partijen worden ondertekend.' — passive with modal verb 'moeten'. 'Ondertekenen' = to sign. 'Beide partijen' = both parties."
+      },
+      {
+        "id": "dutch-b2-005-ex-19",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses the conditional passive?",
+        "options": [
+          "Het voorstel zou worden aangenomen.",
+          "Het voorstel zou aangenomen worden.",
+          "Both are correct.",
+          "Neither is correct."
+        ],
+        "correctAnswer": "Both are correct.",
+        "explanation": "Both word orders are acceptable in the conditional passive: 'zou worden aangenomen' and 'zou aangenomen worden' both mean 'would be accepted/passed'. The first is slightly more formal."
+      },
+      {
+        "id": "dutch-b2-005-ex-20",
+        "type": "translation",
+        "prompt": "Translate to Dutch using the passive: 'Mistakes were made during the investigation.'",
+        "correctAnswer": "Er werden fouten gemaakt tijdens het onderzoek.",
+        "explanation": "'Er werden fouten gemaakt' = mistakes were made (imperfect passive with 'er'). 'Tijdens het onderzoek' = during the investigation. The 'er' construction avoids naming who made the mistakes."
+      },
+      {
+        "id": "dutch-b2-005-ex-21",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct form: 'Het museum _____ in 1885 _____.' (The museum was founded in 1885.)",
+        "correctAnswer": "werd / opgericht",
+        "explanation": "'Werd opgericht' = was founded (imperfect passive). 'Oprichten' = to found/establish. Past participle: 'opgericht'. The imperfect passive is used for historical facts in narrative."
       }
     ]
   },

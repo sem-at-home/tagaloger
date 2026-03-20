@@ -44,6 +44,146 @@
         "options": ["sa", "tatay", "Ang", "nagtatrabaho", "ko", "Maynila"],
         "correctAnswer": ["Ang", "tatay", "ko", "ay", "nagtatrabaho", "sa", "Maynila"],
         "explanation": "'Ang tatay ko ay nagtatrabaho sa Maynila' means 'My father works in Manila.' 'Nagtatrabaho' is the ongoing aspect of 'magtrabaho' (to work)."
+      },
+      {
+        "id": "a2-003-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What is the Tagalog word for 'husband'?",
+        "options": ["Asawa", "Asawang lalaki", "Nobyo", "Lalaki"],
+        "correctAnswer": "Asawang lalaki",
+        "explanation": "'Asawa' means spouse (gender-neutral). 'Asawang lalaki' means husband (male spouse) and 'asawang babae' means wife (female spouse). 'Nobyo' means boyfriend."
+      },
+      {
+        "id": "a2-003-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Ang aking _____ ay si Tita Rosa.' (My aunt is Tita Rosa.)",
+        "correctAnswer": "tita",
+        "explanation": "'Tita' means aunt. 'Tito' means uncle. These terms come from Spanish 'tía' and 'tío'. They are also used as respectful titles for adults who are not relatives."
+      },
+      {
+        "id": "a2-003-ex-08",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang aking pamilya ay malaki.'",
+        "correctAnswer": "My family is big.",
+        "explanation": "'Pamilya' means family (from Spanish 'familia'). 'Malaki' means big/large. 'Ang aking' means 'my' (formal/written form)."
+      },
+      {
+        "id": "a2-003-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'bunso' mean?",
+        "options": ["Oldest child", "Middle child", "Youngest child", "Only child"],
+        "correctAnswer": "Youngest child",
+        "explanation": "'Bunso' means the youngest child in the family. 'Panganay' means the oldest child. 'Pangalawa' means the second child."
+      },
+      {
+        "id": "a2-003-ex-10",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I have one sister and two brothers.'",
+        "options": ["isang", "Mayroon", "kapatid", "na", "dalawang", "babae", "at", "akong", "kapatid", "na", "lalaki"],
+        "correctAnswer": ["Mayroon", "akong", "isang", "kapatid", "na", "babae", "at", "dalawang", "kapatid", "na", "lalaki"],
+        "explanation": "'Mayroon akong isang kapatid na babae at dalawang kapatid na lalaki' means 'I have one sister and two brothers.' 'Kapatid na babae' is sister, 'kapatid na lalaki' is brother."
+      },
+      {
+        "id": "a2-003-ex-11",
+        "type": "multiple_choice",
+        "prompt": "What is the Tagalog word for 'cousin'?",
+        "options": ["Kapatid", "Pamangkin", "Pinsan", "Kamag-anak"],
+        "correctAnswer": "Pinsan",
+        "explanation": "'Pinsan' means cousin. 'Kapatid' means sibling, 'pamangkin' means nephew or niece, and 'kamag-anak' means relative."
+      },
+      {
+        "id": "a2-003-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Ang aking _____ ay estudyante.' (My nephew is a student.)",
+        "correctAnswer": "pamangkin",
+        "explanation": "'Pamangkin' means nephew or niece (gender-neutral). To specify, say 'pamangking lalaki' (nephew) or 'pamangking babae' (niece)."
+      },
+      {
+        "id": "a2-003-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'My grandmother lives in the province.'",
+        "correctAnswer": "Ang aking lola ay nakatira sa probinsya.",
+        "explanation": "'Lola' means grandmother, 'nakatira' means lives/resides, 'probinsya' means province (from Spanish 'provincia'). Many Filipinos have family in the provinces."
+      },
+      {
+        "id": "a2-003-ex-14",
+        "type": "multiple_choice",
+        "prompt": "Which term is used to address an older female respectfully?",
+        "options": ["Kuya", "Ate", "Lolo", "Tito"],
+        "correctAnswer": "Ate",
+        "explanation": "'Ate' (older sister) is also used as a respectful address for any older female, even strangers. Similarly, 'Kuya' is used for older males. This reflects Filipino respect culture."
+      },
+      {
+        "id": "a2-003-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Her mother is a nurse.'",
+        "options": ["nars", "nanay", "Ang", "niya", "ay"],
+        "correctAnswer": ["Ang", "nanay", "niya", "ay", "nars"],
+        "explanation": "'Ang nanay niya ay nars' means 'Her mother is a nurse.' 'Niya' means her/his, 'nars' means nurse (from English)."
+      },
+      {
+        "id": "a2-003-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang aking paboritong kamag-anak ay ang aking tito.'",
+        "correctAnswer": "My favorite relative is my uncle.",
+        "explanation": "'Paboritong' means favorite (from Spanish 'favorito'), 'kamag-anak' means relative, 'tito' means uncle. The '-ng' suffix links adjectives to nouns."
+      },
+      {
+        "id": "a2-003-ex-17",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Ang aking _____ ay si Kuya Mark.' (My older brother is Kuya Mark.)",
+        "correctAnswer": "kuya",
+        "explanation": "'Kuya' means older brother. It is also used as a respectful title for older males outside the family. The female equivalent is 'Ate'."
+      },
+      {
+        "id": "a2-003-ex-18",
+        "type": "multiple_choice",
+        "prompt": "What does 'mag-asawa' mean?",
+        "options": ["Siblings", "Husband and wife / married couple", "Parents", "Grandparents"],
+        "correctAnswer": "Husband and wife / married couple",
+        "explanation": "'Mag-asawa' means a married couple or husband and wife. The prefix 'mag-' indicates a pair or group with a shared relationship. 'Magkapatid' means siblings."
+      },
+      {
+        "id": "a2-003-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'We visit our grandparents every Sunday.',",
+        "options": ["lolo", "Bumibisita", "kami", "at", "lola", "namin", "tuwing", "Linggo", "sa"],
+        "correctAnswer": ["Bumibisita", "kami", "sa", "aming", "lolo", "at", "lola", "tuwing", "Linggo"],
+        "explanation": "'Bumibisita kami sa aming lolo at lola tuwing Linggo' means 'We visit our grandparents every Sunday.' 'Tuwing' means every, 'Linggo' means Sunday."
+      },
+      {
+        "id": "a2-003-ex-20",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'How many people are in your family?'",
+        "correctAnswer": "Ilang tao ang nasa inyong pamilya?",
+        "explanation": "'Ilan' means how many, 'tao' means people, 'nasa' means in/at, 'inyong' means your (plural/formal), 'pamilya' means family."
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "nanay",
+        "note": "Informal word for mother. The formal equivalent is 'ina'. Used in everyday speech and when addressing one's own mother directly.",
+        "relatedWords": ["ina", "inay", "mama"]
+      },
+      {
+        "word": "tatay",
+        "note": "Informal word for father. The formal equivalent is 'ama'. Filipinos often use 'tatay' and 'nanay' as terms of address for their parents.",
+        "relatedWords": ["ama", "amang", "papa"]
+      },
+      {
+        "word": "kapatid",
+        "note": "Means sibling (gender-neutral). Add 'na lalaki' for brother or 'na babae' for sister. The prefix 'magkaka-' makes it plural: magkakapatid.",
+        "relatedWords": ["kapatid na lalaki", "kapatid na babae", "magkakapatid"]
+      },
+      {
+        "word": "pamilya",
+        "note": "Means family, borrowed from Spanish 'familia'. Family is highly valued in Filipino culture, often including extended relatives.",
+        "relatedWords": ["kamag-anak", "angkan", "mag-anak"]
+      },
+      {
+        "word": "lolo",
+        "note": "Means grandfather. 'Lola' means grandmother. These terms are also used respectfully for any elderly person, even strangers.",
+        "relatedWords": ["lola", "lolo sa tuhod", "lola sa tuhod"]
       }
     ]
   }

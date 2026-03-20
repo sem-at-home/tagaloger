@@ -40,7 +40,6 @@
       {
         "id": "a2-008-ex-05",
         "type": "sentence_reorder",
-        "prompt": "Arrange the words to form an actor-focus sentence: 'The boy read the book.'",
         "prompt": "Arrange the words: actor focus — 'The boy read the book.'",
         "options": ["ng", "ang", "libro", "Bumasa", "batang", "lalaki"],
         "correctAnswer": ["Bumasa", "ang", "batang", "lalaki", "ng", "libro"],
@@ -65,6 +64,108 @@
         "prompt": "Fill in the blank with the actor-focus verb: '_____ siya ng liham.' (She wrote a letter.)",
         "correctAnswer": "Sumulat",
         "explanation": "'Sumulat' is the actor-focus completed form of 'sulat' (write). The -um- infix signals actor focus."
+      },
+      {
+        "id": "a2-008-ex-08",
+        "type": "multiple_choice",
+        "prompt": "What infix is used to form actor focus verbs in Tagalog?",
+        "options": ["-in-", "-um-", "-an", "mag-"],
+        "correctAnswer": "-um-",
+        "explanation": "The -um- infix is inserted after the first consonant of the root to form actor focus verbs. Example: 'kain' becomes 'kumain', 'bili' becomes 'bumili', 'sulat' becomes 'sumulat'."
+      },
+      {
+        "id": "a2-008-ex-09",
+        "type": "translation",
+        "prompt": "Translate to Tagalog using actor focus: 'The woman bought the dress.'",
+        "correctAnswer": "Bumili ang babae ng damit.",
+        "explanation": "'Bumili' is actor focus (completed) of 'bili' (buy). 'Ang babae' is the topic (the woman), 'ng damit' is the non-topic object (the dress)."
+      },
+      {
+        "id": "a2-008-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: '_____ ng babae ang damit.' (The dress was bought by the woman.) — object focus",
+        "correctAnswer": "Binili",
+        "explanation": "'Binili' is the object focus completed form of 'bili' (buy). The -in- infix signals object focus. 'Ang damit' is the topic (dress), 'ng babae' is the actor."
+      },
+      {
+        "id": "a2-008-ex-11",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form an object-focus sentence: 'The letter was written by the student.'",
+        "options": ["ng", "ang", "liham", "Sinulat", "estudyante"],
+        "correctAnswer": ["Sinulat", "ng", "estudyante", "ang", "liham"],
+        "explanation": "'Sinulat ng estudyante ang liham' means 'The letter was written by the student.' Object focus: 'ang liham' is the topic, 'ng estudyante' is the actor."
+      },
+      {
+        "id": "a2-008-ex-12",
+        "type": "multiple_choice",
+        "prompt": "In 'Binasa ng bata ang libro', what is the topic?",
+        "options": ["bata (child)", "libro (book)", "binasa (read)", "ng (marker)"],
+        "correctAnswer": "libro (book)",
+        "explanation": "'Ang libro' is the topic because it is marked with 'ang'. 'Binasa' is the object-focus form, so the object (libro) is the topic. 'Ng bata' marks the actor."
+      },
+      {
+        "id": "a2-008-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Sinulat ng guro ang liham para sa mga magulang.'",
+        "correctAnswer": "The letter was written by the teacher for the parents.",
+        "explanation": "'Sinulat' is object focus (completed) of 'sulat' (write). 'Ng guro' is the actor, 'ang liham' is the topic (letter), 'para sa mga magulang' means for the parents."
+      },
+      {
+        "id": "a2-008-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: '_____ ang bata ng mansanas.' (The child ate an apple.) — actor focus",
+        "correctAnswer": "Kumain",
+        "explanation": "'Kumain' is the actor-focus completed form of 'kain' (eat). The -um- infix after the first consonant 'k' signals actor focus."
+      },
+      {
+        "id": "a2-008-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form an actor-focus sentence: 'She drank the water.'",
+        "options": ["tubig", "Uminom", "siya", "ng"],
+        "correctAnswer": ["Uminom", "siya", "ng", "tubig"],
+        "explanation": "'Uminom siya ng tubig' means 'She drank water.' Actor focus: 'siya' (she) is the topic, 'ng tubig' (water) is the non-topic object."
+      },
+      {
+        "id": "a2-008-ex-16",
+        "type": "multiple_choice",
+        "prompt": "Which sentence is in actor focus?",
+        "options": [
+          "Kinain ng bata ang mansanas.",
+          "Binili ng babae ang damit.",
+          "Bumili ang babae ng damit.",
+          "Sinulat ng guro ang liham."
+        ],
+        "correctAnswer": "Bumili ang babae ng damit.",
+        "explanation": "'Bumili ang babae ng damit' is actor focus: 'ang babae' (the woman) is the topic/actor, 'ng damit' is the non-topic object. The -um- infix in 'bumili' signals actor focus."
+      },
+      {
+        "id": "a2-008-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Tagalog using object focus: 'The food was cooked by mother.'",
+        "correctAnswer": "Niluto ng nanay ang pagkain.",
+        "explanation": "'Niluto' is the object-focus completed form of 'luto' (cook). 'Ng nanay' marks the actor, 'ang pagkain' is the topic (food)."
+      },
+      {
+        "id": "a2-008-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ininom _____ bata ang gatas.' (The milk was drunk by the child.)",
+        "correctAnswer": "ng",
+        "explanation": "In object focus, the actor is marked with 'ng'. 'Ininom ng bata ang gatas' — 'ng bata' marks the actor (child), 'ang gatas' is the topic (milk)."
+      },
+      {
+        "id": "a2-008-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The book was read by the student.'",
+        "options": ["libro", "ng", "Binasa", "ang", "estudyante"],
+        "correctAnswer": ["Binasa", "ng", "estudyante", "ang", "libro"],
+        "explanation": "'Binasa ng estudyante ang libro' means 'The book was read by the student.' Object focus: 'ang libro' is the topic, 'ng estudyante' is the actor."
+      },
+      {
+        "id": "a2-008-ex-20",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kumain ang pamilya ng masarap na pagkain.'",
+        "correctAnswer": "The family ate delicious food.",
+        "explanation": "'Kumain' is actor focus (completed), 'ang pamilya' is the topic (the family), 'ng masarap na pagkain' is the non-topic object (delicious food)."
       }
     ]
   },

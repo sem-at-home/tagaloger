@@ -54,6 +54,158 @@
         "options": ["mas", "ang", "Kailangang", "pamahalaan", "mahigpit", "na", "batas", "ipatupad", "pangkalikasan"],
         "correctAnswer": ["Kailangang", "ipatupad", "ng", "pamahalaan", "ang", "mas", "mahigpit", "na", "batas", "pangkalikasan"],
         "explanation": "'Kailangang ipatupad ng pamahalaan ang mas mahigpit na batas pangkalikasan' — formal sentence using 'kailangan' (must/need), 'ipatupad' (to implement), 'mahigpit' (strict), 'batas' (law)."
+      },
+      {
+        "id": "b2-004-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'kabuhayan' mean as used in the essay?",
+        "options": [
+          "Environment",
+          "Livelihood / way of life",
+          "Government",
+          "Community"
+        ],
+        "correctAnswer": "Livelihood / way of life",
+        "explanation": "'Kabuhayan' means livelihood or way of life. In the essay, it refers to how the lives of Filipinos depend on the health of the oceans and forests. 'Ang ating kabuhayan ay nakasalalay sa kalusugan ng ating mga karagatan.'"
+      },
+      {
+        "id": "b2-004-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang Pilipinas ay isa sa mga bansang pinaka-apektado ng pagbabago ng _____.' (The Philippines is one of the countries most affected by climate change.)",
+        "correctAnswer": "klima",
+        "explanation": "'Pagbabago ng klima' means climate change. 'Pinaka-apektado' means most affected. The Philippines is particularly vulnerable to climate change due to its geography as an archipelago."
+      },
+      {
+        "id": "b2-004-ex-08",
+        "type": "translation",
+        "prompt": "Translate from the essay: 'Sapagkat archipelago ang ating bansa, lubos na nakasalalay ang ating kabuhayan sa kalusugan ng ating mga karagatan at kagubatan.'",
+        "correctAnswer": "Because our country is an archipelago, our livelihood is greatly dependent on the health of our oceans and forests.",
+        "explanation": "'Sapagkat' means because (formal). 'Archipelago' means archipelago. 'Lubos na nakasalalay' means greatly dependent. 'Karagatan' means oceans. 'Kagubatan' means forests."
+      },
+      {
+        "id": "b2-004-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'kahihinatnan' mean in the context of the essay?",
+        "options": [
+          "Beginning",
+          "Consequence / outcome",
+          "Solution",
+          "Challenge"
+        ],
+        "correctAnswer": "Consequence / outcome",
+        "explanation": "'Kahihinatnan' means consequence or outcome. The essay uses it to describe the severe consequences of deforestation: 'nagdudulot ng malubhang kahihinatnan sa ating kalikasan' (causing severe consequences to our nature)."
+      },
+      {
+        "id": "b2-004-ex-10",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a sentence: 'The destruction of forests causes severe consequences for nature.'",
+        "options": ["kagubatan", "Ang", "nagdudulot", "pagkawasak", "ng", "malubhang", "kahihinatnan", "kalikasan", "sa", "ng"],
+        "correctAnswer": ["Ang", "pagkawasak", "ng", "mga", "kagubatan", "ay", "nagdudulot", "ng", "malubhang", "kahihinatnan", "sa", "kalikasan"],
+        "explanation": "'Ang pagkawasak ng mga kagubatan ay nagdudulot ng malubhang kahihinatnan sa kalikasan' — 'pagkawasak' (destruction), 'kagubatan' (forests), 'nagdudulot' (causes), 'malubhang kahihinatnan' (severe consequences)."
+      },
+      {
+        "id": "b2-004-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ng kalikasan ay hindi lamang isang pagpipilian kundi isang pangangailangan.' (The protection of nature is not just a choice but a necessity.)",
+        "correctAnswer": "pangangalaga",
+        "explanation": "'Pangangalaga' means protection/care (nominalized form of 'mangalaga'). This is the key argument of the essay. 'Hindi lamang isang pagpipilian kundi isang pangangailangan' means 'not just a choice but a necessity.'"
+      },
+      {
+        "id": "b2-004-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Sa kabila ng mga pagsisikap ng pamahalaan, patuloy pa rin ang pagkawasak ng mga kagubatan.'",
+        "correctAnswer": "Despite the government's efforts, the destruction of forests continues.",
+        "explanation": "'Sa kabila ng' means despite. 'Mga pagsisikap ng pamahalaan' means the government's efforts. 'Patuloy pa rin' means still continues. 'Pagkawasak ng mga kagubatan' means destruction of forests."
+      },
+      {
+        "id": "b2-004-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'kinabukasan' mean in the essay?",
+        "options": [
+          "History",
+          "Present",
+          "Future",
+          "Generation"
+        ],
+        "correctAnswer": "Future",
+        "explanation": "'Kinabukasan' means future. The essay ends with 'para sa kinabukasan ng ating bansa' (for the future of our country), emphasizing that environmental protection is about securing the future."
+      },
+      {
+        "id": "b2-004-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang pangangalaga sa kalikasan ay para sa _____ ng ating bansa.' (The protection of nature is for the future of our country.)",
+        "correctAnswer": "kinabukasan",
+        "explanation": "'Kinabukasan' means future. 'Para sa kinabukasan ng ating bansa' means 'for the future of our country.' This is the concluding argument of the essay."
+      },
+      {
+        "id": "b2-004-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a sentence: 'Every citizen has a responsibility to protect nature.'",
+        "options": ["mamamayan", "Ang", "responsibilidad", "bawat", "pangangalaga", "ng", "kalikasan", "ay", "may", "sa"],
+        "correctAnswer": ["Ang", "bawat", "mamamayan", "ay", "may", "responsibilidad", "sa", "pangangalaga", "ng", "kalikasan"],
+        "explanation": "'Ang bawat mamamayan ay may responsibilidad sa pangangalaga ng kalikasan' — 'bawat mamamayan' (every citizen), 'may responsibilidad' (has a responsibility), 'pangangalaga ng kalikasan' (protection of nature)."
+      },
+      {
+        "id": "b2-004-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pangangailangan ng kalikasan ay mas mahalaga kaysa sa panandaliang kita.'",
+        "correctAnswer": "The needs of nature are more important than short-term income.",
+        "explanation": "'Pangangailangan ng kalikasan' means the needs of nature. 'Mas mahalaga kaysa sa' means more important than. 'Panandaliang kita' means short-term income. This reflects the essay's argument about long-term thinking."
+      },
+      {
+        "id": "b2-004-ex-17",
+        "type": "multiple_choice",
+        "prompt": "Which word from the essay means 'biodiversity'?",
+        "options": [
+          "Kalikasan",
+          "Kagubatan",
+          "Biodiversity",
+          "Karagatan"
+        ],
+        "correctAnswer": "Biodiversity",
+        "explanation": "The essay uses the borrowed term 'biodiversity' directly. 'Kalikasan' means nature, 'kagubatan' means forests, 'karagatan' means oceans. The essay mentions 'pagkawala ng biodiversity' (loss of biodiversity)."
+      },
+      {
+        "id": "b2-004-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang ating _____ ay nakasalalay sa kalusugan ng ating mga karagatan.' (Our livelihood depends on the health of our oceans.)",
+        "correctAnswer": "kabuhayan",
+        "explanation": "'Kabuhayan' means livelihood. 'Nakasalalay' means depends on. 'Kalusugan ng ating mga karagatan' means the health of our oceans. This is a key point in the essay about the Philippines as an archipelago."
+      },
+      {
+        "id": "b2-004-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a sentence: 'The Philippines is greatly dependent on the health of its oceans.'",
+        "options": ["Pilipinas", "Ang", "nakasalalay", "lubos", "kalusugan", "ng", "karagatan", "sa", "nito", "na"],
+        "correctAnswer": ["Ang", "Pilipinas", "ay", "lubos", "na", "nakasalalay", "sa", "kalusugan", "ng", "karagatan", "nito"],
+        "explanation": "'Ang Pilipinas ay lubos na nakasalalay sa kalusugan ng karagatan nito' — 'lubos na nakasalalay' (greatly dependent), 'kalusugan' (health), 'karagatan' (oceans), 'nito' (its)."
+      },
+      {
+        "id": "b2-004-ex-20",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kailangang kumilos na tayo upang mapanatili ang ating kalikasan para sa susunod na henerasyon.'",
+        "correctAnswer": "We must act now to preserve our nature for the next generation.",
+        "explanation": "'Kailangang kumilos na tayo' means we must act now. 'Upang mapanatili' means in order to preserve. 'Susunod na henerasyon' means next generation. This is a call to action in the essay."
+      },
+      {
+        "id": "b2-004-ex-21",
+        "type": "multiple_choice",
+        "prompt": "What formal conjunction does the essay use to introduce the conclusion?",
+        "options": [
+          "Pero",
+          "Kaya",
+          "Sapagkat",
+          "Dahil"
+        ],
+        "correctAnswer": "Sapagkat",
+        "explanation": "The essay uses 'sapagkat' (formal 'because') to introduce causal relationships. This is characteristic of formal academic writing in Filipino. 'Sapagkat archipelago ang ating bansa...' is an example from the essay."
+      },
+      {
+        "id": "b2-004-ex-22",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang pagkawala ng _____ ay nagdudulot ng malubhang kahihinatnan.' (The loss of biodiversity causes severe consequences.)",
+        "correctAnswer": "biodiversity",
+        "explanation": "'Pagkawala ng biodiversity' means loss of biodiversity. 'Nagdudulot ng malubhang kahihinatnan' means causes severe consequences. The essay uses this to argue for stronger environmental protection."
       }
     ]
   },
@@ -62,6 +214,7 @@
     "wordMap": {
       "archipelago": {
         "id": "word-b2r1-01",
+        "languageCode": "tagalog",
         "tagalog": "archipelago",
         "english": "archipelago (group of islands)",
         "exampleSentence": "Ang Pilipinas ay isang archipelago na binubuo ng mahigit 7,000 pulo.",
@@ -72,6 +225,7 @@
       },
       "kabuhayan": {
         "id": "word-b2r1-02",
+        "languageCode": "tagalog",
         "tagalog": "kabuhayan",
         "english": "livelihood / way of life",
         "exampleSentence": "Ang pangingisda ang kabuhayan ng mga mangingisda.",
@@ -82,6 +236,7 @@
       },
       "kahihinatnan": {
         "id": "word-b2r1-03",
+        "languageCode": "tagalog",
         "tagalog": "kahihinatnan",
         "english": "consequence / outcome",
         "exampleSentence": "Malubha ang kahihinatnan ng polusyon.",
@@ -92,6 +247,7 @@
       },
       "pangangailangan": {
         "id": "word-b2r1-04",
+        "languageCode": "tagalog",
         "tagalog": "pangangailangan",
         "english": "necessity / need",
         "exampleSentence": "Ang tubig ay isang pangunahing pangangailangan.",
@@ -102,6 +258,7 @@
       },
       "kinabukasan": {
         "id": "word-b2r1-05",
+        "languageCode": "tagalog",
         "tagalog": "kinabukasan",
         "english": "future",
         "exampleSentence": "Ang edukasyon ay susi sa kinabukasan.",

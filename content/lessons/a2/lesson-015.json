@@ -1,0 +1,265 @@
+{
+  "id": "a2-lesson-015",
+  "tier": "A2",
+  "sequence": 15,
+  "type": "vocabulary",
+  "title": "Body Parts and Health",
+  "content": {
+    "introduction": "Knowing body part vocabulary is essential for describing health issues and visiting a doctor. This lesson covers common Tagalog words for body parts and basic health-related expressions.",
+    "exercises": [
+      {
+        "id": "a2-015-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'ulo' mean in English?",
+        "explanation": "'ulo' means head. masakit ang ulo ko means I have a headache.",
+        "options": [
+          "foot",
+          "stomach",
+          "head",
+          "hand"
+        ],
+        "correctAnswer": "head"
+      },
+      {
+        "id": "a2-015-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'hand': 'Ang _____ ay importante.'",
+        "explanation": "'kamay' means hand in Tagalog. dalawang kamay means two hands. Palad means palm.",
+        "correctAnswer": "kamay"
+      },
+      {
+        "id": "a2-015-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'paa'",
+        "explanation": "'paa' translates to 'foot' in English. dalawang paa means two feet. Talampakan means sole.",
+        "correctAnswer": "foot"
+      },
+      {
+        "id": "a2-015-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'stomach'.",
+        "explanation": "The correct arrangement means 'stomach' in Tagalog. masakit ang tiyan means stomachache.",
+        "options": [
+          "tiyan",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "tiyan",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-015-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'mata' mean in English?",
+        "explanation": "'mata' means eye. dalawang mata means two eyes. Pagod ang mata means tired eyes.",
+        "options": [
+          "eye",
+          "nose",
+          "mouth",
+          "ear"
+        ],
+        "correctAnswer": "eye"
+      },
+      {
+        "id": "a2-015-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'ear': 'Ang _____ ay importante.'",
+        "explanation": "'tenga' means ear in Tagalog. ilong means nose bibig means mouth.",
+        "correctAnswer": "tenga"
+      },
+      {
+        "id": "a2-015-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'nose'",
+        "explanation": "'nose' translates to 'ilong' in Tagalog. part of the face. Sipon means runny nose.",
+        "correctAnswer": "ilong"
+      },
+      {
+        "id": "a2-015-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'mouth'.",
+        "explanation": "The correct arrangement means 'mouth' in Tagalog. part of the face. Labi means lips.",
+        "options": [
+          "bibig",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "bibig",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-015-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'ngipin' mean in English?",
+        "explanation": "'ngipin' means tooth/teeth. dentista means dentist. Masakit ang ngipin means toothache.",
+        "options": [
+          "tooth/teeth",
+          "shoulder",
+          "arm",
+          "leg"
+        ],
+        "correctAnswer": "tooth/teeth"
+      },
+      {
+        "id": "a2-015-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'leg': 'Ang _____ ay importante.'",
+        "explanation": "'binti' means leg in Tagalog. dalawang binti means two legs. Tuhod means knee.",
+        "correctAnswer": "binti"
+      },
+      {
+        "id": "a2-015-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'braso'",
+        "explanation": "'braso' translates to 'arm' in English. from Spanish brazo. Siko means elbow.",
+        "correctAnswer": "arm"
+      },
+      {
+        "id": "a2-015-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'shoulder'.",
+        "explanation": "The correct arrangement means 'shoulder' in Tagalog. part of upper body. Masakit ang balikat means shoulder pain.",
+        "options": [
+          "ito",
+          "ay",
+          "balikat"
+        ],
+        "correctAnswer": [
+          "balikat",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-015-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'puso' mean in English?",
+        "explanation": "'puso' means heart. both literal organ and figurative for emotions.",
+        "options": [
+          "hair",
+          "fever",
+          "heart",
+          "skin"
+        ],
+        "correctAnswer": "heart"
+      },
+      {
+        "id": "a2-015-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'skin': 'Ang _____ ay importante.'",
+        "explanation": "'balat' means skin in Tagalog. largest organ. Namumula means turning red.",
+        "correctAnswer": "balat"
+      },
+      {
+        "id": "a2-015-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'hair'",
+        "explanation": "'hair' translates to 'buhok' in Tagalog. on the head. Balahibo means body hair or fur.",
+        "correctAnswer": "buhok"
+      },
+      {
+        "id": "a2-015-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'fever'.",
+        "explanation": "The correct arrangement means 'fever' in Tagalog. may lagnat ako means I have a fever.",
+        "options": [
+          "lagnat",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "lagnat",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-015-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'ubo' mean in English?",
+        "explanation": "'ubo' means cough. may ubo ako means I have a cough.",
+        "options": [
+          "cough",
+          "medicine",
+          "doctor",
+          "cold/runny nose"
+        ],
+        "correctAnswer": "cough"
+      },
+      {
+        "id": "a2-015-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'cold/runny nose': 'Ang _____ ay importante.'",
+        "explanation": "'sipon' means cold/runny nose in Tagalog. may sipon ako means I have a cold.",
+        "correctAnswer": "sipon"
+      },
+      {
+        "id": "a2-015-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'gamot'",
+        "explanation": "'gamot' translates to 'medicine' in English. uminom ng gamot means take medicine.",
+        "correctAnswer": "medicine"
+      },
+      {
+        "id": "a2-015-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'doctor'.",
+        "explanation": "The correct arrangement means 'doctor' in Tagalog. from Spanish doctor. Magpatingin sa doktor means see a doctor.",
+        "options": [
+          "doktor",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "doktor",
+          "ay",
+          "ito"
+        ]
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "ulo",
+        "note": "Means head. Masakit ang ulo ko means I have a headache. Ulo is also used figuratively to mean leader.",
+        "relatedWords": [
+          "utak",
+          "noo",
+          "buhok"
+        ]
+      },
+      {
+        "word": "katawan",
+        "note": "Means body referring to the whole physical body. Malusog ang katawan means the body is healthy.",
+        "relatedWords": [
+          "braso",
+          "binti",
+          "kamay"
+        ]
+      },
+      {
+        "word": "sakit",
+        "note": "Means pain or illness. Masakit means painful. Sakit can also mean disease as in sakit sa puso (heart disease).",
+        "relatedWords": [
+          "masakit",
+          "karamdaman",
+          "lagnat"
+        ]
+      },
+      {
+        "word": "gamot",
+        "note": "Means medicine. Uminom ka ng gamot means take your medicine. Botika or parmasya means pharmacy.",
+        "relatedWords": [
+          "botika",
+          "doktor",
+          "reseta"
+        ]
+      }
+    ]
+  }
+}

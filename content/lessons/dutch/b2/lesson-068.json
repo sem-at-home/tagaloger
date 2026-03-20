@@ -1,0 +1,272 @@
+{
+  "id": "dutch-b2-lesson-068",
+  "tier": "B2",
+  "sequence": 68,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Impersonal Constructions (er/het)",
+  "content": {
+    "introduction": "Impersonal constructions with 'er' and 'het' are ubiquitous in Dutch. This lesson covers existential 'er', prepositional 'er', and impersonal passive constructions.",
+    "exercises": [
+      {
+        "type": "multiple_choice",
+        "prompt": "Which sentence uses the subjunctive mood?",
+        "options": [
+          "Hij is ziek.",
+          "Leve de koning!",
+          "Ik ga naar huis.",
+          "Zij werkt hard."
+        ],
+        "correctAnswer": "Leve de koning!",
+        "explanation": "'Leve de koning!' (Long live the king!) uses the subjunctive of 'leven'. The subjunctive survives in fixed expressions in modern Dutch.",
+        "id": "dutch-b2-068-ex-01"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct relative pronoun: 'De vrouw _____ daar staat, is mijn zus.' (The woman _____ stands there is my sister.)",
+        "correctAnswer": "die",
+        "explanation": "'Die' is used as a relative pronoun for de-words and people. 'De vrouw die daar staat' = the woman who stands there.",
+        "id": "dutch-b2-068-ex-02"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He said that he would come tomorrow.'",
+        "correctAnswer": "Hij zei dat hij morgen zou komen.",
+        "explanation": "Reported speech: 'zei dat' introduces the reported clause. 'Zou komen' = would come. The verb goes to the end of the dat-clause.",
+        "id": "dutch-b2-068-ex-03"
+      },
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The book that I read was interesting.'",
+        "options": [
+          "Het",
+          "boek",
+          "dat",
+          "ik",
+          "las",
+          "was",
+          "interessant"
+        ],
+        "correctAnswer": [
+          "Het",
+          "boek",
+          "dat",
+          "ik",
+          "las",
+          "was",
+          "interessant"
+        ],
+        "explanation": "'Dat' is used for het-words in relative clauses. The verb 'las' goes to the end of the relative clause.",
+        "id": "dutch-b2-068-ex-04"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which conjunction sends the verb to the end of the clause?",
+        "options": [
+          "en",
+          "maar",
+          "omdat",
+          "dus"
+        ],
+        "correctAnswer": "omdat",
+        "explanation": "'Omdat' (because) is a subordinating conjunction that sends the finite verb to the end of the clause. 'En', 'maar', 'dus' are coordinating.",
+        "id": "dutch-b2-068-ex-05"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Als ik meer tijd _____, zou ik vaker lezen.' (If I had more time, I would read more often.)",
+        "correctAnswer": "had",
+        "explanation": "Unreal present condition: past tense 'had' in the als-clause + 'zou' in the main clause. This expresses a hypothetical situation.",
+        "id": "dutch-b2-068-ex-06"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Although she was tired, she continued working.'",
+        "correctAnswer": "Hoewel zij moe was, werkte zij door.",
+        "explanation": "'Hoewel' = although (subordinating, verb to end). 'Doorwerken' = to continue working (separable). Main clause has inversion.",
+        "id": "dutch-b2-068-ex-07"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses a reflexive verb?",
+        "options": [
+          "Ik was de auto.",
+          "Ik was me.",
+          "Ik was hem.",
+          "Ik was het."
+        ],
+        "correctAnswer": "Ik was me.",
+        "explanation": "'Zich wassen' = to wash oneself (reflexive). 'Ik was me' = I wash myself. Without 'me', 'Ik was de auto' = I wash the car (transitive).",
+        "id": "dutch-b2-068-ex-08"
+      },
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I know that he has already left.'",
+        "options": [
+          "Ik",
+          "weet",
+          "dat",
+          "hij",
+          "al",
+          "is",
+          "vertrokken"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "weet",
+          "dat",
+          "hij",
+          "al",
+          "is",
+          "vertrokken"
+        ],
+        "explanation": "In subordinate clauses, the verb cluster goes to the end: 'dat hij al is vertrokken'. 'Vertrekken' uses 'zijn' as auxiliary.",
+        "id": "dutch-b2-068-ex-09"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Zij _____ zich voor haar gedrag.' (She is ashamed of her behaviour.)",
+        "correctAnswer": "schaamt",
+        "explanation": "'Zich schamen' = to be ashamed (obligatory reflexive). 'Zij schaamt zich' = she is ashamed. 'Gedrag' = behaviour.",
+        "id": "dutch-b2-068-ex-10"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What is the diminutive of 'het huis'?",
+        "options": [
+          "het huisje",
+          "de huisje",
+          "het huisken",
+          "de huisje"
+        ],
+        "correctAnswer": "het huisje",
+        "explanation": "'Het huis' → 'het huisje'. All diminutives are het-words. The suffix '-je' is added after words ending in a vowel or certain consonants.",
+        "id": "dutch-b2-068-ex-11"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The meeting was postponed until next week.'",
+        "correctAnswer": "De vergadering werd uitgesteld tot volgende week.",
+        "explanation": "'Uitstellen' = to postpone (separable). Passive: 'werd uitgesteld'. 'Tot' = until. 'Volgende week' = next week.",
+        "id": "dutch-b2-068-ex-12"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Ik bel je morgen _____.' (I will call you tomorrow.) — hint: separable prefix of 'opbellen'",
+        "correctAnswer": "op",
+        "explanation": "'Opbellen' = to call (phone). In main clauses, the prefix separates: 'Ik bel je op'. The prefix goes to the end of the clause.",
+        "id": "dutch-b2-068-ex-13"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which phrase uses the genitive case?",
+        "options": [
+          "van het huis",
+          "des tijds",
+          "met de auto",
+          "voor de kinderen"
+        ],
+        "correctAnswer": "des tijds",
+        "explanation": "'Des tijds' = of time (genitive). 'Des' is the masculine/neuter genitive article. This form survives in fixed expressions like 'de tand des tijds'.",
+        "id": "dutch-b2-068-ex-14"
+      },
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Because it was raining, we stayed inside.'",
+        "options": [
+          "Omdat",
+          "het",
+          "regende",
+          "bleven",
+          "wij",
+          "binnen"
+        ],
+        "correctAnswer": [
+          "Omdat",
+          "het",
+          "regende",
+          "bleven",
+          "wij",
+          "binnen"
+        ],
+        "explanation": "'Omdat' sends the verb to the end of the subordinate clause. The main clause has inversion: 'bleven wij'.",
+        "id": "dutch-b2-068-ex-15"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She tried to solve the problem.'",
+        "correctAnswer": "Zij probeerde het probleem op te lossen.",
+        "explanation": "'Proberen om te' = to try to. 'Oplossen' = to solve (separable). In infinitive: 'op te lossen'. 'Om' is optional with 'proberen'.",
+        "id": "dutch-b2-068-ex-16"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Dit boek is _____ dan dat boek.' (This book is _____ than that book.) — hint: more interesting",
+        "correctAnswer": "interessanter",
+        "explanation": "Comparative: 'interessant' → 'interessanter'. Dutch adds '-er' for comparatives. 'Dan' = than (comparison).",
+        "id": "dutch-b2-068-ex-17"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which sentence uses an impersonal passive?",
+        "options": [
+          "Het boek werd gelezen.",
+          "Er werd veel gedanst.",
+          "Zij werd uitgenodigd.",
+          "Het huis werd gebouwd."
+        ],
+        "correctAnswer": "Er werd veel gedanst.",
+        "explanation": "'Er werd veel gedanst' = There was a lot of dancing (impersonal passive). No specific subject — 'er' is a dummy subject. Common in Dutch.",
+        "id": "dutch-b2-068-ex-18"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'It is important that we cooperate.'",
+        "correctAnswer": "Het is belangrijk dat wij samenwerken.",
+        "explanation": "'Het is belangrijk dat' = it is important that. 'Samenwerken' = to cooperate. Anticipatory 'het' + dat-clause.",
+        "id": "dutch-b2-068-ex-19"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De _____ van het onderwijs is noodzakelijk.' (The _____ of education is necessary.) — hint: improvement",
+        "correctAnswer": "verbetering",
+        "explanation": "'De verbetering' = the improvement (nominalisation of 'verbeteren'). Nominal style is typical of formal Dutch.",
+        "id": "dutch-b2-068-ex-20"
+      },
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'He had already eaten before she arrived.'",
+        "options": [
+          "Hij",
+          "had",
+          "al",
+          "gegeten",
+          "voordat",
+          "zij",
+          "aankwam"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "had",
+          "al",
+          "gegeten",
+          "voordat",
+          "zij",
+          "aankwam"
+        ],
+        "explanation": "Past perfect 'had gegeten' for the earlier event. 'Voordat' = before (subordinating). 'Aankwam' = arrived (verb at end).",
+        "id": "dutch-b2-068-ex-21"
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Dutch impersonal constructions use 'er' and 'het' as dummy subjects. Existential 'er' introduces new information ('er is/zijn'), prepositional 'er' replaces 'daar' in unstressed position, and 'het' serves as a dummy subject in weather expressions and impersonal passives. These constructions are far more common in Dutch than in English.",
+    "examples": [
+      "Er zijn veel studenten in de bibliotheek. (There are many students in the library. — existential 'er')",
+      "Het regent al de hele dag. (It has been raining all day. — weather 'het')",
+      "Er wordt hier veel gewerkt. (A lot of work is done here. — impersonal passive with 'er')",
+      "Ik heb er niet over nagedacht. (I have not thought about it. — prepositional 'er' = 'erover')",
+      "Het is belangrijk dat wij samenwerken. (It is important that we cooperate. — anticipatory 'het')"
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "id": "dutch-a2-lesson-012",
+  "tier": "A2",
+  "sequence": 12,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Regular Verb Stems",
+  "content": {
+    "introduction": "In this lesson you will learn how to conjugate regular Dutch verbs in the present tense. The stem is formed by removing -en from the infinitive. This pattern applies to most Dutch verbs and is essential for basic communication.",
+    "exercises": [
+      {
+        "id": "dutch-a2-012-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is 'fiets' in English?",
+        "options": [
+          "Car",
+          "Bicycle",
+          "Train",
+          "Bus"
+        ],
+        "correctAnswer": "Bicycle",
+        "explanation": "'Fiets' means bicycle. The Netherlands has more bicycles than people."
+      },
+      {
+        "id": "dutch-a2-012-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'good' in Dutch?",
+        "options": [
+          "slecht",
+          "goed",
+          "mooi",
+          "groot"
+        ],
+        "correctAnswer": "goed",
+        "explanation": "'Goed' means good. It is used in many expressions like goedemorgen (good morning)."
+      },
+      {
+        "id": "dutch-a2-012-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'duur' mean?",
+        "options": [
+          "Cheap",
+          "Free",
+          "Expensive",
+          "New"
+        ],
+        "correctAnswer": "Expensive",
+        "explanation": "'Duur' means expensive. The opposite is goedkoop (cheap)."
+      },
+      {
+        "id": "dutch-a2-012-ex-04",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'friend' in Dutch?",
+        "options": [
+          "vriend",
+          "broer",
+          "buur",
+          "leraar"
+        ],
+        "correctAnswer": "vriend",
+        "explanation": "'Vriend' means friend (male). The female form is vriendin."
+      },
+      {
+        "id": "dutch-a2-012-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What is 'stad' in English?",
+        "options": [
+          "Village",
+          "Country",
+          "City",
+          "Street"
+        ],
+        "correctAnswer": "City",
+        "explanation": "'Stad' means city. De stad uses the common article de. Amsterdam is the largest stad."
+      },
+      {
+        "id": "dutch-a2-012-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to sleep' in Dutch?",
+        "options": [
+          "eten",
+          "werken",
+          "slapen",
+          "lopen"
+        ],
+        "correctAnswer": "slapen",
+        "explanation": "'Slapen' means to sleep. Ik slaap, jij slaapt, hij slaapt."
+      },
+      {
+        "id": "dutch-a2-012-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Wij gaan naar het _____' (beach)",
+        "correctAnswer": "strand",
+        "explanation": "The correct answer is 'strand' which means beach. Wij gaan naar het strand means 'We go to the beach'."
+      },
+      {
+        "id": "dutch-a2-012-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Zij werkt als _____' (nurse)",
+        "correctAnswer": "verpleegkundige",
+        "explanation": "The correct answer is 'verpleegkundige' which means nurse. Zij werkt als verpleegkundige means 'She works as a nurse'."
+      },
+      {
+        "id": "dutch-a2-012-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'De winter is _____ in Nederland' (cold)",
+        "correctAnswer": "koud",
+        "explanation": "The correct answer is 'koud' which means cold. De winter is koud in Nederland means 'Winter is cold in the Netherlands'."
+      },
+      {
+        "id": "dutch-a2-012-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ik betaal met mijn _____' (debit card)",
+        "correctAnswer": "pinpas",
+        "explanation": "The correct answer is 'pinpas' which means debit card. Ik betaal met mijn pinpas means 'I pay with my debit card'."
+      },
+      {
+        "id": "dutch-a2-012-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Het kind speelt in het _____' (park)",
+        "correctAnswer": "park",
+        "explanation": "The correct answer is 'park' which means park. Het kind speelt in het park means 'The child plays in the park'."
+      },
+      {
+        "id": "dutch-a2-012-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Wij drinken _____ na het eten' (tea)",
+        "correctAnswer": "thee",
+        "explanation": "The correct answer is 'thee' which means tea. Wij drinken thee na het eten means 'We drink tea after eating'."
+      },
+      {
+        "id": "dutch-a2-012-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Hij zwemt elke zaterdag'",
+        "correctAnswer": "He swims every Saturday",
+        "explanation": "'Hij zwemt elke zaterdag' translates to 'He swims every Saturday'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-012-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'De kat slaapt op de bank'",
+        "correctAnswer": "The cat sleeps on the couch",
+        "explanation": "'De kat slaapt op de bank' translates to 'The cat sleeps on the couch'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-012-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Wij hebben een grote tuin'",
+        "correctAnswer": "We have a big garden",
+        "explanation": "'Wij hebben een grote tuin' translates to 'We have a big garden'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-012-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Zij koopt nieuwe schoenen'",
+        "correctAnswer": "She buys new shoes",
+        "explanation": "'Zij koopt nieuwe schoenen' translates to 'She buys new shoes'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-012-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'The cat sleeps on the couch'",
+        "options": [
+          "kat",
+          "op",
+          "slaapt",
+          "De",
+          "bank",
+          "de"
+        ],
+        "correctAnswer": [
+          "De",
+          "kat",
+          "slaapt",
+          "op",
+          "de",
+          "bank"
+        ],
+        "explanation": "'De kat slaapt op de bank' means 'The cat sleeps on the couch'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-012-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'We have a big garden'",
+        "options": [
+          "hebben",
+          "een",
+          "tuin",
+          "grote",
+          "Wij"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "hebben",
+          "een",
+          "grote",
+          "tuin"
+        ],
+        "explanation": "'Wij hebben een grote tuin' means 'We have a big garden'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-012-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'She buys new shoes'",
+        "options": [
+          "schoenen",
+          "nieuwe",
+          "Zij",
+          "koopt"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "koopt",
+          "nieuwe",
+          "schoenen"
+        ],
+        "explanation": "'Zij koopt nieuwe schoenen' means 'She buys new shoes'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-012-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'The museum is open today'",
+        "options": [
+          "Het",
+          "open",
+          "museum",
+          "vandaag",
+          "is"
+        ],
+        "correctAnswer": [
+          "Het",
+          "museum",
+          "is",
+          "open",
+          "vandaag"
+        ],
+        "explanation": "'Het museum is open vandaag' means 'The museum is open today'. The verb takes the second position in Dutch main clauses."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Dutch regular verbs in the present tense are conjugated by finding the stem (remove -en from infinitive) and adding endings: ik=stem, jij/je=stem+t, hij/zij/het=stem+t, wij/jullie/zij=infinitive.",
+    "examples": [
+      "Ik werk (I work) — stem of werken",
+      "Jij werkt (You work) — stem + t",
+      "Wij werken (We work) — full infinitive"
+    ]
+  }
+}

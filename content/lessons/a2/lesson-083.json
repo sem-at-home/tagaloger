@@ -1,0 +1,262 @@
+{
+  "id": "a2-lesson-083",
+  "tier": "A2",
+  "sequence": 83,
+  "type": "vocabulary",
+  "title": "Shapes and Measurements",
+  "content": {
+    "introduction": "Understanding shapes and measurements is useful in everyday life from describing objects to following directions. This lesson covers Tagalog vocabulary for common shapes and measurement terms.",
+    "exercises": [
+      {
+        "id": "a2-083-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'umuulan' mean in English?",
+        "explanation": "'umuulan' means it is raining. progressive form of ulan (rain) with um- infix.",
+        "options": [
+          "cold",
+          "windy",
+          "it is raining",
+          "hot"
+        ],
+        "correctAnswer": "it is raining"
+      },
+      {
+        "id": "a2-083-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'hot': 'Ang _____ ay importante.'",
+        "explanation": "'mainit' means hot in Tagalog. from ma- plus init (heat). Describes weather and temperature.",
+        "correctAnswer": "mainit"
+      },
+      {
+        "id": "a2-083-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'malamig'",
+        "explanation": "'malamig' translates to 'cold' in English. from ma- plus lamig (coldness). Opposite of mainit.",
+        "correctAnswer": "cold"
+      },
+      {
+        "id": "a2-083-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'windy'.",
+        "explanation": "The correct arrangement means 'windy' in Tagalog. from ma- plus hangin (wind). Describes breezy weather.",
+        "options": [
+          "mahangin",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "mahangin",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-083-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'maulap' mean in English?",
+        "explanation": "'maulap' means cloudy. from ma- plus ulap (cloud). Langit means sky.",
+        "options": [
+          "cloudy",
+          "summer/dry season",
+          "typhoon",
+          "rainy season"
+        ],
+        "correctAnswer": "cloudy"
+      },
+      {
+        "id": "a2-083-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'rainy season': 'Ang _____ ay importante.'",
+        "explanation": "'tag-ulan' means rainy season in Tagalog. tag- prefix means season of. Runs June to November.",
+        "correctAnswer": "tag-ulan"
+      },
+      {
+        "id": "a2-083-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'summer/dry season'",
+        "explanation": "'summer/dry season' translates to 'tag-araw' in Tagalog. araw means sun or day. Runs March to May.",
+        "correctAnswer": "tag-araw"
+      },
+      {
+        "id": "a2-083-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'typhoon'.",
+        "explanation": "The correct arrangement means 'typhoon' in Tagalog. Philippines gets about 20 typhoons per year.",
+        "options": [
+          "bagyo",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "bagyo",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-083-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'kidlat' mean in English?",
+        "explanation": "'kidlat' means lightning. kulog means thunder. They appear together in storms.",
+        "options": [
+          "lightning",
+          "dew",
+          "flood",
+          "rainbow"
+        ],
+        "correctAnswer": "lightning"
+      },
+      {
+        "id": "a2-083-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'rainbow': 'Ang _____ ay importante.'",
+        "explanation": "'bahaghari' means rainbow in Tagalog. from bahag (loincloth) and hari (king).",
+        "correctAnswer": "bahaghari"
+      },
+      {
+        "id": "a2-083-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'baha'",
+        "explanation": "'baha' translates to 'flood' in English. common during tag-ulan in low-lying areas.",
+        "correctAnswer": "flood"
+      },
+      {
+        "id": "a2-083-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'dew'.",
+        "explanation": "The correct arrangement means 'dew' in Tagalog. common in early morning in cooler mountain areas.",
+        "options": [
+          "ito",
+          "ay",
+          "hamog"
+        ],
+        "correctAnswer": [
+          "hamog",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-083-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'payong' mean in English?",
+        "explanation": "'payong' means umbrella. essential during rainy season. Magdala ng payong means bring umbrella.",
+        "options": [
+          "temperature",
+          "weather/season",
+          "umbrella",
+          "wind"
+        ],
+        "correctAnswer": "umbrella"
+      },
+      {
+        "id": "a2-083-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'wind': 'Ang _____ ay importante.'",
+        "explanation": "'hangin' means wind in Tagalog. malakas ang hangin means the wind is strong.",
+        "correctAnswer": "hangin"
+      },
+      {
+        "id": "a2-083-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'temperature'",
+        "explanation": "'temperature' translates to 'temperatura' in Tagalog. from Spanish. Mataas means high, mababa means low.",
+        "correctAnswer": "temperatura"
+      },
+      {
+        "id": "a2-083-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'weather/season'.",
+        "explanation": "The correct arrangement means 'weather/season' in Tagalog. can mean weather, season, or time depending on context.",
+        "options": [
+          "panahon",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "panahon",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-083-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'langit' mean in English?",
+        "explanation": "'langit' means sky. also means heaven. Maulap ang langit means the sky is cloudy.",
+        "options": [
+          "sky",
+          "drizzle",
+          "raincoat",
+          "thunder"
+        ],
+        "correctAnswer": "sky"
+      },
+      {
+        "id": "a2-083-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'thunder': 'Ang _____ ay importante.'",
+        "explanation": "'kulog' means thunder in Tagalog. loud sound during storms. Malakas ang kulog means loud thunder.",
+        "correctAnswer": "kulog"
+      },
+      {
+        "id": "a2-083-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'ambon'",
+        "explanation": "'ambon' translates to 'drizzle' in English. light rain. Umuulan ng ambon means it is drizzling.",
+        "correctAnswer": "drizzle"
+      },
+      {
+        "id": "a2-083-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'raincoat'.",
+        "explanation": "The correct arrangement means 'raincoat' in Tagalog. from Spanish capote. Essential during rainy season.",
+        "options": [
+          "kapote",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "kapote",
+          "ay",
+          "ito"
+        ]
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "bilog",
+        "note": "Means circle or round. Bilog ang buwan means the moon is round. Pabilog means circular or in a circle.",
+        "relatedWords": [
+          "pabilog",
+          "hugis bilog"
+        ]
+      },
+      {
+        "word": "parisukat",
+        "note": "Means square. Parisukat comes from paris (equal) and sukat (measure). All four sides are equal in a parisukat.",
+        "relatedWords": [
+          "hugis parisukat",
+          "kwadrado"
+        ]
+      },
+      {
+        "word": "tatsulok",
+        "note": "Means triangle. Tatsulok has three sides and three angles. It is also the title of a famous Filipino protest song.",
+        "relatedWords": [
+          "hugis tatsulok",
+          "trianggulo"
+        ]
+      },
+      {
+        "word": "sukat",
+        "note": "Means measurement or size. Sukatin means to measure. Sukat is used for clothing sizes and physical measurements.",
+        "relatedWords": [
+          "sukatin",
+          "laki",
+          "haba"
+        ]
+      }
+    ]
+  }
+}

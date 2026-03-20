@@ -1,0 +1,234 @@
+{
+  "id": "dutch-a2-lesson-097",
+  "tier": "A2",
+  "sequence": 97,
+  "type": "reading",
+  "languageCode": "dutch",
+  "title": "Reading: At the Post Office",
+  "content": {
+    "introduction": "Read the following passage about visiting a Dutch post office. Pay attention to postal vocabulary, sending packages, and the common phrases used when handling mail and deliveries in the Netherlands.",
+    "exercises": [
+      {
+        "id": "dutch-a2-097-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is 'ziekenhuis' in English?",
+        "options": [
+          "School",
+          "Hospital",
+          "Library",
+          "Museum"
+        ],
+        "correctAnswer": "Hospital",
+        "explanation": "'Ziekenhuis' means hospital. It is a compound word: ziek (sick) + huis (house)."
+      },
+      {
+        "id": "dutch-a2-097-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'huis' mean?",
+        "options": [
+          "House",
+          "Car",
+          "Tree",
+          "Dog"
+        ],
+        "correctAnswer": "House",
+        "explanation": "'Huis' means house in Dutch. Het huis uses the neuter article het."
+      },
+      {
+        "id": "dutch-a2-097-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to eat' in Dutch?",
+        "options": [
+          "drinken",
+          "eten",
+          "slapen",
+          "lopen"
+        ],
+        "correctAnswer": "eten",
+        "explanation": "'Eten' means to eat. It is a regular verb: ik eet, jij eet, hij eet."
+      },
+      {
+        "id": "dutch-a2-097-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What is 'school' in Dutch?",
+        "options": [
+          "School",
+          "Werk",
+          "Huis",
+          "Winkel"
+        ],
+        "correctAnswer": "School",
+        "explanation": "'School' is the same in Dutch and English. De school uses the common article de."
+      },
+      {
+        "id": "dutch-a2-097-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'big' in Dutch?",
+        "options": [
+          "klein",
+          "groot",
+          "lang",
+          "kort"
+        ],
+        "correctAnswer": "groot",
+        "explanation": "'Groot' means big or large. The opposite is klein (small)."
+      },
+      {
+        "id": "dutch-a2-097-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'mooi' mean?",
+        "options": [
+          "Ugly",
+          "Small",
+          "Beautiful",
+          "Fast"
+        ],
+        "correctAnswer": "Beautiful",
+        "explanation": "'Mooi' means beautiful or nice. It is commonly used to describe weather, people, and objects."
+      },
+      {
+        "id": "dutch-a2-097-ex-07",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'water' in Dutch?",
+        "options": [
+          "melk",
+          "sap",
+          "water",
+          "bier"
+        ],
+        "correctAnswer": "water",
+        "explanation": "'Water' is the same word in Dutch and English though the pronunciation differs slightly."
+      },
+      {
+        "id": "dutch-a2-097-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'De trein _____ om drie uur' (departs)",
+        "correctAnswer": "vertrekt",
+        "explanation": "'vertrekt' means departs. The full sentence 'De trein vertrekt om drie uur' means 'The train departs at three o'clock'."
+      },
+      {
+        "id": "dutch-a2-097-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Mijn broer _____ in Leiden' (studies)",
+        "correctAnswer": "studeert",
+        "explanation": "'studeert' means studies. The full sentence 'Mijn broer studeert in Leiden' means 'My brother studies in Leiden'."
+      },
+      {
+        "id": "dutch-a2-097-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Wij eten samen in een _____' (restaurant)",
+        "correctAnswer": "restaurant",
+        "explanation": "'restaurant' means restaurant. The full sentence 'Wij eten samen in een restaurant' means 'We eat together in a restaurant'."
+      },
+      {
+        "id": "dutch-a2-097-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Zij spreekt drie _____' (languages)",
+        "correctAnswer": "talen",
+        "explanation": "'talen' means languages. The full sentence 'Zij spreekt drie talen' means 'She speaks three languages'."
+      },
+      {
+        "id": "dutch-a2-097-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'De _____ zijn heel mooi' (flowers)",
+        "correctAnswer": "bloemen",
+        "explanation": "'bloemen' means flowers. The full sentence 'De bloemen zijn heel mooi' means 'The flowers are very beautiful'."
+      },
+      {
+        "id": "dutch-a2-097-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ik leer Nederlands op school'",
+        "correctAnswer": "I learn Dutch at school",
+        "explanation": "'Ik leer Nederlands op school' means 'I learn Dutch at school'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-097-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'De bus komt over vijf minuten'",
+        "correctAnswer": "The bus comes in five minutes",
+        "explanation": "'De bus komt over vijf minuten' means 'The bus comes in five minutes'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-097-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Hij speelt gitaar in een band'",
+        "correctAnswer": "He plays guitar in a band",
+        "explanation": "'Hij speelt gitaar in een band' means 'He plays guitar in a band'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-097-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Wij gaan naar het strand'",
+        "correctAnswer": "We go to the beach",
+        "explanation": "'Wij gaan naar het strand' means 'We go to the beach'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-097-ex-17",
+        "type": "translation",
+        "prompt": "Translate to English: 'Zij werkt als verpleegkundige'",
+        "correctAnswer": "She works as a nurse",
+        "explanation": "'Zij werkt als verpleegkundige' means 'She works as a nurse'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-097-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The cat sleeps on the couch'",
+        "options": [
+          "de",
+          "De",
+          "bank",
+          "slaapt",
+          "op",
+          "kat"
+        ],
+        "correctAnswer": [
+          "De",
+          "kat",
+          "slaapt",
+          "op",
+          "de",
+          "bank"
+        ],
+        "explanation": "'De kat slaapt op de bank' means 'The cat sleeps on the couch'. Remember the Dutch V2 word order rule."
+      },
+      {
+        "id": "dutch-a2-097-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'We have a big garden'",
+        "options": [
+          "een",
+          "hebben",
+          "grote",
+          "Wij",
+          "tuin"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "hebben",
+          "een",
+          "grote",
+          "tuin"
+        ],
+        "explanation": "'Wij hebben een grote tuin' means 'We have a big garden'. Remember the Dutch V2 word order rule."
+      },
+      {
+        "id": "dutch-a2-097-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'She buys new shoes'",
+        "options": [
+          "nieuwe",
+          "Zij",
+          "schoenen",
+          "koopt"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "koopt",
+          "nieuwe",
+          "schoenen"
+        ],
+        "explanation": "'Zij koopt nieuwe schoenen' means 'She buys new shoes'. Remember the Dutch V2 word order rule."
+      }
+    ]
+  }
+}

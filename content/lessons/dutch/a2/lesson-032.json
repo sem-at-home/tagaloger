@@ -1,0 +1,247 @@
+{
+  "id": "dutch-a2-lesson-032",
+  "tier": "A2",
+  "sequence": 32,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Separable Verbs",
+  "content": {
+    "introduction": "In this lesson you will learn about Dutch separable verbs. These verbs split into two parts in main clauses with the prefix moving to the end of the sentence. This is a unique feature of Dutch grammar.",
+    "exercises": [
+      {
+        "id": "dutch-a2-032-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is 'fiets' in English?",
+        "options": [
+          "Car",
+          "Bicycle",
+          "Train",
+          "Bus"
+        ],
+        "correctAnswer": "Bicycle",
+        "explanation": "'Fiets' means bicycle. The Netherlands has more bicycles than people."
+      },
+      {
+        "id": "dutch-a2-032-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'good' in Dutch?",
+        "options": [
+          "slecht",
+          "goed",
+          "mooi",
+          "groot"
+        ],
+        "correctAnswer": "goed",
+        "explanation": "'Goed' means good. It is used in many expressions like goedemorgen (good morning)."
+      },
+      {
+        "id": "dutch-a2-032-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'duur' mean?",
+        "options": [
+          "Cheap",
+          "Free",
+          "Expensive",
+          "New"
+        ],
+        "correctAnswer": "Expensive",
+        "explanation": "'Duur' means expensive. The opposite is goedkoop (cheap)."
+      },
+      {
+        "id": "dutch-a2-032-ex-04",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'friend' in Dutch?",
+        "options": [
+          "vriend",
+          "broer",
+          "buur",
+          "leraar"
+        ],
+        "correctAnswer": "vriend",
+        "explanation": "'Vriend' means friend (male). The female form is vriendin."
+      },
+      {
+        "id": "dutch-a2-032-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What is 'stad' in English?",
+        "options": [
+          "Village",
+          "Country",
+          "City",
+          "Street"
+        ],
+        "correctAnswer": "City",
+        "explanation": "'Stad' means city. De stad uses the common article de. Amsterdam is the largest stad."
+      },
+      {
+        "id": "dutch-a2-032-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to sleep' in Dutch?",
+        "options": [
+          "eten",
+          "werken",
+          "slapen",
+          "lopen"
+        ],
+        "correctAnswer": "slapen",
+        "explanation": "'Slapen' means to sleep. Ik slaap, jij slaapt, hij slaapt."
+      },
+      {
+        "id": "dutch-a2-032-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'De kinderen spelen _____' (outside)",
+        "correctAnswer": "buiten",
+        "explanation": "The correct answer is 'buiten' which means outside. De kinderen spelen buiten means 'The children play outside'."
+      },
+      {
+        "id": "dutch-a2-032-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ik drink _____ in de ochtend' (coffee)",
+        "correctAnswer": "koffie",
+        "explanation": "The correct answer is 'koffie' which means coffee. Ik drink koffie in de ochtend means 'I drink coffee in the morning'."
+      },
+      {
+        "id": "dutch-a2-032-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Zij kookt het _____' (dinner)",
+        "correctAnswer": "avondeten",
+        "explanation": "The correct answer is 'avondeten' which means dinner. Zij kookt het avondeten means 'She cooks dinner'."
+      },
+      {
+        "id": "dutch-a2-032-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Wij _____ naar school' (cycle)",
+        "correctAnswer": "fietsen",
+        "explanation": "The correct answer is 'fietsen' which means cycle. Wij fietsen naar school means 'We cycle to school'."
+      },
+      {
+        "id": "dutch-a2-032-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Het weer is _____ vandaag' (nice)",
+        "correctAnswer": "mooi",
+        "explanation": "The correct answer is 'mooi' which means nice. Het weer is mooi vandaag means 'The weather is nice today'."
+      },
+      {
+        "id": "dutch-a2-032-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ik heb twee _____' (cats)",
+        "correctAnswer": "katten",
+        "explanation": "The correct answer is 'katten' which means cats. Ik heb twee katten means 'I have two cats'."
+      },
+      {
+        "id": "dutch-a2-032-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Hij zwemt elke zaterdag'",
+        "correctAnswer": "He swims every Saturday",
+        "explanation": "'Hij zwemt elke zaterdag' translates to 'He swims every Saturday'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-032-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'De kat slaapt op de bank'",
+        "correctAnswer": "The cat sleeps on the couch",
+        "explanation": "'De kat slaapt op de bank' translates to 'The cat sleeps on the couch'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-032-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Wij hebben een grote tuin'",
+        "correctAnswer": "We have a big garden",
+        "explanation": "'Wij hebben een grote tuin' translates to 'We have a big garden'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-032-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Zij koopt nieuwe schoenen'",
+        "correctAnswer": "She buys new shoes",
+        "explanation": "'Zij koopt nieuwe schoenen' translates to 'She buys new shoes'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-032-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'We cycle to school'",
+        "options": [
+          "fietsen",
+          "school",
+          "Wij",
+          "naar"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "fietsen",
+          "naar",
+          "school"
+        ],
+        "explanation": "'Wij fietsen naar school' means 'We cycle to school'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-032-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'The weather is nice today'",
+        "options": [
+          "is",
+          "mooi",
+          "Het",
+          "weer",
+          "vandaag"
+        ],
+        "correctAnswer": [
+          "Het",
+          "weer",
+          "is",
+          "mooi",
+          "vandaag"
+        ],
+        "explanation": "'Het weer is mooi vandaag' means 'The weather is nice today'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-032-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'I have two cats'",
+        "options": [
+          "Ik",
+          "heb",
+          "katten",
+          "twee"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "heb",
+          "twee",
+          "katten"
+        ],
+        "explanation": "'Ik heb twee katten' means 'I have two cats'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-032-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'The train departs at three o'clock'",
+        "options": [
+          "vertrekt",
+          "om",
+          "De",
+          "drie",
+          "uur",
+          "trein"
+        ],
+        "correctAnswer": [
+          "De",
+          "trein",
+          "vertrekt",
+          "om",
+          "drie",
+          "uur"
+        ],
+        "explanation": "'De trein vertrekt om drie uur' means 'The train departs at three o'clock'. The verb takes the second position in Dutch main clauses."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Separable verbs in Dutch have a prefix that separates from the verb stem in main clauses. The prefix goes to the end of the sentence. Common prefixes include op, aan, uit, mee, af, and terug.",
+    "examples": [
+      "Ik sta om zeven uur op (I get up at seven) — opstaan",
+      "Zij doet de deur dicht (She closes the door) — dichtdoen",
+      "Wij gaan morgen weg (We leave tomorrow) — weggaan"
+    ]
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "id": "b1-lesson-087",
+  "tier": "B1",
+  "sequence": 87,
+  "type": "vocabulary",
+  "title": "Philippine Geography",
+  "content": {
+    "introduction": "The Philippines is an archipelago of over 7,600 islands located in Southeast Asia. This lesson covers vocabulary related to Philippine geography, regions, and natural landmarks that will help you discuss locations and travel within the country.",
+    "exercises": [
+      {
+        "id": "b1-087-ex-01",
+        "type": "translation",
+        "prompt": "Translate to English: 'Nagbabasa siya ng pahayagan tuwing umaga.'",
+        "correctAnswer": "She reads the newspaper every morning.",
+        "explanation": "'Nagbabasa' is ongoing aspect of 'magbasa' (to read). 'Pahayagan' means newspaper. 'Tuwing umaga' means every morning."
+      },
+      {
+        "id": "b1-087-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'baka' express?",
+        "options": [
+          "Certainty",
+          "Possibility",
+          "Obligation",
+          "Desire"
+        ],
+        "correctAnswer": "Possibility",
+        "explanation": "'Baka' expresses possibility or uncertainty, similar to 'maybe' or 'might' in English, often with a cautionary tone."
+      },
+      {
+        "id": "b1-087-ex-03",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Nagdadala siya ng _____ tuwing umuulan.' (She brings an umbrella whenever it rains.)",
+        "correctAnswer": "payong",
+        "explanation": "'Payong' means umbrella. 'Nagdadala' is ongoing aspect of 'magdala' (to bring). 'Tuwing umuulan' means whenever it rains."
+      },
+      {
+        "id": "b1-087-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange to say: 'Before she left, she ate breakfast.'",
+        "options": [
+          "nag-almusal",
+          "siya",
+          "Bago",
+          "umalis",
+          "muna",
+          "siya"
+        ],
+        "correctAnswer": [
+          "Bago",
+          "siya",
+          "umalis",
+          "nag-almusal",
+          "muna",
+          "siya"
+        ],
+        "explanation": "'Bago siya umalis, nag-almusal muna siya' — 'bago' means before. 'Muna' means first."
+      },
+      {
+        "id": "b1-087-ex-05",
+        "type": "translation",
+        "prompt": "Translate to English: 'Naghahanap siya ng bagong trabaho sa Maynila.'",
+        "correctAnswer": "She is looking for a new job in Manila.",
+        "explanation": "'Naghahanap' is ongoing aspect of 'maghanap' (to look for). 'Bagong trabaho' means new job. 'Sa Maynila' means in Manila."
+      },
+      {
+        "id": "b1-087-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What is the contemplated aspect of 'magluto'?",
+        "options": [
+          "Nagluto",
+          "Nagluluto",
+          "Magluluto",
+          "Niluto"
+        ],
+        "correctAnswer": "Magluluto",
+        "explanation": "'Magluluto' is the contemplated aspect showing future action. Completed: nagluto, Ongoing: nagluluto."
+      },
+      {
+        "id": "b1-087-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Ang _____ ng jeepney ay labinlimang piso.' (The jeepney fare is fifteen pesos.)",
+        "correctAnswer": "pamasahe",
+        "explanation": "'Pamasahe' means fare or transportation cost. 'Labinlimang piso' means fifteen pesos. Jeepney fares are regulated."
+      },
+      {
+        "id": "b1-087-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange to say: 'She sent money to her family in the province.'",
+        "options": [
+          "sa",
+          "ng",
+          "Nagpadala",
+          "pamilya",
+          "pera",
+          "niya",
+          "probinsya",
+          "kanyang",
+          "sa"
+        ],
+        "correctAnswer": [
+          "Nagpadala",
+          "siya",
+          "ng",
+          "pera",
+          "sa",
+          "kanyang",
+          "pamilya",
+          "sa",
+          "probinsya"
+        ],
+        "explanation": "'Nagpadala siya ng pera sa kanyang pamilya sa probinsya' — 'nagpadala' is completed causative form."
+      },
+      {
+        "id": "b1-087-ex-09",
+        "type": "translation",
+        "prompt": "Translate to English: 'Naglalaro ang mga bata sa parke tuwing hapon.'",
+        "correctAnswer": "The children play at the park every afternoon.",
+        "explanation": "'Naglalaro' is ongoing aspect of 'maglaro' (to play). 'Mga bata' means children. 'Tuwing hapon' means every afternoon."
+      },
+      {
+        "id": "b1-087-ex-10",
+        "type": "multiple_choice",
+        "prompt": "What does 'ospital' mean?",
+        "options": [
+          "Office",
+          "School",
+          "Hospital",
+          "Market"
+        ],
+        "correctAnswer": "Hospital",
+        "explanation": "'Ospital' comes from Spanish 'hospital'. 'Opisina' is office, 'eskwela' is school, 'palengke' is market."
+      },
+      {
+        "id": "b1-087-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Ang _____ ng Pilipinas ay tropical.' (The climate of the Philippines is tropical.)",
+        "correctAnswer": "klima",
+        "explanation": "'Klima' means climate, from Spanish 'clima'. The Philippines has a tropical maritime climate with wet and dry seasons."
+      },
+      {
+        "id": "b1-087-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange to say: 'She will go to the market tomorrow.'",
+        "options": [
+          "sa",
+          "bukas",
+          "Pupunta",
+          "palengke",
+          "siya"
+        ],
+        "correctAnswer": [
+          "Pupunta",
+          "siya",
+          "sa",
+          "palengke",
+          "bukas"
+        ],
+        "explanation": "'Pupunta siya sa palengke bukas' — 'pupunta' is contemplated aspect of 'pumunta' (to go). 'Bukas' means tomorrow."
+      },
+      {
+        "id": "b1-087-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Gusto niyang maglakbay sa buong Pilipinas.'",
+        "correctAnswer": "She wants to travel all over the Philippines.",
+        "explanation": "'Gusto niyang' means she wants to. 'Maglakbay' means to travel. 'Sa buong Pilipinas' means all over the Philippines."
+      },
+      {
+        "id": "b1-087-ex-14",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'good morning' respectfully?",
+        "options": [
+          "Magandang umaga.",
+          "Magandang umaga po.",
+          "Umaga na.",
+          "Maganda ang umaga."
+        ],
+        "correctAnswer": "Magandang umaga po.",
+        "explanation": "Adding 'po' makes the greeting respectful. 'Po' is used when speaking to elders or people of authority."
+      },
+      {
+        "id": "b1-087-ex-15",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Nag-_____ siya ng Tagalog sa language school.' (She studied Tagalog at a language school.)",
+        "correctAnswer": "aral",
+        "explanation": "'Nag-aral' means studied (completed aspect of mag-aral). 'Language school' is used as a loanword in Filipino."
+      },
+      {
+        "id": "b1-087-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange to say: 'The house near the church is big.'",
+        "options": [
+          "sa",
+          "Malaki",
+          "bahay",
+          "simbahan",
+          "malapit",
+          "ang"
+        ],
+        "correctAnswer": [
+          "Malaki",
+          "ang",
+          "bahay",
+          "na",
+          "malapit",
+          "sa",
+          "simbahan"
+        ],
+        "explanation": "'Malaki ang bahay na malapit sa simbahan' — 'malaki' means big. 'Malapit sa' means near."
+      },
+      {
+        "id": "b1-087-ex-17",
+        "type": "translation",
+        "prompt": "Translate to English: 'Dumating siya nang maaga sa opisina kaninang umaga.'",
+        "correctAnswer": "She arrived early at the office this morning.",
+        "explanation": "'Dumating' is completed aspect of 'dumating' (to arrive). 'Nang maaga' means early. 'Kaninang umaga' means this morning."
+      },
+      {
+        "id": "b1-087-ex-18",
+        "type": "multiple_choice",
+        "prompt": "What does 'nagagalit' mean?",
+        "options": [
+          "Happy",
+          "Angry",
+          "Sad",
+          "Tired"
+        ],
+        "correctAnswer": "Angry",
+        "explanation": "'Nagagalit' means angry or getting angry, from root 'galit'. The nag- prefix with reduplication shows ongoing state."
+      },
+      {
+        "id": "b1-087-ex-19",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Kailangan niyang mag-_____ ng maaga.' (She needs to wake up early.)",
+        "correctAnswer": "gising",
+        "explanation": "'Mag-gising' means to wake up. 'Maaga' means early. This is a common expression for daily routines."
+      },
+      {
+        "id": "b1-087-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange to say: 'They helped each other with the project.'",
+        "options": [
+          "sa",
+          "Nagtulungan",
+          "proyekto",
+          "sila"
+        ],
+        "correctAnswer": [
+          "Nagtulungan",
+          "sila",
+          "sa",
+          "proyekto"
+        ],
+        "explanation": "'Nagtulungan sila sa proyekto' — 'nagtulungan' is reciprocal completed form of 'magtulungan' (to help each other)."
+      },
+      {
+        "id": "b1-087-ex-21",
+        "type": "translation",
+        "prompt": "Translate to English: 'Nagbabasa siya ng pahayagan tuwing umaga.'",
+        "correctAnswer": "She reads the newspaper every morning.",
+        "explanation": "'Nagbabasa' is ongoing aspect of 'magbasa' (to read). 'Pahayagan' means newspaper. 'Tuwing umaga' means every morning."
+      },
+      {
+        "id": "b1-087-ex-22",
+        "type": "multiple_choice",
+        "prompt": "What does 'baka' express?",
+        "options": [
+          "Certainty",
+          "Possibility",
+          "Obligation",
+          "Desire"
+        ],
+        "correctAnswer": "Possibility",
+        "explanation": "'Baka' expresses possibility or uncertainty, similar to 'maybe' or 'might' in English, often with a cautionary tone."
+      },
+      {
+        "id": "b1-087-ex-23",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Nagdadala siya ng _____ tuwing umuulan.' (She brings an umbrella whenever it rains.)",
+        "correctAnswer": "payong",
+        "explanation": "'Payong' means umbrella. 'Nagdadala' is ongoing aspect of 'magdala' (to bring). 'Tuwing umuulan' means whenever it rains."
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "kapuluan",
+        "note": "Tagalog word for archipelago or group of islands. The Philippines is the world's fifth-largest island country with three main island groups: Luzon, Visayas, and Mindanao.",
+        "relatedWords": [
+          "isla",
+          "pulo",
+          "dagat"
+        ]
+      },
+      {
+        "word": "bulkan",
+        "note": "Borrowed from Spanish 'volcán', meaning volcano. The Philippines has many active volcanoes including Mayon, Taal, and Pinatubo.",
+        "relatedWords": [
+          "bundok",
+          "lava",
+          "pagsabog"
+        ]
+      },
+      {
+        "word": "ilog",
+        "note": "Tagalog word for river. Major rivers in the Philippines include the Pasig River in Manila and the Cagayan River, the longest in the country.",
+        "relatedWords": [
+          "batis",
+          "lawa",
+          "talon"
+        ]
+      },
+      {
+        "word": "lalawigan",
+        "note": "Tagalog word for province. The Philippines is divided into 81 provinces grouped into 17 regions across the three main island groups.",
+        "relatedWords": [
+          "rehiyon",
+          "lungsod",
+          "bayan"
+        ]
+      }
+    ]
+  }
+}

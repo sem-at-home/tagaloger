@@ -1,0 +1,236 @@
+{
+  "id": "a2-lesson-028",
+  "tier": "A2",
+  "sequence": 28,
+  "type": "grammar",
+  "title": "Past Tense: Completed Aspect",
+  "content": {
+    "introduction": "Tagalog does not have tenses like English but uses aspects. The completed aspect indicates an action that has been finished. This lesson teaches you how to form completed aspect verbs.",
+    "exercises": [
+      {
+        "id": "a2-028-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'kumain' mean in English?",
+        "explanation": "'kumain' means ate. completed form of kumain (to eat).",
+        "options": [
+          "cooked",
+          "slept",
+          "ate",
+          "went"
+        ],
+        "correctAnswer": "ate"
+      },
+      {
+        "id": "a2-028-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'went': 'Ang _____ ay importante.'",
+        "explanation": "'pumunta' means went in Tagalog. completed form of pumunta (to go).",
+        "correctAnswer": "pumunta"
+      },
+      {
+        "id": "a2-028-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'nagluto'",
+        "explanation": "'nagluto' translates to 'cooked' in English. completed form of magluto (to cook).",
+        "correctAnswer": "cooked"
+      },
+      {
+        "id": "a2-028-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'slept'.",
+        "explanation": "The correct arrangement means 'slept' in Tagalog. completed form of matulog (to sleep).",
+        "options": [
+          "natulog",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "natulog",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-028-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'bumili' mean in English?",
+        "explanation": "'bumili' means bought. completed form of bumili (to buy).",
+        "options": [
+          "bought",
+          "played",
+          "left",
+          "cleaned"
+        ],
+        "correctAnswer": "bought"
+      },
+      {
+        "id": "a2-028-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'cleaned': 'Ang _____ ay importante.'",
+        "explanation": "'naglinis' means cleaned in Tagalog. completed form of maglinis (to clean).",
+        "correctAnswer": "naglinis"
+      },
+      {
+        "id": "a2-028-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'played'",
+        "explanation": "'played' translates to 'naglaro' in Tagalog. completed form of maglaro (to play).",
+        "correctAnswer": "naglaro"
+      },
+      {
+        "id": "a2-028-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'left'.",
+        "explanation": "The correct arrangement means 'left' in Tagalog. completed form of umalis (to leave).",
+        "options": [
+          "umalis",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "umalis",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-028-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'dumating' mean in English?",
+        "explanation": "'dumating' means arrived. completed form of dumating (to arrive).",
+        "options": [
+          "arrived",
+          "ran",
+          "drank",
+          "wrote"
+        ],
+        "correctAnswer": "arrived"
+      },
+      {
+        "id": "a2-028-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'wrote': 'Ang _____ ay importante.'",
+        "explanation": "'sumulat' means wrote in Tagalog. completed form of sumulat (to write).",
+        "correctAnswer": "sumulat"
+      },
+      {
+        "id": "a2-028-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'uminom'",
+        "explanation": "'uminom' translates to 'drank' in English. completed form of uminom (to drink).",
+        "correctAnswer": "drank"
+      },
+      {
+        "id": "a2-028-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'ran'.",
+        "explanation": "The correct arrangement means 'ran' in Tagalog. completed form of tumakbo (to run).",
+        "options": [
+          "ito",
+          "ay",
+          "tumakbo"
+        ],
+        "correctAnswer": [
+          "tumakbo",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-028-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'nagbigay' mean in English?",
+        "explanation": "'nagbigay' means gave. completed form of magbigay (to give).",
+        "options": [
+          "watched",
+          "walked",
+          "gave",
+          "studied"
+        ],
+        "correctAnswer": "gave"
+      },
+      {
+        "id": "a2-028-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'studied': 'Ang _____ ay importante.'",
+        "explanation": "'nag-aral' means studied in Tagalog. completed form of mag-aral (to study).",
+        "correctAnswer": "nag-aral"
+      },
+      {
+        "id": "a2-028-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'watched'",
+        "explanation": "'watched' translates to 'nanood' in Tagalog. completed form of manood (to watch).",
+        "correctAnswer": "nanood"
+      },
+      {
+        "id": "a2-028-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'walked'.",
+        "explanation": "The correct arrangement means 'walked' in Tagalog. completed form of maglakad (to walk).",
+        "options": [
+          "naglakad",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "naglakad",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-028-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'nagbasa' mean in English?",
+        "explanation": "'nagbasa' means read (past). completed form of magbasa (to read).",
+        "options": [
+          "read (past)",
+          "paid",
+          "sang",
+          "worked"
+        ],
+        "correctAnswer": "read (past)"
+      },
+      {
+        "id": "a2-028-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'worked': 'Ang _____ ay importante.'",
+        "explanation": "'nagtrabaho' means worked in Tagalog. completed form of magtrabaho (to work).",
+        "correctAnswer": "nagtrabaho"
+      },
+      {
+        "id": "a2-028-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'nagbayad'",
+        "explanation": "'nagbayad' translates to 'paid' in English. completed form of magbayad (to pay).",
+        "correctAnswer": "paid"
+      },
+      {
+        "id": "a2-028-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'sang'.",
+        "explanation": "The correct arrangement means 'sang' in Tagalog. completed form of kumanta (to sing).",
+        "options": [
+          "kumanta",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "kumanta",
+          "ay",
+          "ito"
+        ]
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "The completed aspect indicates a finished action. For um- verbs the infix um- stays without reduplication: kumain (ate) pumunta (went). For mag- verbs mag- becomes nag-: nagluto (cooked). For ma- verbs ma- becomes na-: natulog (slept).",
+    "examples": [
+      "Kumain ako ng almusal. (I ate breakfast.)",
+      "Nagluto siya ng adobo. (She cooked adobo.)",
+      "Pumunta kami sa palengke. (We went to the market.)",
+      "Natulog ang bata nang maaga. (The child slept early.)"
+    ]
+  }
+}

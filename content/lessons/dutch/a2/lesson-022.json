@@ -1,0 +1,243 @@
+{
+  "id": "dutch-a2-lesson-022",
+  "tier": "A2",
+  "sequence": 22,
+  "type": "conversation",
+  "languageCode": "dutch",
+  "title": "Conversation: Making an Appointment",
+  "content": {
+    "introduction": "In this lesson you will practise making appointments in Dutch. You will learn how to schedule meetings, visit the doctor, and arrange times using formal and informal language appropriately.",
+    "exercises": [
+      {
+        "id": "dutch-a2-022-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'nieuw' mean?",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Small"
+        ],
+        "correctAnswer": "New",
+        "explanation": "'Nieuw' means new. The opposite is oud (old)."
+      },
+      {
+        "id": "dutch-a2-022-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'street' in Dutch?",
+        "options": [
+          "straat",
+          "plein",
+          "brug",
+          "gracht"
+        ],
+        "correctAnswer": "straat",
+        "explanation": "'Straat' means street. De straat uses the common article de."
+      },
+      {
+        "id": "dutch-a2-022-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What is 'ziekenhuis' in English?",
+        "options": [
+          "School",
+          "Hospital",
+          "Library",
+          "Museum"
+        ],
+        "correctAnswer": "Hospital",
+        "explanation": "'Ziekenhuis' means hospital. It is a compound word: ziek (sick) + huis (house)."
+      },
+      {
+        "id": "dutch-a2-022-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'huis' mean?",
+        "options": [
+          "House",
+          "Car",
+          "Tree",
+          "Dog"
+        ],
+        "correctAnswer": "House",
+        "explanation": "'Huis' means house in Dutch. Het huis uses the neuter article het."
+      },
+      {
+        "id": "dutch-a2-022-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to eat' in Dutch?",
+        "options": [
+          "drinken",
+          "eten",
+          "slapen",
+          "lopen"
+        ],
+        "correctAnswer": "eten",
+        "explanation": "'Eten' means to eat. It is a regular verb: ik eet, jij eet, hij eet."
+      },
+      {
+        "id": "dutch-a2-022-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What is 'school' in Dutch?",
+        "options": [
+          "School",
+          "Werk",
+          "Huis",
+          "Winkel"
+        ],
+        "correctAnswer": "School",
+        "explanation": "'School' is the same in Dutch and English. De school uses the common article de."
+      },
+      {
+        "id": "dutch-a2-022-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Zij kookt het _____' (dinner)",
+        "correctAnswer": "avondeten",
+        "explanation": "The answer is 'avondeten' (dinner). 'Zij kookt het avondeten' means 'She cooks dinner'."
+      },
+      {
+        "id": "dutch-a2-022-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Wij _____ naar school' (cycle)",
+        "correctAnswer": "fietsen",
+        "explanation": "The answer is 'fietsen' (cycle). 'Wij fietsen naar school' means 'We cycle to school'."
+      },
+      {
+        "id": "dutch-a2-022-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Het weer is _____ vandaag' (nice)",
+        "correctAnswer": "mooi",
+        "explanation": "The answer is 'mooi' (nice). 'Het weer is mooi vandaag' means 'The weather is nice today'."
+      },
+      {
+        "id": "dutch-a2-022-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Ik heb twee _____' (cats)",
+        "correctAnswer": "katten",
+        "explanation": "The answer is 'katten' (cats). 'Ik heb twee katten' means 'I have two cats'."
+      },
+      {
+        "id": "dutch-a2-022-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De trein _____ om drie uur' (departs)",
+        "correctAnswer": "vertrekt",
+        "explanation": "The answer is 'vertrekt' (departs). 'De trein vertrekt om drie uur' means 'The train departs at three o'clock'."
+      },
+      {
+        "id": "dutch-a2-022-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Mijn broer _____ in Leiden' (studies)",
+        "correctAnswer": "studeert",
+        "explanation": "The answer is 'studeert' (studies). 'Mijn broer studeert in Leiden' means 'My brother studies in Leiden'."
+      },
+      {
+        "id": "dutch-a2-022-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We cycle to school'",
+        "correctAnswer": "Wij fietsen naar school",
+        "explanation": "'We cycle to school' in Dutch is 'Wij fietsen naar school'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-022-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The weather is nice today'",
+        "correctAnswer": "Het weer is mooi vandaag",
+        "explanation": "'The weather is nice today' in Dutch is 'Het weer is mooi vandaag'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-022-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I have two cats'",
+        "correctAnswer": "Ik heb twee katten",
+        "explanation": "'I have two cats' in Dutch is 'Ik heb twee katten'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-022-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The train departs at three o'clock'",
+        "correctAnswer": "De trein vertrekt om drie uur",
+        "explanation": "'The train departs at three o'clock' in Dutch is 'De trein vertrekt om drie uur'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-022-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'The bus comes in five minutes'",
+        "options": [
+          "komt",
+          "bus",
+          "minuten",
+          "vijf",
+          "De",
+          "over"
+        ],
+        "correctAnswer": [
+          "De",
+          "bus",
+          "komt",
+          "over",
+          "vijf",
+          "minuten"
+        ],
+        "explanation": "'De bus komt over vijf minuten' means 'The bus comes in five minutes'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-022-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'He plays guitar in a band'",
+        "options": [
+          "gitaar",
+          "in",
+          "Hij",
+          "speelt",
+          "een",
+          "band"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "speelt",
+          "gitaar",
+          "in",
+          "een",
+          "band"
+        ],
+        "explanation": "'Hij speelt gitaar in een band' means 'He plays guitar in a band'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-022-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'We go to the beach'",
+        "options": [
+          "het",
+          "naar",
+          "Wij",
+          "strand",
+          "gaan"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "gaan",
+          "naar",
+          "het",
+          "strand"
+        ],
+        "explanation": "'Wij gaan naar het strand' means 'We go to the beach'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-022-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'She works as a nurse'",
+        "options": [
+          "verpleegkundige",
+          "Zij",
+          "werkt",
+          "als"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "werkt",
+          "als",
+          "verpleegkundige"
+        ],
+        "explanation": "'Zij werkt als verpleegkundige' means 'She works as a nurse'. This is a common conversational pattern in Dutch."
+      }
+    ]
+  }
+}

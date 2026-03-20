@@ -1,0 +1,228 @@
+{
+  "id": "a2-lesson-016",
+  "tier": "A2",
+  "sequence": 16,
+  "type": "grammar",
+  "title": "Negation: Hindi and Wala",
+  "content": {
+    "introduction": "Negation is essential for everyday communication. Tagalog uses two main negation words: hindi (not) for negating adjectives and verbs and wala (none) for negating existence or possession.",
+    "exercises": [
+      {
+        "id": "a2-016-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'hindi' mean in English?",
+        "explanation": "'hindi' means not. negates adjectives and verbs. Hindi masaya means not happy.",
+        "options": [
+          "do not",
+          "do not want",
+          "not",
+          "none/nothing"
+        ],
+        "correctAnswer": "not"
+      },
+      {
+        "id": "a2-016-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'none/nothing': 'Ang _____ ay importante.'",
+        "explanation": "'wala' means none/nothing in Tagalog. negates existence. Wala akong pera means I have no money.",
+        "correctAnswer": "wala"
+      },
+      {
+        "id": "a2-016-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'huwag'",
+        "explanation": "'huwag' translates to 'do not' in English. for prohibitions. Huwag kumain means do not eat.",
+        "correctAnswer": "do not"
+      },
+      {
+        "id": "a2-016-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'do not want'.",
+        "explanation": "The correct arrangement means 'do not want' in Tagalog. ayaw ko means I do not want. Opposite of gusto.",
+        "options": [
+          "ayaw",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "ayaw",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-016-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'hindi tama' mean in English?",
+        "explanation": "'hindi tama' means not correct. tama means correct. Hindi tama means wrong.",
+        "options": [
+          "not correct",
+          "not happy",
+          "no more/gone",
+          "no water"
+        ],
+        "correctAnswer": "not correct"
+      },
+      {
+        "id": "a2-016-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'no water': 'Ang _____ ay importante.'",
+        "explanation": "'walang tubig' means no water in Tagalog. wala plus -ng linker before nouns.",
+        "correctAnswer": "walang tubig"
+      },
+      {
+        "id": "a2-016-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'not happy'",
+        "explanation": "'not happy' translates to 'hindi masaya' in Tagalog. hindi before adjective masaya.",
+        "correctAnswer": "hindi masaya"
+      },
+      {
+        "id": "a2-016-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'no more/gone'.",
+        "explanation": "The correct arrangement means 'no more/gone' in Tagalog. indicates something no longer exists.",
+        "options": [
+          "wala",
+          "na"
+        ],
+        "correctAnswer": [
+          "wala",
+          "na"
+        ]
+      },
+      {
+        "id": "a2-016-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'hindi ko alam' mean in English?",
+        "explanation": "'hindi ko alam' means I do not know. alam means know. Common expression.",
+        "options": [
+          "I do not know",
+          "not yet any",
+          "not yet",
+          "nobody/no one"
+        ],
+        "correctAnswer": "I do not know"
+      },
+      {
+        "id": "a2-016-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'nobody/no one': 'Ang _____ ay importante.'",
+        "explanation": "'walang tao' means nobody/no one in Tagalog. tao means person. Walang tao sa bahay means nobody home.",
+        "correctAnswer": "walang tao"
+      },
+      {
+        "id": "a2-016-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'hindi pa'",
+        "explanation": "'hindi pa' translates to 'not yet' in English. pa means yet. Hindi pa tapos means not yet finished.",
+        "correctAnswer": "not yet"
+      },
+      {
+        "id": "a2-016-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'not yet any'.",
+        "explanation": "The correct arrangement means 'not yet any' in Tagalog. wala pa plus linker. Wala pang pagkain means no food yet.",
+        "options": [
+          "pang",
+          "wala"
+        ],
+        "correctAnswer": [
+          "wala",
+          "pang"
+        ]
+      },
+      {
+        "id": "a2-016-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'hindi kailanman' mean in English?",
+        "explanation": "'hindi kailanman' means never. kailanman means ever. Strong negation.",
+        "options": [
+          "no problem",
+          "not true",
+          "never",
+          "not really"
+        ],
+        "correctAnswer": "never"
+      },
+      {
+        "id": "a2-016-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'not really': 'Ang _____ ay importante.'",
+        "explanation": "'hindi naman' means not really in Tagalog. naman softens the negation. Polite disagreement.",
+        "correctAnswer": "hindi naman"
+      },
+      {
+        "id": "a2-016-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'no problem'",
+        "explanation": "'no problem' translates to 'walang problema' in Tagalog. problema means problem. Common reassurance.",
+        "correctAnswer": "walang problema"
+      },
+      {
+        "id": "a2-016-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'not true'.",
+        "explanation": "The correct arrangement means 'not true' in Tagalog. totoo means true. For denying claims.",
+        "options": [
+          "hindi",
+          "totoo"
+        ],
+        "correctAnswer": [
+          "hindi",
+          "totoo"
+        ]
+      },
+      {
+        "id": "a2-016-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'wala akong alam' mean in English?",
+        "explanation": "'wala akong alam' means I know nothing. stronger than hindi ko alam.",
+        "options": [
+          "I know nothing",
+          "not allowed",
+          "worthless",
+          "do not (you)"
+        ],
+        "correctAnswer": "I know nothing"
+      },
+      {
+        "id": "a2-016-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'do not (you)': 'Ang _____ ay importante.'",
+        "explanation": "'huwag kang' means do not (you) in Tagalog. kang is ka plus linker. For commands.",
+        "correctAnswer": "huwag kang"
+      },
+      {
+        "id": "a2-016-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'hindi pwede'",
+        "explanation": "'hindi pwede' translates to 'not allowed' in English. pwede means can or allowed. For prohibitions.",
+        "correctAnswer": "not allowed"
+      },
+      {
+        "id": "a2-016-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'worthless'.",
+        "explanation": "The correct arrangement means 'worthless' in Tagalog. kwenta means worth. Informal expression.",
+        "options": [
+          "walang",
+          "kwenta"
+        ],
+        "correctAnswer": [
+          "walang",
+          "kwenta"
+        ]
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Hindi negates adjectives verbs and adverbs and is placed before the word it negates. Wala negates existence or possession and replaces may or mayroon. Hindi is like English not while wala is like there is no or do not have.",
+    "examples": [
+      "Hindi ako masaya. (I am not happy.)",
+      "Hindi siya kumain. (She did not eat.)",
+      "Wala akong pera. (I have no money.)",
+      "Walang tao sa bahay. (There is nobody in the house.)"
+    ]
+  }
+}

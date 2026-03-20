@@ -1,0 +1,369 @@
+{
+  "id": "dutch-b1-lesson-063",
+  "tier": "B1",
+  "sequence": 63,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Family and Relationships",
+  "content": {
+    "introduction": "This lesson covers Dutch vocabulary for discussing family dynamics, relationships, life events, and social connections at an intermediate level of complexity.",
+    "exercises": [
+      {
+        "id": "dutch-b1-063-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'de magnetron' mean?",
+        "options": [
+          "the oven",
+          "the microwave",
+          "the fridge",
+          "the dishwasher"
+        ],
+        "correctAnswer": "the microwave",
+        "explanation": "'De magnetron' means the microwave. 'In de magnetron opwarmen' = to heat up in the microwave."
+      },
+      {
+        "id": "dutch-b1-063-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'de zoekmachine' mean?",
+        "options": [
+          "the social media",
+          "the search engine",
+          "the website",
+          "the browser"
+        ],
+        "correctAnswer": "the search engine",
+        "explanation": "'De zoekmachine' means the search engine. 'Zoek' = search, 'machine' = machine. Google is the most used one."
+      },
+      {
+        "id": "dutch-b1-063-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'de luchtvervuiling' mean?",
+        "options": [
+          "water pollution",
+          "air pollution",
+          "noise pollution",
+          "light pollution"
+        ],
+        "correctAnswer": "air pollution",
+        "explanation": "'De luchtvervuiling' means air pollution. 'Lucht' = air, 'vervuiling' = pollution. A concern in Dutch cities."
+      },
+      {
+        "id": "dutch-b1-063-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'zich zorgen maken' mean?",
+        "options": [
+          "to be happy",
+          "to worry",
+          "to be angry",
+          "to relax"
+        ],
+        "correctAnswer": "to worry",
+        "explanation": "'Zich zorgen maken' means to worry. 'Ik maak me zorgen over mijn examen' = I worry about my exam."
+      },
+      {
+        "id": "dutch-b1-063-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'meeting' in a professional context?",
+        "options": [
+          "de vergadering",
+          "de afspraak",
+          "het gesprek",
+          "de bijeenkomst"
+        ],
+        "correctAnswer": "de vergadering",
+        "explanation": "'De vergadering' means a formal meeting. 'Een vergadering bijwonen' = to attend a meeting."
+      },
+      {
+        "id": "dutch-b1-063-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'het ziekteverzuim' mean?",
+        "options": [
+          "health insurance",
+          "sick leave/absenteeism",
+          "disability",
+          "retirement"
+        ],
+        "correctAnswer": "sick leave/absenteeism",
+        "explanation": "'Het ziekteverzuim' means sick leave or absenteeism. 'Ziekte' = illness, 'verzuim' = absence."
+      },
+      {
+        "id": "dutch-b1-063-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Wij hebben een _____ gereserveerd in het restaurant. (We reserved a table at the restaurant.)",
+        "correctAnswer": "tafel",
+        "explanation": "'Een tafel reserveren' = to reserve a table. 'In het restaurant' = at the restaurant."
+      },
+      {
+        "id": "dutch-b1-063-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Hij studeert _____ aan de universiteit. (He studies law at the university.)",
+        "correctAnswer": "rechten",
+        "explanation": "'Rechten studeren' = to study law. 'Aan de universiteit' = at the university. Always plural."
+      },
+      {
+        "id": "dutch-b1-063-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Ik zoek een _____ met twee slaapkamers. (I am looking for an apartment with two bedrooms.)",
+        "correctAnswer": "appartement",
+        "explanation": "'Het appartement' = the apartment. 'Zoeken' = to look for. 'Slaapkamers' = bedrooms."
+      },
+      {
+        "id": "dutch-b1-063-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Zij heeft haar _____ gehaald met goede cijfers. (She obtained her diploma with good grades.)",
+        "correctAnswer": "diploma",
+        "explanation": "'Het diploma halen' = to obtain a diploma. 'Goede cijfers' = good grades."
+      },
+      {
+        "id": "dutch-b1-063-ex-11",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She speaks three languages fluently.'",
+        "correctAnswer": "Zij spreekt drie talen vloeiend.",
+        "explanation": "'Spreken' = to speak. 'Talen' = languages. 'Vloeiend' = fluently. Multilingualism is common."
+      },
+      {
+        "id": "dutch-b1-063-ex-12",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I would like to make a reservation for two people.'",
+        "correctAnswer": "Ik wil graag een reservering maken voor twee personen.",
+        "explanation": "'Een reservering maken' = to make a reservation. 'Voor twee personen' = for two people."
+      },
+      {
+        "id": "dutch-b1-063-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He has been working here since January.'",
+        "correctAnswer": "Hij werkt hier sinds januari.",
+        "explanation": "'Sinds' = since. Dutch uses present tense with 'sinds' for ongoing situations."
+      },
+      {
+        "id": "dutch-b1-063-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We should leave now if we want to be on time.'",
+        "correctAnswer": "We moeten nu vertrekken als we op tijd willen zijn.",
+        "explanation": "'Moeten' = should. 'Als' = if. 'Op tijd zijn' = to be on time. Subordinate clause: verb at end."
+      },
+      {
+        "id": "dutch-b1-063-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The supermarket is closed on Sundays.'",
+        "correctAnswer": "De supermarkt is op zondag gesloten.",
+        "explanation": "'Gesloten' = closed. 'Op zondag' = on Sundays. Many Dutch supermarkets now open on Sundays."
+      },
+      {
+        "id": "dutch-b1-063-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I forgot to bring my umbrella.'",
+        "correctAnswer": "Ik ben vergeten mijn paraplu mee te nemen.",
+        "explanation": "'Vergeten' = to forget (takes 'zijn'). 'Meenemen' = to bring along. 'Mee te nemen' — 'te' between prefix and stem."
+      },
+      {
+        "id": "dutch-b1-063-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'She has to work overtime today.'",
+        "options": [
+          "Zij",
+          "moet",
+          "vandaag",
+          "overwerken"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "moet",
+          "vandaag",
+          "overwerken"
+        ],
+        "explanation": "'Overwerken' = to work overtime. 'Vandaag' = today. Infinitive at end after modal."
+      },
+      {
+        "id": "dutch-b1-063-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The children have already done their homework.'",
+        "options": [
+          "De",
+          "kinderen",
+          "hebben",
+          "hun",
+          "huiswerk",
+          "al",
+          "gemaakt"
+        ],
+        "correctAnswer": [
+          "De",
+          "kinderen",
+          "hebben",
+          "hun",
+          "huiswerk",
+          "al",
+          "gemaakt"
+        ],
+        "explanation": "'Huiswerk maken' = to do homework. 'Al' = already. Perfect tense: 'hebben gemaakt'."
+      },
+      {
+        "id": "dutch-b1-063-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Can you tell me where the station is?'",
+        "options": [
+          "Kun",
+          "je",
+          "mij",
+          "vertellen",
+          "waar",
+          "het",
+          "station",
+          "is"
+        ],
+        "correctAnswer": [
+          "Kun",
+          "je",
+          "mij",
+          "vertellen",
+          "waar",
+          "het",
+          "station",
+          "is"
+        ],
+        "explanation": "Indirect question: 'waar het station is' — verb at end. 'Vertellen' = to tell."
+      },
+      {
+        "id": "dutch-b1-063-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I would like to order a coffee with milk.'",
+        "options": [
+          "Ik",
+          "wil",
+          "graag",
+          "een",
+          "koffie",
+          "met",
+          "melk",
+          "bestellen"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "wil",
+          "graag",
+          "een",
+          "koffie",
+          "met",
+          "melk",
+          "bestellen"
+        ],
+        "explanation": "'Bestellen' = to order. 'Koffie met melk' = coffee with milk. Polite ordering."
+      },
+      {
+        "id": "dutch-b1-063-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Although it is raining, we go for a walk.'",
+        "options": [
+          "Hoewel",
+          "het",
+          "regent",
+          "gaan",
+          "we",
+          "wandelen"
+        ],
+        "correctAnswer": [
+          "Hoewel",
+          "het",
+          "regent",
+          "gaan",
+          "we",
+          "wandelen"
+        ],
+        "explanation": "'Hoewel' = although. After subordinate clause, main clause starts with verb: 'gaan we'."
+      },
+      {
+        "id": "dutch-b1-063-ex-22",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'He asked whether I wanted to come along.'",
+        "options": [
+          "Hij",
+          "vroeg",
+          "of",
+          "ik",
+          "mee",
+          "wilde",
+          "komen"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "vroeg",
+          "of",
+          "ik",
+          "mee",
+          "wilde",
+          "komen"
+        ],
+        "explanation": "'Vragen of' = to ask whether. 'Meekomen' = to come along. Subordinate clause word order."
+      },
+      {
+        "id": "dutch-b1-063-ex-23",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The museum is open from Tuesday to Sunday.'",
+        "options": [
+          "Het",
+          "museum",
+          "is",
+          "open",
+          "van",
+          "dinsdag",
+          "tot",
+          "zondag"
+        ],
+        "correctAnswer": [
+          "Het",
+          "museum",
+          "is",
+          "open",
+          "van",
+          "dinsdag",
+          "tot",
+          "zondag"
+        ],
+        "explanation": "'Van...tot' = from...to. 'Open' = open. Common opening hours format."
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "de schoonouders",
+        "note": "The parents-in-law. 'Mijn schoonouders wonen in Brabant' = my in-laws live in Brabant.",
+        "relatedWords": [
+          "de schoonmoeder",
+          "de schoonvader"
+        ]
+      },
+      {
+        "word": "de neef",
+        "note": "A cousin (male) or nephew. Context determines meaning. 'Mijn neef studeert in Leiden' = my cousin studies in Leiden.",
+        "relatedWords": [
+          "de nicht",
+          "de oom"
+        ]
+      },
+      {
+        "word": "de bruiloft",
+        "note": "A wedding ceremony and celebration. 'Wij zijn uitgenodigd voor de bruiloft' = we are invited to the wedding.",
+        "relatedWords": [
+          "trouwen",
+          "het huwelijk"
+        ]
+      },
+      {
+        "word": "opvoeden",
+        "note": "To raise or bring up children. 'Kinderen opvoeden is niet altijd makkelijk' = raising children is not always easy.",
+        "relatedWords": [
+          "de opvoeding",
+          "het gezin"
+        ]
+      },
+      {
+        "word": "de scheiding",
+        "note": "A divorce or separation. 'Zij liggen in scheiding' = they are getting divorced.",
+        "relatedWords": [
+          "scheiden",
+          "de alimentatie"
+        ]
+      }
+    ]
+  }
+}

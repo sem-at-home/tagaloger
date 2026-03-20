@@ -1,0 +1,227 @@
+{
+  "id": "a2-lesson-042",
+  "tier": "A2",
+  "sequence": 42,
+  "type": "conversation",
+  "title": "Buying Groceries",
+  "content": {
+    "introduction": "Grocery shopping is a regular activity for Filipino families. This lesson teaches you essential Tagalog phrases for buying groceries asking about prices and navigating a supermarket.",
+    "exercises": [
+      {
+        "id": "a2-042-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'grocery' mean in English?",
+        "explanation": "'grocery' means grocery. borrowed from English.",
+        "options": [
+          "egg",
+          "milk",
+          "grocery",
+          "uncooked rice"
+        ],
+        "correctAnswer": "grocery"
+      },
+      {
+        "id": "a2-042-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'uncooked rice': 'Ang _____ ay importante.'",
+        "explanation": "'bigas' means uncooked rice in Tagalog. staple food item.",
+        "correctAnswer": "bigas"
+      },
+      {
+        "id": "a2-042-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'itlog'",
+        "explanation": "'itlog' translates to 'egg' in English. common grocery item.",
+        "correctAnswer": "egg"
+      },
+      {
+        "id": "a2-042-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'milk'.",
+        "explanation": "The correct arrangement means 'milk' in Tagalog. from Spanish.",
+        "options": [
+          "gatas",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "gatas",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-042-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'tinapay' mean in English?",
+        "explanation": "'tinapay' means bread. pan de sal is popular.",
+        "options": [
+          "bread",
+          "vegetables",
+          "fruits",
+          "meat"
+        ],
+        "correctAnswer": "bread"
+      },
+      {
+        "id": "a2-042-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'meat': 'Ang _____ ay importante.'",
+        "explanation": "'karne' means meat in Tagalog. from Spanish carne.",
+        "correctAnswer": "karne"
+      },
+      {
+        "id": "a2-042-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'vegetables'",
+        "explanation": "'vegetables' translates to 'gulay' in Tagalog. fresh vegetables.",
+        "correctAnswer": "gulay"
+      },
+      {
+        "id": "a2-042-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'fruits'.",
+        "explanation": "The correct arrangement means 'fruits' in Tagalog. from Spanish frutas.",
+        "options": [
+          "prutas",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "prutas",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-042-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'asukal' mean in English?",
+        "explanation": "'asukal' means sugar. from Spanish azucar.",
+        "options": [
+          "sugar",
+          "list",
+          "canned goods",
+          "cooking oil"
+        ],
+        "correctAnswer": "sugar"
+      },
+      {
+        "id": "a2-042-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'cooking oil': 'Ang _____ ay importante.'",
+        "explanation": "'mantika' means cooking oil in Tagalog. from Spanish manteca.",
+        "correctAnswer": "mantika"
+      },
+      {
+        "id": "a2-042-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'de lata'",
+        "explanation": "'de lata' translates to 'canned goods' in English. canned food items.",
+        "correctAnswer": "canned goods"
+      },
+      {
+        "id": "a2-042-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'list'.",
+        "explanation": "The correct arrangement means 'list' in Tagalog. shopping list.",
+        "options": [
+          "ito",
+          "ay",
+          "listahan"
+        ],
+        "correctAnswer": [
+          "listahan",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-042-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'presyo' mean in English?",
+        "explanation": "'presyo' means price. from Spanish precio.",
+        "options": [
+          "line/queue",
+          "receipt",
+          "price",
+          "change (money)"
+        ],
+        "correctAnswer": "price"
+      },
+      {
+        "id": "a2-042-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'change (money)': 'Ang _____ ay importante.'",
+        "explanation": "'sukli' means change (money) in Tagalog. money returned.",
+        "correctAnswer": "sukli"
+      },
+      {
+        "id": "a2-042-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'line/queue'",
+        "explanation": "'line/queue' translates to 'pila' in Tagalog. checkout line.",
+        "correctAnswer": "pila"
+      },
+      {
+        "id": "a2-042-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'receipt'.",
+        "explanation": "The correct arrangement means 'receipt' in Tagalog. proof of purchase.",
+        "options": [
+          "resibo",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "resibo",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-042-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'timbang' mean in English?",
+        "explanation": "'timbang' means weight. weigh produce.",
+        "options": [
+          "weight",
+          "plastic bag",
+          "cashier",
+          "kilogram"
+        ],
+        "correctAnswer": "weight"
+      },
+      {
+        "id": "a2-042-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'kilogram': 'Ang _____ ay importante.'",
+        "explanation": "'kilo' means kilogram in Tagalog. standard weight unit.",
+        "correctAnswer": "kilo"
+      },
+      {
+        "id": "a2-042-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'plastic bag'",
+        "explanation": "'plastic bag' translates to 'plastic bag' in English. for carrying groceries.",
+        "correctAnswer": "plastic bag"
+      },
+      {
+        "id": "a2-042-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'cashier'.",
+        "explanation": "The correct arrangement means 'cashier' in Tagalog. checkout counter.",
+        "options": [
+          "cashier",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "cashier",
+          "ay",
+          "ito"
+        ]
+      }
+    ]
+  }
+}

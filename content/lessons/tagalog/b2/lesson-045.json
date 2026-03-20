@@ -1,0 +1,333 @@
+{
+  "id": "b2-lesson-045",
+  "tier": "B2",
+  "sequence": 45,
+  "type": "reading",
+  "title": "Reading: Climate Change Research",
+  "content": {
+    "introduction": "Read this academic paper summary on climate change impacts in Southeast Asia. It uses scientific terminology, formal hedging language, and evidence-based argumentation.",
+    "exercises": [
+      {
+        "id": "b2-045-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Based on the passage, what is the meaning of: 'Ayon sa may-akda, ang pangunahing suliranin ay ang kakulangan ng mapagkukunan.'?",
+        "options": [
+          "According to the author, the main problem is the lack of resources.",
+          "The author disagrees with the premise.",
+          "The text is about a personal experience.",
+          "The passage discusses entertainment."
+        ],
+        "correctAnswer": "According to the author, the main problem is the lack of resources.",
+        "explanation": "'Ayon sa may-akda, ang pangunahing suliranin ay ang kakulangan ng mapagkukunan.' means 'According to the author, the main problem is the lack of resources.'. This is a key comprehension point from the reading passage about climate change research."
+      },
+      {
+        "id": "b2-045-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Based on the passage, what is the meaning of: 'Ang teksto ay nagpapakita ng pangangailangan para sa reporma sa sistema.'?",
+        "options": [
+          "The text shows the need for reform in the system.",
+          "The author disagrees with the premise.",
+          "The text is about a personal experience.",
+          "The passage discusses entertainment."
+        ],
+        "correctAnswer": "The text shows the need for reform in the system.",
+        "explanation": "'Ang teksto ay nagpapakita ng pangangailangan para sa reporma sa sistema.' means 'The text shows the need for reform in the system.'. This is a key comprehension point from the reading passage about climate change research."
+      },
+      {
+        "id": "b2-045-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Based on the passage, what is the meaning of: 'Binanggit sa talata na ang edukasyon ay susi sa pagbabago.'?",
+        "options": [
+          "The paragraph mentions that education is the key to change.",
+          "The author disagrees with the premise.",
+          "The text is about a personal experience.",
+          "The passage discusses entertainment."
+        ],
+        "correctAnswer": "The paragraph mentions that education is the key to change.",
+        "explanation": "'Binanggit sa talata na ang edukasyon ay susi sa pagbabago.' means 'The paragraph mentions that education is the key to change.'. This is a key comprehension point from the reading passage about climate change research."
+      },
+      {
+        "id": "b2-045-ex-04",
+        "type": "multiple_choice",
+        "prompt": "Based on the passage, what is the meaning of: 'Ang konklusyon ng may-akda ay batay sa mga ebidensiya mula sa pananaliksik.'?",
+        "options": [
+          "The author's conclusion is based on evidence from research.",
+          "The author disagrees with the premise.",
+          "The text is about a personal experience.",
+          "The passage discusses entertainment."
+        ],
+        "correctAnswer": "The author's conclusion is based on evidence from research.",
+        "explanation": "'Ang konklusyon ng may-akda ay batay sa mga ebidensiya mula sa pananaliksik.' means 'The author's conclusion is based on evidence from research.'. This is a key comprehension point from the reading passage about climate change research."
+      },
+      {
+        "id": "b2-045-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Based on the passage, what is the meaning of: 'Ang pangunahing argumento ng teksto ay tungkol sa kahalagahan ng kooperasyon.'?",
+        "options": [
+          "The main argument of the text is about the importance of cooperation.",
+          "The author disagrees with the premise.",
+          "The text is about a personal experience.",
+          "The passage discusses entertainment."
+        ],
+        "correctAnswer": "The main argument of the text is about the importance of cooperation.",
+        "explanation": "'Ang pangunahing argumento ng teksto ay tungkol sa kahalagahan ng kooperasyon.' means 'The main argument of the text is about the importance of cooperation.'. This is a key comprehension point from the reading passage about climate change research."
+      },
+      {
+        "id": "b2-045-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Based on the passage, what is the meaning of: 'Ayon sa may-akda, ang pangunahing suliranin ay ang kakulangan ng mapagkukunan.'?",
+        "options": [
+          "According to the author, the main problem is the lack of resources.",
+          "The author disagrees with the premise.",
+          "The text is about a personal experience.",
+          "The passage discusses entertainment."
+        ],
+        "correctAnswer": "According to the author, the main problem is the lack of resources.",
+        "explanation": "'Ayon sa may-akda, ang pangunahing suliranin ay ang kakulangan ng mapagkukunan.' means 'According to the author, the main problem is the lack of resources.'. This is a key comprehension point from the reading passage about climate change research."
+      },
+      {
+        "id": "b2-045-ex-07",
+        "type": "multiple_choice",
+        "prompt": "Based on the passage, what is the meaning of: 'Ang teksto ay nagpapakita ng pangangailangan para sa reporma sa sistema.'?",
+        "options": [
+          "The text shows the need for reform in the system.",
+          "The author disagrees with the premise.",
+          "The text is about a personal experience.",
+          "The passage discusses entertainment."
+        ],
+        "correctAnswer": "The text shows the need for reform in the system.",
+        "explanation": "'Ang teksto ay nagpapakita ng pangangailangan para sa reporma sa sistema.' means 'The text shows the need for reform in the system.'. This is a key comprehension point from the reading passage about climate change research."
+      },
+      {
+        "id": "b2-045-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence from the passage: 'Ayon sa _____ ang pangunahing suliranin ay ang kakulangan ng mapagkukunan.' (According to the author, the main problem is the lack of resources.)",
+        "correctAnswer": "may-akda,",
+        "explanation": "The missing word is 'may-akda,'. The full sentence 'Ayon sa may-akda, ang pangunahing suliranin ay ang kakulangan ng mapagkukunan.' means 'According to the author, the main problem is the lack of resources.'. This tests reading comprehension at the B2 level."
+      },
+      {
+        "id": "b2-045-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence from the passage: 'Ang teksto ay _____ ng pangangailangan para sa reporma sa sistema.' (The text shows the need for reform in the system.)",
+        "correctAnswer": "nagpapakita",
+        "explanation": "The missing word is 'nagpapakita'. The full sentence 'Ang teksto ay nagpapakita ng pangangailangan para sa reporma sa sistema.' means 'The text shows the need for reform in the system.'. This tests reading comprehension at the B2 level."
+      },
+      {
+        "id": "b2-045-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence from the passage: 'Bin_____git sa talata na ang edukasyon ay susi sa pagbabago.' (The paragraph mentions that education is the key to change.)",
+        "correctAnswer": "ang",
+        "explanation": "The missing word is 'ang'. The full sentence 'Binanggit sa talata na ang edukasyon ay susi sa pagbabago.' means 'The paragraph mentions that education is the key to change.'. This tests reading comprehension at the B2 level."
+      },
+      {
+        "id": "b2-045-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence from the passage: 'Ang konklusyon ng may-akda ay _____ sa mga ebidensiya mula sa pananaliksik.' (The author's conclusion is based on evidence from research.)",
+        "correctAnswer": "batay",
+        "explanation": "The missing word is 'batay'. The full sentence 'Ang konklusyon ng may-akda ay batay sa mga ebidensiya mula sa pananaliksik.' means 'The author's conclusion is based on evidence from research.'. This tests reading comprehension at the B2 level."
+      },
+      {
+        "id": "b2-045-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence from the passage: 'Ang pangunahing argumento ng teksto ay _____ sa kahalagahan ng kooperasyon.' (The main argument of the text is about the importance of cooperation.)",
+        "correctAnswer": "tungkol",
+        "explanation": "The missing word is 'tungkol'. The full sentence 'Ang pangunahing argumento ng teksto ay tungkol sa kahalagahan ng kooperasyon.' means 'The main argument of the text is about the importance of cooperation.'. This tests reading comprehension at the B2 level."
+      },
+      {
+        "id": "b2-045-ex-13",
+        "type": "translation",
+        "prompt": "Translate this passage excerpt to English: 'Ayon sa may-akda, ang pangunahing suliranin ay ang kakulangan ng mapagkukunan.'",
+        "correctAnswer": "According to the author, the main problem is the lack of resources.",
+        "explanation": "'Ayon sa may-akda, ang pangunahing suliranin ay ang kakulangan ng mapagkukunan.' translates to 'According to the author, the main problem is the lack of resources.'. This sentence uses formal academic Tagalog appropriate for B2-level reading comprehension."
+      },
+      {
+        "id": "b2-045-ex-14",
+        "type": "translation",
+        "prompt": "Translate this passage excerpt to English: 'Ang teksto ay nagpapakita ng pangangailangan para sa reporma sa sistema.'",
+        "correctAnswer": "The text shows the need for reform in the system.",
+        "explanation": "'Ang teksto ay nagpapakita ng pangangailangan para sa reporma sa sistema.' translates to 'The text shows the need for reform in the system.'. This sentence uses formal academic Tagalog appropriate for B2-level reading comprehension."
+      },
+      {
+        "id": "b2-045-ex-15",
+        "type": "translation",
+        "prompt": "Translate this passage excerpt to English: 'Binanggit sa talata na ang edukasyon ay susi sa pagbabago.'",
+        "correctAnswer": "The paragraph mentions that education is the key to change.",
+        "explanation": "'Binanggit sa talata na ang edukasyon ay susi sa pagbabago.' translates to 'The paragraph mentions that education is the key to change.'. This sentence uses formal academic Tagalog appropriate for B2-level reading comprehension."
+      },
+      {
+        "id": "b2-045-ex-16",
+        "type": "translation",
+        "prompt": "Translate this passage excerpt to English: 'Ang konklusyon ng may-akda ay batay sa mga ebidensiya mula sa pananaliksik.'",
+        "correctAnswer": "The author's conclusion is based on evidence from research.",
+        "explanation": "'Ang konklusyon ng may-akda ay batay sa mga ebidensiya mula sa pananaliksik.' translates to 'The author's conclusion is based on evidence from research.'. This sentence uses formal academic Tagalog appropriate for B2-level reading comprehension."
+      },
+      {
+        "id": "b2-045-ex-17",
+        "type": "translation",
+        "prompt": "Translate this passage excerpt to English: 'Ang pangunahing argumento ng teksto ay tungkol sa kahalagahan ng kooperasyon.'",
+        "correctAnswer": "The main argument of the text is about the importance of cooperation.",
+        "explanation": "'Ang pangunahing argumento ng teksto ay tungkol sa kahalagahan ng kooperasyon.' translates to 'The main argument of the text is about the importance of cooperation.'. This sentence uses formal academic Tagalog appropriate for B2-level reading comprehension."
+      },
+      {
+        "id": "b2-045-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Reconstruct this passage sentence: 'According to the author, the main problem is the lack of resources.'",
+        "options": [
+          "suliranin",
+          "pangunahing",
+          "kakulangan",
+          "ay",
+          "ang",
+          "mapagkukunan",
+          "may-akda",
+          "ng",
+          "ang",
+          "Ayon",
+          "sa"
+        ],
+        "correctAnswer": [
+          "Ayon",
+          "sa",
+          "may-akda",
+          "ang",
+          "pangunahing",
+          "suliranin",
+          "ay",
+          "ang",
+          "kakulangan",
+          "ng",
+          "mapagkukunan"
+        ],
+        "explanation": "The correct sentence is: 'Ayon sa may-akda, ang pangunahing suliranin ay ang kakulangan ng mapagkukunan.' — 'According to the author, the main problem is the lack of resources.'. This tests ability to reconstruct formal Tagalog sentences from the reading."
+      },
+      {
+        "id": "b2-045-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Reconstruct this passage sentence: 'The text shows the need for reform in the system.'",
+        "options": [
+          "reporma",
+          "ng",
+          "nagpapakita",
+          "Ang",
+          "teksto",
+          "pangangailangan",
+          "sa",
+          "sistema",
+          "ay",
+          "para",
+          "sa"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "teksto",
+          "ay",
+          "nagpapakita",
+          "ng",
+          "pangangailangan",
+          "para",
+          "sa",
+          "reporma",
+          "sa",
+          "sistema"
+        ],
+        "explanation": "The correct sentence is: 'Ang teksto ay nagpapakita ng pangangailangan para sa reporma sa sistema.' — 'The text shows the need for reform in the system.'. This tests ability to reconstruct formal Tagalog sentences from the reading."
+      },
+      {
+        "id": "b2-045-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Reconstruct this passage sentence: 'The paragraph mentions that education is the key to change.'",
+        "options": [
+          "sa",
+          "edukasyon",
+          "ang",
+          "Binanggit",
+          "susi",
+          "sa",
+          "pagbabago",
+          "ay",
+          "na",
+          "talata"
+        ],
+        "correctAnswer": [
+          "Binanggit",
+          "sa",
+          "talata",
+          "na",
+          "ang",
+          "edukasyon",
+          "ay",
+          "susi",
+          "sa",
+          "pagbabago"
+        ],
+        "explanation": "The correct sentence is: 'Binanggit sa talata na ang edukasyon ay susi sa pagbabago.' — 'The paragraph mentions that education is the key to change.'. This tests ability to reconstruct formal Tagalog sentences from the reading."
+      },
+      {
+        "id": "b2-045-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Reconstruct this passage sentence: 'The author's conclusion is based on evidence from research.'",
+        "options": [
+          "ebidensiya",
+          "sa",
+          "ay",
+          "mga",
+          "may-akda",
+          "pananaliksik",
+          "batay",
+          "konklusyon",
+          "mula",
+          "ng",
+          "Ang",
+          "sa"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "konklusyon",
+          "ng",
+          "may-akda",
+          "ay",
+          "batay",
+          "sa",
+          "mga",
+          "ebidensiya",
+          "mula",
+          "sa",
+          "pananaliksik"
+        ],
+        "explanation": "The correct sentence is: 'Ang konklusyon ng may-akda ay batay sa mga ebidensiya mula sa pananaliksik.' — 'The author's conclusion is based on evidence from research.'. This tests ability to reconstruct formal Tagalog sentences from the reading."
+      },
+      {
+        "id": "b2-045-ex-22",
+        "type": "sentence_reorder",
+        "prompt": "Reconstruct this passage sentence: 'The main argument of the text is about the importance of cooperation.'",
+        "options": [
+          "pangunahing",
+          "Ang",
+          "tungkol",
+          "ng",
+          "ay",
+          "kahalagahan",
+          "argumento",
+          "kooperasyon",
+          "sa",
+          "teksto",
+          "ng"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "pangunahing",
+          "argumento",
+          "ng",
+          "teksto",
+          "ay",
+          "tungkol",
+          "sa",
+          "kahalagahan",
+          "ng",
+          "kooperasyon"
+        ],
+        "explanation": "The correct sentence is: 'Ang pangunahing argumento ng teksto ay tungkol sa kahalagahan ng kooperasyon.' — 'The main argument of the text is about the importance of cooperation.'. This tests ability to reconstruct formal Tagalog sentences from the reading."
+      }
+    ]
+  }
+}

@@ -64,6 +64,113 @@
         "prompt": "Fill in the blank: 'Nagpunta siya sa ospital _____ magpatingin.' (She went to the hospital to get checked.)",
         "correctAnswer": "upang",
         "explanation": "'Upang' introduces a purpose clause. 'Magpatingin' means to get examined/checked (by a doctor). Full sentence: 'Nagpunta siya sa ospital upang magpatingin.'"
+      },
+      {
+        "id": "b1-009-ex-08",
+        "type": "multiple_choice",
+        "prompt": "Which conjunction shows a RESULT or CONSEQUENCE?",
+        "options": ["Dahil", "Kahit", "Upang", "Kaya"],
+        "correctAnswer": "Kaya",
+        "explanation": "'Kaya' means 'so/therefore' and shows a result or consequence of the preceding clause. 'Dahil' shows reason, 'kahit' shows concession, 'upang' shows purpose."
+      },
+      {
+        "id": "b1-009-ex-09",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kahit mahirap, patuloy siyang nag-aaral.'",
+        "correctAnswer": "Even though it is difficult, she continues to study.",
+        "explanation": "'Kahit mahirap' means even though it is difficult. 'Patuloy' means continuously/keeps on. 'Nag-aaral' is ongoing aspect of 'mag-aral' (to study)."
+      },
+      {
+        "id": "b1-009-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Nagtipid siya _____ makapag-ipon ng pera.' (She was frugal in order to save money.)",
+        "correctAnswer": "upang",
+        "explanation": "'Upang' introduces a purpose clause. 'Nagtipid' is completed aspect of 'magtipid' (to be frugal/economize). 'Makapag-ipon' means to be able to save. 'Pera' means money."
+      },
+      {
+        "id": "b1-009-ex-11",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She was absent because she was sick.'",
+        "options": ["may", "Nag-absent", "siya", "dahil", "sakit", "siya"],
+        "correctAnswer": ["Nag-absent", "siya", "dahil", "may", "sakit", "siya"],
+        "explanation": "'Nag-absent siya dahil may sakit siya' means 'She was absent because she was sick.' 'Nag-absent' uses English loanword with Tagalog completed aspect prefix. 'May sakit' means has illness/is sick."
+      },
+      {
+        "id": "b1-009-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Gutom siya kaya kumain siya ng marami.'",
+        "correctAnswer": "She was hungry so she ate a lot.",
+        "explanation": "'Gutom' means hungry. 'Kaya' means so/therefore. 'Kumain' is completed aspect of 'kumain' (to eat). 'Ng marami' means a lot/much."
+      },
+      {
+        "id": "b1-009-ex-13",
+        "type": "multiple_choice",
+        "prompt": "Which sentence uses 'dahil' correctly?",
+        "options": [
+          "Pumunta siya dahil maglaro.",
+          "Pumunta siya dahil gusto niyang maglaro.",
+          "Pumunta siya dahil maglaro sana.",
+          "Pumunta siya dahil sa maglaro."
+        ],
+        "correctAnswer": "Pumunta siya dahil gusto niyang maglaro.",
+        "explanation": "'Dahil' must be followed by a complete clause. 'Pumunta siya dahil gusto niyang maglaro' — She went because she wants to play. 'Dahil' + complete clause is the correct structure."
+      },
+      {
+        "id": "b1-009-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Nagtrabaho siya nang husto _____ matupad ang kanyang pangarap.' (She worked hard in order to fulfill her dream.)",
+        "correctAnswer": "upang",
+        "explanation": "'Upang' introduces a purpose clause. 'Matupad' means to fulfill/achieve. 'Pangarap' means dream. 'Nagtrabaho nang husto' means worked hard."
+      },
+      {
+        "id": "b1-009-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Even though she is tired, she still helps her family.'",
+        "options": ["tumutulong", "Kahit", "pa", "siya", "pagod", "pamilya", "niya", "sa", "rin"],
+        "correctAnswer": ["Kahit", "pagod", "siya", "tumutulong", "pa", "rin", "siya", "sa", "kanyang", "pamilya"],
+        "explanation": "'Kahit pagod siya, tumutulong pa rin siya sa kanyang pamilya' — Even though she is tired, she still helps her family. 'Pa rin' means still/yet. 'Tumutulong' is ongoing aspect of 'tumulong' (to help)."
+      },
+      {
+        "id": "b1-009-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Nag-ipon siya ng pera upang makabili ng bagong telepono.'",
+        "correctAnswer": "She saved money in order to buy a new phone.",
+        "explanation": "'Nag-ipon' is completed aspect of 'mag-ipon' (to save). 'Upang' means in order to. 'Makabili' means to be able to buy. 'Bagong telepono' means new phone."
+      },
+      {
+        "id": "b1-009-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What is the difference between 'dahil' and 'kaya'?",
+        "options": [
+          "'Dahil' shows result; 'kaya' shows reason",
+          "'Dahil' shows reason; 'kaya' shows result",
+          "They mean the same thing",
+          "'Dahil' shows purpose; 'kaya' shows concession"
+        ],
+        "correctAnswer": "'Dahil' shows reason; 'kaya' shows result",
+        "explanation": "'Dahil' (because) introduces the reason/cause. 'Kaya' (so/therefore) introduces the result/consequence. Example: 'Maaga siya gumising (reason) kaya hindi siya nahuli (result).'"
+      },
+      {
+        "id": "b1-009-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Pumunta siya sa palengke _____ bumili ng gulay.' (She went to the market to buy vegetables.)",
+        "correctAnswer": "upang",
+        "explanation": "'Upang' introduces a purpose clause. 'Bumili' means to buy. 'Gulay' means vegetables. 'Palengke' means market. Full sentence: 'Pumunta siya sa palengke upang bumili ng gulay.'"
+      },
+      {
+        "id": "b1-009-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She passed the exam so her parents were happy.'",
+        "options": ["kaya", "Pumasa", "masaya", "siya", "ang", "sa", "eksamen", "kanyang", "mga", "magulang"],
+        "correctAnswer": ["Pumasa", "siya", "sa", "eksamen", "kaya", "masaya", "ang", "kanyang", "mga", "magulang"],
+        "explanation": "'Pumasa siya sa eksamen kaya masaya ang kanyang mga magulang' — She passed the exam so her parents were happy. 'Pumasa' is completed aspect of 'pumasa' (to pass). 'Mga magulang' means parents."
+      },
+      {
+        "id": "b1-009-ex-20",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kahit malayo ang ospital, pumunta pa rin siya upang magpatingin.'",
+        "correctAnswer": "Even though the hospital is far, she still went to get checked.",
+        "explanation": "'Kahit malayo' means even though it is far. 'Pa rin' means still. 'Pumunta' is completed aspect of 'pumunta' (to go). 'Upang magpatingin' means in order to get checked. This sentence uses both 'kahit' and 'upang'."
       }
     ]
   },

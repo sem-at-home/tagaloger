@@ -1,0 +1,321 @@
+{
+  "id": "b2-lesson-052",
+  "tier": "B2",
+  "sequence": 52,
+  "type": "grammar",
+  "title": "Comparative and Superlative Forms",
+  "content": {
+    "introduction": "This lesson covers comparative and superlative forms in formal Tagalog. Understanding this grammar pattern is essential for constructing complex sentences in academic, professional, and literary contexts at the B2 level.",
+    "exercises": [
+      {
+        "id": "b2-052-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Higit na malaki ang populasyon ng Maynila kaysa sa ibang lungsod.'?",
+        "options": [
+          "Manila's population is larger than other cities.",
+          "Manila's population is larger than other cities incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "Manila's population is larger than other cities.",
+        "explanation": "'Higit na malaki ang populasyon ng Maynila kaysa sa ibang lungsod.' correctly translates to 'Manila's population is larger than other cities.'. This demonstrates the comparative and superlative forms pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-052-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Ang pinakamahabang ilog sa Pilipinas ay ang Cagayan River.'?",
+        "options": [
+          "The longest river in the Philippines is the Cagayan River.",
+          "The longest river in the Philippines is the Cagayan River incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "The longest river in the Philippines is the Cagayan River.",
+        "explanation": "'Ang pinakamahabang ilog sa Pilipinas ay ang Cagayan River.' correctly translates to 'The longest river in the Philippines is the Cagayan River.'. This demonstrates the comparative and superlative forms pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-052-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Mas mataas ang antas ng literasiya ngayon kaysa noong nakaraan.'?",
+        "options": [
+          "The literacy rate is higher now than in the past.",
+          "The literacy rate is higher now than in the past incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "The literacy rate is higher now than in the past.",
+        "explanation": "'Mas mataas ang antas ng literasiya ngayon kaysa noong nakaraan.' correctly translates to 'The literacy rate is higher now than in the past.'. This demonstrates the comparative and superlative forms pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-052-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Ang pinakamahalagang layunin ay ang kapakanan ng mga mamamayan.'?",
+        "options": [
+          "The most important goal is the welfare of citizens.",
+          "The most important goal is the welfare of citizens incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "The most important goal is the welfare of citizens.",
+        "explanation": "'Ang pinakamahalagang layunin ay ang kapakanan ng mga mamamayan.' correctly translates to 'The most important goal is the welfare of citizens.'. This demonstrates the comparative and superlative forms pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-052-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Higit na epektibo ang kooperasyon kaysa sa kompetisyon.'?",
+        "options": [
+          "Cooperation is more effective than competition.",
+          "Cooperation is more effective than competition incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "Cooperation is more effective than competition.",
+        "explanation": "'Higit na epektibo ang kooperasyon kaysa sa kompetisyon.' correctly translates to 'Cooperation is more effective than competition.'. This demonstrates the comparative and superlative forms pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-052-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: '_____ na malaki ang populasyon ng Maynila kaysa sa ibang lungsod.' (Manila's population is larger than other cities.)",
+        "correctAnswer": "Higit",
+        "explanation": "The missing word is 'Higit'. The complete sentence 'Higit na malaki ang populasyon ng Maynila kaysa sa ibang lungsod.' means 'Manila's population is larger than other cities.'. This illustrates comparative and superlative forms."
+      },
+      {
+        "id": "b2-052-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ang _____ ilog sa Pilipinas ay ang Cagayan River.' (The longest river in the Philippines is the Cagayan River.)",
+        "correctAnswer": "pinakamahabang",
+        "explanation": "The missing word is 'pinakamahabang'. The complete sentence 'Ang pinakamahabang ilog sa Pilipinas ay ang Cagayan River.' means 'The longest river in the Philippines is the Cagayan River.'. This illustrates comparative and superlative forms."
+      },
+      {
+        "id": "b2-052-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Mas mataas _____ antas ng literasiya ngayon kaysa noong nakaraan.' (The literacy rate is higher now than in the past.)",
+        "correctAnswer": "ang",
+        "explanation": "The missing word is 'ang'. The complete sentence 'Mas mataas ang antas ng literasiya ngayon kaysa noong nakaraan.' means 'The literacy rate is higher now than in the past.'. This illustrates comparative and superlative forms."
+      },
+      {
+        "id": "b2-052-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ang pinakamahalagang l_____unin ay ang kapakanan ng mga mamamayan.' (The most important goal is the welfare of citizens.)",
+        "correctAnswer": "ay",
+        "explanation": "The missing word is 'ay'. The complete sentence 'Ang pinakamahalagang layunin ay ang kapakanan ng mga mamamayan.' means 'The most important goal is the welfare of citizens.'. This illustrates comparative and superlative forms."
+      },
+      {
+        "id": "b2-052-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Higit na epektibo ang _____ kaysa sa kompetisyon.' (Cooperation is more effective than competition.)",
+        "correctAnswer": "kooperasyon",
+        "explanation": "The missing word is 'kooperasyon'. The complete sentence 'Higit na epektibo ang kooperasyon kaysa sa kompetisyon.' means 'Cooperation is more effective than competition.'. This illustrates comparative and superlative forms."
+      },
+      {
+        "id": "b2-052-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Higit na malaki a_____ populasyon ng Maynila kaysa sa ibang lungsod.' (Manila's population is larger than other cities.)",
+        "correctAnswer": "ng",
+        "explanation": "The missing word is 'ng'. The complete sentence 'Higit na malaki ang populasyon ng Maynila kaysa sa ibang lungsod.' means 'Manila's population is larger than other cities.'. This illustrates comparative and superlative forms."
+      },
+      {
+        "id": "b2-052-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Higit na malaki ang populasyon ng Maynila kaysa sa ibang lungsod.'",
+        "correctAnswer": "Manila's population is larger than other cities.",
+        "explanation": "'Higit na malaki ang populasyon ng Maynila kaysa sa ibang lungsod.' means 'Manila's population is larger than other cities.'. This sentence demonstrates comparative and superlative forms in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-052-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pinakamahabang ilog sa Pilipinas ay ang Cagayan River.'",
+        "correctAnswer": "The longest river in the Philippines is the Cagayan River.",
+        "explanation": "'Ang pinakamahabang ilog sa Pilipinas ay ang Cagayan River.' means 'The longest river in the Philippines is the Cagayan River.'. This sentence demonstrates comparative and superlative forms in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-052-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Mas mataas ang antas ng literasiya ngayon kaysa noong nakaraan.'",
+        "correctAnswer": "The literacy rate is higher now than in the past.",
+        "explanation": "'Mas mataas ang antas ng literasiya ngayon kaysa noong nakaraan.' means 'The literacy rate is higher now than in the past.'. This sentence demonstrates comparative and superlative forms in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-052-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pinakamahalagang layunin ay ang kapakanan ng mga mamamayan.'",
+        "correctAnswer": "The most important goal is the welfare of citizens.",
+        "explanation": "'Ang pinakamahalagang layunin ay ang kapakanan ng mga mamamayan.' means 'The most important goal is the welfare of citizens.'. This sentence demonstrates comparative and superlative forms in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-052-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Higit na epektibo ang kooperasyon kaysa sa kompetisyon.'",
+        "correctAnswer": "Cooperation is more effective than competition.",
+        "explanation": "'Higit na epektibo ang kooperasyon kaysa sa kompetisyon.' means 'Cooperation is more effective than competition.'. This sentence demonstrates comparative and superlative forms in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-052-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Manila's population is larger than other cities.'",
+        "options": [
+          "ng",
+          "Maynila",
+          "ibang",
+          "na",
+          "ang",
+          "Higit",
+          "malaki",
+          "kaysa",
+          "sa",
+          "populasyon",
+          "lungsod"
+        ],
+        "correctAnswer": [
+          "Higit",
+          "na",
+          "malaki",
+          "ang",
+          "populasyon",
+          "ng",
+          "Maynila",
+          "kaysa",
+          "sa",
+          "ibang",
+          "lungsod"
+        ],
+        "explanation": "The correct sentence is: 'Higit na malaki ang populasyon ng Maynila kaysa sa ibang lungsod.' — 'Manila's population is larger than other cities.'. This demonstrates comparative and superlative forms in Tagalog."
+      },
+      {
+        "id": "b2-052-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The longest river in the Philippines is the Cagayan River.'",
+        "options": [
+          "ilog",
+          "ay",
+          "Cagayan",
+          "River",
+          "Pilipinas",
+          "Ang",
+          "ang",
+          "sa",
+          "pinakamahabang"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "pinakamahabang",
+          "ilog",
+          "sa",
+          "Pilipinas",
+          "ay",
+          "ang",
+          "Cagayan",
+          "River"
+        ],
+        "explanation": "The correct sentence is: 'Ang pinakamahabang ilog sa Pilipinas ay ang Cagayan River.' — 'The longest river in the Philippines is the Cagayan River.'. This demonstrates comparative and superlative forms in Tagalog."
+      },
+      {
+        "id": "b2-052-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The literacy rate is higher now than in the past.'",
+        "options": [
+          "kaysa",
+          "noong",
+          "Mas",
+          "antas",
+          "mataas",
+          "nakaraan",
+          "ang",
+          "ngayon",
+          "ng",
+          "literasiya"
+        ],
+        "correctAnswer": [
+          "Mas",
+          "mataas",
+          "ang",
+          "antas",
+          "ng",
+          "literasiya",
+          "ngayon",
+          "kaysa",
+          "noong",
+          "nakaraan"
+        ],
+        "explanation": "The correct sentence is: 'Mas mataas ang antas ng literasiya ngayon kaysa noong nakaraan.' — 'The literacy rate is higher now than in the past.'. This demonstrates comparative and superlative forms in Tagalog."
+      },
+      {
+        "id": "b2-052-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The most important goal is the welfare of citizens.'",
+        "options": [
+          "mamamayan",
+          "Ang",
+          "pinakamahalagang",
+          "ang",
+          "ng",
+          "ay",
+          "layunin",
+          "mga",
+          "kapakanan"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "pinakamahalagang",
+          "layunin",
+          "ay",
+          "ang",
+          "kapakanan",
+          "ng",
+          "mga",
+          "mamamayan"
+        ],
+        "explanation": "The correct sentence is: 'Ang pinakamahalagang layunin ay ang kapakanan ng mga mamamayan.' — 'The most important goal is the welfare of citizens.'. This demonstrates comparative and superlative forms in Tagalog."
+      },
+      {
+        "id": "b2-052-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Cooperation is more effective than competition.'",
+        "options": [
+          "kompetisyon",
+          "ang",
+          "sa",
+          "kaysa",
+          "na",
+          "kooperasyon",
+          "Higit",
+          "epektibo"
+        ],
+        "correctAnswer": [
+          "Higit",
+          "na",
+          "epektibo",
+          "ang",
+          "kooperasyon",
+          "kaysa",
+          "sa",
+          "kompetisyon"
+        ],
+        "explanation": "The correct sentence is: 'Higit na epektibo ang kooperasyon kaysa sa kompetisyon.' — 'Cooperation is more effective than competition.'. This demonstrates comparative and superlative forms in Tagalog."
+      },
+      {
+        "id": "b2-052-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following best describes comparative and superlative forms?",
+        "options": [
+          "Tagalog expresses comparison using 'mas' (more), 'higit' (mo...",
+          "A type of Filipino food",
+          "A traditional dance form",
+          "A geographical feature"
+        ],
+        "correctAnswer": "Tagalog expresses comparison using 'mas' (more), 'higit' (mo...",
+        "explanation": "Comparative and Superlative Forms — Tagalog expresses comparison using 'mas' (more), 'higit' (more, formal), 'kaysa' (than), 'pinaka-' (. This is a key grammar concept at the B2 level."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Tagalog expresses comparison using 'mas' (more), 'higit' (more, formal), 'kaysa' (than), 'pinaka-' (most/superlative), and 'pinakamagaling' (the best). Formal writing prefers 'higit na' over 'mas' and uses 'kaysa sa' for comparisons. The superlative 'pinaka-' prefix attaches directly to adjectives. These structures are essential for academic arguments and formal evaluations.",
+    "examples": [
+      "Higit na mahalaga ang edukasyon kaysa sa kayamanan. (Education is more important than wealth.)",
+      "Ang Pilipinas ay isa sa mga pinakamagandang bansa sa Asya. (The Philippines is one of the most beautiful countries in Asia.)",
+      "Mas mabilis ang internet ngayon kaysa noon. (The internet is faster now than before.)",
+      "Ang pinakamatandang simbahan sa bansa ay nasa Cebu. (The oldest church in the country is in Cebu.)",
+      "Higit na mabisa ang bagong pamamaraan kaysa sa luma. (The new method is more effective than the old one.)"
+    ]
+  }
+}

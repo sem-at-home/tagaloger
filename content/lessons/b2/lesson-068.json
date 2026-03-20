@@ -1,0 +1,311 @@
+{
+  "id": "b2-lesson-068",
+  "tier": "B2",
+  "sequence": 68,
+  "type": "grammar",
+  "title": "Purpose and Result Clauses",
+  "content": {
+    "introduction": "This lesson covers purpose and result clauses in formal Tagalog. Understanding this grammar pattern is essential for constructing complex sentences in academic, professional, and literary contexts at the B2 level.",
+    "exercises": [
+      {
+        "id": "b2-068-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Nagpatupad ang pamahalaan ng bagong programa upang mabawasan ang kahirapan.'?",
+        "options": [
+          "The government implemented a new program in order to reduce poverty.",
+          "The government implemented a new program in order to reduce poverty incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "The government implemented a new program in order to reduce poverty.",
+        "explanation": "'Nagpatupad ang pamahalaan ng bagong programa upang mabawasan ang kahirapan.' correctly translates to 'The government implemented a new program in order to reduce poverty.'. This demonstrates the purpose and result clauses pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-068-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Nagsagawa ng pananaliksik upang malaman ang sanhi ng problema.'?",
+        "options": [
+          "Research was conducted in order to determine the cause of the problem.",
+          "Research was conducted in order to determine the cause of the problem incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "Research was conducted in order to determine the cause of the problem.",
+        "explanation": "'Nagsagawa ng pananaliksik upang malaman ang sanhi ng problema.' correctly translates to 'Research was conducted in order to determine the cause of the problem.'. This demonstrates the purpose and result clauses pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-068-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Namuhunan sila nang malaki kaya lumago ang negosyo.'?",
+        "options": [
+          "They invested heavily so the business grew.",
+          "They invested heavily so the business grew incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "They invested heavily so the business grew.",
+        "explanation": "'Namuhunan sila nang malaki kaya lumago ang negosyo.' correctly translates to 'They invested heavily so the business grew.'. This demonstrates the purpose and result clauses pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-068-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Upang maprotektahan ang kalikasan, ipinagbawal ang pagtotroso.'?",
+        "options": [
+          "In order to protect nature, logging was banned.",
+          "In order to protect nature, logging was banned incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "In order to protect nature, logging was banned.",
+        "explanation": "'Upang maprotektahan ang kalikasan, ipinagbawal ang pagtotroso.' correctly translates to 'In order to protect nature, logging was banned.'. This demonstrates the purpose and result clauses pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-068-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Dahil dito, nagkaroon ng malaking pagbabago sa sistema.'?",
+        "options": [
+          "Because of this, there was a major change in the system.",
+          "Because of this, there was a major change in the system incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "Because of this, there was a major change in the system.",
+        "explanation": "'Dahil dito, nagkaroon ng malaking pagbabago sa sistema.' correctly translates to 'Because of this, there was a major change in the system.'. This demonstrates the purpose and result clauses pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-068-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: '_____ ang pamahalaan ng bagong programa upang mabawasan ang kahirapan.' (The government implemented a new program in order to reduce poverty.)",
+        "correctAnswer": "Nagpatupad",
+        "explanation": "The missing word is 'Nagpatupad'. The complete sentence 'Nagpatupad ang pamahalaan ng bagong programa upang mabawasan ang kahirapan.' means 'The government implemented a new program in order to reduce poverty.'. This illustrates purpose and result clauses."
+      },
+      {
+        "id": "b2-068-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Nagsagawa _____ pananaliksik upang malaman ang sanhi ng problema.' (Research was conducted in order to determine the cause of the problem.)",
+        "correctAnswer": "ng",
+        "explanation": "The missing word is 'ng'. The complete sentence 'Nagsagawa ng pananaliksik upang malaman ang sanhi ng problema.' means 'Research was conducted in order to determine the cause of the problem.'. This illustrates purpose and result clauses."
+      },
+      {
+        "id": "b2-068-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Namuhunan sila _____ malaki kaya lumago ang negosyo.' (They invested heavily so the business grew.)",
+        "correctAnswer": "nang",
+        "explanation": "The missing word is 'nang'. The complete sentence 'Namuhunan sila nang malaki kaya lumago ang negosyo.' means 'They invested heavily so the business grew.'. This illustrates purpose and result clauses."
+      },
+      {
+        "id": "b2-068-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Upang maprotektahan ang _____ ipinagbawal ang pagtotroso.' (In order to protect nature, logging was banned.)",
+        "correctAnswer": "kalikasan,",
+        "explanation": "The missing word is 'kalikasan,'. The complete sentence 'Upang maprotektahan ang kalikasan, ipinagbawal ang pagtotroso.' means 'In order to protect nature, logging was banned.'. This illustrates purpose and result clauses."
+      },
+      {
+        "id": "b2-068-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Dahil dito, nagkaroon ng _____ pagbabago sa sistema.' (Because of this, there was a major change in the system.)",
+        "correctAnswer": "malaking",
+        "explanation": "The missing word is 'malaking'. The complete sentence 'Dahil dito, nagkaroon ng malaking pagbabago sa sistema.' means 'Because of this, there was a major change in the system.'. This illustrates purpose and result clauses."
+      },
+      {
+        "id": "b2-068-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Nagpatupad ang pamahalaan ng bagong _____ upang mabawasan ang kahirapan.' (The government implemented a new program in order to reduce poverty.)",
+        "correctAnswer": "programa",
+        "explanation": "The missing word is 'programa'. The complete sentence 'Nagpatupad ang pamahalaan ng bagong programa upang mabawasan ang kahirapan.' means 'The government implemented a new program in order to reduce poverty.'. This illustrates purpose and result clauses."
+      },
+      {
+        "id": "b2-068-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Nagpatupad ang pamahalaan ng bagong programa upang mabawasan ang kahirapan.'",
+        "correctAnswer": "The government implemented a new program in order to reduce poverty.",
+        "explanation": "'Nagpatupad ang pamahalaan ng bagong programa upang mabawasan ang kahirapan.' means 'The government implemented a new program in order to reduce poverty.'. This sentence demonstrates purpose and result clauses in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-068-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Nagsagawa ng pananaliksik upang malaman ang sanhi ng problema.'",
+        "correctAnswer": "Research was conducted in order to determine the cause of the problem.",
+        "explanation": "'Nagsagawa ng pananaliksik upang malaman ang sanhi ng problema.' means 'Research was conducted in order to determine the cause of the problem.'. This sentence demonstrates purpose and result clauses in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-068-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Namuhunan sila nang malaki kaya lumago ang negosyo.'",
+        "correctAnswer": "They invested heavily so the business grew.",
+        "explanation": "'Namuhunan sila nang malaki kaya lumago ang negosyo.' means 'They invested heavily so the business grew.'. This sentence demonstrates purpose and result clauses in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-068-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Upang maprotektahan ang kalikasan, ipinagbawal ang pagtotroso.'",
+        "correctAnswer": "In order to protect nature, logging was banned.",
+        "explanation": "'Upang maprotektahan ang kalikasan, ipinagbawal ang pagtotroso.' means 'In order to protect nature, logging was banned.'. This sentence demonstrates purpose and result clauses in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-068-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Dahil dito, nagkaroon ng malaking pagbabago sa sistema.'",
+        "correctAnswer": "Because of this, there was a major change in the system.",
+        "explanation": "'Dahil dito, nagkaroon ng malaking pagbabago sa sistema.' means 'Because of this, there was a major change in the system.'. This sentence demonstrates purpose and result clauses in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-068-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The government implemented a new program in order to reduce poverty.'",
+        "options": [
+          "kahirapan",
+          "pamahalaan",
+          "bagong",
+          "programa",
+          "ang",
+          "upang",
+          "mabawasan",
+          "Nagpatupad",
+          "ng",
+          "ang"
+        ],
+        "correctAnswer": [
+          "Nagpatupad",
+          "ang",
+          "pamahalaan",
+          "ng",
+          "bagong",
+          "programa",
+          "upang",
+          "mabawasan",
+          "ang",
+          "kahirapan"
+        ],
+        "explanation": "The correct sentence is: 'Nagpatupad ang pamahalaan ng bagong programa upang mabawasan ang kahirapan.' — 'The government implemented a new program in order to reduce poverty.'. This demonstrates purpose and result clauses in Tagalog."
+      },
+      {
+        "id": "b2-068-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Research was conducted in order to determine the cause of the problem.'",
+        "options": [
+          "pananaliksik",
+          "malaman",
+          "ng",
+          "sanhi",
+          "ang",
+          "Nagsagawa",
+          "upang",
+          "problema",
+          "ng"
+        ],
+        "correctAnswer": [
+          "Nagsagawa",
+          "ng",
+          "pananaliksik",
+          "upang",
+          "malaman",
+          "ang",
+          "sanhi",
+          "ng",
+          "problema"
+        ],
+        "explanation": "The correct sentence is: 'Nagsagawa ng pananaliksik upang malaman ang sanhi ng problema.' — 'Research was conducted in order to determine the cause of the problem.'. This demonstrates purpose and result clauses in Tagalog."
+      },
+      {
+        "id": "b2-068-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'They invested heavily so the business grew.'",
+        "options": [
+          "Namuhunan",
+          "lumago",
+          "negosyo",
+          "ang",
+          "malaki",
+          "nang",
+          "kaya",
+          "sila"
+        ],
+        "correctAnswer": [
+          "Namuhunan",
+          "sila",
+          "nang",
+          "malaki",
+          "kaya",
+          "lumago",
+          "ang",
+          "negosyo"
+        ],
+        "explanation": "The correct sentence is: 'Namuhunan sila nang malaki kaya lumago ang negosyo.' — 'They invested heavily so the business grew.'. This demonstrates purpose and result clauses in Tagalog."
+      },
+      {
+        "id": "b2-068-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'In order to protect nature, logging was banned.'",
+        "options": [
+          "ang",
+          "Upang",
+          "kalikasan",
+          "ipinagbawal",
+          "pagtotroso",
+          "ang",
+          "maprotektahan"
+        ],
+        "correctAnswer": [
+          "Upang",
+          "maprotektahan",
+          "ang",
+          "kalikasan",
+          "ipinagbawal",
+          "ang",
+          "pagtotroso"
+        ],
+        "explanation": "The correct sentence is: 'Upang maprotektahan ang kalikasan, ipinagbawal ang pagtotroso.' — 'In order to protect nature, logging was banned.'. This demonstrates purpose and result clauses in Tagalog."
+      },
+      {
+        "id": "b2-068-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Because of this, there was a major change in the system.'",
+        "options": [
+          "nagkaroon",
+          "ng",
+          "sa",
+          "dito",
+          "Dahil",
+          "pagbabago",
+          "sistema",
+          "malaking"
+        ],
+        "correctAnswer": [
+          "Dahil",
+          "dito",
+          "nagkaroon",
+          "ng",
+          "malaking",
+          "pagbabago",
+          "sa",
+          "sistema"
+        ],
+        "explanation": "The correct sentence is: 'Dahil dito, nagkaroon ng malaking pagbabago sa sistema.' — 'Because of this, there was a major change in the system.'. This demonstrates purpose and result clauses in Tagalog."
+      },
+      {
+        "id": "b2-068-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following best describes purpose and result clauses?",
+        "options": [
+          "Purpose clauses in Tagalog use 'upang' (in order to, formal)...",
+          "A type of Filipino food",
+          "A traditional dance form",
+          "A geographical feature"
+        ],
+        "correctAnswer": "Purpose clauses in Tagalog use 'upang' (in order to, formal)...",
+        "explanation": "Purpose and Result Clauses — Purpose clauses in Tagalog use 'upang' (in order to, formal), 'para' (for/in order to, informal), an. This is a key grammar concept at the B2 level."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Purpose clauses in Tagalog use 'upang' (in order to, formal), 'para' (for/in order to, informal), and 'nang' (so that) to express the intended outcome of an action. Result clauses use 'kaya' (so/therefore), 'kung kaya' (that is why), and 'dahil dito' (because of this). Formal writing strongly prefers 'upang' over 'para' and uses 'samakatuwid' for logical conclusions.",
+    "examples": [
+      "Nag-aral siya nang husto upang makapasa. (She studied hard in order to pass.)",
+      "Nagtipon sila ng pondo para sa mga biktima. (They collected funds for the victims.)",
+      "Nagsikap siya nang mabuti kaya nagtagumpay siya. (She worked hard so she succeeded.)",
+      "Upang mapabuti ang serbisyo, nagdagdag ng kawani. (In order to improve service, staff was added.)",
+      "Dahil dito, nagbago ang patakaran ng kompanya. (Because of this, the company policy changed.)"
+    ]
+  }
+}

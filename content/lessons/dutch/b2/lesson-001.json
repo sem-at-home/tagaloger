@@ -7,6 +7,23 @@
   "title": "Politics and Society",
   "content": {
     "introduction": "At B2 level, you need vocabulary to discuss civic life, political systems, and social issues. Dutch society has a rich tradition of democratic participation and social debate. This lesson introduces key terms used in newspapers, political discussions, and civic contexts.",
+    "vocabularyNotes": [
+      {
+        "word": "volksvertegenwoordiging",
+        "note": "Literally 'people's representation' — refers to the elected parliament. A compound of 'volk' (people) + 'vertegenwoordiging' (representation).",
+        "relatedWords": ["het parlement", "de Tweede Kamer", "de volksvertegenwoordiger"]
+      },
+      {
+        "word": "de rechtsstaat",
+        "note": "The constitutional state governed by the rule of law. A foundational concept in Dutch and European political philosophy.",
+        "relatedWords": ["de grondwet", "de democratie", "de rechtsorde"]
+      },
+      {
+        "word": "het poldermodel",
+        "note": "A distinctly Dutch consensus-based approach to governance and labour relations, named after cooperative polder water management.",
+        "relatedWords": ["het overleg", "de consensus", "het compromis"]
+      }
+    ],
     "exercises": [
       {
         "id": "dutch-b2-001-ex-01",
@@ -103,6 +120,105 @@
         ],
         "correctAnswer": "a Dutch consensus-based approach to governance and labour relations",
         "explanation": "'Het poldermodel' is a distinctly Dutch concept referring to the tradition of consensus-building between government, employers, and trade unions. It is named after the cooperative effort needed to manage Dutch polders (reclaimed land)."
+      },
+      {
+        "id": "dutch-b2-001-ex-11",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The opposition party filed a motion of no confidence.'",
+        "correctAnswer": "De oppositiepartij diende een motie van wantrouwen in.",
+        "explanation": "'Motie van wantrouwen' = motion of no confidence. 'Indienen' = to file/submit (separable verb: 'diende...in'). 'Oppositiepartij' = opposition party. This is a key parliamentary procedure in Dutch politics."
+      },
+      {
+        "id": "dutch-b2-001-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'De minister-president leidt de _____.' (The prime minister leads the _____.) — hint: cabinet",
+        "correctAnswer": "ministerraad",
+        "explanation": "'De ministerraad' = the cabinet / council of ministers. 'Leiden' = to lead. The Dutch prime minister chairs the ministerraad, which meets weekly to discuss government policy."
+      },
+      {
+        "id": "dutch-b2-001-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'de formatie' refer to in Dutch politics?",
+        "options": [
+          "the military formation",
+          "the process of forming a new coalition government after elections",
+          "the formal opening of parliament",
+          "the election campaign"
+        ],
+        "correctAnswer": "the process of forming a new coalition government after elections",
+        "explanation": "'De formatie' = the coalition formation process. After Dutch elections, parties negotiate to form a coalition government. This process can take weeks or months and is led by a 'formateur' or 'informateur'."
+      },
+      {
+        "id": "dutch-b2-001-ex-14",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Citizens have the right to demonstrate peacefully.'",
+        "options": ["Burgers", "hebben", "het", "recht", "om", "vreedzaam", "te", "demonstreren"],
+        "correctAnswer": ["Burgers", "hebben", "het", "recht", "om", "vreedzaam", "te", "demonstreren"],
+        "explanation": "'Burgers hebben het recht om vreedzaam te demonstreren.' — 'het recht om...te' = the right to. 'Vreedzaam' = peacefully. 'Demonstreren' = to demonstrate/protest. This is a constitutional right in the Netherlands."
+      },
+      {
+        "id": "dutch-b2-001-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The welfare state provides a safety net for vulnerable citizens.'",
+        "correctAnswer": "De verzorgingsstaat biedt een vangnet voor kwetsbare burgers.",
+        "explanation": "'De verzorgingsstaat' = the welfare state. 'Vangnet' = safety net. 'Kwetsbare burgers' = vulnerable citizens. 'Bieden' = to provide/offer. The Dutch welfare state is a central topic in political debate."
+      },
+      {
+        "id": "dutch-b2-001-ex-16",
+        "type": "multiple_choice",
+        "prompt": "What does 'de Tweede Kamer' refer to?",
+        "options": [
+          "the second bedroom",
+          "the lower house of the Dutch parliament",
+          "the upper house of the Dutch parliament",
+          "the second political party"
+        ],
+        "correctAnswer": "the lower house of the Dutch parliament",
+        "explanation": "'De Tweede Kamer' = the House of Representatives, the lower house of the Dutch parliament (Staten-Generaal). It has 150 members and is the main legislative body. 'De Eerste Kamer' = the Senate (upper house)."
+      },
+      {
+        "id": "dutch-b2-001-ex-17",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Het _____ op privacy is vastgelegd in de grondwet.' (The _____ to privacy is enshrined in the constitution.)",
+        "correctAnswer": "recht",
+        "explanation": "'Het recht op privacy' = the right to privacy. 'Vastleggen' = to enshrine/record (separable: 'vastgelegd'). 'De grondwet' = the constitution. Fundamental rights are protected by the Dutch constitution."
+      },
+      {
+        "id": "dutch-b2-001-ex-18",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Voter turnout in the last election was higher than expected.'",
+        "correctAnswer": "De opkomst bij de laatste verkiezingen was hoger dan verwacht.",
+        "explanation": "'De opkomst' = voter turnout. 'Verkiezingen' = elections. 'Hoger dan verwacht' = higher than expected. 'Opkomst' literally means 'coming up/showing up' and is the standard term for voter participation."
+      },
+      {
+        "id": "dutch-b2-001-ex-19",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to lobby' in a political context?",
+        "options": ["stemmen", "lobbyen", "debatteren", "regeren"],
+        "correctAnswer": "lobbyen",
+        "explanation": "'Lobbyen' = to lobby — to try to influence politicians or policy. It is a loanword from English, fully integrated into Dutch. 'De lobbyist' = the lobbyist. 'Debatteren' = to debate, 'regeren' = to govern."
+      },
+      {
+        "id": "dutch-b2-001-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The separation of powers is essential for a functioning democracy.'",
+        "options": ["De", "scheiding", "der", "machten", "is", "essentieel", "voor", "een", "functionerende", "democratie"],
+        "correctAnswer": ["De", "scheiding", "der", "machten", "is", "essentieel", "voor", "een", "functionerende", "democratie"],
+        "explanation": "'De scheiding der machten' = the separation of powers (trias politica). 'Der' is a formal genitive form of 'de'. 'Functionerende democratie' = functioning democracy. This principle divides power between legislative, executive, and judicial branches."
+      },
+      {
+        "id": "dutch-b2-001-ex-21",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'De _____ heeft het wetsvoorstel goedgekeurd.' (The _____ has approved the bill.) — hint: senate",
+        "correctAnswer": "Eerste Kamer",
+        "explanation": "'De Eerste Kamer' = the Senate (upper house). 'Wetsvoorstel' = bill/legislative proposal. 'Goedkeuren' = to approve. The Eerste Kamer reviews and approves or rejects laws passed by the Tweede Kamer."
+      },
+      {
+        "id": "dutch-b2-001-ex-22",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The municipality is responsible for local governance.'",
+        "correctAnswer": "De gemeente is verantwoordelijk voor het lokale bestuur.",
+        "explanation": "'De gemeente' = the municipality. 'Verantwoordelijk voor' = responsible for. 'Het lokale bestuur' = local governance/administration. The Netherlands has three levels of government: national, provincial, and municipal."
       }
     ]
   }

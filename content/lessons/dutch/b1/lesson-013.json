@@ -1,0 +1,316 @@
+{
+  "id": "dutch-b1-lesson-013",
+  "tier": "B1",
+  "sequence": 13,
+  "type": "reading",
+  "languageCode": "dutch",
+  "title": "Reading: A Day at the Office",
+  "content": {
+    "introduction": "Read the following passage about a typical day at a Dutch office. Pay attention to workplace vocabulary and the use of separable verbs in context.",
+    "exercises": [
+      {
+        "id": "dutch-b1-013-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to book' a ticket or hotel?",
+        "options": [
+          "bestellen",
+          "boeken",
+          "kopen",
+          "reserveren"
+        ],
+        "correctAnswer": "boeken",
+        "explanation": "'Boeken' means to book. 'Een hotel boeken' = to book a hotel. 'Reserveren' is also used but more for restaurants."
+      },
+      {
+        "id": "dutch-b1-013-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'de bestemming' mean?",
+        "options": [
+          "the departure",
+          "the destination",
+          "the connection",
+          "the route"
+        ],
+        "correctAnswer": "the destination",
+        "explanation": "'De bestemming' means the destination. 'Wat is uw bestemming?' = What is your destination? Used in travel contexts."
+      },
+      {
+        "id": "dutch-b1-013-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'de huurder' mean?",
+        "options": [
+          "the landlord",
+          "the tenant",
+          "the agent",
+          "the neighbour"
+        ],
+        "correctAnswer": "the tenant",
+        "explanation": "'De huurder' means the tenant. 'De verhuurder' = the landlord. 'Huren' = to rent. The huurder pays rent."
+      },
+      {
+        "id": "dutch-b1-013-ex-04",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'furnished'?",
+        "options": [
+          "gemeubileerd",
+          "ongemeubileerd",
+          "gerenoveerd",
+          "beschikbaar"
+        ],
+        "correctAnswer": "gemeubileerd",
+        "explanation": "'Gemeubileerd' means furnished. 'Een gemeubileerd appartement' = a furnished apartment. 'Ongemeubileerd' = unfurnished."
+      },
+      {
+        "id": "dutch-b1-013-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'de verwarming' mean?",
+        "options": [
+          "the air conditioning",
+          "the heating",
+          "the insulation",
+          "the ventilation"
+        ],
+        "correctAnswer": "the heating",
+        "explanation": "'De verwarming' means the heating. 'De verwarming aanzetten' = to turn on the heating. Essential in Dutch winters."
+      },
+      {
+        "id": "dutch-b1-013-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "De _____ begint om negen uur. (The lesson starts at nine o'clock.)",
+        "correctAnswer": "les",
+        "explanation": "'De les' = the lesson/class. 'Beginnen om' = to start at. 'Om negen uur' = at nine o'clock."
+      },
+      {
+        "id": "dutch-b1-013-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Ik moet mijn _____ verlengen bij de gemeente. (I have to renew my passport at the municipality.)",
+        "correctAnswer": "paspoort",
+        "explanation": "'Het paspoort' = the passport. 'Verlengen' = to renew. 'Bij de gemeente' = at the municipality."
+      },
+      {
+        "id": "dutch-b1-013-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Zij heeft een _____ gestuurd naar haar baas. (She sent an email to her boss.)",
+        "correctAnswer": "e-mail",
+        "explanation": "'Een e-mail sturen' = to send an email. 'Naar haar baas' = to her boss. Standard workplace communication."
+      },
+      {
+        "id": "dutch-b1-013-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Het _____ is vandaag erg slecht. (The weather is very bad today.)",
+        "correctAnswer": "weer",
+        "explanation": "'Het weer' = the weather. 'Erg slecht' = very bad. Discussing weather is a favourite Dutch pastime."
+      },
+      {
+        "id": "dutch-b1-013-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Wij gaan naar de _____ om boodschappen te doen. (We go to the supermarket to do groceries.)",
+        "correctAnswer": "supermarkt",
+        "explanation": "'De supermarkt' = the supermarket. 'Boodschappen doen' = to do groceries. Common activity."
+      },
+      {
+        "id": "dutch-b1-013-ex-11",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She speaks three languages fluently.'",
+        "correctAnswer": "Zij spreekt drie talen vloeiend.",
+        "explanation": "'Spreken' = to speak. 'Talen' = languages. 'Vloeiend' = fluently. Multilingualism is common."
+      },
+      {
+        "id": "dutch-b1-013-ex-12",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I would like to make a reservation for two people.'",
+        "correctAnswer": "Ik wil graag een reservering maken voor twee personen.",
+        "explanation": "'Een reservering maken' = to make a reservation. 'Voor twee personen' = for two people."
+      },
+      {
+        "id": "dutch-b1-013-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He has been working here since January.'",
+        "correctAnswer": "Hij werkt hier sinds januari.",
+        "explanation": "'Sinds' = since. Dutch uses present tense with 'sinds' for ongoing situations."
+      },
+      {
+        "id": "dutch-b1-013-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We should leave now if we want to be on time.'",
+        "correctAnswer": "We moeten nu vertrekken als we op tijd willen zijn.",
+        "explanation": "'Moeten' = should. 'Als' = if. 'Op tijd zijn' = to be on time. Subordinate clause: verb at end."
+      },
+      {
+        "id": "dutch-b1-013-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The supermarket is closed on Sundays.'",
+        "correctAnswer": "De supermarkt is op zondag gesloten.",
+        "explanation": "'Gesloten' = closed. 'Op zondag' = on Sundays. Many Dutch supermarkets now open on Sundays."
+      },
+      {
+        "id": "dutch-b1-013-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'She applied for a new position at the company.'",
+        "options": [
+          "Zij",
+          "heeft",
+          "gesolliciteerd",
+          "naar",
+          "een",
+          "nieuwe",
+          "functie",
+          "bij",
+          "het",
+          "bedrijf"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "heeft",
+          "gesolliciteerd",
+          "naar",
+          "een",
+          "nieuwe",
+          "functie",
+          "bij",
+          "het",
+          "bedrijf"
+        ],
+        "explanation": "'Solliciteren naar' = to apply for. 'Een nieuwe functie' = a new position."
+      },
+      {
+        "id": "dutch-b1-013-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Yesterday I met an old friend in the city centre.'",
+        "options": [
+          "Gisteren",
+          "heb",
+          "ik",
+          "een",
+          "oude",
+          "vriend",
+          "in",
+          "het",
+          "centrum",
+          "ontmoet"
+        ],
+        "correctAnswer": [
+          "Gisteren",
+          "heb",
+          "ik",
+          "een",
+          "oude",
+          "vriend",
+          "in",
+          "het",
+          "centrum",
+          "ontmoet"
+        ],
+        "explanation": "Inversion after 'gisteren'. 'Ontmoeten' = to meet. 'Het centrum' = city centre."
+      },
+      {
+        "id": "dutch-b1-013-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'It is important to speak Dutch at work.'",
+        "options": [
+          "Het",
+          "is",
+          "belangrijk",
+          "om",
+          "op",
+          "het",
+          "werk",
+          "Nederlands",
+          "te",
+          "spreken"
+        ],
+        "correctAnswer": [
+          "Het",
+          "is",
+          "belangrijk",
+          "om",
+          "op",
+          "het",
+          "werk",
+          "Nederlands",
+          "te",
+          "spreken"
+        ],
+        "explanation": "'Het is belangrijk om...te' = it is important to. 'Nederlands spreken' = to speak Dutch."
+      },
+      {
+        "id": "dutch-b1-013-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'He promised that he would be on time.'",
+        "options": [
+          "Hij",
+          "beloofde",
+          "dat",
+          "hij",
+          "op",
+          "tijd",
+          "zou",
+          "zijn"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "beloofde",
+          "dat",
+          "hij",
+          "op",
+          "tijd",
+          "zou",
+          "zijn"
+        ],
+        "explanation": "'Beloven dat' = to promise that. 'Op tijd zijn' = to be on time. 'Zou zijn' = would be."
+      },
+      {
+        "id": "dutch-b1-013-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'We have to separate our waste for recycling.'",
+        "options": [
+          "Wij",
+          "moeten",
+          "ons",
+          "afval",
+          "scheiden",
+          "voor",
+          "recycling"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "moeten",
+          "ons",
+          "afval",
+          "scheiden",
+          "voor",
+          "recycling"
+        ],
+        "explanation": "'Afval scheiden' = to separate waste. 'Voor recycling' = for recycling."
+      },
+      {
+        "id": "dutch-b1-013-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I go to the gym three times a week.'",
+        "options": [
+          "Ik",
+          "ga",
+          "drie",
+          "keer",
+          "per",
+          "week",
+          "naar",
+          "de",
+          "sportschool"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "ga",
+          "drie",
+          "keer",
+          "per",
+          "week",
+          "naar",
+          "de",
+          "sportschool"
+        ],
+        "explanation": "'De sportschool' = the gym. 'Drie keer per week' = three times a week."
+      }
+    ]
+  }
+}

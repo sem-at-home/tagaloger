@@ -1,0 +1,281 @@
+{
+  "id": "dutch-b1-lesson-044",
+  "tier": "B1",
+  "sequence": 44,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Future Tense: gaan and zullen",
+  "content": {
+    "introduction": "Dutch expresses the future in several ways. This lesson covers 'gaan' + infinitive and 'zullen' + infinitive, and when to use each form at B1 level.",
+    "exercises": [
+      {
+        "id": "dutch-b1-044-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'het wachtwoord' mean?",
+        "options": [
+          "the username",
+          "the password",
+          "the website",
+          "the email"
+        ],
+        "correctAnswer": "the password",
+        "explanation": "'Het wachtwoord' means the password. 'Wacht' = wait/guard, 'woord' = word. 'Uw wachtwoord wijzigen' = to change your password."
+      },
+      {
+        "id": "dutch-b1-044-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to download'?",
+        "options": [
+          "uploaden",
+          "downloaden",
+          "opslaan",
+          "verwijderen"
+        ],
+        "correctAnswer": "downloaden",
+        "explanation": "'Downloaden' means to download. 'Een bestand downloaden' = to download a file. 'Uploaden' = to upload."
+      },
+      {
+        "id": "dutch-b1-044-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'hernieuwbare energie' mean?",
+        "options": [
+          "nuclear energy",
+          "renewable energy",
+          "fossil fuel",
+          "solar panel"
+        ],
+        "correctAnswer": "renewable energy",
+        "explanation": "'Hernieuwbare energie' means renewable energy. 'Hernieuwbaar' = renewable. The Netherlands invests in wind and solar."
+      },
+      {
+        "id": "dutch-b1-044-ex-04",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to recycle'?",
+        "options": [
+          "weggooien",
+          "recyclen",
+          "scheiden",
+          "vervuilen"
+        ],
+        "correctAnswer": "recyclen",
+        "explanation": "'Recyclen' means to recycle. Also: 'afval scheiden' = to separate waste. The Netherlands has extensive recycling."
+      },
+      {
+        "id": "dutch-b1-044-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'de rekening' mean?",
+        "options": [
+          "the receipt",
+          "the bill/account",
+          "the salary",
+          "the tax"
+        ],
+        "correctAnswer": "the bill/account",
+        "explanation": "'De rekening' can mean the bill or a bank account. 'De rekening betalen' = to pay the bill."
+      },
+      {
+        "id": "dutch-b1-044-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to save money'?",
+        "options": [
+          "uitgeven",
+          "sparen",
+          "lenen",
+          "betalen"
+        ],
+        "correctAnswer": "sparen",
+        "explanation": "'Sparen' means to save money. 'Een spaarrekening' = a savings account. 'Ik spaar voor een vakantie.'"
+      },
+      {
+        "id": "dutch-b1-044-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Ik heb gisteren een nieuwe _____ gekocht. (I bought a new bicycle yesterday.)",
+        "correctAnswer": "fiets",
+        "explanation": "'De fiets' = the bicycle. 'Kopen' → 'gekocht'. Cycling is central to Dutch culture and daily life."
+      },
+      {
+        "id": "dutch-b1-044-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "De kinderen spelen in de _____. (The children are playing in the garden.)",
+        "correctAnswer": "tuin",
+        "explanation": "'De tuin' = the garden. 'Spelen in' = to play in. Many Dutch homes have a garden."
+      },
+      {
+        "id": "dutch-b1-044-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Zij werkt als _____ op een basisschool. (She works as a teacher at a primary school.)",
+        "correctAnswer": "lerares",
+        "explanation": "'De lerares' = the female teacher. 'De basisschool' = primary school. 'Als' = as (profession)."
+      },
+      {
+        "id": "dutch-b1-044-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Ik moet mijn _____ nog betalen. (I still have to pay my rent.)",
+        "correctAnswer": "huur",
+        "explanation": "'De huur' = the rent. 'Betalen' = to pay. 'Nog' = still. Important in the Dutch rental market."
+      },
+      {
+        "id": "dutch-b1-044-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "De _____ heeft mij een recept gegeven. (The doctor gave me a prescription.)",
+        "correctAnswer": "dokter",
+        "explanation": "'De dokter' = the doctor. 'Een recept geven' = to give a prescription. 'Gegeven' = past participle of 'geven'."
+      },
+      {
+        "id": "dutch-b1-044-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Wij hebben een _____ gereserveerd in het restaurant. (We reserved a table at the restaurant.)",
+        "correctAnswer": "tafel",
+        "explanation": "'Een tafel reserveren' = to reserve a table. 'In het restaurant' = at the restaurant."
+      },
+      {
+        "id": "dutch-b1-044-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We should leave now if we want to be on time.'",
+        "correctAnswer": "We moeten nu vertrekken als we op tijd willen zijn.",
+        "explanation": "'Moeten' = should. 'Als' = if. 'Op tijd zijn' = to be on time. Subordinate clause: verb at end."
+      },
+      {
+        "id": "dutch-b1-044-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The supermarket is closed on Sundays.'",
+        "correctAnswer": "De supermarkt is op zondag gesloten.",
+        "explanation": "'Gesloten' = closed. 'Op zondag' = on Sundays. Many Dutch supermarkets now open on Sundays."
+      },
+      {
+        "id": "dutch-b1-044-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I forgot to bring my umbrella.'",
+        "correctAnswer": "Ik ben vergeten mijn paraplu mee te nemen.",
+        "explanation": "'Vergeten' = to forget (takes 'zijn'). 'Meenemen' = to bring along. 'Mee te nemen' — 'te' between prefix and stem."
+      },
+      {
+        "id": "dutch-b1-044-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Do you know where the nearest pharmacy is?'",
+        "correctAnswer": "Weet je waar de dichtstbijzijnde apotheek is?",
+        "explanation": "'Weten' = to know. Subordinate clause: 'waar...is'. 'Dichtstbijzijnde' = nearest. 'De apotheek' = pharmacy."
+      },
+      {
+        "id": "dutch-b1-044-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'They are going to renovate their house next year.'",
+        "correctAnswer": "Zij gaan volgend jaar hun huis renoveren.",
+        "explanation": "'Gaan' + infinitive = going to. 'Renoveren' = to renovate. 'Volgend jaar' = next year."
+      },
+      {
+        "id": "dutch-b1-044-ex-18",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I enjoy reading Dutch newspapers.'",
+        "correctAnswer": "Ik lees graag Nederlandse kranten.",
+        "explanation": "'Graag' + verb = to enjoy doing. 'Nederlandse kranten' = Dutch newspapers. 'Lezen' = to read."
+      },
+      {
+        "id": "dutch-b1-044-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The children have already done their homework.'",
+        "options": [
+          "De",
+          "kinderen",
+          "hebben",
+          "hun",
+          "huiswerk",
+          "al",
+          "gemaakt"
+        ],
+        "correctAnswer": [
+          "De",
+          "kinderen",
+          "hebben",
+          "hun",
+          "huiswerk",
+          "al",
+          "gemaakt"
+        ],
+        "explanation": "'Huiswerk maken' = to do homework. 'Al' = already. Perfect tense: 'hebben gemaakt'."
+      },
+      {
+        "id": "dutch-b1-044-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Can you tell me where the station is?'",
+        "options": [
+          "Kun",
+          "je",
+          "mij",
+          "vertellen",
+          "waar",
+          "het",
+          "station",
+          "is"
+        ],
+        "correctAnswer": [
+          "Kun",
+          "je",
+          "mij",
+          "vertellen",
+          "waar",
+          "het",
+          "station",
+          "is"
+        ],
+        "explanation": "Indirect question: 'waar het station is' — verb at end. 'Vertellen' = to tell."
+      },
+      {
+        "id": "dutch-b1-044-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I would like to order a coffee with milk.'",
+        "options": [
+          "Ik",
+          "wil",
+          "graag",
+          "een",
+          "koffie",
+          "met",
+          "melk",
+          "bestellen"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "wil",
+          "graag",
+          "een",
+          "koffie",
+          "met",
+          "melk",
+          "bestellen"
+        ],
+        "explanation": "'Bestellen' = to order. 'Koffie met melk' = coffee with milk. Polite ordering."
+      },
+      {
+        "id": "dutch-b1-044-ex-22",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Although it is raining, we go for a walk.'",
+        "options": [
+          "Hoewel",
+          "het",
+          "regent",
+          "gaan",
+          "we",
+          "wandelen"
+        ],
+        "correctAnswer": [
+          "Hoewel",
+          "het",
+          "regent",
+          "gaan",
+          "we",
+          "wandelen"
+        ],
+        "explanation": "'Hoewel' = although. After subordinate clause, main clause starts with verb: 'gaan we'."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Future with 'gaan': informal, planned actions. 'Ik ga morgen werken'. Future with 'zullen': more formal, predictions, promises. 'Het zal morgen regenen'. 'Zullen we...?' for suggestions: 'Zullen we naar de film gaan?'. Present tense is also commonly used for future: 'Ik werk morgen'. The infinitive goes to the end of the clause.",
+    "examples": [
+      "Wij gaan volgend jaar naar Spanje. (We are going to Spain next year — 'gaan' for planned future)",
+      "Het zal morgen koud zijn. (It will be cold tomorrow — 'zullen' for prediction)",
+      "Zullen we vanavond uit eten gaan? (Shall we go out for dinner tonight? — suggestion)"
+    ]
+  }
+}

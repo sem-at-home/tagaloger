@@ -6,7 +6,7 @@
   "languageCode": "dutch",
   "title": "Reading: A Day in Amsterdam",
   "content": {
-    "introduction": "Read the following short passage about a typical day in Amsterdam. Pay attention to the vocabulary and sentence structure.",
+    "introduction": "Read the following short passage about a typical day in Amsterdam. Pay attention to the vocabulary and sentence structure. After reading, complete the exercises to test your comprehension, vocabulary, and ability to construct sentences.",
     "exercises": [
       {
         "id": "dutch-a2-004-ex-01",
@@ -20,9 +20,9 @@
         "id": "dutch-a2-004-ex-02",
         "type": "multiple_choice",
         "prompt": "Where does Lars eat lunch?",
-        "options": ["At home", "In a restaurant", "At a café near his office", "In the park"],
-        "correctAnswer": "At a café near his office",
-        "explanation": "The passage says 'Hij eet zijn lunch in een café bij zijn kantoor' — He eats his lunch in a café near his office."
+        "options": ["At home", "In a restaurant", "At a cafe near his office", "In the park"],
+        "correctAnswer": "At a cafe near his office",
+        "explanation": "The passage says 'Hij eet zijn lunch in een cafe bij zijn kantoor' — He eats his lunch in a cafe near his office."
       },
       {
         "id": "dutch-a2-004-ex-03",
@@ -42,14 +42,126 @@
         "id": "dutch-a2-004-ex-05",
         "type": "sentence_reorder",
         "prompt": "Arrange the words to form a sentence from the passage: 'In the evening Lars cooks dinner for his family.'",
-        "options": ["kookt", "'s Avonds", "Lars", "voor", "zijn", "familie", "het", "avondeten"],
-        "correctAnswer": ["'s Avonds", "kookt", "Lars", "het", "avondeten", "voor", "zijn", "familie"],
-        "explanation": "\"'s Avonds kookt Lars het avondeten voor zijn familie.\" — \"'s Avonds\" means in the evening, 'kookt' means cooks, 'avondeten' means dinner."
+        "options": ["kookt", "s Avonds", "Lars", "voor", "zijn", "familie", "het", "avondeten"],
+        "correctAnswer": ["s Avonds", "kookt", "Lars", "het", "avondeten", "voor", "zijn", "familie"],
+        "explanation": "'s Avonds kookt Lars het avondeten voor zijn familie. — 's Avonds means in the evening, 'kookt' means cooks, 'avondeten' means dinner."
+      },
+      {
+        "id": "dutch-a2-004-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What is Lars's profession according to the passage?",
+        "options": ["Teacher", "Doctor", "Programmer", "Chef"],
+        "correctAnswer": "Programmer",
+        "explanation": "The passage says 'Lars werkt als programmeur in een kantoor in het centrum' — Lars works as a programmer in an office in the city centre."
+      },
+      {
+        "id": "dutch-a2-004-ex-07",
+        "type": "translation",
+        "prompt": "Translate from Dutch: 'Hij houdt van zijn stad.'",
+        "correctAnswer": "He loves his city.",
+        "explanation": "'Houden van' means to love (something or someone). 'Hij houdt van zijn stad' = He loves his city. 'Stad' means city. This is the last sentence of the passage."
+      },
+      {
+        "id": "dutch-a2-004-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence based on the passage: 'Lars werkt als _____ in het centrum.'",
+        "correctAnswer": "programmeur",
+        "explanation": "'Programmeur' means programmer. 'Werkt als' means works as. 'In het centrum' means in the city centre. 'Centrum' is a het-word."
+      },
+      {
+        "id": "dutch-a2-004-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'grachten' mean?",
+        "options": ["Streets", "Canals", "Parks", "Bridges"],
+        "correctAnswer": "Canals",
+        "explanation": "'Grachten' means canals. It is the plural of 'gracht'. Amsterdam is famous for its 165 canals. 'De gracht' is a de-word."
+      },
+      {
+        "id": "dutch-a2-004-ex-10",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Lars lives in Amsterdam and cycles to work every day.'",
+        "options": ["Lars", "woont", "in", "Amsterdam", "en", "fietst", "elke", "dag", "naar", "zijn", "werk"],
+        "correctAnswer": ["Lars", "woont", "in", "Amsterdam", "en", "fietst", "elke", "dag", "naar", "zijn", "werk"],
+        "explanation": "'Lars woont in Amsterdam en fietst elke dag naar zijn werk.' — 'Woont' means lives, 'fietst' means cycles, 'elke dag' means every day, 'naar zijn werk' means to his work."
+      },
+      {
+        "id": "dutch-a2-004-ex-11",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He works in an office in the city centre.'",
+        "correctAnswer": "Hij werkt in een kantoor in het centrum.",
+        "explanation": "'Kantoor' (office) is a het-word. 'Centrum' (city centre) is also a het-word. 'In het centrum' = in the city centre. 'Werkt' is the third-person singular of 'werken'."
+      },
+      {
+        "id": "dutch-a2-004-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Amsterdam heeft veel _____ en oude huizen.'",
+        "correctAnswer": "grachten",
+        "explanation": "'Grachten' means canals (plural of gracht). 'Oude huizen' means old houses. This sentence comes directly from the reading passage."
+      },
+      {
+        "id": "dutch-a2-004-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'avondeten' mean?",
+        "options": ["Breakfast", "Lunch", "Dinner", "Snack"],
+        "correctAnswer": "Dinner",
+        "explanation": "'Avondeten' means dinner or evening meal. 'Avond' = evening, 'eten' = food or meal. Other meals: 'ontbijt' (breakfast), 'lunch' or 'middageten' (lunch)."
+      },
+      {
+        "id": "dutch-a2-004-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Every morning I cycle to the office.'",
+        "correctAnswer": "Elke ochtend fiets ik naar het kantoor.",
+        "explanation": "'Elke ochtend' = every morning. When a time expression starts the sentence, the verb comes second (verb-second rule): 'fiets ik' not 'ik fiets'. 'Naar het kantoor' = to the office."
+      },
+      {
+        "id": "dutch-a2-004-ex-15",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Lars _____ zijn lunch in een cafe.' (Lars eats his lunch in a cafe.)",
+        "correctAnswer": "eet",
+        "explanation": "'Eet' is the third-person singular of 'eten' (to eat). Stem of 'eten' = 'eet'. 'Lars eet zijn lunch in een cafe' = Lars eats his lunch in a cafe."
+      },
+      {
+        "id": "dutch-a2-004-ex-16",
+        "type": "multiple_choice",
+        "prompt": "What does 'fietst' mean in the passage?",
+        "options": ["drives", "walks", "cycles", "runs"],
+        "correctAnswer": "cycles",
+        "explanation": "'Fietst' is the third-person singular of 'fietsen' (to cycle). 'Fiets' also means bicycle. 'Lars fietst naar zijn werk' = Lars cycles to work."
+      },
+      {
+        "id": "dutch-a2-004-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Amsterdam is a beautiful city with many old houses.'",
+        "options": ["Amsterdam", "is", "een", "mooie", "stad", "met", "veel", "oude", "huizen"],
+        "correctAnswer": ["Amsterdam", "is", "een", "mooie", "stad", "met", "veel", "oude", "huizen"],
+        "explanation": "'Amsterdam is een mooie stad met veel oude huizen.' — 'Mooie' is the inflected form of 'mooi' before a de-word noun. 'Oude' is the inflected form of 'oud'. 'Huizen' = houses."
+      },
+      {
+        "id": "dutch-a2-004-ex-18",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He goes home at five o'clock.'",
+        "correctAnswer": "Hij gaat om vijf uur naar huis.",
+        "explanation": "'Gaat' is the third-person singular of 'gaan' (to go). 'Om vijf uur' = at five o'clock. 'Naar huis' = home (literally to house). Word order: time expression after verb."
+      },
+      {
+        "id": "dutch-a2-004-ex-19",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Lars _____ van zijn stad.' (Lars loves his city.)",
+        "correctAnswer": "houdt",
+        "explanation": "'Houdt' is the third-person singular of 'houden'. 'Houden van' means to love (something). 'Lars houdt van zijn stad' = Lars loves his city."
+      },
+      {
+        "id": "dutch-a2-004-ex-20",
+        "type": "multiple_choice",
+        "prompt": "What does the phrase 's Avonds mean in the passage?",
+        "options": ["In the morning", "In the afternoon", "In the evening", "At night"],
+        "correctAnswer": "In the evening",
+        "explanation": "'s Avonds means in the evening. It is a contraction of des avonds. Similarly: 's Ochtends (in the morning), 's Middags (in the afternoon), 's Nachts (at night)."
       }
     ]
   },
   "readingPassage": {
-    "text": "Lars woont in Amsterdam. Hij fietst elke ochtend naar zijn werk. Amsterdam is een mooie stad met veel grachten en oude huizen. Lars werkt als programmeur in een kantoor in het centrum. Hij eet zijn lunch in een café bij zijn kantoor. Om vijf uur gaat Lars naar huis. 's Avonds kookt Lars het avondeten voor zijn familie. Hij houdt van zijn stad.",
+    "text": "Lars woont in Amsterdam. Hij fietst elke ochtend naar zijn werk. Amsterdam is een mooie stad met veel grachten en oude huizen. Lars werkt als programmeur in een kantoor in het centrum. Hij eet zijn lunch in een cafe bij zijn kantoor. Om vijf uur gaat Lars naar huis. 's Avonds kookt Lars het avondeten voor zijn familie. Hij houdt van zijn stad.",
     "wordMap": {
       "fietst": {
         "id": "dutch-word-r1-01",

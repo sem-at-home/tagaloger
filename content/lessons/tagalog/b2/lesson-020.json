@@ -1,0 +1,321 @@
+{
+  "id": "b2-lesson-020",
+  "tier": "B2",
+  "sequence": 20,
+  "type": "grammar",
+  "title": "Abstract Nominalization",
+  "content": {
+    "introduction": "This lesson covers abstract nominalization in formal Tagalog. Understanding this grammar pattern is essential for constructing complex sentences in academic, professional, and literary contexts at the B2 level.",
+    "exercises": [
+      {
+        "id": "b2-020-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Ang pagkakaisa ng mga mamamayan ay mahalaga sa panahon ng krisis.'?",
+        "options": [
+          "The unity of citizens is important in times of crisis.",
+          "The unity of citizens is important in times of crisis incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "The unity of citizens is important in times of crisis.",
+        "explanation": "'Ang pagkakaisa ng mga mamamayan ay mahalaga sa panahon ng krisis.' correctly translates to 'The unity of citizens is important in times of crisis.'. This demonstrates the abstract nominalization pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-020-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Ang karunungan ay bunga ng karanasan at pag-aaral.'?",
+        "options": [
+          "Wisdom is the fruit of experience and study.",
+          "Wisdom is the fruit of experience and study incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "Wisdom is the fruit of experience and study.",
+        "explanation": "'Ang karunungan ay bunga ng karanasan at pag-aaral.' correctly translates to 'Wisdom is the fruit of experience and study.'. This demonstrates the abstract nominalization pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-020-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Ang kagandahan ng sining ay nasa mata ng tumitingin.'?",
+        "options": [
+          "The beauty of art is in the eye of the beholder.",
+          "The beauty of art is in the eye of the beholder incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "The beauty of art is in the eye of the beholder.",
+        "explanation": "'Ang kagandahan ng sining ay nasa mata ng tumitingin.' correctly translates to 'The beauty of art is in the eye of the beholder.'. This demonstrates the abstract nominalization pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-020-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Ang pagbabago ay kinakailangan para sa pag-unlad.'?",
+        "options": [
+          "Change is necessary for progress.",
+          "Change is necessary for progress incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "Change is necessary for progress.",
+        "explanation": "'Ang pagbabago ay kinakailangan para sa pag-unlad.' correctly translates to 'Change is necessary for progress.'. This demonstrates the abstract nominalization pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-020-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Ang kalayaan ay hindi libre; ito ay pinaglaban ng ating mga bayani.'?",
+        "options": [
+          "Freedom is not free; it was fought for by our heroes.",
+          "Freedom is not free; it was fought for by our heroes incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "Freedom is not free; it was fought for by our heroes.",
+        "explanation": "'Ang kalayaan ay hindi libre; ito ay pinaglaban ng ating mga bayani.' correctly translates to 'Freedom is not free; it was fought for by our heroes.'. This demonstrates the abstract nominalization pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-020-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: '_____ pagkakaisa ng mga mamamayan ay mahalaga sa panahon ng krisis.' (The unity of citizens is important in times of crisis.)",
+        "correctAnswer": "Ang",
+        "explanation": "The missing word is 'Ang'. The complete sentence 'Ang pagkakaisa ng mga mamamayan ay mahalaga sa panahon ng krisis.' means 'The unity of citizens is important in times of crisis.'. This illustrates abstract nominalization."
+      },
+      {
+        "id": "b2-020-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ang _____ ay bunga ng karanasan at pag-aaral.' (Wisdom is the fruit of experience and study.)",
+        "correctAnswer": "karunungan",
+        "explanation": "The missing word is 'karunungan'. The complete sentence 'Ang karunungan ay bunga ng karanasan at pag-aaral.' means 'Wisdom is the fruit of experience and study.'. This illustrates abstract nominalization."
+      },
+      {
+        "id": "b2-020-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'A_____ kagandahan ng sining ay nasa mata ng tumitingin.' (The beauty of art is in the eye of the beholder.)",
+        "correctAnswer": "ng",
+        "explanation": "The missing word is 'ng'. The complete sentence 'Ang kagandahan ng sining ay nasa mata ng tumitingin.' means 'The beauty of art is in the eye of the beholder.'. This illustrates abstract nominalization."
+      },
+      {
+        "id": "b2-020-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ang pagbabago ay _____ para sa pag-unlad.' (Change is necessary for progress.)",
+        "correctAnswer": "kinakailangan",
+        "explanation": "The missing word is 'kinakailangan'. The complete sentence 'Ang pagbabago ay kinakailangan para sa pag-unlad.' means 'Change is necessary for progress.'. This illustrates abstract nominalization."
+      },
+      {
+        "id": "b2-020-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ang kalayaan ay hindi _____ ito ay pinaglaban ng ating mga bayani.' (Freedom is not free; it was fought for by our heroes.)",
+        "correctAnswer": "libre;",
+        "explanation": "The missing word is 'libre;'. The complete sentence 'Ang kalayaan ay hindi libre; ito ay pinaglaban ng ating mga bayani.' means 'Freedom is not free; it was fought for by our heroes.'. This illustrates abstract nominalization."
+      },
+      {
+        "id": "b2-020-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ang pagkakaisa ng mga mamam_____an ay mahalaga sa panahon ng krisis.' (The unity of citizens is important in times of crisis.)",
+        "correctAnswer": "ay",
+        "explanation": "The missing word is 'ay'. The complete sentence 'Ang pagkakaisa ng mga mamamayan ay mahalaga sa panahon ng krisis.' means 'The unity of citizens is important in times of crisis.'. This illustrates abstract nominalization."
+      },
+      {
+        "id": "b2-020-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pagkakaisa ng mga mamamayan ay mahalaga sa panahon ng krisis.'",
+        "correctAnswer": "The unity of citizens is important in times of crisis.",
+        "explanation": "'Ang pagkakaisa ng mga mamamayan ay mahalaga sa panahon ng krisis.' means 'The unity of citizens is important in times of crisis.'. This sentence demonstrates abstract nominalization in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-020-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang karunungan ay bunga ng karanasan at pag-aaral.'",
+        "correctAnswer": "Wisdom is the fruit of experience and study.",
+        "explanation": "'Ang karunungan ay bunga ng karanasan at pag-aaral.' means 'Wisdom is the fruit of experience and study.'. This sentence demonstrates abstract nominalization in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-020-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang kagandahan ng sining ay nasa mata ng tumitingin.'",
+        "correctAnswer": "The beauty of art is in the eye of the beholder.",
+        "explanation": "'Ang kagandahan ng sining ay nasa mata ng tumitingin.' means 'The beauty of art is in the eye of the beholder.'. This sentence demonstrates abstract nominalization in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-020-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pagbabago ay kinakailangan para sa pag-unlad.'",
+        "correctAnswer": "Change is necessary for progress.",
+        "explanation": "'Ang pagbabago ay kinakailangan para sa pag-unlad.' means 'Change is necessary for progress.'. This sentence demonstrates abstract nominalization in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-020-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang kalayaan ay hindi libre; ito ay pinaglaban ng ating mga bayani.'",
+        "correctAnswer": "Freedom is not free; it was fought for by our heroes.",
+        "explanation": "'Ang kalayaan ay hindi libre; ito ay pinaglaban ng ating mga bayani.' means 'Freedom is not free; it was fought for by our heroes.'. This sentence demonstrates abstract nominalization in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-020-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The unity of citizens is important in times of crisis.'",
+        "options": [
+          "panahon",
+          "Ang",
+          "ng",
+          "ng",
+          "mamamayan",
+          "mga",
+          "krisis",
+          "ay",
+          "pagkakaisa",
+          "sa",
+          "mahalaga"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "pagkakaisa",
+          "ng",
+          "mga",
+          "mamamayan",
+          "ay",
+          "mahalaga",
+          "sa",
+          "panahon",
+          "ng",
+          "krisis"
+        ],
+        "explanation": "The correct sentence is: 'Ang pagkakaisa ng mga mamamayan ay mahalaga sa panahon ng krisis.' — 'The unity of citizens is important in times of crisis.'. This demonstrates abstract nominalization in Tagalog."
+      },
+      {
+        "id": "b2-020-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Wisdom is the fruit of experience and study.'",
+        "options": [
+          "ay",
+          "pag-aaral",
+          "bunga",
+          "karanasan",
+          "ng",
+          "Ang",
+          "karunungan",
+          "at"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "karunungan",
+          "ay",
+          "bunga",
+          "ng",
+          "karanasan",
+          "at",
+          "pag-aaral"
+        ],
+        "explanation": "The correct sentence is: 'Ang karunungan ay bunga ng karanasan at pag-aaral.' — 'Wisdom is the fruit of experience and study.'. This demonstrates abstract nominalization in Tagalog."
+      },
+      {
+        "id": "b2-020-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The beauty of art is in the eye of the beholder.'",
+        "options": [
+          "Ang",
+          "sining",
+          "ng",
+          "ay",
+          "kagandahan",
+          "ng",
+          "tumitingin",
+          "mata",
+          "nasa"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "kagandahan",
+          "ng",
+          "sining",
+          "ay",
+          "nasa",
+          "mata",
+          "ng",
+          "tumitingin"
+        ],
+        "explanation": "The correct sentence is: 'Ang kagandahan ng sining ay nasa mata ng tumitingin.' — 'The beauty of art is in the eye of the beholder.'. This demonstrates abstract nominalization in Tagalog."
+      },
+      {
+        "id": "b2-020-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Change is necessary for progress.'",
+        "options": [
+          "pagbabago",
+          "kinakailangan",
+          "para",
+          "pag-unlad",
+          "ay",
+          "sa",
+          "Ang"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "pagbabago",
+          "ay",
+          "kinakailangan",
+          "para",
+          "sa",
+          "pag-unlad"
+        ],
+        "explanation": "The correct sentence is: 'Ang pagbabago ay kinakailangan para sa pag-unlad.' — 'Change is necessary for progress.'. This demonstrates abstract nominalization in Tagalog."
+      },
+      {
+        "id": "b2-020-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Freedom is not free; it was fought for by our heroes.'",
+        "options": [
+          "pinaglaban",
+          "mga",
+          "ay",
+          "ng",
+          "bayani",
+          "ay",
+          "libre",
+          "Ang",
+          "hindi",
+          "ito",
+          "ating",
+          "kalayaan"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "kalayaan",
+          "ay",
+          "hindi",
+          "libre",
+          "ito",
+          "ay",
+          "pinaglaban",
+          "ng",
+          "ating",
+          "mga",
+          "bayani"
+        ],
+        "explanation": "The correct sentence is: 'Ang kalayaan ay hindi libre; ito ay pinaglaban ng ating mga bayani.' — 'Freedom is not free; it was fought for by our heroes.'. This demonstrates abstract nominalization in Tagalog."
+      },
+      {
+        "id": "b2-020-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following best describes abstract nominalization?",
+        "options": [
+          "Abstract nominalization in Tagalog transforms verbs and adje...",
+          "A type of Filipino food",
+          "A traditional dance form",
+          "A geographical feature"
+        ],
+        "correctAnswer": "Abstract nominalization in Tagalog transforms verbs and adje...",
+        "explanation": "Abstract Nominalization — Abstract nominalization in Tagalog transforms verbs and adjectives into abstract nouns using affixes. This is a key grammar concept at the B2 level."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Abstract nominalization in Tagalog transforms verbs and adjectives into abstract nouns using affixes like 'pag-', 'pagka-', 'ka-', and 'ka- -an'. For example, 'pag-ibig' (love) from 'ibig' (to want/love), 'kagandahan' (beauty) from 'ganda' (beautiful), and 'pagkakaisa' (unity) from 'isa' (one). These forms are essential in formal writing, academic discourse, and abstract discussions.",
+    "examples": [
+      "Ang pag-ibig ay walang hangganan. (Love has no limits.)",
+      "Ang kagandahan ng kalikasan ay dapat pangalagaan. (The beauty of nature must be preserved.)",
+      "Ang pagkakaisa ay susi sa tagumpay. (Unity is the key to success.)",
+      "Ang karunungan ay hindi mabibili ng salapi. (Wisdom cannot be bought with money.)",
+      "Ang pagbabago ay hindi madaling tanggapin. (Change is not easy to accept.)"
+    ]
+  }
+}

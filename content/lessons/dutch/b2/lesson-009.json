@@ -7,6 +7,23 @@
   "title": "Academic and Professional Writing",
   "content": {
     "introduction": "Academic and professional writing in Dutch requires a specific register: formal, precise, and structured. This lesson covers the vocabulary and phrases used in reports, essays, research papers, and professional correspondence. Mastering this register is essential for university study, professional communication, and formal written Dutch.",
+    "vocabularyNotes": [
+      {
+        "word": "beogen",
+        "note": "Formal verb meaning 'to aim to' or 'to intend to'. Used in academic writing to state research objectives. More formal than 'proberen' or 'willen'.",
+        "relatedWords": ["de doelstelling", "het doel", "nastreven"]
+      },
+      {
+        "word": "desalniettemin",
+        "note": "Formal connective meaning 'nevertheless' or 'nonetheless'. Used to introduce a contrasting point while acknowledging the previous one. Very common in academic prose.",
+        "relatedWords": ["niettemin", "echter", "toch"]
+      },
+      {
+        "word": "de bevindingen",
+        "note": "Formal noun meaning 'findings' — the results or conclusions of research or investigation. Standard term in academic reports and policy documents.",
+        "relatedWords": ["de resultaten", "de conclusies", "de uitkomsten"]
+      }
+    ],
     "exercises": [
       {
         "id": "dutch-b2-009-ex-01",
@@ -19,14 +36,14 @@
           "Anderen vinden dat..."
         ],
         "correctAnswer": "Tegenstanders van dit standpunt betogen echter dat...",
-        "explanation": "'Tegenstanders van dit standpunt betogen echter dat...' = Opponents of this position argue, however, that... 'Betogen' = to argue/contend (formal). 'Echter' = however (formal connective). This is the appropriate academic register for presenting a counterargument."
+        "explanation": "'Tegenstanders van dit standpunt betogen echter dat...' = Opponents of this position argue, however, that... 'Betogen' = to argue (formal). 'Echter' = however (formal connective)."
       },
       {
         "id": "dutch-b2-009-ex-02",
         "type": "translation",
         "prompt": "Translate to Dutch: 'This study aims to investigate the relationship between education and social mobility.'",
         "correctAnswer": "Dit onderzoek beoogt de relatie tussen onderwijs en sociale mobiliteit te onderzoeken.",
-        "explanation": "'Beogen' = to aim to / to intend to (formal). 'Relatie' = relationship. 'Sociale mobiliteit' = social mobility. 'Onderzoeken' = to investigate/research. 'Beogen' is more formal than 'proberen' or 'willen'."
+        "explanation": "'Beogen' = to aim to (formal). 'Relatie' = relationship. 'Sociale mobiliteit' = social mobility. 'Onderzoeken' = to investigate."
       },
       {
         "id": "dutch-b2-009-ex-03",
@@ -39,14 +56,14 @@
           "Met andere woorden"
         ],
         "correctAnswer": "Hieruit volgt dat",
-        "explanation": "'Hieruit volgt dat' = From this it follows that / It therefore follows that. This is a logical connective used in academic writing to draw conclusions. 'Bovendien' = moreover, 'desalniettemin' = nevertheless, 'met andere woorden' = in other words."
+        "explanation": "'Hieruit volgt dat' = From this it follows that. This is a logical connective used in academic writing to draw conclusions."
       },
       {
         "id": "dutch-b2-009-ex-04",
         "type": "fill_in_blank",
         "prompt": "Fill in the correct formal word: 'De _____ van dit rapport is om beleidsmakers te informeren over de bevindingen.' (The _____ of this report is to inform policymakers about the findings.)",
         "correctAnswer": "doelstelling",
-        "explanation": "'Doelstelling' = objective/aim (formal). 'Beleidsmakers' = policymakers. 'Bevindingen' = findings. 'Doelstelling' is more formal than 'doel' and is standard in academic and professional documents."
+        "explanation": "'Doelstelling' = objective/aim (formal). 'Beleidsmakers' = policymakers. 'Bevindingen' = findings. More formal than 'doel'."
       },
       {
         "id": "dutch-b2-009-ex-05",
@@ -59,7 +76,7 @@
           "Het lijkt erop dat..."
         ],
         "correctAnswer": "Op grond van het bovenstaande kan worden geconcludeerd dat...",
-        "explanation": "'Op grond van het bovenstaande kan worden geconcludeerd dat...' = On the basis of the above, it can be concluded that... This uses the passive ('kan worden geconcludeerd') and formal connective ('op grond van') typical of academic conclusions."
+        "explanation": "'Op grond van het bovenstaande kan worden geconcludeerd dat...' = On the basis of the above, it can be concluded that... Uses the passive and formal connective."
       },
       {
         "id": "dutch-b2-009-ex-06",
@@ -67,14 +84,14 @@
         "prompt": "Arrange the words to say: 'The results of this research confirm the hypothesis.'",
         "options": ["De", "resultaten", "van", "dit", "onderzoek", "bevestigen", "de", "hypothese"],
         "correctAnswer": ["De", "resultaten", "van", "dit", "onderzoek", "bevestigen", "de", "hypothese"],
-        "explanation": "'De resultaten van dit onderzoek bevestigen de hypothese.' = The results of this research confirm the hypothesis. 'Bevestigen' = to confirm. 'Hypothese' = hypothesis. 'Onderzoek' = research/study."
+        "explanation": "'De resultaten van dit onderzoek bevestigen de hypothese.' = The results of this research confirm the hypothesis. 'Bevestigen' = to confirm."
       },
       {
         "id": "dutch-b2-009-ex-07",
         "type": "translation",
         "prompt": "Translate to Dutch: 'It should be noted that the sample size is relatively small.'",
         "correctAnswer": "Opgemerkt dient te worden dat de steekproefomvang relatief klein is.",
-        "explanation": "'Opgemerkt dient te worden dat' = It should be noted that (formal passive construction). 'Steekproefomvang' = sample size. 'Relatief' = relatively. This impersonal passive construction is very common in academic Dutch."
+        "explanation": "'Opgemerkt dient te worden dat' = It should be noted that (formal passive). 'Steekproefomvang' = sample size. 'Relatief' = relatively."
       },
       {
         "id": "dutch-b2-009-ex-08",
@@ -87,21 +104,113 @@
           "No research is necessary"
         ],
         "correctAnswer": "Further research is required",
-        "explanation": "'Nader' = further/more detailed. 'Onderzoek' = research/investigation. 'Vereist' = required/necessary (formal). 'Nader onderzoek is vereist' is a standard phrase in academic writing to indicate that more work is needed."
+        "explanation": "'Nader' = further/more detailed. 'Onderzoek' = research. 'Vereist' = required (formal). Standard phrase in academic writing."
       },
       {
         "id": "dutch-b2-009-ex-09",
         "type": "fill_in_blank",
         "prompt": "Fill in the correct formal connective: 'De kosten zijn hoog; _____ zijn de voordelen aanzienlijk.' (The costs are high; _____, the benefits are considerable.)",
         "correctAnswer": "desalniettemin",
-        "explanation": "'Desalniettemin' = nevertheless/nonetheless (formal). 'Aanzienlijk' = considerable/significant. This is a formal concessive connective used to introduce a contrasting point while acknowledging the previous one."
+        "explanation": "'Desalniettemin' = nevertheless/nonetheless (formal). 'Aanzienlijk' = considerable/significant. A formal concessive connective."
       },
       {
         "id": "dutch-b2-009-ex-10",
         "type": "translation",
         "prompt": "Translate to Dutch: 'In light of these findings, we recommend a revision of current policy.'",
         "correctAnswer": "In het licht van deze bevindingen bevelen wij een herziening van het huidige beleid aan.",
-        "explanation": "'In het licht van' = in light of. 'Bevindingen' = findings. 'Aanbevelen' = to recommend (separable: 'bevelen...aan'). 'Herziening' = revision. 'Huidig beleid' = current policy. This is a standard recommendation formula in formal reports."
+        "explanation": "'In het licht van' = in light of. 'Bevindingen' = findings. 'Aanbevelen' = to recommend (separable: 'bevelen...aan'). 'Herziening' = revision."
+      },
+      {
+        "id": "dutch-b2-009-ex-11",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'moreover' in formal academic Dutch?",
+        "options": ["desalniettemin", "bovendien", "echter", "daarentegen"],
+        "correctAnswer": "bovendien",
+        "explanation": "'Bovendien' = moreover/furthermore. Used to add supporting points. 'Echter' = however, 'desalniettemin' = nevertheless, 'daarentegen' = on the other hand."
+      },
+      {
+        "id": "dutch-b2-009-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'De _____ van deze studie zijn gebaseerd op kwalitatief onderzoek.' (The _____ of this study are based on qualitative research.)",
+        "correctAnswer": "bevindingen",
+        "explanation": "'Bevindingen' = findings. 'Gebaseerd op' = based on. 'Kwalitatief onderzoek' = qualitative research. 'Bevindingen' is the standard academic term for research results."
+      },
+      {
+        "id": "dutch-b2-009-ex-13",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'This conclusion is supported by the available evidence.'",
+        "options": ["Deze", "conclusie", "wordt", "ondersteund", "door", "het", "beschikbare", "bewijs"],
+        "correctAnswer": ["Deze", "conclusie", "wordt", "ondersteund", "door", "het", "beschikbare", "bewijs"],
+        "explanation": "'Wordt ondersteund door' = is supported by (passive). 'Beschikbare bewijs' = available evidence. Standard academic phrasing."
+      },
+      {
+        "id": "dutch-b2-009-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The methodology used in this study has several limitations.'",
+        "correctAnswer": "De methodologie die in dit onderzoek is gebruikt, heeft verschillende beperkingen.",
+        "explanation": "'Methodologie' = methodology. 'Beperkingen' = limitations. 'Verschillende' = several. Acknowledging limitations is standard in academic writing."
+      },
+      {
+        "id": "dutch-b2-009-ex-15",
+        "type": "multiple_choice",
+        "prompt": "What does 'een kanttekening plaatsen bij' mean?",
+        "options": [
+          "to agree with",
+          "to make a reservation about / to qualify",
+          "to reject completely",
+          "to summarise"
+        ],
+        "correctAnswer": "to make a reservation about / to qualify",
+        "explanation": "'Een kanttekening plaatsen bij' = to make a reservation about, to add a caveat. 'Kanttekening' = marginal note/qualification. Used to express nuanced disagreement or caution."
+      },
+      {
+        "id": "dutch-b2-009-ex-16",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'De auteur _____ dat er een verband bestaat tussen armoede en criminaliteit.' (The author _____ that there is a connection between poverty and crime.)",
+        "correctAnswer": "betoogt",
+        "explanation": "'Betogen' = to argue/contend (formal). 'Verband' = connection/link. 'Armoede' = poverty. 'Criminaliteit' = crime. 'Betogen' is the standard academic verb for presenting an argument."
+      },
+      {
+        "id": "dutch-b2-009-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The data suggests that the trend will continue in the coming years.'",
+        "correctAnswer": "De gegevens suggereren dat de trend zich in de komende jaren zal voortzetten.",
+        "explanation": "'Gegevens' = data. 'Suggereren' = to suggest. 'Zich voortzetten' = to continue (reflexive). 'De komende jaren' = the coming years."
+      },
+      {
+        "id": "dutch-b2-009-ex-18",
+        "type": "multiple_choice",
+        "prompt": "Which phrase means 'in other words' in formal Dutch?",
+        "options": [
+          "Dat wil zeggen",
+          "Met andere woorden",
+          "Kortom",
+          "Both A and B are correct"
+        ],
+        "correctAnswer": "Both A and B are correct",
+        "explanation": "Both 'dat wil zeggen' (that is to say) and 'met andere woorden' (in other words) are used to rephrase or clarify. 'Kortom' = in short (summarising, not rephrasing)."
+      },
+      {
+        "id": "dutch-b2-009-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Further research is needed to confirm these preliminary results.'",
+        "options": ["Nader", "onderzoek", "is", "nodig", "om", "deze", "voorlopige", "resultaten", "te", "bevestigen"],
+        "correctAnswer": ["Nader", "onderzoek", "is", "nodig", "om", "deze", "voorlopige", "resultaten", "te", "bevestigen"],
+        "explanation": "'Nader onderzoek' = further research. 'Voorlopige resultaten' = preliminary results. 'Bevestigen' = to confirm. Standard academic closing phrase."
+      },
+      {
+        "id": "dutch-b2-009-ex-20",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'De _____ tussen theorie en praktijk is een terugkerend thema in dit vakgebied.' (The _____ between theory and practice is a recurring theme in this field.)",
+        "correctAnswer": "kloof",
+        "explanation": "'De kloof' = the gap/divide. 'Theorie en praktijk' = theory and practice. 'Terugkerend thema' = recurring theme. 'Vakgebied' = field/discipline."
+      },
+      {
+        "id": "dutch-b2-009-ex-21",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'To summarise, the evidence points to a significant correlation.'",
+        "correctAnswer": "Samenvattend wijst het bewijs op een significant verband.",
+        "explanation": "'Samenvattend' = to summarise/in summary. 'Wijzen op' = to point to. 'Significant verband' = significant correlation. Standard academic summary phrase."
       }
     ]
   }

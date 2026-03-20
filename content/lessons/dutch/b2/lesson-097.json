@@ -1,0 +1,281 @@
+{
+  "id": "dutch-b2-lesson-097",
+  "tier": "B2",
+  "sequence": 97,
+  "type": "reading",
+  "languageCode": "dutch",
+  "title": "Reading: The Digital Divide",
+  "content": {
+    "introduction": "Read this essay about the digital divide in Dutch society, examining how unequal access to technology affects social participation and opportunity.",
+    "exercises": [
+      {
+        "type": "multiple_choice",
+        "prompt": "What solution does the passage propose?",
+        "options": [
+          "Maintaining the status quo",
+          "A combination of policy reform and public engagement",
+          "Privatisation of public services",
+          "Reducing government intervention"
+        ],
+        "correctAnswer": "A combination of policy reform and public engagement",
+        "explanation": "The passage advocates for a dual approach: structural policy reform combined with greater public engagement and democratic participation.",
+        "id": "dutch-b2-097-ex-01"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De auteur pleit voor een _____ benadering van het probleem.' (The author advocates for a _____ approach to the problem.)",
+        "correctAnswer": "genuanceerde",
+        "explanation": "'Genuanceerd' = nuanced. 'Pleiten voor' = to advocate for. 'Benadering' = approach. The author calls for nuance rather than simplistic solutions.",
+        "id": "dutch-b2-097-ex-02"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Historical context is essential for understanding current debates.'",
+        "correctAnswer": "Historische context is essentieel voor het begrijpen van huidige debatten.",
+        "explanation": "'Historische context' = historical context. 'Het begrijpen van' = understanding (nominalised infinitive). 'Huidige debatten' = current debates.",
+        "id": "dutch-b2-097-ex-03"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'een genuanceerd standpunt' mean?",
+        "options": [
+          "a strong opinion",
+          "a nuanced position",
+          "a neutral stance",
+          "a controversial view"
+        ],
+        "correctAnswer": "a nuanced position",
+        "explanation": "'Genuanceerd' = nuanced. 'Standpunt' = position/viewpoint. The passage emphasises the importance of nuanced thinking.",
+        "id": "dutch-b2-097-ex-04"
+      },
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The debate about this topic has intensified in recent years.'",
+        "options": [
+          "Het",
+          "debat",
+          "over",
+          "dit",
+          "onderwerp",
+          "is",
+          "de",
+          "laatste",
+          "jaren",
+          "geïntensiveerd"
+        ],
+        "correctAnswer": [
+          "Het",
+          "debat",
+          "over",
+          "dit",
+          "onderwerp",
+          "is",
+          "de",
+          "laatste",
+          "jaren",
+          "geïntensiveerd"
+        ],
+        "explanation": "'Geïntensiveerd' = intensified. 'De laatste jaren' = in recent years. 'Het debat over' = the debate about.",
+        "id": "dutch-b2-097-ex-05"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De passage bespreekt de _____ tussen individuele vrijheid en collectieve verantwoordelijkheid.' (The passage discusses the _____ between individual freedom and collective responsibility.)",
+        "correctAnswer": "spanning",
+        "explanation": "'De spanning' = the tension. 'Individuele vrijheid' = individual freedom. 'Collectieve verantwoordelijkheid' = collective responsibility.",
+        "id": "dutch-b2-097-ex-06"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The author concludes that a paradigm shift is necessary.'",
+        "correctAnswer": "De auteur concludeert dat een paradigmaverschuiving noodzakelijk is.",
+        "explanation": "'Concluderen' = to conclude. 'Paradigmaverschuiving' = paradigm shift. 'Noodzakelijk' = necessary. A strong concluding statement.",
+        "id": "dutch-b2-097-ex-07"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de kanttekening' mean in the context of the passage?",
+        "options": [
+          "the margin note",
+          "the reservation / caveat",
+          "the footnote",
+          "the annotation"
+        ],
+        "correctAnswer": "the reservation / caveat",
+        "explanation": "'De kanttekening' = reservation/caveat — a qualifying remark. 'Kanttekeningen plaatsen bij' = to express reservations about.",
+        "id": "dutch-b2-097-ex-08"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Het artikel biedt een _____ overzicht van de problematiek.' (The article offers a _____ overview of the issues.)",
+        "correctAnswer": "helder",
+        "explanation": "'Helder' = clear/lucid. 'Overzicht' = overview. 'Problematiek' = the set of problems/issues. A common phrase in Dutch academic reviews.",
+        "id": "dutch-b2-097-ex-09"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Both sides of the argument have valid points.'",
+        "correctAnswer": "Beide kanten van het argument hebben geldige punten.",
+        "explanation": "'Beide kanten' = both sides. 'Geldig' = valid. 'Punten' = points. Balanced argumentation is valued in Dutch discourse.",
+        "id": "dutch-b2-097-ex-10"
+      },
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The research shows that public opinion is divided on this issue.'",
+        "options": [
+          "Het",
+          "onderzoek",
+          "toont",
+          "aan",
+          "dat",
+          "de",
+          "publieke",
+          "opinie",
+          "verdeeld",
+          "is",
+          "over",
+          "deze",
+          "kwestie"
+        ],
+        "correctAnswer": [
+          "Het",
+          "onderzoek",
+          "toont",
+          "aan",
+          "dat",
+          "de",
+          "publieke",
+          "opinie",
+          "verdeeld",
+          "is",
+          "over",
+          "deze",
+          "kwestie"
+        ],
+        "explanation": "'Aantonen' = to demonstrate (separable: 'toont aan'). 'Publieke opinie' = public opinion. 'Verdeeld' = divided. 'Kwestie' = issue.",
+        "id": "dutch-b2-097-ex-11"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de keerzijde' mean?",
+        "options": [
+          "the turning point",
+          "the downside / flip side",
+          "the reverse gear",
+          "the return journey"
+        ],
+        "correctAnswer": "the downside / flip side",
+        "explanation": "'De keerzijde' = the downside/flip side. 'Keer' = turn, 'zijde' = side. Used to introduce counterarguments or negative aspects.",
+        "id": "dutch-b2-097-ex-12"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What is the main argument of the passage?",
+        "options": [
+          "The Netherlands should return to traditional values",
+          "Modern challenges require innovative policy responses",
+          "Economic growth is the only priority",
+          "International cooperation is unnecessary"
+        ],
+        "correctAnswer": "Modern challenges require innovative policy responses",
+        "explanation": "The passage argues that contemporary issues demand new approaches, combining evidence-based policy with democratic participation and social innovation.",
+        "id": "dutch-b2-097-ex-13"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate from the passage: 'De samenleving staat voor ongekende uitdagingen.'",
+        "correctAnswer": "Society faces unprecedented challenges.",
+        "explanation": "'De samenleving' = society. 'Staat voor' = faces. 'Ongekend' = unprecedented. 'Uitdagingen' = challenges. A common opening in Dutch opinion pieces.",
+        "id": "dutch-b2-097-ex-14"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "According to the passage, what is essential for democratic legitimacy? (Hint: 'burgerparticipatie')",
+        "correctAnswer": "citizen participation / burgerparticipatie",
+        "explanation": "'Burgerparticipatie' = citizen participation. The passage argues that democratic legitimacy requires active engagement from citizens, not just periodic voting.",
+        "id": "dutch-b2-097-ex-15"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What rhetorical device does the author use in the opening paragraph?",
+        "options": [
+          "A personal anecdote",
+          "A rhetorical question",
+          "A statistical claim",
+          "A historical reference"
+        ],
+        "correctAnswer": "A rhetorical question",
+        "explanation": "The author opens with a rhetorical question to engage the reader and frame the central issue. This is a common technique in Dutch opinion journalism.",
+        "id": "dutch-b2-097-ex-16"
+      },
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange a key sentence from the passage: 'Democratic renewal requires both institutional reform and cultural change.'",
+        "options": [
+          "Democratische",
+          "vernieuwing",
+          "vereist",
+          "zowel",
+          "institutionele",
+          "hervorming",
+          "als",
+          "culturele",
+          "verandering"
+        ],
+        "correctAnswer": [
+          "Democratische",
+          "vernieuwing",
+          "vereist",
+          "zowel",
+          "institutionele",
+          "hervorming",
+          "als",
+          "culturele",
+          "verandering"
+        ],
+        "explanation": "'Zowel...als' = both...and. 'Hervorming' = reform. 'Vernieuwing' = renewal. A balanced argumentative structure.",
+        "id": "dutch-b2-097-ex-17"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The author argues that transparency is essential for trust.'",
+        "correctAnswer": "De auteur betoogt dat transparantie essentieel is voor vertrouwen.",
+        "explanation": "'Betogen' = to argue (formal). 'Transparantie' = transparency. 'Vertrouwen' = trust. A key claim in the passage.",
+        "id": "dutch-b2-097-ex-18"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de maatschappelijke impact' mean in the passage?",
+        "options": [
+          "the social impact",
+          "the economic impact",
+          "the environmental impact",
+          "the political impact"
+        ],
+        "correctAnswer": "the social impact",
+        "explanation": "'Maatschappelijk' = social/societal. 'Impact' = impact. The passage discusses the broader societal consequences of the topic.",
+        "id": "dutch-b2-097-ex-19"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in the word from the passage: 'Een _____ aanpak is noodzakelijk om dit probleem op te lossen.' (A _____ approach is necessary to solve this problem.)",
+        "correctAnswer": "integrale",
+        "explanation": "'Een integrale aanpak' = a comprehensive/integrated approach. 'Integraal' = comprehensive. The passage advocates for holistic solutions.",
+        "id": "dutch-b2-097-ex-20"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which word best describes the author's tone?",
+        "options": [
+          "angry and accusatory",
+          "balanced and analytical",
+          "humorous and light",
+          "indifferent and detached"
+        ],
+        "correctAnswer": "balanced and analytical",
+        "explanation": "The author maintains a balanced, analytical tone throughout, presenting evidence from multiple perspectives before drawing conclusions.",
+        "id": "dutch-b2-097-ex-21"
+      }
+    ]
+  }
+}

@@ -19,14 +19,14 @@
           "Ik hoop dat u het met mij eens bent."
         ],
         "correctAnswer": "Ik zou graag de mogelijkheden willen verkennen om tot een wederzijds voordelige overeenkomst te komen.",
-        "explanation": "'Ik zou graag de mogelijkheden willen verkennen om tot een wederzijds voordelige overeenkomst te komen.' = I would like to explore the possibilities of reaching a mutually beneficial agreement. 'Wederzijds voordelig' = mutually beneficial. 'Verkennen' = to explore. This frames the negotiation as collaborative."
+        "explanation": "'Wederzijds voordelig' = mutually beneficial. 'Verkennen' = to explore. 'Overeenkomst' = agreement. This frames the negotiation as collaborative."
       },
       {
         "id": "dutch-b2-010-ex-02",
         "type": "translation",
         "prompt": "Translate to Dutch: 'We are prepared to make concessions if the other party is willing to do the same.'",
         "correctAnswer": "Wij zijn bereid concessies te doen als de andere partij bereid is hetzelfde te doen.",
-        "explanation": "'Bereid zijn' = to be prepared/willing. 'Concessies doen' = to make concessions. 'De andere partij' = the other party. 'Hetzelfde doen' = to do the same. This is a standard reciprocity formula in negotiations."
+        "explanation": "'Bereid zijn' = to be prepared/willing. 'Concessies doen' = to make concessions. 'De andere partij' = the other party. Standard reciprocity formula."
       },
       {
         "id": "dutch-b2-010-ex-03",
@@ -39,14 +39,14 @@
           "Dat is onbespreekbaar."
         ],
         "correctAnswer": "Mits u akkoord gaat met onze voorwaarden, zijn wij bereid de prijs te verlagen.",
-        "explanation": "'Mits' = provided that / on condition that (more formal than 'als'). 'Akkoord gaan met' = to agree to. 'Voorwaarden' = conditions/terms. 'Bereid zijn' = to be willing. 'Mits' introduces a strict condition and is common in formal negotiations."
+        "explanation": "'Mits' = provided that (more formal than 'als'). 'Akkoord gaan met' = to agree to. 'Voorwaarden' = conditions/terms. 'Mits' introduces a strict condition."
       },
       {
         "id": "dutch-b2-010-ex-04",
         "type": "fill_in_blank",
         "prompt": "Fill in the correct word: 'Wij moeten een _____ vinden die voor beide partijen aanvaardbaar is.' (We must find a _____ that is acceptable to both parties.) — hint: compromise",
         "correctAnswer": "compromis",
-        "explanation": "'Compromis' = compromise. 'Aanvaardbaar' = acceptable. 'Beide partijen' = both parties. 'Een compromis vinden' = to find a compromise. This is a central concept in Dutch negotiation culture."
+        "explanation": "'Compromis' = compromise. 'Aanvaardbaar' = acceptable. 'Beide partijen' = both parties. Central concept in Dutch negotiation culture."
       },
       {
         "id": "dutch-b2-010-ex-05",
@@ -59,7 +59,7 @@
           "Vergeet het maar."
         ],
         "correctAnswer": "Wij waarderen uw voorstel, maar helaas kunnen wij hier niet mee instemmen.",
-        "explanation": "'Wij waarderen uw voorstel, maar helaas kunnen wij hier niet mee instemmen.' = We appreciate your proposal, but unfortunately we cannot agree to this. 'Instemmen met' = to agree to/consent to. This formula acknowledges the proposal respectfully before declining."
+        "explanation": "'Instemmen met' = to agree to/consent to. This formula acknowledges the proposal respectfully before declining. 'Helaas' = unfortunately."
       },
       {
         "id": "dutch-b2-010-ex-06",
@@ -67,14 +67,14 @@
         "prompt": "Arrange the words to say: 'Perhaps we can find a solution that satisfies both parties.'",
         "options": ["Misschien", "kunnen", "wij", "een", "oplossing", "vinden", "die", "beide", "partijen", "tevreden", "stelt"],
         "correctAnswer": ["Misschien", "kunnen", "wij", "een", "oplossing", "vinden", "die", "beide", "partijen", "tevreden", "stelt"],
-        "explanation": "'Misschien kunnen wij een oplossing vinden die beide partijen tevreden stelt.' = Perhaps we can find a solution that satisfies both parties. 'Tevredenstellen' = to satisfy (separable: 'stelt...tevreden'). 'Die' introduces a relative clause (de-word 'oplossing')."
+        "explanation": "'Tevredenstellen' = to satisfy (separable: 'stelt...tevreden'). 'Die' introduces a relative clause (de-word 'oplossing')."
       },
       {
         "id": "dutch-b2-010-ex-07",
         "type": "translation",
         "prompt": "Translate to Dutch: 'I would like to draw your attention to the long-term benefits of this proposal.'",
         "correctAnswer": "Ik zou uw aandacht willen vestigen op de langetermijnvoordelen van dit voorstel.",
-        "explanation": "'Aandacht vestigen op' = to draw attention to. 'Langetermijnvoordelen' = long-term benefits. 'Voorstel' = proposal. 'Zou willen' = would like to (polite conditional). This is a persuasive framing technique."
+        "explanation": "'Aandacht vestigen op' = to draw attention to. 'Langetermijnvoordelen' = long-term benefits. 'Voorstel' = proposal. Persuasive framing technique."
       },
       {
         "id": "dutch-b2-010-ex-08",
@@ -87,21 +87,118 @@
           "Wij zijn flexibel."
         ],
         "correctAnswer": "Dit is ons definitieve bod; wij kunnen hier niet verder op ingaan.",
-        "explanation": "'Dit is ons definitieve bod; wij kunnen hier niet verder op ingaan.' = This is our final offer; we cannot go further on this. 'Definitief bod' = final offer. 'Ingaan op' = to go into / to respond to. This signals a firm limit in the negotiation."
+        "explanation": "'Definitief bod' = final offer. 'Ingaan op' = to go into / to respond to. This signals a firm limit in the negotiation."
       },
       {
         "id": "dutch-b2-010-ex-09",
         "type": "fill_in_blank",
         "prompt": "Fill in the correct phrase: 'Om de onderhandelingen vlot te laten verlopen, stellen wij voor om een _____ te benoemen.' (To keep the negotiations running smoothly, we propose appointing a _____.) — hint: mediator",
         "correctAnswer": "bemiddelaar",
-        "explanation": "'Bemiddelaar' = mediator. 'Benoemen' = to appoint. 'Vlot verlopen' = to run smoothly. 'Onderhandelingen' = negotiations. A 'bemiddelaar' is a neutral third party who helps facilitate agreement."
+        "explanation": "'Bemiddelaar' = mediator. 'Benoemen' = to appoint. 'Vlot verlopen' = to run smoothly. A neutral third party who helps facilitate agreement."
       },
       {
         "id": "dutch-b2-010-ex-10",
         "type": "translation",
         "prompt": "Translate to Dutch: 'We believe that a long-term partnership would be more beneficial than a one-time transaction.'",
         "correctAnswer": "Wij zijn van mening dat een langdurig partnerschap voordeliger zou zijn dan een eenmalige transactie.",
-        "explanation": "'Van mening zijn dat' = to be of the opinion that (formal). 'Langdurig partnerschap' = long-term partnership. 'Voordeliger' = more beneficial/advantageous. 'Eenmalige transactie' = one-time transaction. This is a persuasive argument for building a lasting relationship."
+        "explanation": "'Van mening zijn dat' = to be of the opinion that (formal). 'Langdurig partnerschap' = long-term partnership. 'Eenmalige transactie' = one-time transaction."
+      },
+      {
+        "id": "dutch-b2-010-ex-11",
+        "type": "multiple_choice",
+        "prompt": "Which phrase is used to propose a counter-offer?",
+        "options": [
+          "Wij willen iets anders.",
+          "Als tegenvoorstel zouden wij het volgende willen voorstellen.",
+          "Dat is niet goed genoeg.",
+          "Wij gaan niet akkoord."
+        ],
+        "correctAnswer": "Als tegenvoorstel zouden wij het volgende willen voorstellen.",
+        "explanation": "'Tegenvoorstel' = counter-proposal. 'Het volgende voorstellen' = to propose the following. 'Zouden willen' = would like to (polite conditional). Formal and constructive."
+      },
+      {
+        "id": "dutch-b2-010-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Wij stellen voor om de _____ in twee fasen te implementeren.' (We propose implementing the _____ in two phases.)",
+        "correctAnswer": "overeenkomst",
+        "explanation": "'De overeenkomst' = the agreement. 'Implementeren' = to implement. 'In twee fasen' = in two phases. Phased implementation is a common negotiation strategy."
+      },
+      {
+        "id": "dutch-b2-010-ex-13",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'We would like to propose a trial period of three months.'",
+        "options": ["Wij", "zouden", "graag", "een", "proefperiode", "van", "drie", "maanden", "willen", "voorstellen"],
+        "correctAnswer": ["Wij", "zouden", "graag", "een", "proefperiode", "van", "drie", "maanden", "willen", "voorstellen"],
+        "explanation": "'Proefperiode' = trial period. 'Voorstellen' = to propose. 'Zouden graag willen' = would like to (double polite form). A trial period reduces risk for both parties."
+      },
+      {
+        "id": "dutch-b2-010-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Let us focus on the points where we agree and work from there.'",
+        "correctAnswer": "Laten wij ons richten op de punten waarover wij het eens zijn en van daaruit verder werken.",
+        "explanation": "'Zich richten op' = to focus on. 'Waarover wij het eens zijn' = on which we agree. 'Van daaruit verder werken' = to work from there. Constructive negotiation strategy."
+      },
+      {
+        "id": "dutch-b2-010-ex-15",
+        "type": "multiple_choice",
+        "prompt": "What does 'een win-winsituatie' mean?",
+        "options": [
+          "a situation where one party wins",
+          "a situation where both parties benefit",
+          "a competitive situation",
+          "a losing situation"
+        ],
+        "correctAnswer": "a situation where both parties benefit",
+        "explanation": "'Een win-winsituatie' = a win-win situation — an outcome where both parties benefit. This is the ideal goal of collaborative negotiation. The term is borrowed from English."
+      },
+      {
+        "id": "dutch-b2-010-ex-16",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Wij zijn bereid om op dit punt een _____ te doen.' (We are willing to make a _____ on this point.) — hint: concession",
+        "correctAnswer": "concessie",
+        "explanation": "'Een concessie doen' = to make a concession. 'Bereid zijn om' = to be willing to. 'Op dit punt' = on this point. Making strategic concessions is key to successful negotiation."
+      },
+      {
+        "id": "dutch-b2-010-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Before we proceed, I would like to clarify the terms of the agreement.'",
+        "correctAnswer": "Voordat wij verdergaan, zou ik graag de voorwaarden van de overeenkomst willen verduidelijken.",
+        "explanation": "'Voordat' = before. 'Verdergaan' = to proceed. 'Verduidelijken' = to clarify. 'Voorwaarden' = terms/conditions. 'Overeenkomst' = agreement."
+      },
+      {
+        "id": "dutch-b2-010-ex-18",
+        "type": "multiple_choice",
+        "prompt": "Which phrase is used to express that something is non-negotiable?",
+        "options": [
+          "Dat is bespreekbaar.",
+          "Dat is voor ons een harde eis.",
+          "Misschien kunnen wij daarover praten.",
+          "Wij zijn flexibel op dit punt."
+        ],
+        "correctAnswer": "Dat is voor ons een harde eis.",
+        "explanation": "'Een harde eis' = a firm/non-negotiable demand. 'Dat is voor ons een harde eis' = That is a firm requirement for us. This clearly signals a boundary in the negotiation."
+      },
+      {
+        "id": "dutch-b2-010-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'We appreciate your flexibility and look forward to a successful collaboration.'",
+        "options": ["Wij", "waarderen", "uw", "flexibiliteit", "en", "kijken", "uit", "naar", "een", "succesvolle", "samenwerking"],
+        "correctAnswer": ["Wij", "waarderen", "uw", "flexibiliteit", "en", "kijken", "uit", "naar", "een", "succesvolle", "samenwerking"],
+        "explanation": "'Waarderen' = to appreciate. 'Uitkijken naar' = to look forward to (separable: 'kijken...uit naar'). 'Succesvolle samenwerking' = successful collaboration."
+      },
+      {
+        "id": "dutch-b2-010-ex-20",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Shall we schedule a follow-up meeting to finalise the details?'",
+        "correctAnswer": "Zullen wij een vervolgbijeenkomst plannen om de details af te ronden?",
+        "explanation": "'Vervolgbijeenkomst' = follow-up meeting. 'Plannen' = to schedule. 'Afronden' = to finalise (separable: 'af te ronden'). 'Details' = details."
+      },
+      {
+        "id": "dutch-b2-010-ex-21",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Wij hopen dat deze onderhandelingen tot een _____ resultaat zullen leiden.' (We hope that these negotiations will lead to a _____ result.) — hint: satisfactory",
+        "correctAnswer": "bevredigend",
+        "explanation": "'Bevredigend' = satisfactory. 'Leiden tot' = to lead to. 'Onderhandelingen' = negotiations. 'Een bevredigend resultaat' = a satisfactory result. Formal closing expression."
       }
     ]
   }

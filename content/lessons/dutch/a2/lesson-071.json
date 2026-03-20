@@ -1,0 +1,260 @@
+{
+  "id": "dutch-a2-lesson-071",
+  "tier": "A2",
+  "sequence": 71,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Nature and Plants",
+  "content": {
+    "introduction": "This lesson teaches you Dutch words for nature and plants. The Netherlands is known for its flat landscapes, tulip fields, and waterways. Learning nature vocabulary helps you enjoy outdoor activities and describe scenery.",
+    "vocabularyNotes": [
+      {
+        "word": "bloem",
+        "note": "The Dutch word for flower. The Netherlands is world-famous for its tulips and flower markets especially in spring.",
+        "relatedWords": [
+          "tulp",
+          "roos"
+        ]
+      },
+      {
+        "word": "zee",
+        "note": "Means sea. The North Sea borders the Netherlands to the west. The Dutch have a long history of sea trade.",
+        "relatedWords": [
+          "oceaan",
+          "kust"
+        ]
+      },
+      {
+        "word": "bos",
+        "note": "The Dutch word for forest. Despite being a small country the Netherlands has beautiful forests especially in Veluwe.",
+        "relatedWords": [
+          "woud",
+          "natuur"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "dutch-a2-071-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'boom' mean in English?",
+        "options": [
+          "leaf",
+          "tree",
+          "flower",
+          "grass"
+        ],
+        "correctAnswer": "tree",
+        "explanation": "'boom' means tree in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-071-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'bloem' mean in English?",
+        "options": [
+          "leaf",
+          "flower",
+          "grass",
+          "tree"
+        ],
+        "correctAnswer": "flower",
+        "explanation": "'bloem' means flower in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-071-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'gras' mean in English?",
+        "options": [
+          "leaf",
+          "grass",
+          "flower",
+          "tree"
+        ],
+        "correctAnswer": "grass",
+        "explanation": "'gras' means grass in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-071-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'blad' mean in English?",
+        "options": [
+          "flower",
+          "grass",
+          "tree",
+          "leaf"
+        ],
+        "correctAnswer": "leaf",
+        "explanation": "'blad' means leaf in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-071-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'rivier' mean in English?",
+        "options": [
+          "river",
+          "grass",
+          "tree",
+          "flower"
+        ],
+        "correctAnswer": "river",
+        "explanation": "'rivier' means river in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-071-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'meer' mean in English?",
+        "options": [
+          "lake",
+          "tree",
+          "grass",
+          "flower"
+        ],
+        "correctAnswer": "lake",
+        "explanation": "'meer' means lake in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-071-ex-07",
+        "type": "multiple_choice",
+        "prompt": "What does 'berg' mean in English?",
+        "options": [
+          "tree",
+          "grass",
+          "mountain",
+          "flower"
+        ],
+        "correctAnswer": "mountain",
+        "explanation": "'berg' means mountain in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-071-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'leaf': 'Ik zie de/het _____ daar.' (I see the leaf there.)",
+        "correctAnswer": "blad",
+        "explanation": "'blad' is the Dutch word for leaf. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-071-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'river': 'Ik zie de/het _____ daar.' (I see the river there.)",
+        "correctAnswer": "rivier",
+        "explanation": "'rivier' is the Dutch word for river. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-071-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'lake': 'Ik zie de/het _____ daar.' (I see the lake there.)",
+        "correctAnswer": "meer",
+        "explanation": "'meer' is the Dutch word for lake. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-071-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'mountain': 'Ik zie de/het _____ daar.' (I see the mountain there.)",
+        "correctAnswer": "berg",
+        "explanation": "'berg' is the Dutch word for mountain. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-071-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'forest': 'Ik zie de/het _____ daar.' (I see the forest there.)",
+        "correctAnswer": "bos",
+        "explanation": "'bos' is the Dutch word for forest. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-071-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'lake'",
+        "correctAnswer": "meer",
+        "explanation": "'lake' translates to 'meer' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-071-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'mountain'",
+        "correctAnswer": "berg",
+        "explanation": "'mountain' translates to 'berg' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-071-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'forest'",
+        "correctAnswer": "bos",
+        "explanation": "'forest' translates to 'bos' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-071-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'sea'",
+        "correctAnswer": "zee",
+        "explanation": "'sea' translates to 'zee' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-071-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'beach'",
+        "correctAnswer": "strand",
+        "explanation": "'beach' translates to 'strand' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-071-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'My brother studies in Leiden'",
+        "options": [
+          "studeert",
+          "Mijn",
+          "Leiden",
+          "broer",
+          "in"
+        ],
+        "correctAnswer": [
+          "Mijn",
+          "broer",
+          "studeert",
+          "in",
+          "Leiden"
+        ],
+        "explanation": "'Mijn broer studeert in Leiden' means 'My brother studies in Leiden'. Pay attention to Dutch word order in this sentence."
+      },
+      {
+        "id": "dutch-a2-071-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'We eat together in a restaurant'",
+        "options": [
+          "restaurant",
+          "Wij",
+          "een",
+          "in",
+          "eten",
+          "samen"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "eten",
+          "samen",
+          "in",
+          "een",
+          "restaurant"
+        ],
+        "explanation": "'Wij eten samen in een restaurant' means 'We eat together in a restaurant'. Pay attention to Dutch word order in this sentence."
+      },
+      {
+        "id": "dutch-a2-071-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She speaks three languages'",
+        "options": [
+          "spreekt",
+          "talen",
+          "Zij",
+          "drie"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "spreekt",
+          "drie",
+          "talen"
+        ],
+        "explanation": "'Zij spreekt drie talen' means 'She speaks three languages'. Pay attention to Dutch word order in this sentence."
+      }
+    ]
+  }
+}

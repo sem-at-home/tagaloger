@@ -5,7 +5,29 @@
   "type": "vocabulary",
   "title": "Travel and Transportation",
   "content": {
-    "introduction": "The Philippines is an archipelago with many islands. In this lesson, you will learn vocabulary for travel and transportation, including common modes of transport in the Philippines.",
+    "introduction": "The Philippines is an archipelago with many islands. In this lesson, you will learn vocabulary for travel and transportation, including common modes of transport in the Philippines and useful phrases for getting around.",
+    "vocabularyNotes": [
+      {
+        "word": "eroplano",
+        "note": "Borrowed from Spanish 'aeroplano', meaning airplane. The most common way to travel between islands in the Philippines.",
+        "relatedWords": ["paliparan", "biyahe", "tiket"]
+      },
+      {
+        "word": "jeepney",
+        "note": "A uniquely Filipino mode of public transport, originally made from US military jeeps. It is the most common form of public transportation in the Philippines.",
+        "relatedWords": ["sasakyan", "pasahero", "pamasahe"]
+      },
+      {
+        "word": "biyahe",
+        "note": "Borrowed from Spanish 'viaje', meaning trip or journey. Used for any kind of travel, whether short or long distance.",
+        "relatedWords": ["lakbay", "paglalakbay", "destinasyon"]
+      },
+      {
+        "word": "paliparan",
+        "note": "The Tagalog word for airport, derived from 'lipad' (to fly). The main international airport in Manila is NAIA (Ninoy Aquino International Airport).",
+        "relatedWords": ["eroplano", "terminal", "boarding"]
+      }
+    ],
     "exercises": [
       {
         "id": "b1-003-ex-01",
@@ -49,6 +71,133 @@
         "options": ["sa", "Dumating", "Davao", "kami", "kahapon"],
         "correctAnswer": ["Dumating", "kami", "sa", "Davao", "kahapon"],
         "explanation": "'Dumating kami sa Davao kahapon' means 'We arrived in Davao yesterday.' 'Dumating' is the completed actor-focus form of 'dumating' (to arrive)."
+      },
+      {
+        "id": "b1-003-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What is a 'jeepney'?",
+        "options": [
+          "A type of boat used between islands",
+          "A uniquely Filipino public transport vehicle",
+          "A long-distance bus",
+          "A motorcycle taxi"
+        ],
+        "correctAnswer": "A uniquely Filipino public transport vehicle",
+        "explanation": "A jeepney is a uniquely Filipino mode of public transport, originally made from US military jeeps left after World War II. It is colorfully decorated and is the most common form of public transportation."
+      },
+      {
+        "id": "b1-003-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Pumunta siya sa _____ upang salubungin ang kanyang kaibigan.' (She went to the airport to meet her friend.)",
+        "correctAnswer": "paliparan",
+        "explanation": "'Paliparan' means airport, derived from 'lipad' (to fly). 'Salubungin' means to meet/welcome someone. 'Upang' means in order to."
+      },
+      {
+        "id": "b1-003-ex-08",
+        "type": "translation",
+        "prompt": "Translate to English: 'Sumakay siya ng jeepney papunta sa palengke.'",
+        "correctAnswer": "She rode a jeepney going to the market.",
+        "explanation": "'Sumakay' is completed aspect of 'sumakay' (to ride/board). 'Papunta sa' means going to. 'Palengke' means market (from Spanish 'palenque')."
+      },
+      {
+        "id": "b1-003-ex-09",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'How much is the fare?' in Tagalog?",
+        "options": [
+          "Magkano ang tiket?",
+          "Magkano ang pamasahe?",
+          "Magkano ang biyahe?",
+          "Magkano ang sasakyan?"
+        ],
+        "correctAnswer": "Magkano ang pamasahe?",
+        "explanation": "'Pamasahe' specifically means fare (the cost of transportation). 'Magkano' means how much. 'Tiket' is ticket, 'biyahe' is trip, 'sasakyan' is vehicle."
+      },
+      {
+        "id": "b1-003-ex-10",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The bus leaves at seven in the morning.'",
+        "options": ["ng", "umaga", "Aalis", "alas-siyete", "ang", "bus"],
+        "correctAnswer": ["Aalis", "ang", "bus", "ng", "alas-siyete", "ng", "umaga"],
+        "explanation": "'Aalis ang bus ng alas-siyete ng umaga' means 'The bus leaves at seven in the morning.' 'Aalis' is contemplated aspect of 'umalis' (to leave/depart). 'Alas-siyete' means seven o'clock."
+      },
+      {
+        "id": "b1-003-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Kailangan nating mag-_____ ng maaga para hindi mahuli sa eroplano.' (We need to check in early so we won't be late for the plane.)",
+        "correctAnswer": "check-in",
+        "explanation": "'Mag-check-in' uses the English loanword with Tagalog verb prefix 'mag-'. 'Kailangan nating' means we need to. 'Para hindi mahuli' means so we won't be late."
+      },
+      {
+        "id": "b1-003-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Naligaw siya dahil hindi niya alam ang daan.'",
+        "correctAnswer": "She got lost because she did not know the way.",
+        "explanation": "'Naligaw' is completed aspect of 'maligaw' (to get lost). 'Dahil' means because. 'Hindi niya alam' means she did not know. 'Ang daan' means the way/road."
+      },
+      {
+        "id": "b1-003-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'barko' mean?",
+        "options": ["Airplane", "Train", "Ship/Boat", "Bus"],
+        "correctAnswer": "Ship/Boat",
+        "explanation": "'Barko' means ship or large boat (from Spanish 'barco'). It is the main mode of transport between islands when not flying. 'Bangka' is a smaller boat."
+      },
+      {
+        "id": "b1-003-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ang aming _____ ay nag-cancel dahil sa bagyo.' (Our flight was cancelled because of the typhoon.)",
+        "correctAnswer": "flight",
+        "explanation": "'Flight' is used as a loanword in Tagalog. 'Nag-cancel' uses English loanword with Tagalog completed aspect prefix. 'Bagyo' means typhoon, which is common in the Philippines."
+      },
+      {
+        "id": "b1-003-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Where is the nearest bus stop?'",
+        "options": ["pinakamalapit", "Nasaan", "ang", "hintayan", "ng", "bus"],
+        "correctAnswer": ["Nasaan", "ang", "pinakamalapit", "na", "hintayan", "ng", "bus"],
+        "explanation": "'Nasaan ang pinakamalapit na hintayan ng bus?' means 'Where is the nearest bus stop?' 'Nasaan' means where is. 'Pinakamalapit' means nearest. 'Hintayan' means waiting area/stop."
+      },
+      {
+        "id": "b1-003-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Matagal ang biyahe sa barko kumpara sa eroplano.'",
+        "correctAnswer": "The trip by ship is long compared to by airplane.",
+        "explanation": "'Matagal' means long (in time). 'Kumpara sa' means compared to. This sentence compares travel time by ship versus airplane between Philippine islands."
+      },
+      {
+        "id": "b1-003-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What is a 'tricycle' in the Philippine context?",
+        "options": [
+          "A bicycle with three wheels",
+          "A motorcycle with a sidecar used as public transport",
+          "A three-wheeled car",
+          "A type of jeepney"
+        ],
+        "correctAnswer": "A motorcycle with a sidecar used as public transport",
+        "explanation": "In the Philippines, a 'tricycle' is a motorcycle with an attached sidecar, used as a common form of short-distance public transportation in towns and cities."
+      },
+      {
+        "id": "b1-003-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Bumaba siya sa _____ at naglakad papunta sa bahay.' (She got off at the stop and walked home.)",
+        "correctAnswer": "hintayan",
+        "explanation": "'Hintayan' means stop or waiting area. 'Bumaba' is completed aspect of 'bumaba' (to get off/descend). 'Naglakad' is completed aspect of 'maglakad' (to walk)."
+      },
+      {
+        "id": "b1-003-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'Gusto niyang maglakbay sa buong Pilipinas balang araw.'",
+        "correctAnswer": "She wants to travel all over the Philippines someday.",
+        "explanation": "'Gusto niyang' means she wants to. 'Maglakbay' means to travel. 'Sa buong Pilipinas' means all over the Philippines. 'Balang araw' means someday."
+      },
+      {
+        "id": "b1-003-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I need to book a ticket in advance.'",
+        "options": ["ng", "Kailangan", "tiket", "nang", "ko", "mag-book", "maaga"],
+        "correctAnswer": ["Kailangan", "ko", "mag-book", "ng", "tiket", "nang", "maaga"],
+        "explanation": "'Kailangan ko mag-book ng tiket nang maaga' means 'I need to book a ticket in advance.' 'Mag-book' uses English loanword with Tagalog verb prefix. 'Nang maaga' means in advance/early."
       }
     ]
   }

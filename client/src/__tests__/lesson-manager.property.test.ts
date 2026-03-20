@@ -22,7 +22,7 @@ const lessonArb = (tier: 'A2' | 'B1' | 'B2') =>
     sequence: fc.integer({ min: 1, max: 1000 }),
     type: lessonTypeArb,
     title: fc.string({ minLength: 1, maxLength: 50 }),
-    content: fc.constant({ exercises: [] }),
+    content: fc.constant({ introduction: 'A'.repeat(50), exercises: [] }),
   }) as fc.Arbitrary<Lesson>;
 
 /** Generate a grammar lesson with a grammarRule that has at least 3 examples */
@@ -32,7 +32,7 @@ const grammarLessonArb = fc.record({
   sequence: fc.integer({ min: 1, max: 1000 }),
   type: fc.constant('grammar' as const),
   title: fc.string({ minLength: 1, maxLength: 50 }),
-  content: fc.constant({ exercises: [] }),
+  content: fc.constant({ introduction: 'A'.repeat(50), exercises: [] }),
   grammarRule: fc.record({
     explanation: fc.string({ minLength: 1, maxLength: 200 }),
     examples: fc.array(fc.string({ minLength: 1, maxLength: 100 }), { minLength: 3, maxLength: 10 }),
@@ -51,7 +51,7 @@ const lessonsWithUniqueSequencesArb = (tier: 'A2' | 'B1' | 'B2') =>
           sequence: fc.constant(seq),
           type: lessonTypeArb,
           title: fc.string({ minLength: 1, maxLength: 50 }),
-          content: fc.constant({ exercises: [] }),
+          content: fc.constant({ introduction: 'A'.repeat(50), exercises: [] }),
         }) as fc.Arbitrary<Lesson>
       ))
     )

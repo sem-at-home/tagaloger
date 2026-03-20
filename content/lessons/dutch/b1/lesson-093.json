@@ -1,0 +1,342 @@
+{
+  "id": "dutch-b1-lesson-093",
+  "tier": "B1",
+  "sequence": 93,
+  "type": "reading",
+  "languageCode": "dutch",
+  "title": "Reading: A Student's Daily Routine",
+  "content": {
+    "introduction": "Read about a Dutch university student's daily routine. Pay attention to time expressions, reflexive verbs, and the use of adverbs of frequency.",
+    "exercises": [
+      {
+        "id": "dutch-b1-093-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'de magnetron' mean?",
+        "options": [
+          "the oven",
+          "the microwave",
+          "the fridge",
+          "the dishwasher"
+        ],
+        "correctAnswer": "the microwave",
+        "explanation": "'De magnetron' means the microwave. 'In de magnetron opwarmen' = to heat up in the microwave."
+      },
+      {
+        "id": "dutch-b1-093-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'de zoekmachine' mean?",
+        "options": [
+          "the social media",
+          "the search engine",
+          "the website",
+          "the browser"
+        ],
+        "correctAnswer": "the search engine",
+        "explanation": "'De zoekmachine' means the search engine. 'Zoek' = search, 'machine' = machine. Google is the most used one."
+      },
+      {
+        "id": "dutch-b1-093-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'de luchtvervuiling' mean?",
+        "options": [
+          "water pollution",
+          "air pollution",
+          "noise pollution",
+          "light pollution"
+        ],
+        "correctAnswer": "air pollution",
+        "explanation": "'De luchtvervuiling' means air pollution. 'Lucht' = air, 'vervuiling' = pollution. A concern in Dutch cities."
+      },
+      {
+        "id": "dutch-b1-093-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'zich zorgen maken' mean?",
+        "options": [
+          "to be happy",
+          "to worry",
+          "to be angry",
+          "to relax"
+        ],
+        "correctAnswer": "to worry",
+        "explanation": "'Zich zorgen maken' means to worry. 'Ik maak me zorgen over mijn examen' = I worry about my exam."
+      },
+      {
+        "id": "dutch-b1-093-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'meeting' in a professional context?",
+        "options": [
+          "de vergadering",
+          "de afspraak",
+          "het gesprek",
+          "de bijeenkomst"
+        ],
+        "correctAnswer": "de vergadering",
+        "explanation": "'De vergadering' means a formal meeting. 'Een vergadering bijwonen' = to attend a meeting."
+      },
+      {
+        "id": "dutch-b1-093-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Wij hebben een _____ gereserveerd in het restaurant. (We reserved a table at the restaurant.)",
+        "correctAnswer": "tafel",
+        "explanation": "'Een tafel reserveren' = to reserve a table. 'In het restaurant' = at the restaurant."
+      },
+      {
+        "id": "dutch-b1-093-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Hij studeert _____ aan de universiteit. (He studies law at the university.)",
+        "correctAnswer": "rechten",
+        "explanation": "'Rechten studeren' = to study law. 'Aan de universiteit' = at the university. Always plural."
+      },
+      {
+        "id": "dutch-b1-093-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Ik zoek een _____ met twee slaapkamers. (I am looking for an apartment with two bedrooms.)",
+        "correctAnswer": "appartement",
+        "explanation": "'Het appartement' = the apartment. 'Zoeken' = to look for. 'Slaapkamers' = bedrooms."
+      },
+      {
+        "id": "dutch-b1-093-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Zij heeft haar _____ gehaald met goede cijfers. (She obtained her diploma with good grades.)",
+        "correctAnswer": "diploma",
+        "explanation": "'Het diploma halen' = to obtain a diploma. 'Goede cijfers' = good grades."
+      },
+      {
+        "id": "dutch-b1-093-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Het _____ is gesloten op zondag. (The museum is closed on Sunday.)",
+        "correctAnswer": "museum",
+        "explanation": "'Het museum' = the museum. 'Gesloten' = closed. 'Op zondag' = on Sunday."
+      },
+      {
+        "id": "dutch-b1-093-ex-11",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She speaks three languages fluently.'",
+        "correctAnswer": "Zij spreekt drie talen vloeiend.",
+        "explanation": "'Spreken' = to speak. 'Talen' = languages. 'Vloeiend' = fluently. Multilingualism is common."
+      },
+      {
+        "id": "dutch-b1-093-ex-12",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I would like to make a reservation for two people.'",
+        "correctAnswer": "Ik wil graag een reservering maken voor twee personen.",
+        "explanation": "'Een reservering maken' = to make a reservation. 'Voor twee personen' = for two people."
+      },
+      {
+        "id": "dutch-b1-093-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He has been working here since January.'",
+        "correctAnswer": "Hij werkt hier sinds januari.",
+        "explanation": "'Sinds' = since. Dutch uses present tense with 'sinds' for ongoing situations."
+      },
+      {
+        "id": "dutch-b1-093-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We should leave now if we want to be on time.'",
+        "correctAnswer": "We moeten nu vertrekken als we op tijd willen zijn.",
+        "explanation": "'Moeten' = should. 'Als' = if. 'Op tijd zijn' = to be on time. Subordinate clause: verb at end."
+      },
+      {
+        "id": "dutch-b1-093-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The supermarket is closed on Sundays.'",
+        "correctAnswer": "De supermarkt is op zondag gesloten.",
+        "explanation": "'Gesloten' = closed. 'Op zondag' = on Sundays. Many Dutch supermarkets now open on Sundays."
+      },
+      {
+        "id": "dutch-b1-093-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'She has to work overtime today.'",
+        "options": [
+          "Zij",
+          "moet",
+          "vandaag",
+          "overwerken"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "moet",
+          "vandaag",
+          "overwerken"
+        ],
+        "explanation": "'Overwerken' = to work overtime. 'Vandaag' = today. Infinitive at end after modal."
+      },
+      {
+        "id": "dutch-b1-093-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The children have already done their homework.'",
+        "options": [
+          "De",
+          "kinderen",
+          "hebben",
+          "hun",
+          "huiswerk",
+          "al",
+          "gemaakt"
+        ],
+        "correctAnswer": [
+          "De",
+          "kinderen",
+          "hebben",
+          "hun",
+          "huiswerk",
+          "al",
+          "gemaakt"
+        ],
+        "explanation": "'Huiswerk maken' = to do homework. 'Al' = already. Perfect tense: 'hebben gemaakt'."
+      },
+      {
+        "id": "dutch-b1-093-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Can you tell me where the station is?'",
+        "options": [
+          "Kun",
+          "je",
+          "mij",
+          "vertellen",
+          "waar",
+          "het",
+          "station",
+          "is"
+        ],
+        "correctAnswer": [
+          "Kun",
+          "je",
+          "mij",
+          "vertellen",
+          "waar",
+          "het",
+          "station",
+          "is"
+        ],
+        "explanation": "Indirect question: 'waar het station is' — verb at end. 'Vertellen' = to tell."
+      },
+      {
+        "id": "dutch-b1-093-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I would like to order a coffee with milk.'",
+        "options": [
+          "Ik",
+          "wil",
+          "graag",
+          "een",
+          "koffie",
+          "met",
+          "melk",
+          "bestellen"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "wil",
+          "graag",
+          "een",
+          "koffie",
+          "met",
+          "melk",
+          "bestellen"
+        ],
+        "explanation": "'Bestellen' = to order. 'Koffie met melk' = coffee with milk. Polite ordering."
+      },
+      {
+        "id": "dutch-b1-093-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Although it is raining, we go for a walk.'",
+        "options": [
+          "Hoewel",
+          "het",
+          "regent",
+          "gaan",
+          "we",
+          "wandelen"
+        ],
+        "correctAnswer": [
+          "Hoewel",
+          "het",
+          "regent",
+          "gaan",
+          "we",
+          "wandelen"
+        ],
+        "explanation": "'Hoewel' = although. After subordinate clause, main clause starts with verb: 'gaan we'."
+      },
+      {
+        "id": "dutch-b1-093-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'He asked whether I wanted to come along.'",
+        "options": [
+          "Hij",
+          "vroeg",
+          "of",
+          "ik",
+          "mee",
+          "wilde",
+          "komen"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "vroeg",
+          "of",
+          "ik",
+          "mee",
+          "wilde",
+          "komen"
+        ],
+        "explanation": "'Vragen of' = to ask whether. 'Meekomen' = to come along. Subordinate clause word order."
+      },
+      {
+        "id": "dutch-b1-093-ex-22",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The museum is open from Tuesday to Sunday.'",
+        "options": [
+          "Het",
+          "museum",
+          "is",
+          "open",
+          "van",
+          "dinsdag",
+          "tot",
+          "zondag"
+        ],
+        "correctAnswer": [
+          "Het",
+          "museum",
+          "is",
+          "open",
+          "van",
+          "dinsdag",
+          "tot",
+          "zondag"
+        ],
+        "explanation": "'Van...tot' = from...to. 'Open' = open. Common opening hours format."
+      },
+      {
+        "id": "dutch-b1-093-ex-23",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I am saving money to buy a new car.'",
+        "options": [
+          "Ik",
+          "spaar",
+          "geld",
+          "om",
+          "een",
+          "nieuwe",
+          "auto",
+          "te",
+          "kopen"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "spaar",
+          "geld",
+          "om",
+          "een",
+          "nieuwe",
+          "auto",
+          "te",
+          "kopen"
+        ],
+        "explanation": "'Sparen' = to save. 'Om...te kopen' = in order to buy. Purpose construction."
+      }
+    ]
+  }
+}

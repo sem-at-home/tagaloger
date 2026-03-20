@@ -1,0 +1,234 @@
+{
+  "id": "a2-lesson-048",
+  "tier": "A2",
+  "sequence": 48,
+  "type": "grammar",
+  "title": "Demonstratives: Ito Iyan Iyon",
+  "content": {
+    "introduction": "Demonstrative pronouns help you point to and identify things at different distances. Tagalog has three levels: ito (this near) iyan (that medium) and iyon (that far away).",
+    "exercises": [
+      {
+        "id": "a2-048-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'ito' mean in English?",
+        "explanation": "'ito' means this (near speaker). ito ang libro ko means this is my book.",
+        "options": [
+          "that (far)",
+          "here",
+          "this (near speaker)",
+          "that (near listener)"
+        ],
+        "correctAnswer": "this (near speaker)"
+      },
+      {
+        "id": "a2-048-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'that (near listener)': 'Ang _____ ay importante.'",
+        "explanation": "'iyan' means that (near listener) in Tagalog. iyan ang bag mo means that is your bag.",
+        "correctAnswer": "iyan"
+      },
+      {
+        "id": "a2-048-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'iyon'",
+        "explanation": "'iyon' translates to 'that (far)' in English. iyon ang bahay nila means that is their house.",
+        "correctAnswer": "that (far)"
+      },
+      {
+        "id": "a2-048-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'here'.",
+        "explanation": "The correct arrangement means 'here' in Tagalog. halika dito means come here.",
+        "options": [
+          "dito",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "dito",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-048-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'diyan' mean in English?",
+        "explanation": "'diyan' means there (near you). ilagay mo diyan means put it there.",
+        "options": [
+          "there (near you)",
+          "of this",
+          "of that",
+          "over there"
+        ],
+        "correctAnswer": "there (near you)"
+      },
+      {
+        "id": "a2-048-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'over there': 'Ang _____ ay importante.'",
+        "explanation": "'doon' means over there in Tagalog. pumunta siya doon means she went there.",
+        "correctAnswer": "doon"
+      },
+      {
+        "id": "a2-048-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'of this'",
+        "explanation": "'of this' translates to 'nito' in Tagalog. presyo nito means price of this.",
+        "correctAnswer": "nito"
+      },
+      {
+        "id": "a2-048-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'of that'.",
+        "explanation": "The correct arrangement means 'of that' in Tagalog. kulay niyan means color of that.",
+        "options": [
+          "niyan",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "niyan",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-048-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'niyon' mean in English?",
+        "explanation": "'niyon' means of that (far). pangalan niyon means name of that.",
+        "options": [
+          "of that (far)",
+          "there (variant)",
+          "there (variant)",
+          "here (variant)"
+        ],
+        "correctAnswer": "of that (far)"
+      },
+      {
+        "id": "a2-048-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'here (variant)': 'Ang _____ ay importante.'",
+        "explanation": "'rito' means here (variant) in Tagalog. variant of dito.",
+        "correctAnswer": "rito"
+      },
+      {
+        "id": "a2-048-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'riyan'",
+        "explanation": "'riyan' translates to 'there (variant)' in English. variant of diyan.",
+        "correctAnswer": "there (variant)"
+      },
+      {
+        "id": "a2-048-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'there (variant)'.",
+        "explanation": "The correct arrangement means 'there (variant)' in Tagalog. variant of doon.",
+        "options": [
+          "ito",
+          "ay",
+          "roon"
+        ],
+        "correctAnswer": [
+          "roon",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-048-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'ganito' mean in English?",
+        "explanation": "'ganito' means like this. ganito ang gagawin means do it like this.",
+        "options": [
+          "like that (far)",
+          "here at",
+          "like this",
+          "like that"
+        ],
+        "correctAnswer": "like this"
+      },
+      {
+        "id": "a2-048-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'like that': 'Ang _____ ay importante.'",
+        "explanation": "'ganyan' means like that in Tagalog. ganyan ang sinabi niya means she said like that.",
+        "correctAnswer": "ganyan"
+      },
+      {
+        "id": "a2-048-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'like that (far)'",
+        "explanation": "'like that (far)' translates to 'ganoon' in Tagalog. ganoon ang nangyari means that is what happened.",
+        "correctAnswer": "ganoon"
+      },
+      {
+        "id": "a2-048-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'here at'.",
+        "explanation": "The correct arrangement means 'here at' in Tagalog. dito sa bahay means here at home.",
+        "options": [
+          "dito",
+          "sa"
+        ],
+        "correctAnswer": [
+          "dito",
+          "sa"
+        ]
+      },
+      {
+        "id": "a2-048-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'diyan sa' mean in English?",
+        "explanation": "'diyan sa' means there at. diyan sa mesa means there at the table.",
+        "options": [
+          "there at",
+          "this (with linker)",
+          "that (with linker)",
+          "over at"
+        ],
+        "correctAnswer": "there at"
+      },
+      {
+        "id": "a2-048-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'over at': 'Ang _____ ay importante.'",
+        "explanation": "'doon sa' means over at in Tagalog. doon sa parke means over at the park.",
+        "correctAnswer": "doon sa"
+      },
+      {
+        "id": "a2-048-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'itong'",
+        "explanation": "'itong' translates to 'this (with linker)' in English. itong libro means this book.",
+        "correctAnswer": "this (with linker)"
+      },
+      {
+        "id": "a2-048-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'that (with linker)'.",
+        "explanation": "The correct arrangement means 'that (with linker)' in Tagalog. iyang damit means that clothes.",
+        "options": [
+          "iyang",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "iyang",
+          "ay",
+          "ito"
+        ]
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Tagalog has three demonstratives based on distance: ito/dito (this/here near speaker) iyan/diyan (that/there near listener) iyon/doon (that/over there far from both). They can function as pronouns or adjectives.",
+    "examples": [
+      "Ano ito? (What is this?)",
+      "Gusto ko iyan. (I like that.)",
+      "Sino iyon? (Who is that over there?)",
+      "Halika dito. (Come here.)"
+    ]
+  }
+}

@@ -82,6 +82,124 @@
         "prompt": "Translate to Dutch: 'She wants to travel to Japan next year.'",
         "correctAnswer": "Zij wil volgend jaar naar Japan reizen.",
         "explanation": "'Willen' = to want. 'Volgend jaar' = next year. 'Naar Japan reizen' = to travel to Japan. The infinitive 'reizen' goes to the end of the clause."
+      },
+      {
+        "id": "dutch-b1-005-ex-09",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly expresses 'We are not allowed to enter here'?",
+        "options": [
+          "Wij moeten hier niet binnengaan.",
+          "Wij mogen hier niet binnengaan.",
+          "Wij kunnen hier niet binnengaan.",
+          "Wij willen hier niet binnengaan."
+        ],
+        "correctAnswer": "Wij mogen hier niet binnengaan.",
+        "explanation": "'Mogen niet' = not allowed to (prohibition). 'Wij mogen hier niet binnengaan' = We are not allowed to enter here. 'Moeten niet' = don't have to (lack of obligation), not prohibition."
+      },
+      {
+        "id": "dutch-b1-005-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct modal verb: 'Jij _____ harder studeren als je wilt slagen.' (You must study harder if you want to pass.)",
+        "correctAnswer": "moet",
+        "explanation": "'Moeten' expresses necessity or obligation. 'Jij moet harder studeren' = You must study harder. 'Als je wilt slagen' = if you want to pass. 'Slagen' = to pass (an exam)."
+      },
+      {
+        "id": "dutch-b1-005-ex-11",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'May I ask you a question?'",
+        "correctAnswer": "Mag ik u een vraag stellen?",
+        "explanation": "'Mogen' = may/to be allowed to. 'Mag ik?' = May I? 'Een vraag stellen' = to ask a question. 'U' is the formal form. This is a polite way to ask permission in Dutch."
+      },
+      {
+        "id": "dutch-b1-005-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She cannot come to the party tonight.'",
+        "options": ["Zij", "kan", "vanavond", "niet", "naar", "het", "feest", "komen"],
+        "correctAnswer": ["Zij", "kan", "vanavond", "niet", "naar", "het", "feest", "komen"],
+        "explanation": "'Zij kan vanavond niet naar het feest komen.' — 'kunnen' = can/be able to. 'Vanavond' = tonight. 'Niet' negates the ability. Infinitive 'komen' goes to the end."
+      },
+      {
+        "id": "dutch-b1-005-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'Ik wil graag een kopje koffie' mean?",
+        "options": [
+          "I must have a cup of coffee",
+          "I would like a cup of coffee",
+          "I can have a cup of coffee",
+          "I am allowed to have a cup of coffee"
+        ],
+        "correctAnswer": "I would like a cup of coffee",
+        "explanation": "'Willen' + 'graag' = would like. 'Ik wil graag' is a polite way to express a wish or request. 'Een kopje koffie' = a cup of coffee. 'Graag' softens the request."
+      },
+      {
+        "id": "dutch-b1-005-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct modal verb: 'Kinderen _____ na tien uur niet buiten spelen.' (Children are not allowed to play outside after ten o'clock.)",
+        "correctAnswer": "mogen",
+        "explanation": "'Mogen niet' = not allowed to. 'Kinderen mogen niet buiten spelen' = Children are not allowed to play outside. This expresses a rule or prohibition using 'mogen' + negation."
+      },
+      {
+        "id": "dutch-b1-005-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'You don't have to come if you don't want to.'",
+        "correctAnswer": "Je hoeft niet te komen als je niet wilt.",
+        "explanation": "'Hoeven niet te' = don't have to. 'Je hoeft niet te komen' = You don't have to come. 'Als je niet wilt' = if you don't want to. 'Hoeven' is used for lack of obligation."
+      },
+      {
+        "id": "dutch-b1-005-ex-16",
+        "type": "multiple_choice",
+        "prompt": "In a subordinate clause, where does the modal verb go?",
+        "options": [
+          "At the beginning of the clause",
+          "In second position",
+          "At the end of the clause, before the infinitive",
+          "After the infinitive at the very end"
+        ],
+        "correctAnswer": "At the end of the clause, before the infinitive",
+        "explanation": "In subordinate clauses, the modal verb goes to the end, before the infinitive. E.g., '...omdat hij moet werken' (because he has to work). The order is: modal + infinitive at the end."
+      },
+      {
+        "id": "dutch-b1-005-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I know that she wants to learn Dutch.'",
+        "options": ["Ik", "weet", "dat", "zij", "Nederlands", "wil", "leren"],
+        "correctAnswer": ["Ik", "weet", "dat", "zij", "Nederlands", "wil", "leren"],
+        "explanation": "'Ik weet dat zij Nederlands wil leren.' — In the subordinate clause after 'dat', the modal 'wil' comes before the infinitive 'leren' at the end. 'Weten' = to know."
+      },
+      {
+        "id": "dutch-b1-005-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct modal verb: 'Hij _____ heel snel typen.' (He can type very fast.)",
+        "correctAnswer": "kan",
+        "explanation": "'Kunnen' expresses ability or skill. 'Hij kan heel snel typen' = He can type very fast. 'Typen' = to type. The infinitive goes to the end of the clause."
+      },
+      {
+        "id": "dutch-b1-005-ex-19",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We have to leave now, otherwise we will miss the train.'",
+        "correctAnswer": "Wij moeten nu vertrekken, anders missen we de trein.",
+        "explanation": "'Moeten' = must/have to. 'Nu vertrekken' = to leave now. 'Anders' = otherwise. 'Missen' = to miss. 'De trein missen' = to miss the train. Two clauses connected by 'anders'."
+      },
+      {
+        "id": "dutch-b1-005-ex-20",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses 'kunnen' in the past tense?",
+        "options": [
+          "Ik heb kunnen zwemmen.",
+          "Ik kon gisteren niet komen.",
+          "Ik was kunnen komen.",
+          "Ik heb gisteren kunnen."
+        ],
+        "correctAnswer": "Ik kon gisteren niet komen.",
+        "explanation": "The simple past of 'kunnen' is 'kon' (singular) / 'konden' (plural). 'Ik kon gisteren niet komen' = I couldn't come yesterday. Modal verbs often use simple past rather than perfect tense."
+      },
+      {
+        "id": "dutch-b1-005-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Do you want to go to the cinema this evening?'",
+        "options": ["Wil", "jij", "vanavond", "naar", "de", "bioscoop", "gaan"],
+        "correctAnswer": ["Wil", "jij", "vanavond", "naar", "de", "bioscoop", "gaan"],
+        "explanation": "'Wil jij vanavond naar de bioscoop gaan?' — In questions, the modal comes first. 'Vanavond' = this evening. 'De bioscoop' = the cinema. Infinitive 'gaan' goes to the end."
       }
     ]
   },

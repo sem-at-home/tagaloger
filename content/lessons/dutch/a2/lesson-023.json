@@ -1,0 +1,260 @@
+{
+  "id": "dutch-a2-lesson-023",
+  "tier": "A2",
+  "sequence": 23,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Animals and Pets",
+  "content": {
+    "introduction": "This lesson introduces Dutch words for common animals and pets. The Netherlands is a country of animal lovers with many households keeping pets. You will learn the names of popular animals and how to talk about them.",
+    "vocabularyNotes": [
+      {
+        "word": "hond",
+        "note": "The Dutch word for dog. Dogs are very popular pets in the Netherlands and are welcome in many public places.",
+        "relatedWords": [
+          "puppy",
+          "hondenriem"
+        ]
+      },
+      {
+        "word": "kat",
+        "note": "Means cat. Cats are the second most popular pet in the Netherlands after dogs and fish.",
+        "relatedWords": [
+          "kitten",
+          "kattenbak"
+        ]
+      },
+      {
+        "word": "paard",
+        "note": "The Dutch word for horse. The Netherlands has a strong equestrian tradition and many riding schools.",
+        "relatedWords": [
+          "pony",
+          "ruiter"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "dutch-a2-023-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'hond' mean in English?",
+        "options": [
+          "dog",
+          "cat",
+          "rabbit",
+          "bird"
+        ],
+        "correctAnswer": "dog",
+        "explanation": "'hond' means dog in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-023-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'kat' mean in English?",
+        "options": [
+          "cat",
+          "rabbit",
+          "bird",
+          "dog"
+        ],
+        "correctAnswer": "cat",
+        "explanation": "'kat' means cat in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-023-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'vogel' mean in English?",
+        "options": [
+          "rabbit",
+          "dog",
+          "bird",
+          "cat"
+        ],
+        "correctAnswer": "bird",
+        "explanation": "'vogel' means bird in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-023-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'konijn' mean in English?",
+        "options": [
+          "bird",
+          "dog",
+          "cat",
+          "rabbit"
+        ],
+        "correctAnswer": "rabbit",
+        "explanation": "'konijn' means rabbit in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-023-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'paard' mean in English?",
+        "options": [
+          "bird",
+          "horse",
+          "dog",
+          "cat"
+        ],
+        "correctAnswer": "horse",
+        "explanation": "'paard' means horse in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-023-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'koe' mean in English?",
+        "options": [
+          "cow",
+          "dog",
+          "bird",
+          "cat"
+        ],
+        "correctAnswer": "cow",
+        "explanation": "'koe' means cow in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-023-ex-07",
+        "type": "multiple_choice",
+        "prompt": "What does 'varken' mean in English?",
+        "options": [
+          "bird",
+          "dog",
+          "cat",
+          "pig"
+        ],
+        "correctAnswer": "pig",
+        "explanation": "'varken' means pig in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-023-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'rabbit': 'Ik zie de/het _____ daar.' (I see the rabbit there.)",
+        "correctAnswer": "konijn",
+        "explanation": "'konijn' is the Dutch word for rabbit. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-023-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'horse': 'Ik zie de/het _____ daar.' (I see the horse there.)",
+        "correctAnswer": "paard",
+        "explanation": "'paard' is the Dutch word for horse. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-023-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'cow': 'Ik zie de/het _____ daar.' (I see the cow there.)",
+        "correctAnswer": "koe",
+        "explanation": "'koe' is the Dutch word for cow. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-023-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'pig': 'Ik zie de/het _____ daar.' (I see the pig there.)",
+        "correctAnswer": "varken",
+        "explanation": "'varken' is the Dutch word for pig. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-023-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'sheep': 'Ik zie de/het _____ daar.' (I see the sheep there.)",
+        "correctAnswer": "schaap",
+        "explanation": "'schaap' is the Dutch word for sheep. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-023-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'cow'",
+        "correctAnswer": "koe",
+        "explanation": "'cow' translates to 'koe' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-023-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'pig'",
+        "correctAnswer": "varken",
+        "explanation": "'pig' translates to 'varken' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-023-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'sheep'",
+        "correctAnswer": "schaap",
+        "explanation": "'sheep' translates to 'schaap' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-023-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'duck'",
+        "correctAnswer": "eend",
+        "explanation": "'duck' translates to 'eend' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-023-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'fish'",
+        "correctAnswer": "vis",
+        "explanation": "'fish' translates to 'vis' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-023-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'He plays guitar in a band'",
+        "options": [
+          "in",
+          "speelt",
+          "Hij",
+          "band",
+          "gitaar",
+          "een"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "speelt",
+          "gitaar",
+          "in",
+          "een",
+          "band"
+        ],
+        "explanation": "'Hij speelt gitaar in een band' means 'He plays guitar in a band'. Pay attention to Dutch word order in this sentence."
+      },
+      {
+        "id": "dutch-a2-023-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'We go to the beach'",
+        "options": [
+          "Wij",
+          "het",
+          "strand",
+          "gaan",
+          "naar"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "gaan",
+          "naar",
+          "het",
+          "strand"
+        ],
+        "explanation": "'Wij gaan naar het strand' means 'We go to the beach'. Pay attention to Dutch word order in this sentence."
+      },
+      {
+        "id": "dutch-a2-023-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She works as a nurse'",
+        "options": [
+          "Zij",
+          "werkt",
+          "als",
+          "verpleegkundige"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "werkt",
+          "als",
+          "verpleegkundige"
+        ],
+        "explanation": "'Zij werkt als verpleegkundige' means 'She works as a nurse'. Pay attention to Dutch word order in this sentence."
+      }
+    ]
+  }
+}

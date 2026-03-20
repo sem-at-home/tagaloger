@@ -1,0 +1,247 @@
+{
+  "id": "dutch-a2-lesson-068",
+  "tier": "A2",
+  "sequence": 68,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Reflexive Verbs",
+  "content": {
+    "introduction": "This lesson teaches you about Dutch reflexive verbs which require a pronoun that refers back to the subject. Many common daily activities in Dutch use reflexive verbs so learning them is very practical.",
+    "exercises": [
+      {
+        "id": "dutch-a2-068-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'friend' in Dutch?",
+        "options": [
+          "vriend",
+          "broer",
+          "buur",
+          "leraar"
+        ],
+        "correctAnswer": "vriend",
+        "explanation": "'Vriend' means friend (male). The female form is vriendin."
+      },
+      {
+        "id": "dutch-a2-068-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is 'stad' in English?",
+        "options": [
+          "Village",
+          "Country",
+          "City",
+          "Street"
+        ],
+        "correctAnswer": "City",
+        "explanation": "'Stad' means city. De stad uses the common article de. Amsterdam is the largest stad."
+      },
+      {
+        "id": "dutch-a2-068-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to sleep' in Dutch?",
+        "options": [
+          "eten",
+          "werken",
+          "slapen",
+          "lopen"
+        ],
+        "correctAnswer": "slapen",
+        "explanation": "'Slapen' means to sleep. Ik slaap, jij slaapt, hij slaapt."
+      },
+      {
+        "id": "dutch-a2-068-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'nieuw' mean?",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Small"
+        ],
+        "correctAnswer": "New",
+        "explanation": "'Nieuw' means new. The opposite is oud (old)."
+      },
+      {
+        "id": "dutch-a2-068-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'street' in Dutch?",
+        "options": [
+          "straat",
+          "plein",
+          "brug",
+          "gracht"
+        ],
+        "correctAnswer": "straat",
+        "explanation": "'Straat' means street. De straat uses the common article de."
+      },
+      {
+        "id": "dutch-a2-068-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What is 'ziekenhuis' in English?",
+        "options": [
+          "School",
+          "Hospital",
+          "Library",
+          "Museum"
+        ],
+        "correctAnswer": "Hospital",
+        "explanation": "'Ziekenhuis' means hospital. It is a compound word: ziek (sick) + huis (house)."
+      },
+      {
+        "id": "dutch-a2-068-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Hij _____ elke zaterdag' (swims)",
+        "correctAnswer": "zwemt",
+        "explanation": "The correct answer is 'zwemt' which means swims. Hij zwemt elke zaterdag means 'He swims every Saturday'."
+      },
+      {
+        "id": "dutch-a2-068-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'De kat _____ op de bank' (sleeps)",
+        "correctAnswer": "slaapt",
+        "explanation": "The correct answer is 'slaapt' which means sleeps. De kat slaapt op de bank means 'The cat sleeps on the couch'."
+      },
+      {
+        "id": "dutch-a2-068-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Wij hebben een grote _____' (garden)",
+        "correctAnswer": "tuin",
+        "explanation": "The correct answer is 'tuin' which means garden. Wij hebben een grote tuin means 'We have a big garden'."
+      },
+      {
+        "id": "dutch-a2-068-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Zij koopt nieuwe _____' (shoes)",
+        "correctAnswer": "schoenen",
+        "explanation": "The correct answer is 'schoenen' which means shoes. Zij koopt nieuwe schoenen means 'She buys new shoes'."
+      },
+      {
+        "id": "dutch-a2-068-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Het _____ is open vandaag' (museum)",
+        "correctAnswer": "museum",
+        "explanation": "The correct answer is 'museum' which means museum. Het museum is open vandaag means 'The museum is open today'."
+      },
+      {
+        "id": "dutch-a2-068-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ik leer _____ op school' (Dutch)",
+        "correctAnswer": "Nederlands",
+        "explanation": "The correct answer is 'Nederlands' which means Dutch. Ik leer Nederlands op school means 'I learn Dutch at school'."
+      },
+      {
+        "id": "dutch-a2-068-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'De kinderen spelen buiten'",
+        "correctAnswer": "The children play outside",
+        "explanation": "'De kinderen spelen buiten' translates to 'The children play outside'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-068-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ik drink koffie in de ochtend'",
+        "correctAnswer": "I drink coffee in the morning",
+        "explanation": "'Ik drink koffie in de ochtend' translates to 'I drink coffee in the morning'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-068-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Zij kookt het avondeten'",
+        "correctAnswer": "She cooks dinner",
+        "explanation": "'Zij kookt het avondeten' translates to 'She cooks dinner'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-068-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Wij fietsen naar school'",
+        "correctAnswer": "We cycle to school",
+        "explanation": "'Wij fietsen naar school' translates to 'We cycle to school'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-068-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'She speaks three languages'",
+        "options": [
+          "Zij",
+          "drie",
+          "spreekt",
+          "talen"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "spreekt",
+          "drie",
+          "talen"
+        ],
+        "explanation": "'Zij spreekt drie talen' means 'She speaks three languages'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-068-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'The flowers are very beautiful'",
+        "options": [
+          "bloemen",
+          "mooi",
+          "heel",
+          "De",
+          "zijn"
+        ],
+        "correctAnswer": [
+          "De",
+          "bloemen",
+          "zijn",
+          "heel",
+          "mooi"
+        ],
+        "explanation": "'De bloemen zijn heel mooi' means 'The flowers are very beautiful'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-068-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'I go to the market tomorrow'",
+        "options": [
+          "ga",
+          "markt",
+          "naar",
+          "Ik",
+          "morgen",
+          "de"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "ga",
+          "morgen",
+          "naar",
+          "de",
+          "markt"
+        ],
+        "explanation": "'Ik ga morgen naar de markt' means 'I go to the market tomorrow'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-068-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'He swims every Saturday'",
+        "options": [
+          "elke",
+          "zaterdag",
+          "zwemt",
+          "Hij"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "zwemt",
+          "elke",
+          "zaterdag"
+        ],
+        "explanation": "'Hij zwemt elke zaterdag' means 'He swims every Saturday'. The verb takes the second position in Dutch main clauses."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Dutch reflexive verbs use a reflexive pronoun that refers back to the subject. The pronouns are: me/mij (myself), je/jou (yourself), zich (himself/herself/itself/themselves), ons (ourselves). The pronoun follows the conjugated verb.",
+    "examples": [
+      "Ik was me (I wash myself) — zich wassen",
+      "Zij voelt zich goed (She feels good) — zich voelen",
+      "Wij vergissen ons (We are mistaken) — zich vergissen"
+    ]
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "id": "a2-lesson-043",
+  "tier": "A2",
+  "sequence": 43,
+  "type": "vocabulary",
+  "title": "Occupations and Jobs",
+  "content": {
+    "introduction": "Knowing job vocabulary helps you talk about careers and introduce people by their profession. This lesson covers common Tagalog words for occupations and work-related expressions.",
+    "exercises": [
+      {
+        "id": "a2-043-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'guro' mean in English?",
+        "explanation": "'guro' means teacher. native Tagalog word.",
+        "options": [
+          "nurse",
+          "engineer",
+          "teacher",
+          "doctor"
+        ],
+        "correctAnswer": "teacher"
+      },
+      {
+        "id": "a2-043-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'doctor': 'Ang _____ ay importante.'",
+        "explanation": "'doktor' means doctor in Tagalog. from Spanish doctor.",
+        "correctAnswer": "doktor"
+      },
+      {
+        "id": "a2-043-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'nars'",
+        "explanation": "'nars' translates to 'nurse' in English. from English nurse.",
+        "correctAnswer": "nurse"
+      },
+      {
+        "id": "a2-043-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'engineer'.",
+        "explanation": "The correct arrangement means 'engineer' in Tagalog. from Spanish ingeniero.",
+        "options": [
+          "inhinyero",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "inhinyero",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-043-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'abogado' mean in English?",
+        "explanation": "'abogado' means lawyer. from Spanish abogado.",
+        "options": [
+          "lawyer",
+          "driver",
+          "farmer",
+          "police officer"
+        ],
+        "correctAnswer": "lawyer"
+      },
+      {
+        "id": "a2-043-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'police officer': 'Ang _____ ay importante.'",
+        "explanation": "'pulis' means police officer in Tagalog. from Spanish policia.",
+        "correctAnswer": "pulis"
+      },
+      {
+        "id": "a2-043-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'driver'",
+        "explanation": "'driver' translates to 'drayber' in Tagalog. from English driver.",
+        "correctAnswer": "drayber"
+      },
+      {
+        "id": "a2-043-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'farmer'.",
+        "explanation": "The correct arrangement means 'farmer' in Tagalog. from saka (farm).",
+        "options": [
+          "magsasaka",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "magsasaka",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-043-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'negosyante' mean in English?",
+        "explanation": "'negosyante' means businessman. from Spanish negociante.",
+        "options": [
+          "businessman",
+          "pilot",
+          "dentist",
+          "chef"
+        ],
+        "correctAnswer": "businessman"
+      },
+      {
+        "id": "a2-043-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'chef': 'Ang _____ ay importante.'",
+        "explanation": "'chef' means chef in Tagalog. kusinero is Spanish-derived.",
+        "correctAnswer": "chef"
+      },
+      {
+        "id": "a2-043-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'dentista'",
+        "explanation": "'dentista' translates to 'dentist' in English. from Spanish dentista.",
+        "correctAnswer": "dentist"
+      },
+      {
+        "id": "a2-043-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'pilot'.",
+        "explanation": "The correct arrangement means 'pilot' in Tagalog. from Spanish piloto.",
+        "options": [
+          "ito",
+          "ay",
+          "piloto"
+        ],
+        "correctAnswer": [
+          "piloto",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-043-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'empleyado' mean in English?",
+        "explanation": "'empleyado' means employee. from Spanish empleado.",
+        "options": [
+          "architect",
+          "firefighter",
+          "employee",
+          "mechanic"
+        ],
+        "correctAnswer": "employee"
+      },
+      {
+        "id": "a2-043-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'mechanic': 'Ang _____ ay importante.'",
+        "explanation": "'mekaniko' means mechanic in Tagalog. from Spanish mecanico.",
+        "correctAnswer": "mekaniko"
+      },
+      {
+        "id": "a2-043-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'architect'",
+        "explanation": "'architect' translates to 'arkitekto' in Tagalog. from Spanish arquitecto.",
+        "correctAnswer": "arkitekto"
+      },
+      {
+        "id": "a2-043-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'firefighter'.",
+        "explanation": "The correct arrangement means 'firefighter' in Tagalog. from Spanish bombero.",
+        "options": [
+          "bombero",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "bombero",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-043-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'karpintero' mean in English?",
+        "explanation": "'karpintero' means carpenter. from Spanish carpintero.",
+        "options": [
+          "carpenter",
+          "retired",
+          "job/work",
+          "secretary"
+        ],
+        "correctAnswer": "carpenter"
+      },
+      {
+        "id": "a2-043-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'secretary': 'Ang _____ ay importante.'",
+        "explanation": "'sekretarya' means secretary in Tagalog. from Spanish secretaria.",
+        "correctAnswer": "sekretarya"
+      },
+      {
+        "id": "a2-043-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'retirado'",
+        "explanation": "'retirado' translates to 'retired' in English. from Spanish retirado.",
+        "correctAnswer": "retired"
+      },
+      {
+        "id": "a2-043-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'job/work'.",
+        "explanation": "The correct arrangement means 'job/work' in Tagalog. from Spanish trabajo.",
+        "options": [
+          "trabaho",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "trabaho",
+          "ay",
+          "ito"
+        ]
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "guro",
+        "note": "Means teacher. It is the native Tagalog word. Titser from English teacher is also commonly used in everyday speech.",
+        "relatedWords": [
+          "titser",
+          "propesor",
+          "maestro"
+        ]
+      },
+      {
+        "word": "doktor",
+        "note": "Means doctor from Spanish doctor. Doktor is a highly respected profession in the Philippines. Manggagamot is native term.",
+        "relatedWords": [
+          "manggagamot",
+          "nars"
+        ]
+      },
+      {
+        "word": "inhinyero",
+        "note": "Means engineer from Spanish ingeniero. Engineering is a popular and well-paying profession in the Philippines.",
+        "relatedWords": [
+          "arkitekto",
+          "mekaniko"
+        ]
+      },
+      {
+        "word": "abogado",
+        "note": "Means lawyer from Spanish abogado. Law is a prestigious profession. Abogada is the female form of the word.",
+        "relatedWords": [
+          "hukom",
+          "piskal",
+          "batas"
+        ]
+      }
+    ]
+  }
+}

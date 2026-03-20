@@ -54,6 +54,158 @@
         "options": ["lakas", "Ang", "tahanan", "nagbibigay", "alaala", "ng", "sa", "kanya", "ng"],
         "correctAnswer": ["Ang", "alaala", "ng", "tahanan", "ay", "nagbibigay", "ng", "lakas", "sa", "kanya"],
         "explanation": "'Ang alaala ng tahanan ay nagbibigay ng lakas sa kanya' — 'alaala' means memory, 'nagbibigay' means gives (ongoing), 'lakas' means strength."
+      },
+      {
+        "id": "b2-008-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'pananabik' mean as used in the passage?",
+        "options": [
+          "Happiness",
+          "Longing / yearning",
+          "Fear",
+          "Anger"
+        ],
+        "correctAnswer": "Longing / yearning",
+        "explanation": "'Pananabik' means longing or yearning. In the passage, it describes the narrator's deep longing for their homeland. 'Puno ng pananabik ang kanyang puso' = 'Her heart is full of longing.'"
+      },
+      {
+        "id": "b2-008-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang taong nakalimot sa kanyang _____ ay parang punong walang ugat.' (A person who forgets their origins is like a tree without roots.)",
+        "correctAnswer": "pinagmulan",
+        "explanation": "'Pinagmulan' means origins/roots. The passage uses this metaphor: a person without roots (origins) is like a tree without roots — unstable and unable to withstand life's storms."
+      },
+      {
+        "id": "b2-008-ex-08",
+        "type": "translation",
+        "prompt": "Translate from the passage: 'Malayo na siya sa kanyang lupain, subalit hindi niya ito malilimutan.'",
+        "correctAnswer": "She is already far from her homeland, but she will not forget it.",
+        "explanation": "'Malayo na siya' means she is already far. 'Sa kanyang lupain' means from her homeland. 'Subalit' is the formal 'but'. 'Hindi niya ito malilimutan' means she will not forget it."
+      },
+      {
+        "id": "b2-008-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'tahanan' mean in the passage?",
+        "options": [
+          "Country",
+          "Home (poetic/formal)",
+          "Village",
+          "Family"
+        ],
+        "correctAnswer": "Home (poetic/formal)",
+        "explanation": "'Tahanan' is a poetic and formal word for home. It carries emotional weight beyond just a physical place. 'Ang tahanan ay kung saan naroon ang puso' = 'Home is where the heart is.'"
+      },
+      {
+        "id": "b2-008-ex-10",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a sentence: 'She is far from her homeland but she will not forget it.'",
+        "options": ["lupain", "Malayo", "siya", "kanyang", "sa", "subalit", "malilimutan", "hindi", "niya", "ito", "na"],
+        "correctAnswer": ["Malayo", "na", "siya", "sa", "kanyang", "lupain", "subalit", "hindi", "niya", "ito", "malilimutan"],
+        "explanation": "'Malayo na siya sa kanyang lupain, subalit hindi niya ito malilimutan' — 'malayo na' (already far), 'lupain' (homeland), 'subalit' (but, formal), 'malilimutan' (will forget, future aspect)."
+      },
+      {
+        "id": "b2-008-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang kanyang lupain ay parang mainit na _____ ng isang mahal sa buhay.' (Her homeland is like the warm embrace of a loved one.)",
+        "correctAnswer": "yakap",
+        "explanation": "'Yakap' means embrace/hug. 'Mainit na yakap' means warm embrace. 'Mahal sa buhay' means loved one (literally: dear in life). This is a literary metaphor comparing homeland to a warm embrace."
+      },
+      {
+        "id": "b2-008-ex-12",
+        "type": "translation",
+        "prompt": "Translate from the passage: 'Sapagkat ang taong nakalimot sa kanyang pinagmulan ay parang punong walang ugat.'",
+        "correctAnswer": "Because a person who forgets their origins is like a tree without roots.",
+        "explanation": "'Sapagkat' means because (formal). 'Nakalimot sa kanyang pinagmulan' means who forgets their origins. 'Parang punong walang ugat' means like a tree without roots. This is a literary metaphor."
+      },
+      {
+        "id": "b2-008-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'ugat' mean in the passage?",
+        "options": [
+          "Branch",
+          "Leaf",
+          "Root (literal and figurative)",
+          "Trunk"
+        ],
+        "correctAnswer": "Root (literal and figurative)",
+        "explanation": "'Ugat' means root — both literally (tree root) and figuratively (one's origins/heritage). The passage uses it figuratively: 'punong walang ugat' (a tree without roots) = a person without connection to their origins."
+      },
+      {
+        "id": "b2-008-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ng tahanan ay nagbibigay ng lakas sa kanya sa bawat araw na lumilipas.' (The memory of home gives her strength every passing day.)",
+        "correctAnswer": "alaala",
+        "explanation": "'Alaala' means memory. 'Nagbibigay ng lakas' means gives strength. 'Sa bawat araw na lumilipas' means every passing day. This is a key sentence from the literary passage."
+      },
+      {
+        "id": "b2-008-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a sentence: 'A person who forgets their origins is like a tree without roots.'",
+        "options": ["nakalimot", "Ang", "pinagmulan", "parang", "tao", "walang", "puno", "ugat", "na", "sa", "ay"],
+        "correctAnswer": ["Ang", "taong", "nakalimot", "sa", "kanyang", "pinagmulan", "ay", "parang", "punong", "walang", "ugat"],
+        "explanation": "'Ang taong nakalimot sa kanyang pinagmulan ay parang punong walang ugat' — 'nakalimot sa pinagmulan' (forgot origins), 'parang' (like), 'punong walang ugat' (tree without roots)."
+      },
+      {
+        "id": "b2-008-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Bagaman matagal na siyang wala roon, nananatili pa rin ang pananabik sa kanyang puso.'",
+        "correctAnswer": "Although she has been away for a long time, the longing still remains in her heart.",
+        "explanation": "'Bagaman' means although (formal). 'Matagal na siyang wala roon' means she has been away for a long time. 'Nananatili pa rin' means still remains. 'Pananabik' means longing. 'Puso' means heart."
+      },
+      {
+        "id": "b2-008-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What literary device does the passage use when comparing a person without roots to a tree?",
+        "options": [
+          "Personification",
+          "Simile",
+          "Hyperbole",
+          "Alliteration"
+        ],
+        "correctAnswer": "Simile",
+        "explanation": "The passage uses a simile: 'parang punong walang ugat' (like a tree without roots). 'Parang' means 'like' — the marker of a simile. This compares a person who forgets their origins to a rootless tree."
+      },
+      {
+        "id": "b2-008-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang mga _____, ang mga ilog, ang amoy ng lupa pagkatapos ng ulan.' (The mountains, the rivers, the smell of earth after rain.)",
+        "correctAnswer": "bundok",
+        "explanation": "'Bundok' means mountains. The passage lists natural imagery: 'ang mga bundok, ang mga ilog, ang amoy ng lupa pagkatapos ng ulan' — mountains, rivers, the smell of earth after rain. These represent the narrator's homeland."
+      },
+      {
+        "id": "b2-008-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a sentence: 'Although she is far away, she always thinks of her homeland.'",
+        "options": ["malayo", "Bagaman", "siya", "lagi", "lupain", "niya", "nag-iisip", "kanyang", "ng", "ay"],
+        "correctAnswer": ["Bagaman", "malayo", "siya", "lagi", "siyang", "nag-iisip", "ng", "kanyang", "lupain"],
+        "explanation": "'Bagaman malayo siya, lagi siyang nag-iisip ng kanyang lupain' — 'bagaman' (although, formal), 'malayo' (far), 'lagi siyang nag-iisip' (she always thinks), 'lupain' (homeland)."
+      },
+      {
+        "id": "b2-008-ex-20",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang amoy ng lupa pagkatapos ng ulan ay nagpapaalala sa kanya ng kanyang tahanan.'",
+        "correctAnswer": "The smell of earth after rain reminds her of her home.",
+        "explanation": "'Amoy ng lupa' means smell of earth. 'Pagkatapos ng ulan' means after rain. 'Nagpapaalala' means reminds (ongoing aspect of 'magpaalala'). 'Tahanan' means home. This is a sensory detail from the passage."
+      },
+      {
+        "id": "b2-008-ex-21",
+        "type": "multiple_choice",
+        "prompt": "What does 'bagyo' mean in the passage's metaphor?",
+        "options": [
+          "Literal typhoon only",
+          "Typhoon / storm (literal and figurative for life's hardships)",
+          "Rain",
+          "Wind"
+        ],
+        "correctAnswer": "Typhoon / storm (literal and figurative for life's hardships)",
+        "explanation": "'Bagyo' means typhoon/storm. In the passage, it is used figuratively: 'sa harap ng mga bagyo ng buhay' (in the face of life's storms). This metaphor compares life's hardships to typhoons — a powerful image in Philippine culture."
+      },
+      {
+        "id": "b2-008-ex-22",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Maaaring lumago, subalit hindi mananatiling _____ sa harap ng mga bagyo ng buhay.' (May grow, but will not remain stable in the face of life's storms.)",
+        "correctAnswer": "matatag",
+        "explanation": "'Matatag' means stable/firm/steadfast. 'Mananatiling matatag' means will remain stable. 'Sa harap ng mga bagyo ng buhay' means in the face of life's storms. This is the conclusion of the tree metaphor in the passage."
       }
     ]
   },
@@ -62,6 +214,7 @@
     "wordMap": {
       "pananabik": {
         "id": "word-b2r2-01",
+        "languageCode": "tagalog",
         "tagalog": "pananabik",
         "english": "longing / yearning",
         "exampleSentence": "Puno ng pananabik ang kanyang puso.",
@@ -72,6 +225,7 @@
       },
       "tahanan": {
         "id": "word-b2r2-02",
+        "languageCode": "tagalog",
         "tagalog": "tahanan",
         "english": "home (poetic/formal)",
         "exampleSentence": "Ang tahanan ay kung saan naroon ang puso.",
@@ -82,6 +236,7 @@
       },
       "pinagmulan": {
         "id": "word-b2r2-03",
+        "languageCode": "tagalog",
         "tagalog": "pinagmulan",
         "english": "origin / roots",
         "exampleSentence": "Huwag kalimutan ang iyong pinagmulan.",
@@ -92,6 +247,7 @@
       },
       "bagyo": {
         "id": "word-b2r2-04",
+        "languageCode": "tagalog",
         "tagalog": "bagyo",
         "english": "typhoon / storm",
         "exampleSentence": "Malakas ang bagyo ngayong gabi.",
@@ -102,6 +258,7 @@
       },
       "ugat": {
         "id": "word-b2r2-05",
+        "languageCode": "tagalog",
         "tagalog": "ugat",
         "english": "root (literal and figurative)",
         "exampleSentence": "Malalim ang ugat ng punong iyon.",

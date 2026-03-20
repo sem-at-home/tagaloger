@@ -1,0 +1,323 @@
+{
+  "id": "b2-lesson-032",
+  "tier": "B2",
+  "sequence": 32,
+  "type": "grammar",
+  "title": "Reported Speech in Formal Tagalog",
+  "content": {
+    "introduction": "This lesson covers reported speech in formal tagalog in formal Tagalog. Understanding this grammar pattern is essential for constructing complex sentences in academic, professional, and literary contexts at the B2 level.",
+    "exercises": [
+      {
+        "id": "b2-032-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Sinabi ng tagapagsalita na ang pulong ay ipinagpaliban.'?",
+        "options": [
+          "The spokesperson said that the meeting was postponed.",
+          "The spokesperson said that the meeting was postponed incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "The spokesperson said that the meeting was postponed.",
+        "explanation": "'Sinabi ng tagapagsalita na ang pulong ay ipinagpaliban.' correctly translates to 'The spokesperson said that the meeting was postponed.'. This demonstrates the reported speech in formal tagalog pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-032-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Ipinahayag ng pamahalaan na may bagong programa para sa mga magsasaka.'?",
+        "options": [
+          "The government declared that there is a new program for farmers.",
+          "The government declared that there is a new program for farmers incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "The government declared that there is a new program for farmers.",
+        "explanation": "'Ipinahayag ng pamahalaan na may bagong programa para sa mga magsasaka.' correctly translates to 'The government declared that there is a new program for farmers.'. This demonstrates the reported speech in formal tagalog pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-032-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Ipinaliwanag ng eksperto na ang pagbabago ng klima ay seryosong banta.'?",
+        "options": [
+          "The expert explained that climate change is a serious threat.",
+          "The expert explained that climate change is a serious threat incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "The expert explained that climate change is a serious threat.",
+        "explanation": "'Ipinaliwanag ng eksperto na ang pagbabago ng klima ay seryosong banta.' correctly translates to 'The expert explained that climate change is a serious threat.'. This demonstrates the reported speech in formal tagalog pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-032-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Binanggit ng senador na kailangan ng reporma sa edukasyon.'?",
+        "options": [
+          "The senator mentioned that education reform is needed.",
+          "The senator mentioned that education reform is needed incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "The senator mentioned that education reform is needed.",
+        "explanation": "'Binanggit ng senador na kailangan ng reporma sa edukasyon.' correctly translates to 'The senator mentioned that education reform is needed.'. This demonstrates the reported speech in formal tagalog pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-032-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Inulat ng ahensiya na bumaba ang tantos ng kahirapan.'?",
+        "options": [
+          "The agency reported that the poverty rate decreased.",
+          "The agency reported that the poverty rate decreased incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "The agency reported that the poverty rate decreased.",
+        "explanation": "'Inulat ng ahensiya na bumaba ang tantos ng kahirapan.' correctly translates to 'The agency reported that the poverty rate decreased.'. This demonstrates the reported speech in formal tagalog pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-032-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: '_____ ng tagapagsalita na ang pulong ay ipinagpaliban.' (The spokesperson said that the meeting was postponed.)",
+        "correctAnswer": "Sinabi",
+        "explanation": "The missing word is 'Sinabi'. The complete sentence 'Sinabi ng tagapagsalita na ang pulong ay ipinagpaliban.' means 'The spokesperson said that the meeting was postponed.'. This illustrates reported speech in formal tagalog."
+      },
+      {
+        "id": "b2-032-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ipinahayag _____ pamahalaan na may bagong programa para sa mga magsasaka.' (The government declared that there is a new program for farmers.)",
+        "correctAnswer": "ng",
+        "explanation": "The missing word is 'ng'. The complete sentence 'Ipinahayag ng pamahalaan na may bagong programa para sa mga magsasaka.' means 'The government declared that there is a new program for farmers.'. This illustrates reported speech in formal tagalog."
+      },
+      {
+        "id": "b2-032-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ipinaliwanag ng _____ na ang pagbabago ng klima ay seryosong banta.' (The expert explained that climate change is a serious threat.)",
+        "correctAnswer": "eksperto",
+        "explanation": "The missing word is 'eksperto'. The complete sentence 'Ipinaliwanag ng eksperto na ang pagbabago ng klima ay seryosong banta.' means 'The expert explained that climate change is a serious threat.'. This illustrates reported speech in formal tagalog."
+      },
+      {
+        "id": "b2-032-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Bi_____nggit ng senador na kailangan ng reporma sa edukasyon.' (The senator mentioned that education reform is needed.)",
+        "correctAnswer": "na",
+        "explanation": "The missing word is 'na'. The complete sentence 'Binanggit ng senador na kailangan ng reporma sa edukasyon.' means 'The senator mentioned that education reform is needed.'. This illustrates reported speech in formal tagalog."
+      },
+      {
+        "id": "b2-032-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Inulat ng ahensiya na _____ ang tantos ng kahirapan.' (The agency reported that the poverty rate decreased.)",
+        "correctAnswer": "bumaba",
+        "explanation": "The missing word is 'bumaba'. The complete sentence 'Inulat ng ahensiya na bumaba ang tantos ng kahirapan.' means 'The agency reported that the poverty rate decreased.'. This illustrates reported speech in formal tagalog."
+      },
+      {
+        "id": "b2-032-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Sinabi ng tagapagsalita na ang _____ ay ipinagpaliban.' (The spokesperson said that the meeting was postponed.)",
+        "correctAnswer": "pulong",
+        "explanation": "The missing word is 'pulong'. The complete sentence 'Sinabi ng tagapagsalita na ang pulong ay ipinagpaliban.' means 'The spokesperson said that the meeting was postponed.'. This illustrates reported speech in formal tagalog."
+      },
+      {
+        "id": "b2-032-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Sinabi ng tagapagsalita na ang pulong ay ipinagpaliban.'",
+        "correctAnswer": "The spokesperson said that the meeting was postponed.",
+        "explanation": "'Sinabi ng tagapagsalita na ang pulong ay ipinagpaliban.' means 'The spokesperson said that the meeting was postponed.'. This sentence demonstrates reported speech in formal tagalog in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-032-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ipinahayag ng pamahalaan na may bagong programa para sa mga magsasaka.'",
+        "correctAnswer": "The government declared that there is a new program for farmers.",
+        "explanation": "'Ipinahayag ng pamahalaan na may bagong programa para sa mga magsasaka.' means 'The government declared that there is a new program for farmers.'. This sentence demonstrates reported speech in formal tagalog in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-032-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ipinaliwanag ng eksperto na ang pagbabago ng klima ay seryosong banta.'",
+        "correctAnswer": "The expert explained that climate change is a serious threat.",
+        "explanation": "'Ipinaliwanag ng eksperto na ang pagbabago ng klima ay seryosong banta.' means 'The expert explained that climate change is a serious threat.'. This sentence demonstrates reported speech in formal tagalog in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-032-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Binanggit ng senador na kailangan ng reporma sa edukasyon.'",
+        "correctAnswer": "The senator mentioned that education reform is needed.",
+        "explanation": "'Binanggit ng senador na kailangan ng reporma sa edukasyon.' means 'The senator mentioned that education reform is needed.'. This sentence demonstrates reported speech in formal tagalog in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-032-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Inulat ng ahensiya na bumaba ang tantos ng kahirapan.'",
+        "correctAnswer": "The agency reported that the poverty rate decreased.",
+        "explanation": "'Inulat ng ahensiya na bumaba ang tantos ng kahirapan.' means 'The agency reported that the poverty rate decreased.'. This sentence demonstrates reported speech in formal tagalog in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-032-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The spokesperson said that the meeting was postponed.'",
+        "options": [
+          "ay",
+          "Sinabi",
+          "na",
+          "ipinagpaliban",
+          "ang",
+          "pulong",
+          "ng",
+          "tagapagsalita"
+        ],
+        "correctAnswer": [
+          "Sinabi",
+          "ng",
+          "tagapagsalita",
+          "na",
+          "ang",
+          "pulong",
+          "ay",
+          "ipinagpaliban"
+        ],
+        "explanation": "The correct sentence is: 'Sinabi ng tagapagsalita na ang pulong ay ipinagpaliban.' — 'The spokesperson said that the meeting was postponed.'. This demonstrates reported speech in formal tagalog in Tagalog."
+      },
+      {
+        "id": "b2-032-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The government declared that there is a new program for farmers.'",
+        "options": [
+          "mga",
+          "ng",
+          "Ipinahayag",
+          "para",
+          "sa",
+          "may",
+          "bagong",
+          "magsasaka",
+          "na",
+          "pamahalaan",
+          "programa"
+        ],
+        "correctAnswer": [
+          "Ipinahayag",
+          "ng",
+          "pamahalaan",
+          "na",
+          "may",
+          "bagong",
+          "programa",
+          "para",
+          "sa",
+          "mga",
+          "magsasaka"
+        ],
+        "explanation": "The correct sentence is: 'Ipinahayag ng pamahalaan na may bagong programa para sa mga magsasaka.' — 'The government declared that there is a new program for farmers.'. This demonstrates reported speech in formal tagalog in Tagalog."
+      },
+      {
+        "id": "b2-032-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The expert explained that climate change is a serious threat.'",
+        "options": [
+          "klima",
+          "seryosong",
+          "ng",
+          "eksperto",
+          "na",
+          "Ipinaliwanag",
+          "ang",
+          "banta",
+          "ng",
+          "ay",
+          "pagbabago"
+        ],
+        "correctAnswer": [
+          "Ipinaliwanag",
+          "ng",
+          "eksperto",
+          "na",
+          "ang",
+          "pagbabago",
+          "ng",
+          "klima",
+          "ay",
+          "seryosong",
+          "banta"
+        ],
+        "explanation": "The correct sentence is: 'Ipinaliwanag ng eksperto na ang pagbabago ng klima ay seryosong banta.' — 'The expert explained that climate change is a serious threat.'. This demonstrates reported speech in formal tagalog in Tagalog."
+      },
+      {
+        "id": "b2-032-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The senator mentioned that education reform is needed.'",
+        "options": [
+          "kailangan",
+          "sa",
+          "na",
+          "Binanggit",
+          "ng",
+          "edukasyon",
+          "senador",
+          "ng",
+          "reporma"
+        ],
+        "correctAnswer": [
+          "Binanggit",
+          "ng",
+          "senador",
+          "na",
+          "kailangan",
+          "ng",
+          "reporma",
+          "sa",
+          "edukasyon"
+        ],
+        "explanation": "The correct sentence is: 'Binanggit ng senador na kailangan ng reporma sa edukasyon.' — 'The senator mentioned that education reform is needed.'. This demonstrates reported speech in formal tagalog in Tagalog."
+      },
+      {
+        "id": "b2-032-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The agency reported that the poverty rate decreased.'",
+        "options": [
+          "bumaba",
+          "ng",
+          "ahensiya",
+          "ng",
+          "tantos",
+          "ang",
+          "kahirapan",
+          "Inulat",
+          "na"
+        ],
+        "correctAnswer": [
+          "Inulat",
+          "ng",
+          "ahensiya",
+          "na",
+          "bumaba",
+          "ang",
+          "tantos",
+          "ng",
+          "kahirapan"
+        ],
+        "explanation": "The correct sentence is: 'Inulat ng ahensiya na bumaba ang tantos ng kahirapan.' — 'The agency reported that the poverty rate decreased.'. This demonstrates reported speech in formal tagalog in Tagalog."
+      },
+      {
+        "id": "b2-032-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following best describes reported speech in formal tagalog?",
+        "options": [
+          "Reported speech in Tagalog uses verbs like 'sinabi' (said), ...",
+          "A type of Filipino food",
+          "A traditional dance form",
+          "A geographical feature"
+        ],
+        "correctAnswer": "Reported speech in Tagalog uses verbs like 'sinabi' (said), ...",
+        "explanation": "Reported Speech in Formal Tagalog — Reported speech in Tagalog uses verbs like 'sinabi' (said), 'ipinahayag' (declared), 'ipinaliwanag' . This is a key grammar concept at the B2 level."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Reported speech in Tagalog uses verbs like 'sinabi' (said), 'ipinahayag' (declared), 'ipinaliwanag' (explained), and 'binanggit' (mentioned) followed by 'na' (that) to introduce the reported clause. In formal Tagalog, the conjunction 'na' links the reporting verb to the reported content. Unlike English, Tagalog does not typically shift tenses in reported speech, making the structure more straightforward.",
+    "examples": [
+      "Sinabi niya na darating siya bukas. (He said that he will come tomorrow.)",
+      "Ipinahayag ng pangulo na may bagong patakaran. (The president declared that there is a new policy.)",
+      "Ipinaliwanag ng guro na mahirap ang eksamen. (The teacher explained that the exam is difficult.)",
+      "Binanggit niya na kailangan ng tulong. (She mentioned that help is needed.)",
+      "Inulat ng mamamahayag na may sakuna sa lalawigan. (The journalist reported that there is a disaster in the province.)"
+    ]
+  }
+}

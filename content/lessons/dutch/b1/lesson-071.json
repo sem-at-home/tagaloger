@@ -1,0 +1,370 @@
+{
+  "id": "dutch-b1-lesson-071",
+  "tier": "B1",
+  "sequence": 71,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Hobbies and Free Time",
+  "content": {
+    "introduction": "Expand your vocabulary for discussing hobbies, leisure activities, and how you spend your free time in Dutch — great for social conversations and making friends.",
+    "exercises": [
+      {
+        "id": "dutch-b1-071-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'gezellig' mean?",
+        "options": [
+          "boring",
+          "cosy/convivial",
+          "expensive",
+          "traditional"
+        ],
+        "correctAnswer": "cosy/convivial",
+        "explanation": "'Gezellig' is a uniquely Dutch concept meaning cosy, convivial, or pleasant. Untranslatable but essential!"
+      },
+      {
+        "id": "dutch-b1-071-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'teleurgesteld' mean?",
+        "options": [
+          "excited",
+          "disappointed",
+          "relieved",
+          "confused"
+        ],
+        "correctAnswer": "disappointed",
+        "explanation": "'Teleurgesteld' means disappointed. 'Ik ben teleurgesteld in het resultaat' = I am disappointed in the result."
+      },
+      {
+        "id": "dutch-b1-071-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'proud'?",
+        "options": [
+          "trots",
+          "boos",
+          "bang",
+          "blij"
+        ],
+        "correctAnswer": "trots",
+        "explanation": "'Trots' means proud. 'Ik ben trots op je' = I am proud of you. 'Trots zijn op' = to be proud of."
+      },
+      {
+        "id": "dutch-b1-071-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'de vakantiedagen' mean?",
+        "options": [
+          "sick days",
+          "holiday days",
+          "working days",
+          "weekends"
+        ],
+        "correctAnswer": "holiday days",
+        "explanation": "'De vakantiedagen' means holiday/vacation days. Dutch employees typically get 20-25 vakantiedagen per year."
+      },
+      {
+        "id": "dutch-b1-071-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'de magnetron' mean?",
+        "options": [
+          "the oven",
+          "the microwave",
+          "the fridge",
+          "the dishwasher"
+        ],
+        "correctAnswer": "the microwave",
+        "explanation": "'De magnetron' means the microwave. 'In de magnetron opwarmen' = to heat up in the microwave."
+      },
+      {
+        "id": "dutch-b1-071-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'de zoekmachine' mean?",
+        "options": [
+          "the social media",
+          "the search engine",
+          "the website",
+          "the browser"
+        ],
+        "correctAnswer": "the search engine",
+        "explanation": "'De zoekmachine' means the search engine. 'Zoek' = search, 'machine' = machine. Google is the most used one."
+      },
+      {
+        "id": "dutch-b1-071-ex-07",
+        "type": "multiple_choice",
+        "prompt": "What does 'de luchtvervuiling' mean?",
+        "options": [
+          "water pollution",
+          "air pollution",
+          "noise pollution",
+          "light pollution"
+        ],
+        "correctAnswer": "air pollution",
+        "explanation": "'De luchtvervuiling' means air pollution. 'Lucht' = air, 'vervuiling' = pollution. A concern in Dutch cities."
+      },
+      {
+        "id": "dutch-b1-071-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
+        "correctAnswer": "architectuur",
+        "explanation": "'De architectuur' = the architecture. 'Heel modern' = very modern. The Netherlands has innovative architecture."
+      },
+      {
+        "id": "dutch-b1-071-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "De _____ van het concert begint om acht uur. (The show starts at eight o'clock.)",
+        "correctAnswer": "voorstelling",
+        "explanation": "'De voorstelling' = the performance/show. 'Beginnen om' = to start at. Used for concerts and theatre."
+      },
+      {
+        "id": "dutch-b1-071-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "De _____ is elke dinsdag en vrijdag. (The market is every Tuesday and Friday.)",
+        "correctAnswer": "markt",
+        "explanation": "'De markt' = the market. Many Dutch cities have weekly outdoor markets for fresh produce."
+      },
+      {
+        "id": "dutch-b1-071-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "De _____ van de vergadering is gewijzigd. (The time of the meeting has been changed.)",
+        "correctAnswer": "tijd",
+        "explanation": "'De tijd' = the time. 'Gewijzigd' = changed. 'De vergadering' = the meeting."
+      },
+      {
+        "id": "dutch-b1-071-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Het _____ in Nederland is gematigd. (The climate in the Netherlands is temperate.)",
+        "correctAnswer": "klimaat",
+        "explanation": "'Het klimaat' = the climate. 'Gematigd' = temperate. Known for mild temperatures and frequent rain."
+      },
+      {
+        "id": "dutch-b1-071-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The children are playing outside because the weather is nice.'",
+        "correctAnswer": "De kinderen spelen buiten omdat het mooi weer is.",
+        "explanation": "'Buiten spelen' = to play outside. 'Omdat' = because (subordinating). Verb at end in subordinate clause."
+      },
+      {
+        "id": "dutch-b1-071-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Can you help me with my homework?'",
+        "correctAnswer": "Kun je mij helpen met mijn huiswerk?",
+        "explanation": "'Kunnen' = can. 'Helpen met' = to help with. 'Huiswerk' = homework. Question: verb first."
+      },
+      {
+        "id": "dutch-b1-071-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I think that he is right.'",
+        "correctAnswer": "Ik denk dat hij gelijk heeft.",
+        "explanation": "'Denken dat' = to think that. 'Gelijk hebben' = to be right. 'Heeft' goes to end in subordinate clause."
+      },
+      {
+        "id": "dutch-b1-071-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'They moved to Amsterdam last month.'",
+        "correctAnswer": "Zij zijn vorige maand naar Amsterdam verhuisd.",
+        "explanation": "'Verhuizen' = to move (house). Takes 'zijn'. Past participle: 'verhuisd'. 'Vorige maand' = last month."
+      },
+      {
+        "id": "dutch-b1-071-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I am looking for a job in marketing.'",
+        "correctAnswer": "Ik zoek een baan in de marketing.",
+        "explanation": "'Zoeken' = to look for. 'Een baan' = a job. 'In de marketing' = in marketing."
+      },
+      {
+        "id": "dutch-b1-071-ex-18",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The meeting has been postponed to next week.'",
+        "correctAnswer": "De vergadering is uitgesteld naar volgende week.",
+        "explanation": "'Uitstellen' = to postpone. Passive: 'is uitgesteld'. 'Volgende week' = next week."
+      },
+      {
+        "id": "dutch-b1-071-ex-19",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She speaks three languages fluently.'",
+        "correctAnswer": "Zij spreekt drie talen vloeiend.",
+        "explanation": "'Spreken' = to speak. 'Talen' = languages. 'Vloeiend' = fluently. Multilingualism is common."
+      },
+      {
+        "id": "dutch-b1-071-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'He has lived in Utrecht for five years.'",
+        "options": [
+          "Hij",
+          "woont",
+          "al",
+          "vijf",
+          "jaar",
+          "in",
+          "Utrecht"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "woont",
+          "al",
+          "vijf",
+          "jaar",
+          "in",
+          "Utrecht"
+        ],
+        "explanation": "'Al vijf jaar' = for five years already. Dutch uses present tense with 'al' for ongoing situations."
+      },
+      {
+        "id": "dutch-b1-071-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'We are going to the cinema this evening.'",
+        "options": [
+          "Wij",
+          "gaan",
+          "vanavond",
+          "naar",
+          "de",
+          "bioscoop"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "gaan",
+          "vanavond",
+          "naar",
+          "de",
+          "bioscoop"
+        ],
+        "explanation": "'Naar de bioscoop gaan' = to go to the cinema. 'Vanavond' = this evening."
+      },
+      {
+        "id": "dutch-b1-071-ex-22",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'She has to work overtime today.'",
+        "options": [
+          "Zij",
+          "moet",
+          "vandaag",
+          "overwerken"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "moet",
+          "vandaag",
+          "overwerken"
+        ],
+        "explanation": "'Overwerken' = to work overtime. 'Vandaag' = today. Infinitive at end after modal."
+      },
+      {
+        "id": "dutch-b1-071-ex-23",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The children have already done their homework.'",
+        "options": [
+          "De",
+          "kinderen",
+          "hebben",
+          "hun",
+          "huiswerk",
+          "al",
+          "gemaakt"
+        ],
+        "correctAnswer": [
+          "De",
+          "kinderen",
+          "hebben",
+          "hun",
+          "huiswerk",
+          "al",
+          "gemaakt"
+        ],
+        "explanation": "'Huiswerk maken' = to do homework. 'Al' = already. Perfect tense: 'hebben gemaakt'."
+      },
+      {
+        "id": "dutch-b1-071-ex-24",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Can you tell me where the station is?'",
+        "options": [
+          "Kun",
+          "je",
+          "mij",
+          "vertellen",
+          "waar",
+          "het",
+          "station",
+          "is"
+        ],
+        "correctAnswer": [
+          "Kun",
+          "je",
+          "mij",
+          "vertellen",
+          "waar",
+          "het",
+          "station",
+          "is"
+        ],
+        "explanation": "Indirect question: 'waar het station is' — verb at end. 'Vertellen' = to tell."
+      },
+      {
+        "id": "dutch-b1-071-ex-25",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I would like to order a coffee with milk.'",
+        "options": [
+          "Ik",
+          "wil",
+          "graag",
+          "een",
+          "koffie",
+          "met",
+          "melk",
+          "bestellen"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "wil",
+          "graag",
+          "een",
+          "koffie",
+          "met",
+          "melk",
+          "bestellen"
+        ],
+        "explanation": "'Bestellen' = to order. 'Koffie met melk' = coffee with milk. Polite ordering."
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "tuinieren",
+        "note": "Gardening — working in the garden as a hobby. 'Ik vind tuinieren ontspannend' = I find gardening relaxing.",
+        "relatedWords": [
+          "de tuin",
+          "de plant"
+        ]
+      },
+      {
+        "word": "knutselen",
+        "note": "To do crafts or make things by hand. 'De kinderen knutselen op school' = the children do crafts at school.",
+        "relatedWords": [
+          "het knutselwerk",
+          "de schaar"
+        ]
+      },
+      {
+        "word": "de puzzel",
+        "note": "A puzzle — jigsaw or crossword. 'Een puzzel maken' = to do a puzzle. Popular Dutch pastime.",
+        "relatedWords": [
+          "de kruiswoordpuzzel",
+          "de sudoku"
+        ]
+      },
+      {
+        "word": "wandelen",
+        "note": "To walk or hike for pleasure. 'Wij gaan in het weekend wandelen' = we go walking on the weekend.",
+        "relatedWords": [
+          "de wandeling",
+          "het pad"
+        ]
+      },
+      {
+        "word": "verzamelen",
+        "note": "To collect things as a hobby. 'Hij verzamelt postzegels' = he collects stamps.",
+        "relatedWords": [
+          "de verzameling",
+          "het voorwerp"
+        ]
+      }
+    ]
+  }
+}

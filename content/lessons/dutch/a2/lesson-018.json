@@ -1,0 +1,243 @@
+{
+  "id": "dutch-a2-lesson-018",
+  "tier": "A2",
+  "sequence": 18,
+  "type": "conversation",
+  "languageCode": "dutch",
+  "title": "Conversation: Asking for Directions",
+  "content": {
+    "introduction": "In this lesson you will practise asking for and giving directions in Dutch. You will learn useful phrases for navigating streets, finding landmarks, and understanding common directional vocabulary.",
+    "exercises": [
+      {
+        "id": "dutch-a2-018-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'duur' mean?",
+        "options": [
+          "Cheap",
+          "Free",
+          "Expensive",
+          "New"
+        ],
+        "correctAnswer": "Expensive",
+        "explanation": "'Duur' means expensive. The opposite is goedkoop (cheap)."
+      },
+      {
+        "id": "dutch-a2-018-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'friend' in Dutch?",
+        "options": [
+          "vriend",
+          "broer",
+          "buur",
+          "leraar"
+        ],
+        "correctAnswer": "vriend",
+        "explanation": "'Vriend' means friend (male). The female form is vriendin."
+      },
+      {
+        "id": "dutch-a2-018-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What is 'stad' in English?",
+        "options": [
+          "Village",
+          "Country",
+          "City",
+          "Street"
+        ],
+        "correctAnswer": "City",
+        "explanation": "'Stad' means city. De stad uses the common article de. Amsterdam is the largest stad."
+      },
+      {
+        "id": "dutch-a2-018-ex-04",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to sleep' in Dutch?",
+        "options": [
+          "eten",
+          "werken",
+          "slapen",
+          "lopen"
+        ],
+        "correctAnswer": "slapen",
+        "explanation": "'Slapen' means to sleep. Ik slaap, jij slaapt, hij slaapt."
+      },
+      {
+        "id": "dutch-a2-018-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'nieuw' mean?",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Small"
+        ],
+        "correctAnswer": "New",
+        "explanation": "'Nieuw' means new. The opposite is oud (old)."
+      },
+      {
+        "id": "dutch-a2-018-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'street' in Dutch?",
+        "options": [
+          "straat",
+          "plein",
+          "brug",
+          "gracht"
+        ],
+        "correctAnswer": "straat",
+        "explanation": "'Straat' means street. De straat uses the common article de."
+      },
+      {
+        "id": "dutch-a2-018-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Wij gaan naar het _____' (beach)",
+        "correctAnswer": "strand",
+        "explanation": "The answer is 'strand' (beach). 'Wij gaan naar het strand' means 'We go to the beach'."
+      },
+      {
+        "id": "dutch-a2-018-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Zij werkt als _____' (nurse)",
+        "correctAnswer": "verpleegkundige",
+        "explanation": "The answer is 'verpleegkundige' (nurse). 'Zij werkt als verpleegkundige' means 'She works as a nurse'."
+      },
+      {
+        "id": "dutch-a2-018-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De winter is _____ in Nederland' (cold)",
+        "correctAnswer": "koud",
+        "explanation": "The answer is 'koud' (cold). 'De winter is koud in Nederland' means 'Winter is cold in the Netherlands'."
+      },
+      {
+        "id": "dutch-a2-018-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Ik betaal met mijn _____' (debit card)",
+        "correctAnswer": "pinpas",
+        "explanation": "The answer is 'pinpas' (debit card). 'Ik betaal met mijn pinpas' means 'I pay with my debit card'."
+      },
+      {
+        "id": "dutch-a2-018-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Het kind speelt in het _____' (park)",
+        "correctAnswer": "park",
+        "explanation": "The answer is 'park' (park). 'Het kind speelt in het park' means 'The child plays in the park'."
+      },
+      {
+        "id": "dutch-a2-018-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Wij drinken _____ na het eten' (tea)",
+        "correctAnswer": "thee",
+        "explanation": "The answer is 'thee' (tea). 'Wij drinken thee na het eten' means 'We drink tea after eating'."
+      },
+      {
+        "id": "dutch-a2-018-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He works at the office'",
+        "correctAnswer": "Hij werkt op kantoor",
+        "explanation": "'He works at the office' in Dutch is 'Hij werkt op kantoor'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-018-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The children play outside'",
+        "correctAnswer": "De kinderen spelen buiten",
+        "explanation": "'The children play outside' in Dutch is 'De kinderen spelen buiten'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-018-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I drink coffee in the morning'",
+        "correctAnswer": "Ik drink koffie in de ochtend",
+        "explanation": "'I drink coffee in the morning' in Dutch is 'Ik drink koffie in de ochtend'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-018-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She cooks dinner'",
+        "correctAnswer": "Zij kookt het avondeten",
+        "explanation": "'She cooks dinner' in Dutch is 'Zij kookt het avondeten'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-018-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'The flowers are very beautiful'",
+        "options": [
+          "zijn",
+          "De",
+          "bloemen",
+          "heel",
+          "mooi"
+        ],
+        "correctAnswer": [
+          "De",
+          "bloemen",
+          "zijn",
+          "heel",
+          "mooi"
+        ],
+        "explanation": "'De bloemen zijn heel mooi' means 'The flowers are very beautiful'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-018-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'I go to the market tomorrow'",
+        "options": [
+          "markt",
+          "naar",
+          "de",
+          "Ik",
+          "ga",
+          "morgen"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "ga",
+          "morgen",
+          "naar",
+          "de",
+          "markt"
+        ],
+        "explanation": "'Ik ga morgen naar de markt' means 'I go to the market tomorrow'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-018-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'He swims every Saturday'",
+        "options": [
+          "zaterdag",
+          "zwemt",
+          "Hij",
+          "elke"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "zwemt",
+          "elke",
+          "zaterdag"
+        ],
+        "explanation": "'Hij zwemt elke zaterdag' means 'He swims every Saturday'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-018-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'The cat sleeps on the couch'",
+        "options": [
+          "slaapt",
+          "De",
+          "bank",
+          "op",
+          "kat",
+          "de"
+        ],
+        "correctAnswer": [
+          "De",
+          "kat",
+          "slaapt",
+          "op",
+          "de",
+          "bank"
+        ],
+        "explanation": "'De kat slaapt op de bank' means 'The cat sleeps on the couch'. This is a common conversational pattern in Dutch."
+      }
+    ]
+  }
+}

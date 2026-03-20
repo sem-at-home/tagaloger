@@ -1,0 +1,247 @@
+{
+  "id": "dutch-a2-lesson-060",
+  "tier": "A2",
+  "sequence": 60,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Prepositions of Time",
+  "content": {
+    "introduction": "This lesson covers Dutch prepositions of time which tell you when something happens. Learning these prepositions helps you talk about schedules, make appointments, and discuss time-related topics in Dutch.",
+    "exercises": [
+      {
+        "id": "dutch-a2-060-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'huis' mean?",
+        "options": [
+          "House",
+          "Car",
+          "Tree",
+          "Dog"
+        ],
+        "correctAnswer": "House",
+        "explanation": "'Huis' means house in Dutch. Het huis uses the neuter article het."
+      },
+      {
+        "id": "dutch-a2-060-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to eat' in Dutch?",
+        "options": [
+          "drinken",
+          "eten",
+          "slapen",
+          "lopen"
+        ],
+        "correctAnswer": "eten",
+        "explanation": "'Eten' means to eat. It is a regular verb: ik eet, jij eet, hij eet."
+      },
+      {
+        "id": "dutch-a2-060-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What is 'school' in Dutch?",
+        "options": [
+          "School",
+          "Werk",
+          "Huis",
+          "Winkel"
+        ],
+        "correctAnswer": "School",
+        "explanation": "'School' is the same in Dutch and English. De school uses the common article de."
+      },
+      {
+        "id": "dutch-a2-060-ex-04",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'big' in Dutch?",
+        "options": [
+          "klein",
+          "groot",
+          "lang",
+          "kort"
+        ],
+        "correctAnswer": "groot",
+        "explanation": "'Groot' means big or large. The opposite is klein (small)."
+      },
+      {
+        "id": "dutch-a2-060-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'mooi' mean?",
+        "options": [
+          "Ugly",
+          "Small",
+          "Beautiful",
+          "Fast"
+        ],
+        "correctAnswer": "Beautiful",
+        "explanation": "'Mooi' means beautiful or nice. It is commonly used to describe weather, people, and objects."
+      },
+      {
+        "id": "dutch-a2-060-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'water' in Dutch?",
+        "options": [
+          "melk",
+          "sap",
+          "water",
+          "bier"
+        ],
+        "correctAnswer": "water",
+        "explanation": "'Water' is the same word in Dutch and English though the pronunciation differs slightly."
+      },
+      {
+        "id": "dutch-a2-060-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ik ga naar de _____' (shop)",
+        "correctAnswer": "winkel",
+        "explanation": "The correct answer is 'winkel' which means shop. Ik ga naar de winkel means 'I go to the shop'."
+      },
+      {
+        "id": "dutch-a2-060-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Zij leest een _____' (book)",
+        "correctAnswer": "boek",
+        "explanation": "The correct answer is 'boek' which means book. Zij leest een boek means 'She reads a book'."
+      },
+      {
+        "id": "dutch-a2-060-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Wij _____ in Amsterdam' (live)",
+        "correctAnswer": "wonen",
+        "explanation": "The correct answer is 'wonen' which means live. Wij wonen in Amsterdam means 'We live in Amsterdam'."
+      },
+      {
+        "id": "dutch-a2-060-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Hij werkt op _____' (office)",
+        "correctAnswer": "kantoor",
+        "explanation": "The correct answer is 'kantoor' which means office. Hij werkt op kantoor means 'He works at the office'."
+      },
+      {
+        "id": "dutch-a2-060-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'De kinderen spelen _____' (outside)",
+        "correctAnswer": "buiten",
+        "explanation": "The correct answer is 'buiten' which means outside. De kinderen spelen buiten means 'The children play outside'."
+      },
+      {
+        "id": "dutch-a2-060-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ik drink _____ in de ochtend' (coffee)",
+        "correctAnswer": "koffie",
+        "explanation": "The correct answer is 'koffie' which means coffee. Ik drink koffie in de ochtend means 'I drink coffee in the morning'."
+      },
+      {
+        "id": "dutch-a2-060-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'De trein vertrekt om drie uur'",
+        "correctAnswer": "The train departs at three o'clock",
+        "explanation": "'De trein vertrekt om drie uur' translates to 'The train departs at three o'clock'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-060-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Mijn broer studeert in Leiden'",
+        "correctAnswer": "My brother studies in Leiden",
+        "explanation": "'Mijn broer studeert in Leiden' translates to 'My brother studies in Leiden'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-060-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Wij eten samen in een restaurant'",
+        "correctAnswer": "We eat together in a restaurant",
+        "explanation": "'Wij eten samen in een restaurant' translates to 'We eat together in a restaurant'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-060-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Zij spreekt drie talen'",
+        "correctAnswer": "She speaks three languages",
+        "explanation": "'Zij spreekt drie talen' translates to 'She speaks three languages'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-060-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'I drink coffee in the morning'",
+        "options": [
+          "Ik",
+          "de",
+          "drink",
+          "in",
+          "koffie",
+          "ochtend"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "drink",
+          "koffie",
+          "in",
+          "de",
+          "ochtend"
+        ],
+        "explanation": "'Ik drink koffie in de ochtend' means 'I drink coffee in the morning'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-060-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'She cooks dinner'",
+        "options": [
+          "avondeten",
+          "kookt",
+          "Zij",
+          "het"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "kookt",
+          "het",
+          "avondeten"
+        ],
+        "explanation": "'Zij kookt het avondeten' means 'She cooks dinner'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-060-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'We cycle to school'",
+        "options": [
+          "fietsen",
+          "naar",
+          "Wij",
+          "school"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "fietsen",
+          "naar",
+          "school"
+        ],
+        "explanation": "'Wij fietsen naar school' means 'We cycle to school'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-060-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'The weather is nice today'",
+        "options": [
+          "vandaag",
+          "mooi",
+          "weer",
+          "Het",
+          "is"
+        ],
+        "correctAnswer": [
+          "Het",
+          "weer",
+          "is",
+          "mooi",
+          "vandaag"
+        ],
+        "explanation": "'Het weer is mooi vandaag' means 'The weather is nice today'. The verb takes the second position in Dutch main clauses."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Dutch prepositions of time indicate when something happens. Common ones: om (at, for clock times), op (on, for days), in (in, for months/seasons/years), voor (before), na (after), tijdens (during), sinds (since).",
+    "examples": [
+      "Om drie uur (At three o'clock) — clock time",
+      "Op maandag (On Monday) — day of week",
+      "In de zomer (In the summer) — season"
+    ]
+  }
+}

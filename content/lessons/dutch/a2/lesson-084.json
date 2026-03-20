@@ -1,0 +1,247 @@
+{
+  "id": "dutch-a2-lesson-084",
+  "tier": "A2",
+  "sequence": 84,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Plural Noun Forms",
+  "content": {
+    "introduction": "This lesson teaches you how to form plural nouns in Dutch. Most Dutch nouns add -en or -s to become plural but there are important spelling rules and exceptions that you need to learn.",
+    "exercises": [
+      {
+        "id": "dutch-a2-084-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'nieuw' mean?",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Small"
+        ],
+        "correctAnswer": "New",
+        "explanation": "'Nieuw' means new. The opposite is oud (old)."
+      },
+      {
+        "id": "dutch-a2-084-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'street' in Dutch?",
+        "options": [
+          "straat",
+          "plein",
+          "brug",
+          "gracht"
+        ],
+        "correctAnswer": "straat",
+        "explanation": "'Straat' means street. De straat uses the common article de."
+      },
+      {
+        "id": "dutch-a2-084-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What is 'ziekenhuis' in English?",
+        "options": [
+          "School",
+          "Hospital",
+          "Library",
+          "Museum"
+        ],
+        "correctAnswer": "Hospital",
+        "explanation": "'Ziekenhuis' means hospital. It is a compound word: ziek (sick) + huis (house)."
+      },
+      {
+        "id": "dutch-a2-084-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'huis' mean?",
+        "options": [
+          "House",
+          "Car",
+          "Tree",
+          "Dog"
+        ],
+        "correctAnswer": "House",
+        "explanation": "'Huis' means house in Dutch. Het huis uses the neuter article het."
+      },
+      {
+        "id": "dutch-a2-084-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to eat' in Dutch?",
+        "options": [
+          "drinken",
+          "eten",
+          "slapen",
+          "lopen"
+        ],
+        "correctAnswer": "eten",
+        "explanation": "'Eten' means to eat. It is a regular verb: ik eet, jij eet, hij eet."
+      },
+      {
+        "id": "dutch-a2-084-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What is 'school' in Dutch?",
+        "options": [
+          "School",
+          "Werk",
+          "Huis",
+          "Winkel"
+        ],
+        "correctAnswer": "School",
+        "explanation": "'School' is the same in Dutch and English. De school uses the common article de."
+      },
+      {
+        "id": "dutch-a2-084-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Wij hebben een grote _____' (garden)",
+        "correctAnswer": "tuin",
+        "explanation": "The correct answer is 'tuin' which means garden. Wij hebben een grote tuin means 'We have a big garden'."
+      },
+      {
+        "id": "dutch-a2-084-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Zij koopt nieuwe _____' (shoes)",
+        "correctAnswer": "schoenen",
+        "explanation": "The correct answer is 'schoenen' which means shoes. Zij koopt nieuwe schoenen means 'She buys new shoes'."
+      },
+      {
+        "id": "dutch-a2-084-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Het _____ is open vandaag' (museum)",
+        "correctAnswer": "museum",
+        "explanation": "The correct answer is 'museum' which means museum. Het museum is open vandaag means 'The museum is open today'."
+      },
+      {
+        "id": "dutch-a2-084-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ik leer _____ op school' (Dutch)",
+        "correctAnswer": "Nederlands",
+        "explanation": "The correct answer is 'Nederlands' which means Dutch. Ik leer Nederlands op school means 'I learn Dutch at school'."
+      },
+      {
+        "id": "dutch-a2-084-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'De bus komt over vijf _____' (minutes)",
+        "correctAnswer": "minuten",
+        "explanation": "The correct answer is 'minuten' which means minutes. De bus komt over vijf minuten means 'The bus comes in five minutes'."
+      },
+      {
+        "id": "dutch-a2-084-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Hij speelt _____ in een band' (guitar)",
+        "correctAnswer": "gitaar",
+        "explanation": "The correct answer is 'gitaar' which means guitar. Hij speelt gitaar in een band means 'He plays guitar in a band'."
+      },
+      {
+        "id": "dutch-a2-084-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'De bus komt over vijf minuten'",
+        "correctAnswer": "The bus comes in five minutes",
+        "explanation": "'De bus komt over vijf minuten' translates to 'The bus comes in five minutes'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-084-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Hij speelt gitaar in een band'",
+        "correctAnswer": "He plays guitar in a band",
+        "explanation": "'Hij speelt gitaar in een band' translates to 'He plays guitar in a band'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-084-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Wij gaan naar het strand'",
+        "correctAnswer": "We go to the beach",
+        "explanation": "'Wij gaan naar het strand' translates to 'We go to the beach'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-084-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Zij werkt als verpleegkundige'",
+        "correctAnswer": "She works as a nurse",
+        "explanation": "'Zij werkt als verpleegkundige' translates to 'She works as a nurse'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-084-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'We drink tea after eating'",
+        "options": [
+          "het",
+          "Wij",
+          "eten",
+          "drinken",
+          "na",
+          "thee"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "drinken",
+          "thee",
+          "na",
+          "het",
+          "eten"
+        ],
+        "explanation": "'Wij drinken thee na het eten' means 'We drink tea after eating'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-084-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'I go to the shop'",
+        "options": [
+          "winkel",
+          "ga",
+          "de",
+          "Ik",
+          "naar"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "ga",
+          "naar",
+          "de",
+          "winkel"
+        ],
+        "explanation": "'Ik ga naar de winkel' means 'I go to the shop'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-084-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'She reads a book'",
+        "options": [
+          "een",
+          "boek",
+          "leest",
+          "Zij"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "leest",
+          "een",
+          "boek"
+        ],
+        "explanation": "'Zij leest een boek' means 'She reads a book'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-084-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'We live in Amsterdam'",
+        "options": [
+          "Amsterdam",
+          "wonen",
+          "Wij",
+          "in"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "wonen",
+          "in",
+          "Amsterdam"
+        ],
+        "explanation": "'Wij wonen in Amsterdam' means 'We live in Amsterdam'. The verb takes the second position in Dutch main clauses."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Dutch plural nouns are formed by adding -en or -s to the singular. Most nouns take -en. Nouns ending in -el, -em, -en, -er, -je take -s. Some nouns have irregular plurals or spelling changes in the plural form.",
+    "examples": [
+      "Boek becomes boeken (books) — standard -en",
+      "Tafel becomes tafels (tables) — ends in -el takes -s",
+      "Kind becomes kinderen (children) — irregular plural"
+    ]
+  }
+}

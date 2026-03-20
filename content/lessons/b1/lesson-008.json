@@ -5,7 +5,7 @@
   "type": "reading",
   "title": "Reading: A News Article About Filipino Festivals",
   "content": {
-    "introduction": "Read this short news article about Filipino festivals. Notice the use of aspect markers and conjunctions to describe events.",
+    "introduction": "Read this short news article about Filipino festivals. Notice the use of aspect markers and conjunctions to describe events. Filipino festivals are an important part of the country's rich cultural heritage.",
     "exercises": [
       {
         "id": "b1-008-ex-01",
@@ -24,12 +24,7 @@
         "id": "b1-008-ex-02",
         "type": "multiple_choice",
         "prompt": "When is the Sinulog festival held?",
-        "options": [
-          "Every December",
-          "Every January",
-          "Every June",
-          "Every March"
-        ],
+        "options": ["Every December", "Every January", "Every June", "Every March"],
         "correctAnswer": "Every January",
         "explanation": "The article says 'Ginaganap ito tuwing Enero' — It is held every January. 'Enero' is January (from Spanish)."
       },
@@ -54,6 +49,118 @@
         "options": ["pinakamalaking", "Isa", "ito", "sa", "Pilipinas", "sa", "mga", "pista", "ng"],
         "correctAnswer": ["Isa", "ito", "sa", "mga", "pinakamalaking", "pista", "sa", "Pilipinas"],
         "explanation": "'Isa ito sa mga pinakamalaking pista sa Pilipinas' means 'This is one of the biggest festivals in the Philippines.' 'Pinaka-' is the superlative prefix meaning 'most'."
+      },
+      {
+        "id": "b1-008-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'pagpupugay' mean as used in the article?",
+        "options": ["Celebration", "Tribute/homage", "Prayer", "Offering"],
+        "correctAnswer": "Tribute/homage",
+        "explanation": "'Pagpupugay' means tribute or homage. The article uses it in 'bilang pagpupugay sa Santo Niño' — as a tribute to the Santo Niño. 'Bilang' means as/in the role of."
+      },
+      {
+        "id": "b1-008-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang mga mananayaw ay nagsusuot ng _____ na kasuotan.' (The dancers wear colorful costumes.)",
+        "correctAnswer": "makulay",
+        "explanation": "'Makulay' means colorful (from 'kulay' meaning color). 'Nagsusuot' is ongoing aspect of 'magsuot' (to wear). 'Kasuotan' means costume or clothing."
+      },
+      {
+        "id": "b1-008-ex-08",
+        "type": "translation",
+        "prompt": "Translate to English: 'Naging kilala ang Cebu sa buong mundo bilang isang lungsod ng kultura.'",
+        "correctAnswer": "Cebu became known throughout the world as a city of culture.",
+        "explanation": "'Naging kilala' means became known (completed aspect). 'Sa buong mundo' means throughout the world. 'Bilang' means as. 'Lungsod ng kultura' means city of culture."
+      },
+      {
+        "id": "b1-008-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'prusisyon' mean?",
+        "options": ["Street party", "Procession", "Competition", "Parade float"],
+        "correctAnswer": "Procession",
+        "explanation": "'Prusisyon' comes from Spanish 'procesión' and means procession — a formal march or parade, often religious in nature. It is a key part of many Filipino festivals."
+      },
+      {
+        "id": "b1-008-ex-10",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The dancers dance to the rhythm of the drums.'",
+        "options": ["sa", "sumasayaw", "tambol", "Ang", "ritmo", "ng", "mga", "mananayaw"],
+        "correctAnswer": ["Ang", "mga", "mananayaw", "ay", "sumasayaw", "sa", "ritmo", "ng", "tambol"],
+        "explanation": "'Ang mga mananayaw ay sumasayaw sa ritmo ng tambol' means 'The dancers dance to the rhythm of the drums.' 'Sumasayaw' is ongoing aspect of 'sumayaw' (to dance). 'Tambol' means drum."
+      },
+      {
+        "id": "b1-008-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang Sinulog ay ginaganap sa lungsod ng _____.' (The Sinulog is held in the city of Cebu.)",
+        "correctAnswer": "Cebu",
+        "explanation": "The article clearly states 'Ginaganap ito tuwing Enero sa lungsod ng Cebu' — It is held every January in the city of Cebu. 'Lungsod' means city."
+      },
+      {
+        "id": "b1-008-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kasama sa pagdiriwang ang mga sayaw sa kalye at mga prusisyon.'",
+        "correctAnswer": "The celebration includes street dances and processions.",
+        "explanation": "'Kasama sa pagdiriwang' means included in the celebration. 'Mga sayaw sa kalye' means street dances. 'Mga prusisyon' means processions. 'At' means and."
+      },
+      {
+        "id": "b1-008-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'mananayaw' mean?",
+        "options": ["Singer", "Dancer", "Musician", "Performer"],
+        "correctAnswer": "Dancer",
+        "explanation": "'Mananayaw' means dancer. It is formed with the 'mana-' prefix indicating a person who does something habitually: 'sayaw' (dance) → 'mananayaw' (dancer). Similarly, 'mang-aawit' means singer."
+      },
+      {
+        "id": "b1-008-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang Sinulog ay isa sa mga pinakamalaking _____ sa Pilipinas.' (The Sinulog is one of the biggest festivals in the Philippines.)",
+        "correctAnswer": "pista",
+        "explanation": "'Pista' means festival or feast (from Spanish 'fiesta'). 'Pinakamalaking' means biggest (superlative of 'malaki'). This is a key vocabulary word from the article."
+      },
+      {
+        "id": "b1-008-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Tourists from different parts of the world visit Cebu.'",
+        "options": ["mundo", "Bumibisita", "iba't", "sa", "turista", "ibang", "Cebu", "mula", "sa", "panig", "ng", "ang"],
+        "correctAnswer": ["Ang", "mga", "turista", "mula", "sa", "iba't", "ibang", "panig", "ng", "mundo", "ay", "bumibisita", "sa", "Cebu"],
+        "explanation": "'Ang mga turista mula sa iba't ibang panig ng mundo ay bumibisita sa Cebu' — Tourists from different parts of the world visit Cebu. 'Iba't ibang panig' means different parts/corners."
+      },
+      {
+        "id": "b1-008-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Dahil sa Sinulog, naging kilala ang Cebu sa buong mundo.'",
+        "correctAnswer": "Because of Sinulog, Cebu became known throughout the world.",
+        "explanation": "'Dahil sa' means because of. 'Naging kilala' means became known (completed aspect of 'maging kilala'). 'Sa buong mundo' means throughout the world."
+      },
+      {
+        "id": "b1-008-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'kasuotan' mean?",
+        "options": ["Music", "Costume/clothing", "Decoration", "Food"],
+        "correctAnswer": "Costume/clothing",
+        "explanation": "'Kasuotan' means costume or clothing (from 'suot' meaning to wear). In the context of festivals, it refers to the colorful traditional costumes worn by performers."
+      },
+      {
+        "id": "b1-008-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang Sinulog ay ipinagdiriwang bilang _____ sa Santo Niño.' (The Sinulog is celebrated as a tribute to the Santo Niño.)",
+        "correctAnswer": "pagpupugay",
+        "explanation": "'Pagpupugay' means tribute or homage. 'Ipinagdiriwang' is completed aspect of 'ipagdiwang' (to celebrate). 'Bilang' means as. This is the central meaning of the Sinulog festival."
+      },
+      {
+        "id": "b1-008-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The festival is held every January in Cebu.'",
+        "options": ["Enero", "Ginaganap", "tuwing", "ang", "Cebu", "pista", "sa"],
+        "correctAnswer": ["Ginaganap", "ang", "pista", "tuwing", "Enero", "sa", "Cebu"],
+        "explanation": "'Ginaganap ang pista tuwing Enero sa Cebu' means 'The festival is held every January in Cebu.' 'Ginaganap' is ongoing aspect of 'ganapan' (to hold/conduct). 'Tuwing' means every."
+      },
+      {
+        "id": "b1-008-ex-20",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang Sinulog ay isa sa mga pinakamalaking pista sa Pilipinas.'",
+        "correctAnswer": "The Sinulog is one of the biggest festivals in the Philippines.",
+        "explanation": "'Isa sa mga' means one of the. 'Pinakamalaking' means biggest (pinaka- superlative + malaki + -ng ligature). 'Pista' means festival. 'Sa Pilipinas' means in the Philippines."
       }
     ]
   },

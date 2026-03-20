@@ -1,0 +1,235 @@
+{
+  "id": "dutch-a2-lesson-026",
+  "tier": "A2",
+  "sequence": 26,
+  "type": "conversation",
+  "languageCode": "dutch",
+  "title": "Conversation: At the Hotel",
+  "content": {
+    "introduction": "In this lesson you will practise hotel conversations in Dutch. You will learn how to check in, ask about facilities, request room service, and handle common situations during your hotel stay.",
+    "exercises": [
+      {
+        "id": "dutch-a2-026-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to eat' in Dutch?",
+        "options": [
+          "drinken",
+          "eten",
+          "slapen",
+          "lopen"
+        ],
+        "correctAnswer": "eten",
+        "explanation": "'Eten' means to eat. It is a regular verb: ik eet, jij eet, hij eet."
+      },
+      {
+        "id": "dutch-a2-026-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is 'school' in Dutch?",
+        "options": [
+          "School",
+          "Werk",
+          "Huis",
+          "Winkel"
+        ],
+        "correctAnswer": "School",
+        "explanation": "'School' is the same in Dutch and English. De school uses the common article de."
+      },
+      {
+        "id": "dutch-a2-026-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'big' in Dutch?",
+        "options": [
+          "klein",
+          "groot",
+          "lang",
+          "kort"
+        ],
+        "correctAnswer": "groot",
+        "explanation": "'Groot' means big or large. The opposite is klein (small)."
+      },
+      {
+        "id": "dutch-a2-026-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'mooi' mean?",
+        "options": [
+          "Ugly",
+          "Small",
+          "Beautiful",
+          "Fast"
+        ],
+        "correctAnswer": "Beautiful",
+        "explanation": "'Mooi' means beautiful or nice. It is commonly used to describe weather, people, and objects."
+      },
+      {
+        "id": "dutch-a2-026-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'water' in Dutch?",
+        "options": [
+          "melk",
+          "sap",
+          "water",
+          "bier"
+        ],
+        "correctAnswer": "water",
+        "explanation": "'Water' is the same word in Dutch and English though the pronunciation differs slightly."
+      },
+      {
+        "id": "dutch-a2-026-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What is 'fiets' in English?",
+        "options": [
+          "Car",
+          "Bicycle",
+          "Train",
+          "Bus"
+        ],
+        "correctAnswer": "Bicycle",
+        "explanation": "'Fiets' means bicycle. The Netherlands has more bicycles than people."
+      },
+      {
+        "id": "dutch-a2-026-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Wij hebben een grote _____' (garden)",
+        "correctAnswer": "tuin",
+        "explanation": "The answer is 'tuin' (garden). 'Wij hebben een grote tuin' means 'We have a big garden'."
+      },
+      {
+        "id": "dutch-a2-026-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Zij koopt nieuwe _____' (shoes)",
+        "correctAnswer": "schoenen",
+        "explanation": "The answer is 'schoenen' (shoes). 'Zij koopt nieuwe schoenen' means 'She buys new shoes'."
+      },
+      {
+        "id": "dutch-a2-026-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Het _____ is open vandaag' (museum)",
+        "correctAnswer": "museum",
+        "explanation": "The answer is 'museum' (museum). 'Het museum is open vandaag' means 'The museum is open today'."
+      },
+      {
+        "id": "dutch-a2-026-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Ik leer _____ op school' (Dutch)",
+        "correctAnswer": "Nederlands",
+        "explanation": "The answer is 'Nederlands' (Dutch). 'Ik leer Nederlands op school' means 'I learn Dutch at school'."
+      },
+      {
+        "id": "dutch-a2-026-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De bus komt over vijf _____' (minutes)",
+        "correctAnswer": "minuten",
+        "explanation": "The answer is 'minuten' (minutes). 'De bus komt over vijf minuten' means 'The bus comes in five minutes'."
+      },
+      {
+        "id": "dutch-a2-026-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Hij speelt _____ in een band' (guitar)",
+        "correctAnswer": "gitaar",
+        "explanation": "The answer is 'gitaar' (guitar). 'Hij speelt gitaar in een band' means 'He plays guitar in a band'."
+      },
+      {
+        "id": "dutch-a2-026-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'My brother studies in Leiden'",
+        "correctAnswer": "Mijn broer studeert in Leiden",
+        "explanation": "'My brother studies in Leiden' in Dutch is 'Mijn broer studeert in Leiden'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-026-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We eat together in a restaurant'",
+        "correctAnswer": "Wij eten samen in een restaurant",
+        "explanation": "'We eat together in a restaurant' in Dutch is 'Wij eten samen in een restaurant'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-026-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She speaks three languages'",
+        "correctAnswer": "Zij spreekt drie talen",
+        "explanation": "'She speaks three languages' in Dutch is 'Zij spreekt drie talen'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-026-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The flowers are very beautiful'",
+        "correctAnswer": "De bloemen zijn heel mooi",
+        "explanation": "'The flowers are very beautiful' in Dutch is 'De bloemen zijn heel mooi'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-026-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'I go to the shop'",
+        "options": [
+          "winkel",
+          "naar",
+          "de",
+          "Ik",
+          "ga"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "ga",
+          "naar",
+          "de",
+          "winkel"
+        ],
+        "explanation": "'Ik ga naar de winkel' means 'I go to the shop'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-026-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'She reads a book'",
+        "options": [
+          "een",
+          "leest",
+          "Zij",
+          "boek"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "leest",
+          "een",
+          "boek"
+        ],
+        "explanation": "'Zij leest een boek' means 'She reads a book'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-026-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'We live in Amsterdam'",
+        "options": [
+          "in",
+          "wonen",
+          "Amsterdam",
+          "Wij"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "wonen",
+          "in",
+          "Amsterdam"
+        ],
+        "explanation": "'Wij wonen in Amsterdam' means 'We live in Amsterdam'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-026-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'He works at the office'",
+        "options": [
+          "werkt",
+          "kantoor",
+          "Hij",
+          "op"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "werkt",
+          "op",
+          "kantoor"
+        ],
+        "explanation": "'Hij werkt op kantoor' means 'He works at the office'. This is a common conversational pattern in Dutch."
+      }
+    ]
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "id": "a2-lesson-026",
+  "tier": "A2",
+  "sequence": 26,
+  "type": "conversation",
+  "title": "Making a Phone Call",
+  "content": {
+    "introduction": "Phone calls are an important part of daily communication in the Philippines. This lesson teaches you common Tagalog phrases for making and receiving phone calls and leaving messages.",
+    "exercises": [
+      {
+        "id": "a2-026-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'tumawag' mean in English?",
+        "explanation": "'tumawag' means to call. tatawagan kita means I will call you.",
+        "options": [
+          "message",
+          "number",
+          "to call",
+          "cellphone"
+        ],
+        "correctAnswer": "to call"
+      },
+      {
+        "id": "a2-026-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'cellphone': 'Ang _____ ay importante.'",
+        "explanation": "'cellphone' means cellphone in Tagalog. selpon is colloquial form.",
+        "correctAnswer": "cellphone"
+      },
+      {
+        "id": "a2-026-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'mensahe'",
+        "explanation": "'mensahe' translates to 'message' in English. from Spanish mensaje.",
+        "correctAnswer": "message"
+      },
+      {
+        "id": "a2-026-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'number'.",
+        "explanation": "The correct arrangement means 'number' in Tagalog. from Spanish numero.",
+        "options": [
+          "numero",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "numero",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-026-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'signal' mean in English?",
+        "explanation": "'signal' means signal. mahina ang signal means weak signal.",
+        "options": [
+          "signal",
+          "to text",
+          "hello",
+          "prepaid credits"
+        ],
+        "correctAnswer": "signal"
+      },
+      {
+        "id": "a2-026-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'prepaid credits': 'Ang _____ ay importante.'",
+        "explanation": "'load' means prepaid credits in Tagalog. phone credits for prepaid plans.",
+        "correctAnswer": "load"
+      },
+      {
+        "id": "a2-026-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'to text'",
+        "explanation": "'to text' translates to 'mag-text' in Tagalog. texting is very popular in Philippines.",
+        "correctAnswer": "mag-text"
+      },
+      {
+        "id": "a2-026-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'hello'.",
+        "explanation": "The correct arrangement means 'hello' in Tagalog. standard phone greeting.",
+        "options": [
+          "hello",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "hello",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-026-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'sandali lang' mean in English?",
+        "explanation": "'sandali lang' means just a moment. common phone phrase.",
+        "options": [
+          "just a moment",
+          "wrong number",
+          "calling",
+          "to speak with"
+        ],
+        "correctAnswer": "just a moment"
+      },
+      {
+        "id": "a2-026-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'to speak with': 'Ang _____ ay importante.'",
+        "explanation": "'makausap' means to speak with in Tagalog. puwede bang makausap means can I speak with.",
+        "correctAnswer": "makausap"
+      },
+      {
+        "id": "a2-026-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'tumatawag'",
+        "explanation": "'tumatawag' translates to 'calling' in English. sino ang tumatawag means who is calling.",
+        "correctAnswer": "calling"
+      },
+      {
+        "id": "a2-026-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'wrong number'.",
+        "explanation": "The correct arrangement means 'wrong number' in Tagalog. sorry maling numero.",
+        "options": [
+          "numero",
+          "maling"
+        ],
+        "correctAnswer": [
+          "maling",
+          "numero"
+        ]
+      },
+      {
+        "id": "a2-026-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'narinig' mean in English?",
+        "explanation": "'narinig' means heard. hindi ko narinig means I did not hear.",
+        "options": [
+          "call",
+          "bye",
+          "heard",
+          "telephone"
+        ],
+        "correctAnswer": "heard"
+      },
+      {
+        "id": "a2-026-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'telephone': 'Ang _____ ay importante.'",
+        "explanation": "'telepono' means telephone in Tagalog. from Spanish telefono.",
+        "correctAnswer": "telepono"
+      },
+      {
+        "id": "a2-026-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'call'",
+        "explanation": "'call' translates to 'tawag' in Tagalog. root word of tumawag.",
+        "correctAnswer": "tawag"
+      },
+      {
+        "id": "a2-026-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'bye'.",
+        "explanation": "The correct arrangement means 'bye' in Tagalog. from English bye. Informal farewell.",
+        "options": [
+          "babay",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "babay",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-026-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'ingat' mean in English?",
+        "explanation": "'ingat' means take care. ingat ka means take care.",
+        "options": [
+          "take care",
+          "please call",
+          "voicemail",
+          "okay/alright"
+        ],
+        "correctAnswer": "take care"
+      },
+      {
+        "id": "a2-026-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'okay/alright': 'Ang _____ ay importante.'",
+        "explanation": "'sige' means okay/alright in Tagalog. common agreement word.",
+        "correctAnswer": "sige"
+      },
+      {
+        "id": "a2-026-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'pakitawagan'",
+        "explanation": "'pakitawagan' translates to 'please call' in English. paki- prefix for polite request.",
+        "correctAnswer": "please call"
+      },
+      {
+        "id": "a2-026-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'voicemail'.",
+        "explanation": "The correct arrangement means 'voicemail' in Tagalog. borrowed from English.",
+        "options": [
+          "voicemail",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "voicemail",
+          "ay",
+          "ito"
+        ]
+      }
+    ]
+  }
+}

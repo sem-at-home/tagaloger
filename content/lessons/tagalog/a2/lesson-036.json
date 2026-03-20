@@ -1,0 +1,234 @@
+{
+  "id": "a2-lesson-036",
+  "tier": "A2",
+  "sequence": 36,
+  "type": "grammar",
+  "title": "Present Tense: Progressive Aspect",
+  "content": {
+    "introduction": "The progressive aspect in Tagalog describes actions that are currently happening or ongoing. This lesson teaches you how to form progressive verbs to describe what is happening right now.",
+    "exercises": [
+      {
+        "id": "a2-036-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'kumakain' mean in English?",
+        "explanation": "'kumakain' means is eating. progressive of kumain.",
+        "options": [
+          "is sleeping",
+          "is reading",
+          "is eating",
+          "is cooking"
+        ],
+        "correctAnswer": "is eating"
+      },
+      {
+        "id": "a2-036-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'is cooking': 'Ang _____ ay importante.'",
+        "explanation": "'nagluluto' means is cooking in Tagalog. progressive of magluto.",
+        "correctAnswer": "nagluluto"
+      },
+      {
+        "id": "a2-036-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'natutulog'",
+        "explanation": "'natutulog' translates to 'is sleeping' in English. progressive of matulog.",
+        "correctAnswer": "is sleeping"
+      },
+      {
+        "id": "a2-036-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'is reading'.",
+        "explanation": "The correct arrangement means 'is reading' in Tagalog. progressive of bumasa.",
+        "options": [
+          "bumabasa",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "bumabasa",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-036-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'naglalaro' mean in English?",
+        "explanation": "'naglalaro' means is playing. progressive of maglaro.",
+        "options": [
+          "is playing",
+          "is drinking",
+          "is running",
+          "is writing"
+        ],
+        "correctAnswer": "is playing"
+      },
+      {
+        "id": "a2-036-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'is writing': 'Ang _____ ay importante.'",
+        "explanation": "'sumusulat' means is writing in Tagalog. progressive of sumulat.",
+        "correctAnswer": "sumusulat"
+      },
+      {
+        "id": "a2-036-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'is drinking'",
+        "explanation": "'is drinking' translates to 'umiinom' in Tagalog. progressive of uminom.",
+        "correctAnswer": "umiinom"
+      },
+      {
+        "id": "a2-036-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'is running'.",
+        "explanation": "The correct arrangement means 'is running' in Tagalog. progressive of tumakbo.",
+        "options": [
+          "tumatakbo",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "tumatakbo",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-036-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'naglalakad' mean in English?",
+        "explanation": "'naglalakad' means is walking. progressive of maglakad.",
+        "options": [
+          "is walking",
+          "is studying",
+          "is watching",
+          "is singing"
+        ],
+        "correctAnswer": "is walking"
+      },
+      {
+        "id": "a2-036-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'is singing': 'Ang _____ ay importante.'",
+        "explanation": "'kumakanta' means is singing in Tagalog. progressive of kumanta.",
+        "correctAnswer": "kumakanta"
+      },
+      {
+        "id": "a2-036-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'nanonood'",
+        "explanation": "'nanonood' translates to 'is watching' in English. progressive of manood.",
+        "correctAnswer": "is watching"
+      },
+      {
+        "id": "a2-036-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'is studying'.",
+        "explanation": "The correct arrangement means 'is studying' in Tagalog. progressive of mag-aral.",
+        "options": [
+          "aaral",
+          "nag"
+        ],
+        "correctAnswer": [
+          "nag",
+          "aaral"
+        ]
+      },
+      {
+        "id": "a2-036-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'nagtatrabaho' mean in English?",
+        "explanation": "'nagtatrabaho' means is working. progressive of magtrabaho.",
+        "options": [
+          "is crying",
+          "is ringing",
+          "is working",
+          "is waiting"
+        ],
+        "correctAnswer": "is working"
+      },
+      {
+        "id": "a2-036-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'is waiting': 'Ang _____ ay importante.'",
+        "explanation": "'naghihintay' means is waiting in Tagalog. progressive of maghintay.",
+        "correctAnswer": "naghihintay"
+      },
+      {
+        "id": "a2-036-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'is crying'",
+        "explanation": "'is crying' translates to 'umiiyak' in Tagalog. progressive of umiyak.",
+        "correctAnswer": "umiiyak"
+      },
+      {
+        "id": "a2-036-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'is ringing'.",
+        "explanation": "The correct arrangement means 'is ringing' in Tagalog. progressive of tumunog.",
+        "options": [
+          "tumutunog",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "tumutunog",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-036-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'nagbabayad' mean in English?",
+        "explanation": "'nagbabayad' means is paying. progressive of magbayad.",
+        "options": [
+          "is paying",
+          "is raining",
+          "is doing",
+          "is listening"
+        ],
+        "correctAnswer": "is paying"
+      },
+      {
+        "id": "a2-036-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'is listening': 'Ang _____ ay importante.'",
+        "explanation": "'nakikinig' means is listening in Tagalog. progressive of makinig.",
+        "correctAnswer": "nakikinig"
+      },
+      {
+        "id": "a2-036-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'umuulan'",
+        "explanation": "'umuulan' translates to 'is raining' in English. progressive of umulan.",
+        "correctAnswer": "is raining"
+      },
+      {
+        "id": "a2-036-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'is doing'.",
+        "explanation": "The correct arrangement means 'is doing' in Tagalog. progressive object-focus of gawin.",
+        "options": [
+          "ginagawa",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "ginagawa",
+          "ay",
+          "ito"
+        ]
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "The progressive aspect indicates an ongoing action. For um- verbs the um- infix stays and the first syllable is reduplicated: kumakain (is eating). For mag- verbs nag- prefix plus reduplication: nagluluto (is cooking).",
+    "examples": [
+      "Kumakain ako ng tanghalian. (I am eating lunch.)",
+      "Nagluluto siya ng adobo. (She is cooking adobo.)",
+      "Natutulog ang bata. (The child is sleeping.)",
+      "Bumabasa siya ng libro. (She is reading a book.)"
+    ]
+  }
+}

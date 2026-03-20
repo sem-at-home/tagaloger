@@ -1,0 +1,295 @@
+{
+  "id": "b2-lesson-044",
+  "tier": "B2",
+  "sequence": 44,
+  "type": "grammar",
+  "title": "Formal Conjunctions and Connectors",
+  "content": {
+    "introduction": "This lesson covers formal conjunctions and connectors in formal Tagalog. Understanding this grammar pattern is essential for constructing complex sentences in academic, professional, and literary contexts at the B2 level.",
+    "exercises": [
+      {
+        "id": "b2-044-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Sapagkat walang sapat na ebidensiya, ibinasura ang kaso.'?",
+        "options": [
+          "Because there was insufficient evidence, the case was dismissed.",
+          "Because there was insufficient evidence, the case was dismissed incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "Because there was insufficient evidence, the case was dismissed.",
+        "explanation": "'Sapagkat walang sapat na ebidensiya, ibinasura ang kaso.' correctly translates to 'Because there was insufficient evidence, the case was dismissed.'. This demonstrates the formal conjunctions and connectors pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-044-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Subalit ang desisyon ay hindi pa pinal.'?",
+        "options": [
+          "But the decision is not yet final.",
+          "But the decision is not yet final incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "But the decision is not yet final.",
+        "explanation": "'Subalit ang desisyon ay hindi pa pinal.' correctly translates to 'But the decision is not yet final.'. This demonstrates the formal conjunctions and connectors pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-044-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Nagsikap sila upang makamit ang kanilang layunin.'?",
+        "options": [
+          "They worked hard in order to achieve their goal.",
+          "They worked hard in order to achieve their goal incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "They worked hard in order to achieve their goal.",
+        "explanation": "'Nagsikap sila upang makamit ang kanilang layunin.' correctly translates to 'They worked hard in order to achieve their goal.'. This demonstrates the formal conjunctions and connectors pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-044-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Samakatuwid, ang reporma ay kinakailangan.'?",
+        "options": [
+          "Therefore, reform is necessary.",
+          "Therefore, reform is necessary incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "Therefore, reform is necessary.",
+        "explanation": "'Samakatuwid, ang reporma ay kinakailangan.' correctly translates to 'Therefore, reform is necessary.'. This demonstrates the formal conjunctions and connectors pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-044-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Gayundin, ang mga kabataan ay dapat makilahok.'?",
+        "options": [
+          "Likewise, the youth should participate.",
+          "Likewise, the youth should participate incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "Likewise, the youth should participate.",
+        "explanation": "'Gayundin, ang mga kabataan ay dapat makilahok.' correctly translates to 'Likewise, the youth should participate.'. This demonstrates the formal conjunctions and connectors pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-044-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: '_____ walang sapat na ebidensiya, ibinasura ang kaso.' (Because there was insufficient evidence, the case was dismissed.)",
+        "correctAnswer": "Sapagkat",
+        "explanation": "The missing word is 'Sapagkat'. The complete sentence 'Sapagkat walang sapat na ebidensiya, ibinasura ang kaso.' means 'Because there was insufficient evidence, the case was dismissed.'. This illustrates formal conjunctions and connectors."
+      },
+      {
+        "id": "b2-044-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Subalit _____ desisyon ay hindi pa pinal.' (But the decision is not yet final.)",
+        "correctAnswer": "ang",
+        "explanation": "The missing word is 'ang'. The complete sentence 'Subalit ang desisyon ay hindi pa pinal.' means 'But the decision is not yet final.'. This illustrates formal conjunctions and connectors."
+      },
+      {
+        "id": "b2-044-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Nagsikap sila _____ makamit ang kanilang layunin.' (They worked hard in order to achieve their goal.)",
+        "correctAnswer": "upang",
+        "explanation": "The missing word is 'upang'. The complete sentence 'Nagsikap sila upang makamit ang kanilang layunin.' means 'They worked hard in order to achieve their goal.'. This illustrates formal conjunctions and connectors."
+      },
+      {
+        "id": "b2-044-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Samakatuwid, ang reporma _____ kinakailangan.' (Therefore, reform is necessary.)",
+        "correctAnswer": "ay",
+        "explanation": "The missing word is 'ay'. The complete sentence 'Samakatuwid, ang reporma ay kinakailangan.' means 'Therefore, reform is necessary.'. This illustrates formal conjunctions and connectors."
+      },
+      {
+        "id": "b2-044-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'G_____undin, ang mga kabataan ay dapat makilahok.' (Likewise, the youth should participate.)",
+        "correctAnswer": "ay",
+        "explanation": "The missing word is 'ay'. The complete sentence 'Gayundin, ang mga kabataan ay dapat makilahok.' means 'Likewise, the youth should participate.'. This illustrates formal conjunctions and connectors."
+      },
+      {
+        "id": "b2-044-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Sapagkat walang sapat na ebidensiya, _____ ang kaso.' (Because there was insufficient evidence, the case was dismissed.)",
+        "correctAnswer": "ibinasura",
+        "explanation": "The missing word is 'ibinasura'. The complete sentence 'Sapagkat walang sapat na ebidensiya, ibinasura ang kaso.' means 'Because there was insufficient evidence, the case was dismissed.'. This illustrates formal conjunctions and connectors."
+      },
+      {
+        "id": "b2-044-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Sapagkat walang sapat na ebidensiya, ibinasura ang kaso.'",
+        "correctAnswer": "Because there was insufficient evidence, the case was dismissed.",
+        "explanation": "'Sapagkat walang sapat na ebidensiya, ibinasura ang kaso.' means 'Because there was insufficient evidence, the case was dismissed.'. This sentence demonstrates formal conjunctions and connectors in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-044-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Subalit ang desisyon ay hindi pa pinal.'",
+        "correctAnswer": "But the decision is not yet final.",
+        "explanation": "'Subalit ang desisyon ay hindi pa pinal.' means 'But the decision is not yet final.'. This sentence demonstrates formal conjunctions and connectors in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-044-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Nagsikap sila upang makamit ang kanilang layunin.'",
+        "correctAnswer": "They worked hard in order to achieve their goal.",
+        "explanation": "'Nagsikap sila upang makamit ang kanilang layunin.' means 'They worked hard in order to achieve their goal.'. This sentence demonstrates formal conjunctions and connectors in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-044-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Samakatuwid, ang reporma ay kinakailangan.'",
+        "correctAnswer": "Therefore, reform is necessary.",
+        "explanation": "'Samakatuwid, ang reporma ay kinakailangan.' means 'Therefore, reform is necessary.'. This sentence demonstrates formal conjunctions and connectors in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-044-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Gayundin, ang mga kabataan ay dapat makilahok.'",
+        "correctAnswer": "Likewise, the youth should participate.",
+        "explanation": "'Gayundin, ang mga kabataan ay dapat makilahok.' means 'Likewise, the youth should participate.'. This sentence demonstrates formal conjunctions and connectors in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-044-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Because there was insufficient evidence, the case was dismissed.'",
+        "options": [
+          "Sapagkat",
+          "ebidensiya",
+          "kaso",
+          "sapat",
+          "walang",
+          "ibinasura",
+          "ang",
+          "na"
+        ],
+        "correctAnswer": [
+          "Sapagkat",
+          "walang",
+          "sapat",
+          "na",
+          "ebidensiya",
+          "ibinasura",
+          "ang",
+          "kaso"
+        ],
+        "explanation": "The correct sentence is: 'Sapagkat walang sapat na ebidensiya, ibinasura ang kaso.' — 'Because there was insufficient evidence, the case was dismissed.'. This demonstrates formal conjunctions and connectors in Tagalog."
+      },
+      {
+        "id": "b2-044-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'But the decision is not yet final.'",
+        "options": [
+          "hindi",
+          "ang",
+          "pa",
+          "Subalit",
+          "ay",
+          "pinal",
+          "desisyon"
+        ],
+        "correctAnswer": [
+          "Subalit",
+          "ang",
+          "desisyon",
+          "ay",
+          "hindi",
+          "pa",
+          "pinal"
+        ],
+        "explanation": "The correct sentence is: 'Subalit ang desisyon ay hindi pa pinal.' — 'But the decision is not yet final.'. This demonstrates formal conjunctions and connectors in Tagalog."
+      },
+      {
+        "id": "b2-044-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'They worked hard in order to achieve their goal.'",
+        "options": [
+          "Nagsikap",
+          "makamit",
+          "upang",
+          "sila",
+          "ang",
+          "kanilang",
+          "layunin"
+        ],
+        "correctAnswer": [
+          "Nagsikap",
+          "sila",
+          "upang",
+          "makamit",
+          "ang",
+          "kanilang",
+          "layunin"
+        ],
+        "explanation": "The correct sentence is: 'Nagsikap sila upang makamit ang kanilang layunin.' — 'They worked hard in order to achieve their goal.'. This demonstrates formal conjunctions and connectors in Tagalog."
+      },
+      {
+        "id": "b2-044-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Therefore, reform is necessary.'",
+        "options": [
+          "ay",
+          "reporma",
+          "Samakatuwid",
+          "kinakailangan",
+          "ang"
+        ],
+        "correctAnswer": [
+          "Samakatuwid",
+          "ang",
+          "reporma",
+          "ay",
+          "kinakailangan"
+        ],
+        "explanation": "The correct sentence is: 'Samakatuwid, ang reporma ay kinakailangan.' — 'Therefore, reform is necessary.'. This demonstrates formal conjunctions and connectors in Tagalog."
+      },
+      {
+        "id": "b2-044-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Likewise, the youth should participate.'",
+        "options": [
+          "mga",
+          "ang",
+          "Gayundin",
+          "kabataan",
+          "dapat",
+          "ay",
+          "makilahok"
+        ],
+        "correctAnswer": [
+          "Gayundin",
+          "ang",
+          "mga",
+          "kabataan",
+          "ay",
+          "dapat",
+          "makilahok"
+        ],
+        "explanation": "The correct sentence is: 'Gayundin, ang mga kabataan ay dapat makilahok.' — 'Likewise, the youth should participate.'. This demonstrates formal conjunctions and connectors in Tagalog."
+      },
+      {
+        "id": "b2-044-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following best describes formal conjunctions and connectors?",
+        "options": [
+          "Formal Tagalog uses literary conjunctions such as 'sapagkat'...",
+          "A type of Filipino food",
+          "A traditional dance form",
+          "A geographical feature"
+        ],
+        "correctAnswer": "Formal Tagalog uses literary conjunctions such as 'sapagkat'...",
+        "explanation": "Formal Conjunctions and Connectors — Formal Tagalog uses literary conjunctions such as 'sapagkat' (because), 'subalit' (but), 'upang' (in. This is a key grammar concept at the B2 level."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Formal Tagalog uses literary conjunctions such as 'sapagkat' (because), 'subalit' (but), 'upang' (in order to), 'samakatuwid' (therefore), and 'gayundin' (likewise). These replace colloquial equivalents like 'dahil', 'pero', 'para', 'kaya', and 'din'. Using formal connectors is essential in academic writing, legal documents, and official communications in Filipino.",
+    "examples": [
+      "Sapagkat mahalaga ang edukasyon, dapat itong suportahan. (Because education is important, it should be supported.)",
+      "Subalit hindi lahat ay sumasang-ayon sa patakaran. (But not everyone agrees with the policy.)",
+      "Nag-aral siya nang husto upang makapasa. (She studied hard in order to pass.)",
+      "Samakatuwid, kailangan nating kumilos agad. (Therefore, we need to act immediately.)",
+      "Gayundin, ang kalusugan ay dapat bigyang-pansin. (Likewise, health should be given attention.)"
+    ]
+  }
+}

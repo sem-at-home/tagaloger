@@ -1,0 +1,237 @@
+{
+  "id": "dutch-a2-lesson-058",
+  "tier": "A2",
+  "sequence": 58,
+  "type": "conversation",
+  "languageCode": "dutch",
+  "title": "Conversation: Talking About Weather",
+  "content": {
+    "introduction": "In this lesson you will practise talking about the weather in Dutch. You will learn common weather expressions, how to discuss forecasts, and the phrases Dutch people use in daily weather conversations.",
+    "exercises": [
+      {
+        "id": "dutch-a2-058-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'big' in Dutch?",
+        "options": [
+          "klein",
+          "groot",
+          "lang",
+          "kort"
+        ],
+        "correctAnswer": "groot",
+        "explanation": "'Groot' means big or large. The opposite is klein (small)."
+      },
+      {
+        "id": "dutch-a2-058-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'mooi' mean?",
+        "options": [
+          "Ugly",
+          "Small",
+          "Beautiful",
+          "Fast"
+        ],
+        "correctAnswer": "Beautiful",
+        "explanation": "'Mooi' means beautiful or nice. It is commonly used to describe weather, people, and objects."
+      },
+      {
+        "id": "dutch-a2-058-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'water' in Dutch?",
+        "options": [
+          "melk",
+          "sap",
+          "water",
+          "bier"
+        ],
+        "correctAnswer": "water",
+        "explanation": "'Water' is the same word in Dutch and English though the pronunciation differs slightly."
+      },
+      {
+        "id": "dutch-a2-058-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What is 'fiets' in English?",
+        "options": [
+          "Car",
+          "Bicycle",
+          "Train",
+          "Bus"
+        ],
+        "correctAnswer": "Bicycle",
+        "explanation": "'Fiets' means bicycle. The Netherlands has more bicycles than people."
+      },
+      {
+        "id": "dutch-a2-058-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'good' in Dutch?",
+        "options": [
+          "slecht",
+          "goed",
+          "mooi",
+          "groot"
+        ],
+        "correctAnswer": "goed",
+        "explanation": "'Goed' means good. It is used in many expressions like goedemorgen (good morning)."
+      },
+      {
+        "id": "dutch-a2-058-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'duur' mean?",
+        "options": [
+          "Cheap",
+          "Free",
+          "Expensive",
+          "New"
+        ],
+        "correctAnswer": "Expensive",
+        "explanation": "'Duur' means expensive. The opposite is goedkoop (cheap)."
+      },
+      {
+        "id": "dutch-a2-058-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Wij gaan naar het _____' (beach)",
+        "correctAnswer": "strand",
+        "explanation": "The answer is 'strand' (beach). 'Wij gaan naar het strand' means 'We go to the beach'."
+      },
+      {
+        "id": "dutch-a2-058-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Zij werkt als _____' (nurse)",
+        "correctAnswer": "verpleegkundige",
+        "explanation": "The answer is 'verpleegkundige' (nurse). 'Zij werkt als verpleegkundige' means 'She works as a nurse'."
+      },
+      {
+        "id": "dutch-a2-058-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De winter is _____ in Nederland' (cold)",
+        "correctAnswer": "koud",
+        "explanation": "The answer is 'koud' (cold). 'De winter is koud in Nederland' means 'Winter is cold in the Netherlands'."
+      },
+      {
+        "id": "dutch-a2-058-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Ik betaal met mijn _____' (debit card)",
+        "correctAnswer": "pinpas",
+        "explanation": "The answer is 'pinpas' (debit card). 'Ik betaal met mijn pinpas' means 'I pay with my debit card'."
+      },
+      {
+        "id": "dutch-a2-058-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Het kind speelt in het _____' (park)",
+        "correctAnswer": "park",
+        "explanation": "The answer is 'park' (park). 'Het kind speelt in het park' means 'The child plays in the park'."
+      },
+      {
+        "id": "dutch-a2-058-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Wij drinken _____ na het eten' (tea)",
+        "correctAnswer": "thee",
+        "explanation": "The answer is 'thee' (tea). 'Wij drinken thee na het eten' means 'We drink tea after eating'."
+      },
+      {
+        "id": "dutch-a2-058-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She speaks three languages'",
+        "correctAnswer": "Zij spreekt drie talen",
+        "explanation": "'She speaks three languages' in Dutch is 'Zij spreekt drie talen'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-058-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The flowers are very beautiful'",
+        "correctAnswer": "De bloemen zijn heel mooi",
+        "explanation": "'The flowers are very beautiful' in Dutch is 'De bloemen zijn heel mooi'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-058-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I go to the market tomorrow'",
+        "correctAnswer": "Ik ga morgen naar de markt",
+        "explanation": "'I go to the market tomorrow' in Dutch is 'Ik ga morgen naar de markt'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-058-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He swims every Saturday'",
+        "correctAnswer": "Hij zwemt elke zaterdag",
+        "explanation": "'He swims every Saturday' in Dutch is 'Hij zwemt elke zaterdag'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-058-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'The children play outside'",
+        "options": [
+          "buiten",
+          "De",
+          "kinderen",
+          "spelen"
+        ],
+        "correctAnswer": [
+          "De",
+          "kinderen",
+          "spelen",
+          "buiten"
+        ],
+        "explanation": "'De kinderen spelen buiten' means 'The children play outside'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-058-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'I drink coffee in the morning'",
+        "options": [
+          "in",
+          "Ik",
+          "ochtend",
+          "koffie",
+          "de",
+          "drink"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "drink",
+          "koffie",
+          "in",
+          "de",
+          "ochtend"
+        ],
+        "explanation": "'Ik drink koffie in de ochtend' means 'I drink coffee in the morning'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-058-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'She cooks dinner'",
+        "options": [
+          "het",
+          "Zij",
+          "avondeten",
+          "kookt"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "kookt",
+          "het",
+          "avondeten"
+        ],
+        "explanation": "'Zij kookt het avondeten' means 'She cooks dinner'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-058-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'We cycle to school'",
+        "options": [
+          "naar",
+          "fietsen",
+          "Wij",
+          "school"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "fietsen",
+          "naar",
+          "school"
+        ],
+        "explanation": "'Wij fietsen naar school' means 'We cycle to school'. This is a common conversational pattern in Dutch."
+      }
+    ]
+  }
+}

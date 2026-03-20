@@ -1,0 +1,363 @@
+{
+  "id": "dutch-b1-lesson-029",
+  "tier": "B1",
+  "sequence": 29,
+  "type": "reading",
+  "languageCode": "dutch",
+  "title": "Reading: A Weekend in Maastricht",
+  "content": {
+    "introduction": "Read about a weekend trip to Maastricht. Pay attention to travel vocabulary, descriptions of places, and the use of past tenses in narratives.",
+    "exercises": [
+      {
+        "id": "dutch-b1-029-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'de luchtvervuiling' mean?",
+        "options": [
+          "water pollution",
+          "air pollution",
+          "noise pollution",
+          "light pollution"
+        ],
+        "correctAnswer": "air pollution",
+        "explanation": "'De luchtvervuiling' means air pollution. 'Lucht' = air, 'vervuiling' = pollution. A concern in Dutch cities."
+      },
+      {
+        "id": "dutch-b1-029-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'zich zorgen maken' mean?",
+        "options": [
+          "to be happy",
+          "to worry",
+          "to be angry",
+          "to relax"
+        ],
+        "correctAnswer": "to worry",
+        "explanation": "'Zich zorgen maken' means to worry. 'Ik maak me zorgen over mijn examen' = I worry about my exam."
+      },
+      {
+        "id": "dutch-b1-029-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'meeting' in a professional context?",
+        "options": [
+          "de vergadering",
+          "de afspraak",
+          "het gesprek",
+          "de bijeenkomst"
+        ],
+        "correctAnswer": "de vergadering",
+        "explanation": "'De vergadering' means a formal meeting. 'Een vergadering bijwonen' = to attend a meeting."
+      },
+      {
+        "id": "dutch-b1-029-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'het ziekteverzuim' mean?",
+        "options": [
+          "health insurance",
+          "sick leave/absenteeism",
+          "disability",
+          "retirement"
+        ],
+        "correctAnswer": "sick leave/absenteeism",
+        "explanation": "'Het ziekteverzuim' means sick leave or absenteeism. 'Ziekte' = illness, 'verzuim' = absence."
+      },
+      {
+        "id": "dutch-b1-029-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'recipe'?",
+        "options": [
+          "het menu",
+          "het recept",
+          "de bestelling",
+          "het gerecht"
+        ],
+        "correctAnswer": "het recept",
+        "explanation": "'Het recept' means recipe (cooking) or prescription (medical). 'Een recept volgen' = to follow a recipe."
+      },
+      {
+        "id": "dutch-b1-029-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'veganistisch' mean?",
+        "options": [
+          "vegetarian",
+          "vegan",
+          "organic",
+          "gluten-free"
+        ],
+        "correctAnswer": "vegan",
+        "explanation": "'Veganistisch' means vegan. 'Vegetarisch' = vegetarian. 'Biologisch' = organic. Dietary vocabulary."
+      },
+      {
+        "id": "dutch-b1-029-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
+        "correctAnswer": "architectuur",
+        "explanation": "'De architectuur' = the architecture. 'Heel modern' = very modern. The Netherlands has innovative architecture."
+      },
+      {
+        "id": "dutch-b1-029-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "De _____ van het concert begint om acht uur. (The show starts at eight o'clock.)",
+        "correctAnswer": "voorstelling",
+        "explanation": "'De voorstelling' = the performance/show. 'Beginnen om' = to start at. Used for concerts and theatre."
+      },
+      {
+        "id": "dutch-b1-029-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "De _____ is elke dinsdag en vrijdag. (The market is every Tuesday and Friday.)",
+        "correctAnswer": "markt",
+        "explanation": "'De markt' = the market. Many Dutch cities have weekly outdoor markets for fresh produce."
+      },
+      {
+        "id": "dutch-b1-029-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "De _____ van de vergadering is gewijzigd. (The time of the meeting has been changed.)",
+        "correctAnswer": "tijd",
+        "explanation": "'De tijd' = the time. 'Gewijzigd' = changed. 'De vergadering' = the meeting."
+      },
+      {
+        "id": "dutch-b1-029-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Het _____ in Nederland is gematigd. (The climate in the Netherlands is temperate.)",
+        "correctAnswer": "klimaat",
+        "explanation": "'Het klimaat' = the climate. 'Gematigd' = temperate. Known for mild temperatures and frequent rain."
+      },
+      {
+        "id": "dutch-b1-029-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Ik heb een _____ gemaakt bij de tandarts. (I made an appointment with the dentist.)",
+        "correctAnswer": "afspraak",
+        "explanation": "'Een afspraak maken' = to make an appointment. 'Bij de tandarts' = with the dentist. Common scheduling phrase."
+      },
+      {
+        "id": "dutch-b1-029-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She is proud of her children.'",
+        "correctAnswer": "Zij is trots op haar kinderen.",
+        "explanation": "'Trots zijn op' = to be proud of. 'Haar kinderen' = her children."
+      },
+      {
+        "id": "dutch-b1-029-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We celebrated his birthday last Saturday.'",
+        "correctAnswer": "Wij hebben afgelopen zaterdag zijn verjaardag gevierd.",
+        "explanation": "'Vieren' = to celebrate. 'De verjaardag' = birthday. 'Afgelopen zaterdag' = last Saturday."
+      },
+      {
+        "id": "dutch-b1-029-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I have to go to the municipality to register.'",
+        "correctAnswer": "Ik moet naar de gemeente om me in te schrijven.",
+        "explanation": "'De gemeente' = municipality. 'Zich inschrijven' = to register. Required when moving in the Netherlands."
+      },
+      {
+        "id": "dutch-b1-029-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I have been living in the Netherlands for two years.'",
+        "correctAnswer": "Ik woon al twee jaar in Nederland.",
+        "explanation": "'Al twee jaar' = for two years already. Dutch uses present tense with 'al' for ongoing situations."
+      },
+      {
+        "id": "dutch-b1-029-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She would like to work part-time.'",
+        "correctAnswer": "Zij wil graag parttime werken.",
+        "explanation": "'Parttime werken' = to work part-time. 'Wil graag' = would like to. Infinitive at end after modal."
+      },
+      {
+        "id": "dutch-b1-029-ex-18",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We have to leave before eight o'clock.'",
+        "correctAnswer": "Wij moeten voor acht uur vertrekken.",
+        "explanation": "'Moeten' = must. 'Voor acht uur' = before eight. 'Vertrekken' = to leave. Infinitive at end."
+      },
+      {
+        "id": "dutch-b1-029-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I enjoy cycling along the canals.'",
+        "options": [
+          "Ik",
+          "fiets",
+          "graag",
+          "langs",
+          "de",
+          "grachten"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "fiets",
+          "graag",
+          "langs",
+          "de",
+          "grachten"
+        ],
+        "explanation": "'Fietsen' = to cycle. 'Graag' = gladly. 'Langs de grachten' = along the canals."
+      },
+      {
+        "id": "dutch-b1-029-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The doctor said that I should rest more.'",
+        "options": [
+          "De",
+          "dokter",
+          "zei",
+          "dat",
+          "ik",
+          "meer",
+          "moet",
+          "rusten"
+        ],
+        "correctAnswer": [
+          "De",
+          "dokter",
+          "zei",
+          "dat",
+          "ik",
+          "meer",
+          "moet",
+          "rusten"
+        ],
+        "explanation": "'Zeggen dat' = to say that. 'Meer rusten' = to rest more. Verb at end of subordinate clause."
+      },
+      {
+        "id": "dutch-b1-029-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'We are looking for a restaurant that serves Indonesian food.'",
+        "options": [
+          "Wij",
+          "zoeken",
+          "een",
+          "restaurant",
+          "dat",
+          "Indonesisch",
+          "eten",
+          "serveert"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "zoeken",
+          "een",
+          "restaurant",
+          "dat",
+          "Indonesisch",
+          "eten",
+          "serveert"
+        ],
+        "explanation": "Relative clause with 'dat' (het-word). 'Indonesisch eten' = Indonesian food."
+      },
+      {
+        "id": "dutch-b1-029-ex-22",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Because of the rain, the match has been cancelled.'",
+        "options": [
+          "Vanwege",
+          "de",
+          "regen",
+          "is",
+          "de",
+          "wedstrijd",
+          "afgelast"
+        ],
+        "correctAnswer": [
+          "Vanwege",
+          "de",
+          "regen",
+          "is",
+          "de",
+          "wedstrijd",
+          "afgelast"
+        ],
+        "explanation": "'Vanwege' = because of. 'Afgelasten' = to cancel (event). Passive: 'is afgelast'."
+      },
+      {
+        "id": "dutch-b1-029-ex-23",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'She applied for a new position at the company.'",
+        "options": [
+          "Zij",
+          "heeft",
+          "gesolliciteerd",
+          "naar",
+          "een",
+          "nieuwe",
+          "functie",
+          "bij",
+          "het",
+          "bedrijf"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "heeft",
+          "gesolliciteerd",
+          "naar",
+          "een",
+          "nieuwe",
+          "functie",
+          "bij",
+          "het",
+          "bedrijf"
+        ],
+        "explanation": "'Solliciteren naar' = to apply for. 'Een nieuwe functie' = a new position."
+      },
+      {
+        "id": "dutch-b1-029-ex-24",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Yesterday I met an old friend in the city centre.'",
+        "options": [
+          "Gisteren",
+          "heb",
+          "ik",
+          "een",
+          "oude",
+          "vriend",
+          "in",
+          "het",
+          "centrum",
+          "ontmoet"
+        ],
+        "correctAnswer": [
+          "Gisteren",
+          "heb",
+          "ik",
+          "een",
+          "oude",
+          "vriend",
+          "in",
+          "het",
+          "centrum",
+          "ontmoet"
+        ],
+        "explanation": "Inversion after 'gisteren'. 'Ontmoeten' = to meet. 'Het centrum' = city centre."
+      },
+      {
+        "id": "dutch-b1-029-ex-25",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'It is important to speak Dutch at work.'",
+        "options": [
+          "Het",
+          "is",
+          "belangrijk",
+          "om",
+          "op",
+          "het",
+          "werk",
+          "Nederlands",
+          "te",
+          "spreken"
+        ],
+        "correctAnswer": [
+          "Het",
+          "is",
+          "belangrijk",
+          "om",
+          "op",
+          "het",
+          "werk",
+          "Nederlands",
+          "te",
+          "spreken"
+        ],
+        "explanation": "'Het is belangrijk om...te' = it is important to. 'Nederlands spreken' = to speak Dutch."
+      }
+    ]
+  }
+}

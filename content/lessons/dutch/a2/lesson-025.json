@@ -1,0 +1,232 @@
+{
+  "id": "dutch-a2-lesson-025",
+  "tier": "A2",
+  "sequence": 25,
+  "type": "reading",
+  "languageCode": "dutch",
+  "title": "Reading: A Weekend in Utrecht",
+  "content": {
+    "introduction": "Read the following passage about spending a weekend in Utrecht. Pay attention to city vocabulary, leisure activities, and descriptions of places. Then complete the exercises to test your comprehension.",
+    "exercises": [
+      {
+        "id": "dutch-a2-025-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'water' in Dutch?",
+        "options": [
+          "melk",
+          "sap",
+          "water",
+          "bier"
+        ],
+        "correctAnswer": "water",
+        "explanation": "'Water' is the same word in Dutch and English though the pronunciation differs slightly."
+      },
+      {
+        "id": "dutch-a2-025-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is 'fiets' in English?",
+        "options": [
+          "Car",
+          "Bicycle",
+          "Train",
+          "Bus"
+        ],
+        "correctAnswer": "Bicycle",
+        "explanation": "'Fiets' means bicycle. The Netherlands has more bicycles than people."
+      },
+      {
+        "id": "dutch-a2-025-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'good' in Dutch?",
+        "options": [
+          "slecht",
+          "goed",
+          "mooi",
+          "groot"
+        ],
+        "correctAnswer": "goed",
+        "explanation": "'Goed' means good. It is used in many expressions like goedemorgen (good morning)."
+      },
+      {
+        "id": "dutch-a2-025-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'duur' mean?",
+        "options": [
+          "Cheap",
+          "Free",
+          "Expensive",
+          "New"
+        ],
+        "correctAnswer": "Expensive",
+        "explanation": "'Duur' means expensive. The opposite is goedkoop (cheap)."
+      },
+      {
+        "id": "dutch-a2-025-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'friend' in Dutch?",
+        "options": [
+          "vriend",
+          "broer",
+          "buur",
+          "leraar"
+        ],
+        "correctAnswer": "vriend",
+        "explanation": "'Vriend' means friend (male). The female form is vriendin."
+      },
+      {
+        "id": "dutch-a2-025-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What is 'stad' in English?",
+        "options": [
+          "Village",
+          "Country",
+          "City",
+          "Street"
+        ],
+        "correctAnswer": "City",
+        "explanation": "'Stad' means city. De stad uses the common article de. Amsterdam is the largest stad."
+      },
+      {
+        "id": "dutch-a2-025-ex-07",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to sleep' in Dutch?",
+        "options": [
+          "eten",
+          "werken",
+          "slapen",
+          "lopen"
+        ],
+        "correctAnswer": "slapen",
+        "explanation": "'Slapen' means to sleep. Ik slaap, jij slaapt, hij slaapt."
+      },
+      {
+        "id": "dutch-a2-025-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Het kind speelt in het _____' (park)",
+        "correctAnswer": "park",
+        "explanation": "'park' means park. The full sentence 'Het kind speelt in het park' means 'The child plays in the park'."
+      },
+      {
+        "id": "dutch-a2-025-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Wij drinken _____ na het eten' (tea)",
+        "correctAnswer": "thee",
+        "explanation": "'thee' means tea. The full sentence 'Wij drinken thee na het eten' means 'We drink tea after eating'."
+      },
+      {
+        "id": "dutch-a2-025-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Ik ga naar de _____' (shop)",
+        "correctAnswer": "winkel",
+        "explanation": "'winkel' means shop. The full sentence 'Ik ga naar de winkel' means 'I go to the shop'."
+      },
+      {
+        "id": "dutch-a2-025-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Zij leest een _____' (book)",
+        "correctAnswer": "boek",
+        "explanation": "'boek' means book. The full sentence 'Zij leest een boek' means 'She reads a book'."
+      },
+      {
+        "id": "dutch-a2-025-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Wij _____ in Amsterdam' (live)",
+        "correctAnswer": "wonen",
+        "explanation": "'wonen' means live. The full sentence 'Wij wonen in Amsterdam' means 'We live in Amsterdam'."
+      },
+      {
+        "id": "dutch-a2-025-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ik betaal met mijn pinpas'",
+        "correctAnswer": "I pay with my debit card",
+        "explanation": "'Ik betaal met mijn pinpas' means 'I pay with my debit card'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-025-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Het kind speelt in het park'",
+        "correctAnswer": "The child plays in the park",
+        "explanation": "'Het kind speelt in het park' means 'The child plays in the park'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-025-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Wij drinken thee na het eten'",
+        "correctAnswer": "We drink tea after eating",
+        "explanation": "'Wij drinken thee na het eten' means 'We drink tea after eating'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-025-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ik ga naar de winkel'",
+        "correctAnswer": "I go to the shop",
+        "explanation": "'Ik ga naar de winkel' means 'I go to the shop'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-025-ex-17",
+        "type": "translation",
+        "prompt": "Translate to English: 'Zij leest een boek'",
+        "correctAnswer": "She reads a book",
+        "explanation": "'Zij leest een boek' means 'She reads a book'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-025-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I drink coffee in the morning'",
+        "options": [
+          "in",
+          "drink",
+          "Ik",
+          "koffie",
+          "de",
+          "ochtend"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "drink",
+          "koffie",
+          "in",
+          "de",
+          "ochtend"
+        ],
+        "explanation": "'Ik drink koffie in de ochtend' means 'I drink coffee in the morning'. Remember the Dutch V2 word order rule."
+      },
+      {
+        "id": "dutch-a2-025-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'She cooks dinner'",
+        "options": [
+          "Zij",
+          "kookt",
+          "avondeten",
+          "het"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "kookt",
+          "het",
+          "avondeten"
+        ],
+        "explanation": "'Zij kookt het avondeten' means 'She cooks dinner'. Remember the Dutch V2 word order rule."
+      },
+      {
+        "id": "dutch-a2-025-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'We cycle to school'",
+        "options": [
+          "Wij",
+          "naar",
+          "school",
+          "fietsen"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "fietsen",
+          "naar",
+          "school"
+        ],
+        "explanation": "'Wij fietsen naar school' means 'We cycle to school'. Remember the Dutch V2 word order rule."
+      }
+    ]
+  }
+}

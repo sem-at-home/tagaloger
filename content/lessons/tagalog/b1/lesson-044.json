@@ -1,0 +1,281 @@
+{
+  "id": "b1-lesson-044",
+  "tier": "B1",
+  "sequence": 44,
+  "type": "grammar",
+  "title": "Expressing Ability with Maka- and Naka-",
+  "content": {
+    "introduction": "The maka-/naka- verb forms express ability, accidental actions, or achievement in Tagalog. These forms are essential for discussing what you can do, what you managed to do, or what happened accidentally.",
+    "exercises": [
+      {
+        "id": "b1-044-ex-01",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Nag-_____ siya ng liham sa kanyang magulang.' (She wrote a letter to her parents.)",
+        "correctAnswer": "sulat",
+        "explanation": "'Nag-sulat' (nagsulat) means wrote. 'Liham' means letter. 'Magulang' means parents. 'Sa kanyang' means to her."
+      },
+      {
+        "id": "b1-044-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which word is a linker in Tagalog?",
+        "options": [
+          "Ang",
+          "Na",
+          "Ng",
+          "Sa"
+        ],
+        "correctAnswer": "Na",
+        "explanation": "'Na' is a linker connecting modifiers to nouns. 'Ang', 'ng', and 'sa' are case markers, not linkers."
+      },
+      {
+        "id": "b1-044-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kailangan nating mag-ipon ng pera para sa kinabukasan.'",
+        "correctAnswer": "We need to save money for the future.",
+        "explanation": "'Kailangan nating' means we need to. 'Mag-ipon' means to save. 'Pera' means money. 'Kinabukasan' means future."
+      },
+      {
+        "id": "b1-044-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange to say: 'She is as tall as her mother.'",
+        "options": [
+          "niya",
+          "Kasintangkad",
+          "ang",
+          "ina"
+        ],
+        "correctAnswer": [
+          "Kasintangkad",
+          "niya",
+          "ang",
+          "kanyang",
+          "ina"
+        ],
+        "explanation": "'Kasintangkad niya ang kanyang ina' — 'kasintangkad' means as tall as. Uses 'kasin-' equality prefix."
+      },
+      {
+        "id": "b1-044-ex-05",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Ang kanyang _____ ay masaya.' (Her feeling is happy.)",
+        "correctAnswer": "pakiramdam",
+        "explanation": "'Pakiramdam' means feeling or sensation. 'Ang kanyang pakiramdam' means her feeling. Root word is 'ramdam' (to feel)."
+      },
+      {
+        "id": "b1-044-ex-06",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'I am happy' in Tagalog?",
+        "options": [
+          "Malungkot ako.",
+          "Masaya ako.",
+          "Nagagalit ako.",
+          "Natatakot ako."
+        ],
+        "correctAnswer": "Masaya ako.",
+        "explanation": "'Masaya' means happy. 'Malungkot' means sad, 'nagagalit' means angry, 'natatakot' means scared."
+      },
+      {
+        "id": "b1-044-ex-07",
+        "type": "translation",
+        "prompt": "Translate to English: 'Hindi siya makatulog dahil sa ingay sa labas.'",
+        "correctAnswer": "She cannot sleep because of the noise outside.",
+        "explanation": "'Hindi makatulog' means cannot sleep. 'Dahil sa' means because of. 'Ingay' means noise. 'Sa labas' means outside."
+      },
+      {
+        "id": "b1-044-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange to say: 'We will meet at the restaurant later.'",
+        "options": [
+          "sa",
+          "Magkikita",
+          "mamaya",
+          "restaurant",
+          "tayo"
+        ],
+        "correctAnswer": [
+          "Magkikita",
+          "tayo",
+          "sa",
+          "restaurant",
+          "mamaya"
+        ],
+        "explanation": "'Magkikita tayo sa restaurant mamaya' — 'magkikita' is contemplated reciprocal form. 'Mamaya' means later."
+      },
+      {
+        "id": "b1-044-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Masarap ang _____ ng nanay ko.' (My mother's cooking is delicious.)",
+        "correctAnswer": "luto",
+        "explanation": "'Luto' means cooking or cooked food. 'Masarap' means delicious. 'Nanay ko' means my mother."
+      },
+      {
+        "id": "b1-044-ex-10",
+        "type": "multiple_choice",
+        "prompt": "Which is the ongoing aspect of 'sumulat'?",
+        "options": [
+          "Sumulat",
+          "Sumusulat",
+          "Susulat",
+          "Sinulat"
+        ],
+        "correctAnswer": "Sumusulat",
+        "explanation": "'Sumusulat' is the ongoing aspect with -um- infix and reduplication. Completed: sumulat, Contemplated: susulat."
+      },
+      {
+        "id": "b1-044-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'Nagpapagawa siya ng bahay sa kanyang lupa.'",
+        "correctAnswer": "She is having a house built on her land.",
+        "explanation": "'Nagpapagawa' is ongoing causative form meaning having something made/built. 'Bahay' means house. 'Lupa' means land."
+      },
+      {
+        "id": "b1-044-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange to say: 'The children are playing in the park.'",
+        "options": [
+          "mga",
+          "sa",
+          "Naglalaro",
+          "bata",
+          "parke",
+          "ang"
+        ],
+        "correctAnswer": [
+          "Naglalaro",
+          "ang",
+          "mga",
+          "bata",
+          "sa",
+          "parke"
+        ],
+        "explanation": "'Naglalaro ang mga bata sa parke' — 'naglalaro' is ongoing aspect of 'maglaro' (to play). 'Mga bata' means children."
+      },
+      {
+        "id": "b1-044-ex-13",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Ang _____ niya ay nasa Quezon City.' (Her school is in Quezon City.)",
+        "correctAnswer": "paaralan",
+        "explanation": "'Paaralan' means school, derived from 'aral' (lesson/study). Quezon City is the largest city in Metro Manila."
+      },
+      {
+        "id": "b1-044-ex-14",
+        "type": "multiple_choice",
+        "prompt": "What does 'kailangan' express?",
+        "options": [
+          "Want",
+          "Ability",
+          "Necessity",
+          "Permission"
+        ],
+        "correctAnswer": "Necessity",
+        "explanation": "'Kailangan' expresses necessity or need, similar to English 'must' or 'need to'. 'Gusto' expresses want."
+      },
+      {
+        "id": "b1-044-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Matagal na siyang nakatira sa Maynila.'",
+        "correctAnswer": "She has been living in Manila for a long time.",
+        "explanation": "'Matagal na' means for a long time already. 'Nakatira' means living/residing. 'Sa Maynila' means in Manila."
+      },
+      {
+        "id": "b1-044-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange to say: 'She was able to buy a new phone.'",
+        "options": [
+          "bagong",
+          "Nakabili",
+          "cellphone",
+          "ng",
+          "siya"
+        ],
+        "correctAnswer": [
+          "Nakabili",
+          "siya",
+          "ng",
+          "bagong",
+          "cellphone"
+        ],
+        "explanation": "'Nakabili siya ng bagong cellphone' — 'nakabili' is completed ability form of 'bumili' (to buy)."
+      },
+      {
+        "id": "b1-044-ex-17",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Bumaba siya sa _____ ng bus.' (She got off at the bus stop.)",
+        "correctAnswer": "hintayan",
+        "explanation": "'Hintayan' means stop or waiting area. 'Bumaba' means got off/descended. 'Ng bus' specifies the bus stop."
+      },
+      {
+        "id": "b1-044-ex-18",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'always'?",
+        "options": [
+          "Minsan",
+          "Palagi",
+          "Bihira",
+          "Kailanman"
+        ],
+        "correctAnswer": "Palagi",
+        "explanation": "'Palagi' means always. 'Minsan' means sometimes, 'bihira' means rarely, 'kailanman' means ever/never."
+      },
+      {
+        "id": "b1-044-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kailangan niyang bumili ng gamot sa botika.'",
+        "correctAnswer": "She needs to buy medicine at the pharmacy.",
+        "explanation": "'Kailangan' means need. 'Bumili' means to buy. 'Gamot' means medicine. 'Botika' means pharmacy."
+      },
+      {
+        "id": "b1-044-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange to say: 'She reads the newspaper every morning.'",
+        "options": [
+          "tuwing",
+          "Nagbabasa",
+          "pahayagan",
+          "ng",
+          "umaga",
+          "siya"
+        ],
+        "correctAnswer": [
+          "Nagbabasa",
+          "siya",
+          "ng",
+          "pahayagan",
+          "tuwing",
+          "umaga"
+        ],
+        "explanation": "'Nagbabasa siya ng pahayagan tuwing umaga' — 'nagbabasa' is ongoing aspect of 'magbasa' (to read)."
+      },
+      {
+        "id": "b1-044-ex-21",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Nag-_____ siya ng liham sa kanyang magulang.' (She wrote a letter to her parents.)",
+        "correctAnswer": "sulat",
+        "explanation": "'Nag-sulat' (nagsulat) means wrote. 'Liham' means letter. 'Magulang' means parents. 'Sa kanyang' means to her."
+      },
+      {
+        "id": "b1-044-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which word is a linker in Tagalog?",
+        "options": [
+          "Ang",
+          "Na",
+          "Ng",
+          "Sa"
+        ],
+        "correctAnswer": "Na",
+        "explanation": "'Na' is a linker connecting modifiers to nouns. 'Ang', 'ng', and 'sa' are case markers, not linkers."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Maka- and naka- are actor-focus verb prefixes that express ability or accidental action. Naka- indicates completed ability (was able to / managed to), nakaka- indicates ongoing ability (can / is able to), and maka- indicates contemplated ability (will be able to). These forms can also express accidental actions: 'nakatulog' can mean 'fell asleep accidentally'. The object-focus counterpart uses ma-...-an or ma-.",
+    "examples": [
+      "Nakakain na ba siya? (Has she been able to eat already?)",
+      "Nakakakita siya nang malinaw ngayon. (She can see clearly now)",
+      "Makakadalo siya sa pulong bukas. (She will be able to attend the meeting tomorrow)",
+      "Nakatulog siya sa klase. (She fell asleep in class — accidental)",
+      "Nakabili siya ng bagong cellphone. (She was able to buy a new cellphone)",
+      "Hindi siya makakain dahil sa sakit ng ngipin. (She cannot eat because of her toothache)"
+    ]
+  }
+}

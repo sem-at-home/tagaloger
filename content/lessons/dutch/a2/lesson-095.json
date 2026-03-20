@@ -1,0 +1,258 @@
+{
+  "id": "dutch-a2-lesson-095",
+  "tier": "A2",
+  "sequence": 95,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Desserts and Sweets",
+  "content": {
+    "introduction": "In this lesson you will learn Dutch words for desserts and sweets. The Netherlands has many traditional treats like stroopwafels and drop. These words help you order desserts and discuss your sweet preferences.",
+    "vocabularyNotes": [
+      {
+        "word": "stroopwafel",
+        "note": "A traditional Dutch treat made of two thin waffles with caramel syrup filling. Best enjoyed warm on top of a coffee cup.",
+        "relatedWords": [
+          "wafel",
+          "stroop"
+        ]
+      },
+      {
+        "word": "drop",
+        "note": "Dutch liquorice is a national obsession. The Netherlands consumes more liquorice per capita than any other country.",
+        "relatedWords": [
+          "zoute drop",
+          "zachte drop"
+        ]
+      },
+      {
+        "word": "appeltaart",
+        "note": "Dutch apple pie is a beloved dessert served in cafes and homes. It is denser and spicier than American apple pie.",
+        "relatedWords": [
+          "taart",
+          "gebak"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "dutch-a2-095-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'taart' mean in English?",
+        "options": [
+          "chocolate",
+          "cookie",
+          "cake",
+          "ice cream"
+        ],
+        "correctAnswer": "cake",
+        "explanation": "'taart' means cake in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-095-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'koekje' mean in English?",
+        "options": [
+          "chocolate",
+          "cake",
+          "ice cream",
+          "cookie"
+        ],
+        "correctAnswer": "cookie",
+        "explanation": "'koekje' means cookie in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-095-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'ijs' mean in English?",
+        "options": [
+          "chocolate",
+          "cookie",
+          "cake",
+          "ice cream"
+        ],
+        "correctAnswer": "ice cream",
+        "explanation": "'ijs' means ice cream in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-095-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'chocolade' mean in English?",
+        "options": [
+          "cake",
+          "chocolate",
+          "cookie",
+          "ice cream"
+        ],
+        "correctAnswer": "chocolate",
+        "explanation": "'chocolade' means chocolate in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-095-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'pudding' mean in English?",
+        "options": [
+          "ice cream",
+          "cake",
+          "cookie",
+          "pudding"
+        ],
+        "correctAnswer": "pudding",
+        "explanation": "'pudding' means pudding in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-095-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'stroopwafel' mean in English?",
+        "options": [
+          "syrup waffle",
+          "cookie",
+          "ice cream",
+          "cake"
+        ],
+        "correctAnswer": "syrup waffle",
+        "explanation": "'stroopwafel' means syrup waffle in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-095-ex-07",
+        "type": "multiple_choice",
+        "prompt": "What does 'pannenkoek' mean in English?",
+        "options": [
+          "ice cream",
+          "cake",
+          "cookie",
+          "pancake"
+        ],
+        "correctAnswer": "pancake",
+        "explanation": "'pannenkoek' means pancake in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-095-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'chocolate': 'Ik zie de/het _____ daar.' (I see the chocolate there.)",
+        "correctAnswer": "chocolade",
+        "explanation": "'chocolade' is the Dutch word for chocolate. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-095-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'pudding': 'Ik zie de/het _____ daar.' (I see the pudding there.)",
+        "correctAnswer": "pudding",
+        "explanation": "'pudding' is the Dutch word for pudding. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-095-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'syrup waffle': 'Ik zie de/het _____ daar.' (I see the syrup waffle there.)",
+        "correctAnswer": "stroopwafel",
+        "explanation": "'stroopwafel' is the Dutch word for syrup waffle. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-095-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'pancake': 'Ik zie de/het _____ daar.' (I see the pancake there.)",
+        "correctAnswer": "pannenkoek",
+        "explanation": "'pannenkoek' is the Dutch word for pancake. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-095-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'apple pie': 'Ik zie de/het _____ daar.' (I see the apple pie there.)",
+        "correctAnswer": "appeltaart",
+        "explanation": "'appeltaart' is the Dutch word for apple pie. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-095-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'syrup waffle'",
+        "correctAnswer": "stroopwafel",
+        "explanation": "'syrup waffle' translates to 'stroopwafel' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-095-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'pancake'",
+        "correctAnswer": "pannenkoek",
+        "explanation": "'pancake' translates to 'pannenkoek' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-095-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'apple pie'",
+        "correctAnswer": "appeltaart",
+        "explanation": "'apple pie' translates to 'appeltaart' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-095-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'whipped cream'",
+        "correctAnswer": "slagroom",
+        "explanation": "'whipped cream' translates to 'slagroom' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-095-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'liquorice'",
+        "correctAnswer": "drop",
+        "explanation": "'liquorice' translates to 'drop' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-095-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I drink coffee in the morning'",
+        "options": [
+          "Ik",
+          "in",
+          "drink",
+          "koffie",
+          "ochtend",
+          "de"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "drink",
+          "koffie",
+          "in",
+          "de",
+          "ochtend"
+        ],
+        "explanation": "'Ik drink koffie in de ochtend' means 'I drink coffee in the morning'. Pay attention to Dutch word order in this sentence."
+      },
+      {
+        "id": "dutch-a2-095-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She cooks dinner'",
+        "options": [
+          "avondeten",
+          "Zij",
+          "het",
+          "kookt"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "kookt",
+          "het",
+          "avondeten"
+        ],
+        "explanation": "'Zij kookt het avondeten' means 'She cooks dinner'. Pay attention to Dutch word order in this sentence."
+      },
+      {
+        "id": "dutch-a2-095-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'We cycle to school'",
+        "options": [
+          "Wij",
+          "fietsen",
+          "school",
+          "naar"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "fietsen",
+          "naar",
+          "school"
+        ],
+        "explanation": "'Wij fietsen naar school' means 'We cycle to school'. Pay attention to Dutch word order in this sentence."
+      }
+    ]
+  }
+}

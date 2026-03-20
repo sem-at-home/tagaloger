@@ -1,0 +1,238 @@
+{
+  "id": "dutch-a2-lesson-041",
+  "tier": "A2",
+  "sequence": 41,
+  "type": "reading",
+  "languageCode": "dutch",
+  "title": "Reading: A Letter to a Friend",
+  "content": {
+    "introduction": "Read the following passage which is a letter written to a friend in Dutch. Pay attention to informal writing style, greetings, and how Dutch people share news and make plans in written communication.",
+    "exercises": [
+      {
+        "id": "dutch-a2-041-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'good' in Dutch?",
+        "options": [
+          "slecht",
+          "goed",
+          "mooi",
+          "groot"
+        ],
+        "correctAnswer": "goed",
+        "explanation": "'Goed' means good. It is used in many expressions like goedemorgen (good morning)."
+      },
+      {
+        "id": "dutch-a2-041-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'duur' mean?",
+        "options": [
+          "Cheap",
+          "Free",
+          "Expensive",
+          "New"
+        ],
+        "correctAnswer": "Expensive",
+        "explanation": "'Duur' means expensive. The opposite is goedkoop (cheap)."
+      },
+      {
+        "id": "dutch-a2-041-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'friend' in Dutch?",
+        "options": [
+          "vriend",
+          "broer",
+          "buur",
+          "leraar"
+        ],
+        "correctAnswer": "vriend",
+        "explanation": "'Vriend' means friend (male). The female form is vriendin."
+      },
+      {
+        "id": "dutch-a2-041-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What is 'stad' in English?",
+        "options": [
+          "Village",
+          "Country",
+          "City",
+          "Street"
+        ],
+        "correctAnswer": "City",
+        "explanation": "'Stad' means city. De stad uses the common article de. Amsterdam is the largest stad."
+      },
+      {
+        "id": "dutch-a2-041-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to sleep' in Dutch?",
+        "options": [
+          "eten",
+          "werken",
+          "slapen",
+          "lopen"
+        ],
+        "correctAnswer": "slapen",
+        "explanation": "'Slapen' means to sleep. Ik slaap, jij slaapt, hij slaapt."
+      },
+      {
+        "id": "dutch-a2-041-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'nieuw' mean?",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Small"
+        ],
+        "correctAnswer": "New",
+        "explanation": "'Nieuw' means new. The opposite is oud (old)."
+      },
+      {
+        "id": "dutch-a2-041-ex-07",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'street' in Dutch?",
+        "options": [
+          "straat",
+          "plein",
+          "brug",
+          "gracht"
+        ],
+        "correctAnswer": "straat",
+        "explanation": "'Straat' means street. De straat uses the common article de."
+      },
+      {
+        "id": "dutch-a2-041-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'De _____ zijn heel mooi' (flowers)",
+        "correctAnswer": "bloemen",
+        "explanation": "'bloemen' means flowers. The full sentence 'De bloemen zijn heel mooi' means 'The flowers are very beautiful'."
+      },
+      {
+        "id": "dutch-a2-041-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Ik ga morgen naar de _____' (market)",
+        "correctAnswer": "markt",
+        "explanation": "'markt' means market. The full sentence 'Ik ga morgen naar de markt' means 'I go to the market tomorrow'."
+      },
+      {
+        "id": "dutch-a2-041-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Hij _____ elke zaterdag' (swims)",
+        "correctAnswer": "zwemt",
+        "explanation": "'zwemt' means swims. The full sentence 'Hij zwemt elke zaterdag' means 'He swims every Saturday'."
+      },
+      {
+        "id": "dutch-a2-041-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'De kat _____ op de bank' (sleeps)",
+        "correctAnswer": "slaapt",
+        "explanation": "'slaapt' means sleeps. The full sentence 'De kat slaapt op de bank' means 'The cat sleeps on the couch'."
+      },
+      {
+        "id": "dutch-a2-041-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Wij hebben een grote _____' (garden)",
+        "correctAnswer": "tuin",
+        "explanation": "'tuin' means garden. The full sentence 'Wij hebben een grote tuin' means 'We have a big garden'."
+      },
+      {
+        "id": "dutch-a2-041-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Wij drinken thee na het eten'",
+        "correctAnswer": "We drink tea after eating",
+        "explanation": "'Wij drinken thee na het eten' means 'We drink tea after eating'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-041-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ik ga naar de winkel'",
+        "correctAnswer": "I go to the shop",
+        "explanation": "'Ik ga naar de winkel' means 'I go to the shop'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-041-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Zij leest een boek'",
+        "correctAnswer": "She reads a book",
+        "explanation": "'Zij leest een boek' means 'She reads a book'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-041-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Wij wonen in Amsterdam'",
+        "correctAnswer": "We live in Amsterdam",
+        "explanation": "'Wij wonen in Amsterdam' means 'We live in Amsterdam'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-041-ex-17",
+        "type": "translation",
+        "prompt": "Translate to English: 'Hij werkt op kantoor'",
+        "correctAnswer": "He works at the office",
+        "explanation": "'Hij werkt op kantoor' means 'He works at the office'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-041-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I learn Dutch at school'",
+        "options": [
+          "op",
+          "Ik",
+          "Nederlands",
+          "school",
+          "leer"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "leer",
+          "Nederlands",
+          "op",
+          "school"
+        ],
+        "explanation": "'Ik leer Nederlands op school' means 'I learn Dutch at school'. Remember the Dutch V2 word order rule."
+      },
+      {
+        "id": "dutch-a2-041-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The bus comes in five minutes'",
+        "options": [
+          "bus",
+          "minuten",
+          "komt",
+          "vijf",
+          "De",
+          "over"
+        ],
+        "correctAnswer": [
+          "De",
+          "bus",
+          "komt",
+          "over",
+          "vijf",
+          "minuten"
+        ],
+        "explanation": "'De bus komt over vijf minuten' means 'The bus comes in five minutes'. Remember the Dutch V2 word order rule."
+      },
+      {
+        "id": "dutch-a2-041-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'He plays guitar in a band'",
+        "options": [
+          "band",
+          "speelt",
+          "Hij",
+          "een",
+          "in",
+          "gitaar"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "speelt",
+          "gitaar",
+          "in",
+          "een",
+          "band"
+        ],
+        "explanation": "'Hij speelt gitaar in een band' means 'He plays guitar in a band'. Remember the Dutch V2 word order rule."
+      }
+    ]
+  }
+}

@@ -355,3 +355,118 @@
     font-size: 1rem;
   }
 }
+
+/* Grammar note panel */
+.grammar-note-panel {
+  background: #f0fdf4;
+  border-left: 4px solid #16a34a;
+  border-radius: 0 8px 8px 0;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.grammar-note-panel h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #15803d;
+}
+
+.grammar-note-panel p {
+  margin: 0 0 0.75rem;
+  color: #166534;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.grammar-note-panel .examples {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: #166534;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.btn-review-grammar {
+  margin-bottom: 0.75rem;
+  padding: 0.4rem 1rem;
+  background: #dcfce7;
+  color: #15803d;
+  border: 1px solid #86efac;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn-review-grammar:hover {
+  background: #bbf7d0;
+}
+
+/* Vocabulary note panel */
+.vocab-note-panel {
+  background: #fefce8;
+  border-left: 4px solid #ca8a04;
+  border-radius: 0 8px 8px 0;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.vocab-note-panel h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #92400e;
+}
+
+.vocab-note-entry {
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #fde68a;
+}
+
+.vocab-note-entry:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.vocab-note-word {
+  font-weight: 700;
+  color: #78350f;
+  font-size: 1rem;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.vocab-note-text {
+  margin: 0 0 0.25rem;
+  color: #92400e;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.vocab-note-related {
+  margin: 0;
+  color: #a16207;
+  font-size: 0.875rem;
+  font-style: italic;
+}
+
+.btn-review-vocab {
+  margin-bottom: 0.75rem;
+  padding: 0.4rem 1rem;
+  background: #fef9c3;
+  color: #92400e;
+  border: 1px solid #fde68a;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn-review-vocab:hover {
+  background: #fef08a;
+}

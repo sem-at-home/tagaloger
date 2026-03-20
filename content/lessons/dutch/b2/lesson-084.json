@@ -1,0 +1,286 @@
+{
+  "id": "dutch-b2-lesson-084",
+  "tier": "B2",
+  "sequence": 84,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Double Infinitive Construction",
+  "content": {
+    "introduction": "The double infinitive construction occurs when a modal or auxiliary verb combines with another verb in the perfect tense. This lesson covers this distinctly Dutch grammatical feature.",
+    "exercises": [
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'He had already eaten before she arrived.'",
+        "options": [
+          "Hij",
+          "had",
+          "al",
+          "gegeten",
+          "voordat",
+          "zij",
+          "aankwam"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "had",
+          "al",
+          "gegeten",
+          "voordat",
+          "zij",
+          "aankwam"
+        ],
+        "explanation": "Past perfect 'had gegeten' for the earlier event. 'Voordat' = before (subordinating). 'Aankwam' = arrived (verb at end).",
+        "id": "dutch-b2-084-ex-01"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which sentence uses a cleft construction?",
+        "options": [
+          "Jan heeft het gedaan.",
+          "Het is Jan die het heeft gedaan.",
+          "Jan deed het gisteren.",
+          "Dat heeft Jan gedaan."
+        ],
+        "correctAnswer": "Het is Jan die het heeft gedaan.",
+        "explanation": "'Het is Jan die het heeft gedaan' = It is Jan who did it. Cleft construction emphasises 'Jan' using 'het is...die'.",
+        "id": "dutch-b2-084-ex-02"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I was not able to find it.'",
+        "correctAnswer": "Ik heb het niet kunnen vinden.",
+        "explanation": "Double infinitive: 'kunnen' stays infinitive (not 'gekund') when combined with another infinitive in the perfect tense. 'Heb...kunnen vinden'.",
+        "id": "dutch-b2-084-ex-03"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Ik denk _____ na.' (I am thinking about it.) — hint: pronominal adverb for 'over het'",
+        "correctAnswer": "erover",
+        "explanation": "'Erover' = about it (pronominal adverb: 'er' + 'over'). Split in main clause: 'Ik denk erover na'. 'Nadenken over' = to think about.",
+        "id": "dutch-b2-084-ex-04"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Where does 'niet' go in: 'Zij is _____ tevreden over het resultaat.'?",
+        "options": [
+          "before 'tevreden'",
+          "after 'resultaat'",
+          "before 'over'",
+          "after 'is'"
+        ],
+        "correctAnswer": "before 'tevreden'",
+        "explanation": "'Niet' comes before adjectives: 'Zij is niet tevreden over het resultaat.' = She is not satisfied with the result.",
+        "id": "dutch-b2-084-ex-05"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Could you help me, please?'",
+        "correctAnswer": "Zou u mij kunnen helpen, alstublieft?",
+        "explanation": "Formal polite request: 'Zou u' (conditional + formal 'u'). 'Kunnen helpen' = be able to help. 'Alstublieft' = please (formal).",
+        "id": "dutch-b2-084-ex-06"
+      },
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The law that was adopted in 2020 is now in effect.'",
+        "options": [
+          "De",
+          "wet",
+          "die",
+          "in",
+          "2020",
+          "werd",
+          "aangenomen",
+          "is",
+          "nu",
+          "van",
+          "kracht"
+        ],
+        "correctAnswer": [
+          "De",
+          "wet",
+          "die",
+          "in",
+          "2020",
+          "werd",
+          "aangenomen",
+          "is",
+          "nu",
+          "van",
+          "kracht"
+        ],
+        "explanation": "Relative clause: 'die in 2020 werd aangenomen'. 'Van kracht zijn' = to be in effect. Passive in relative clause.",
+        "id": "dutch-b2-084-ex-07"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Hoewel het _____, gingen wij toch wandelen.' (Although it _____, we still went for a walk.) — hint: was raining",
+        "correctAnswer": "regende",
+        "explanation": "'Hoewel' = although (subordinating). 'Regende' = was raining (simple past). Verb goes to end of hoewel-clause.",
+        "id": "dutch-b2-084-ex-08"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which modal verb expresses formal obligation?",
+        "options": [
+          "kunnen",
+          "willen",
+          "dienen",
+          "mogen"
+        ],
+        "correctAnswer": "dienen",
+        "explanation": "'Dienen te' = ought to / must (formal obligation). 'Wij dienen de regels na te leven' = We ought to comply with the rules. More formal than 'moeten'.",
+        "id": "dutch-b2-084-ex-09"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The more you practise, the better you become.'",
+        "correctAnswer": "Hoe meer je oefent, hoe beter je wordt.",
+        "explanation": "'Hoe...hoe' = the...the (comparative correlation). 'Oefenen' = to practise. 'Worden' = to become. A common Dutch construction.",
+        "id": "dutch-b2-084-ex-10"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Er _____ veel studenten in de bibliotheek.' (There _____ many students in the library.)",
+        "correctAnswer": "zijn",
+        "explanation": "Existential 'er' + 'zijn' (plural): 'Er zijn veel studenten'. 'Er' introduces new information about existence.",
+        "id": "dutch-b2-084-ex-11"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What is the past participle of 'schrijven'?",
+        "options": [
+          "geschreven",
+          "geschrijfd",
+          "schrijvend",
+          "geschrijven"
+        ],
+        "correctAnswer": "geschreven",
+        "explanation": "'Schrijven' → 'geschreven' (strong verb). Past participle with 'ge-' prefix and vowel change. 'Het boek is geschreven' = The book is written.",
+        "id": "dutch-b2-084-ex-12"
+      },
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I wonder whether he will understand it.'",
+        "options": [
+          "Ik",
+          "vraag",
+          "me",
+          "af",
+          "of",
+          "hij",
+          "het",
+          "zal",
+          "begrijpen"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "vraag",
+          "me",
+          "af",
+          "of",
+          "hij",
+          "het",
+          "zal",
+          "begrijpen"
+        ],
+        "explanation": "'Zich afvragen' = to wonder (reflexive, separable). 'Of' = whether. Verb cluster 'zal begrijpen' at end of subordinate clause.",
+        "id": "dutch-b2-084-ex-13"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Even if it were to fail, we must try.'",
+        "correctAnswer": "Ook al zou het mislukken, we moeten het proberen.",
+        "explanation": "'Ook al' = even if. 'Zou mislukken' = were to fail (conditional). 'Moeten proberen' = must try. Concessive conditional.",
+        "id": "dutch-b2-084-ex-14"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De door de regering _____ wet is controversieel.' (The law _____ by the government is controversial.) — hint: proposed",
+        "correctAnswer": "voorgestelde",
+        "explanation": "Extended participial phrase: 'de door de regering voorgestelde wet'. 'Voorgesteld' = proposed (past participle of 'voorstellen'). Pre-nominal modification.",
+        "id": "dutch-b2-084-ex-15"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which sentence uses the subjunctive mood?",
+        "options": [
+          "Hij is ziek.",
+          "Leve de koning!",
+          "Ik ga naar huis.",
+          "Zij werkt hard."
+        ],
+        "correctAnswer": "Leve de koning!",
+        "explanation": "'Leve de koning!' (Long live the king!) uses the subjunctive of 'leven'. The subjunctive survives in fixed expressions in modern Dutch.",
+        "id": "dutch-b2-084-ex-16"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct relative pronoun: 'De vrouw _____ daar staat, is mijn zus.' (The woman _____ stands there is my sister.)",
+        "correctAnswer": "die",
+        "explanation": "'Die' is used as a relative pronoun for de-words and people. 'De vrouw die daar staat' = the woman who stands there.",
+        "id": "dutch-b2-084-ex-17"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He said that he would come tomorrow.'",
+        "correctAnswer": "Hij zei dat hij morgen zou komen.",
+        "explanation": "Reported speech: 'zei dat' introduces the reported clause. 'Zou komen' = would come. The verb goes to the end of the dat-clause.",
+        "id": "dutch-b2-084-ex-18"
+      },
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The book that I read was interesting.'",
+        "options": [
+          "Het",
+          "boek",
+          "dat",
+          "ik",
+          "las",
+          "was",
+          "interessant"
+        ],
+        "correctAnswer": [
+          "Het",
+          "boek",
+          "dat",
+          "ik",
+          "las",
+          "was",
+          "interessant"
+        ],
+        "explanation": "'Dat' is used for het-words in relative clauses. The verb 'las' goes to the end of the relative clause.",
+        "id": "dutch-b2-084-ex-19"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which conjunction sends the verb to the end of the clause?",
+        "options": [
+          "en",
+          "maar",
+          "omdat",
+          "dus"
+        ],
+        "correctAnswer": "omdat",
+        "explanation": "'Omdat' (because) is a subordinating conjunction that sends the finite verb to the end of the clause. 'En', 'maar', 'dus' are coordinating.",
+        "id": "dutch-b2-084-ex-20"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Als ik meer tijd _____, zou ik vaker lezen.' (If I had more time, I would read more often.)",
+        "correctAnswer": "had",
+        "explanation": "Unreal present condition: past tense 'had' in the als-clause + 'zou' in the main clause. This expresses a hypothetical situation.",
+        "id": "dutch-b2-084-ex-21"
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "The double infinitive construction (IPP — Infinitivus Pro Participio) occurs in Dutch when a modal or perception verb appears in the perfect tense with another infinitive. Instead of the expected past participle, the modal keeps its infinitive form. This affects word order in subordinate clauses.",
+    "examples": [
+      "Ik heb het niet kunnen doen. (I was not able to do it. — 'kunnen' stays infinitive, not 'gekund')",
+      "Zij heeft hem horen zingen. (She heard him sing. — 'horen' stays infinitive, not 'gehoord')",
+      "Wij hebben het laten repareren. (We had it repaired. — 'laten' stays infinitive)",
+      "Omdat ik het niet heb kunnen vinden... (Because I was not able to find it... — subordinate clause word order)",
+      "Hij had het willen zeggen. (He had wanted to say it. — past perfect with double infinitive)"
+    ]
+  }
+}

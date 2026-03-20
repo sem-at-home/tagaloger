@@ -1,0 +1,372 @@
+{
+  "id": "b2-lesson-067",
+  "tier": "B2",
+  "sequence": 67,
+  "type": "vocabulary",
+  "title": "Sociology and Social Structures",
+  "content": {
+    "introduction": "This lesson covers B2-level sociology and social structures in Tagalog. You will learn formal vocabulary used in professional, academic, and official contexts. Understanding these terms is essential for advanced communication in Filipino.",
+    "vocabularyNotes": [
+      {
+        "word": "lipunan",
+        "note": "Society or the aggregate of people living together in an organized community with shared institutions",
+        "relatedWords": [
+          "komunidad",
+          "samahan",
+          "grupo"
+        ]
+      },
+      {
+        "word": "uri",
+        "note": "Class or social stratum; a division of society based on economic status, education, and occupation",
+        "relatedWords": [
+          "antas",
+          "estado",
+          "kategorya"
+        ]
+      },
+      {
+        "word": "kultura",
+        "note": "Culture or the customs, arts, social institutions, and achievements of a particular nation or people",
+        "relatedWords": [
+          "tradisyon",
+          "kaugalian",
+          "pamana"
+        ]
+      },
+      {
+        "word": "pagkakapantay-pantay",
+        "note": "Equality or the state of being equal in status, rights, and opportunities for all members of society",
+        "relatedWords": [
+          "pantay",
+          "hustisya",
+          "karapatan"
+        ]
+      },
+      {
+        "word": "diskriminasyon",
+        "note": "Discrimination or the unjust treatment of different categories of people based on prejudice and bias",
+        "relatedWords": [
+          "pagtatangi",
+          "hindi pantay",
+          "pang-aapi"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "b2-067-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'lipunan' mean in formal Tagalog?",
+        "options": [
+          "Class",
+          "Culture",
+          "Society",
+          "Equality"
+        ],
+        "correctAnswer": "Society",
+        "explanation": "'lipunan' — Society or the aggregate of people living together in an organized community with shared institutions"
+      },
+      {
+        "id": "b2-067-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'uri' mean in formal Tagalog?",
+        "options": [
+          "Class",
+          "Society",
+          "Equality",
+          "Culture"
+        ],
+        "correctAnswer": "Class",
+        "explanation": "'uri' — Class or social stratum; a division of society based on economic status, education, and occupation"
+      },
+      {
+        "id": "b2-067-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'kultura' mean in formal Tagalog?",
+        "options": [
+          "Society",
+          "Culture",
+          "Class",
+          "Equality"
+        ],
+        "correctAnswer": "Culture",
+        "explanation": "'kultura' — Culture or the customs, arts, social institutions, and achievements of a particular nation or people"
+      },
+      {
+        "id": "b2-067-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'pagkakapantay-pantay' mean in formal Tagalog?",
+        "options": [
+          "Class",
+          "Society",
+          "Culture",
+          "Equality"
+        ],
+        "correctAnswer": "Equality",
+        "explanation": "'pagkakapantay-pantay' — Equality or the state of being equal in status, rights, and opportunities for all members of society"
+      },
+      {
+        "id": "b2-067-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'diskriminasyon' mean in formal Tagalog?",
+        "options": [
+          "Culture",
+          "Society",
+          "Class",
+          "Discrimination"
+        ],
+        "correctAnswer": "Discrimination",
+        "explanation": "'diskriminasyon' — Discrimination or the unjust treatment of different categories of people based on prejudice and bias"
+      },
+      {
+        "id": "b2-067-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay binubuo ng iba't ibang uri ng tao na may magkakaibang kultura.' (Society is composed of different kinds of people with diverse cultures.)",
+        "correctAnswer": "lipunan",
+        "explanation": "'lipunan' — Society or the aggregate of people living together in an organized community wit. The complete sentence is: 'Ang lipunan ay binubuo ng iba't ibang uri ng tao na may magkakaibang kultura.'"
+      },
+      {
+        "id": "b2-067-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang pagkakapantay-pantay ay isang pangunahing prinsipyo ng makatarungang lipunan.' (Equality is a fundamental principle of a just society.)",
+        "correctAnswer": "uri",
+        "explanation": "'uri' — Class or social stratum; a division of society based on economic status, educati. The complete sentence is: 'Ang pagkakapantay-pantay ay isang pangunahing prinsipyo ng makatarungang lipunan.'"
+      },
+      {
+        "id": "b2-067-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang diskriminasyon ay hadlang sa pag-unlad ng lipunan.' (Discrimination is a barrier to the development of society.)",
+        "correctAnswer": "kultura",
+        "explanation": "'kultura' — Culture or the customs, arts, social institutions, and achievements of a particu. The complete sentence is: 'Ang diskriminasyon ay hadlang sa pag-unlad ng lipunan.'"
+      },
+      {
+        "id": "b2-067-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang kultura ng isang bansa ay sumasalamin sa kasaysayan nito.' (The culture of a nation reflects its history.)",
+        "correctAnswer": "pagkakapantay-pantay",
+        "explanation": "'pagkakapantay-pantay' — Equality or the state of being equal in status, rights, and opportunities for al. The complete sentence is: 'Ang kultura ng isang bansa ay sumasalamin sa kasaysayan nito.'"
+      },
+      {
+        "id": "b2-067-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang mga istrukturang panlipunan ay nagbabago sa paglipas ng panahon.' (Social structures change over time.)",
+        "correctAnswer": "diskriminasyon",
+        "explanation": "'diskriminasyon' — Discrimination or the unjust treatment of different categories of people based o. The complete sentence is: 'Ang mga istrukturang panlipunan ay nagbabago sa paglipas ng panahon.'"
+      },
+      {
+        "id": "b2-067-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang lipunan ay binubuo ng iba't ibang uri ng tao na may magkakaibang kultura.'",
+        "correctAnswer": "Society is composed of different kinds of people with diverse cultures.",
+        "explanation": "Translation: 'Ang lipunan ay binubuo ng iba't ibang uri ng tao na may magkakaibang kultura.' means 'Society is composed of different kinds of people with diverse cultures.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-067-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pagkakapantay-pantay ay isang pangunahing prinsipyo ng makatarungang lipunan.'",
+        "correctAnswer": "Equality is a fundamental principle of a just society.",
+        "explanation": "Translation: 'Ang pagkakapantay-pantay ay isang pangunahing prinsipyo ng makatarungang lipunan.' means 'Equality is a fundamental principle of a just society.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-067-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang diskriminasyon ay hadlang sa pag-unlad ng lipunan.'",
+        "correctAnswer": "Discrimination is a barrier to the development of society.",
+        "explanation": "Translation: 'Ang diskriminasyon ay hadlang sa pag-unlad ng lipunan.' means 'Discrimination is a barrier to the development of society.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-067-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang kultura ng isang bansa ay sumasalamin sa kasaysayan nito.'",
+        "correctAnswer": "The culture of a nation reflects its history.",
+        "explanation": "Translation: 'Ang kultura ng isang bansa ay sumasalamin sa kasaysayan nito.' means 'The culture of a nation reflects its history.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-067-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang mga istrukturang panlipunan ay nagbabago sa paglipas ng panahon.'",
+        "correctAnswer": "Social structures change over time.",
+        "explanation": "Translation: 'Ang mga istrukturang panlipunan ay nagbabago sa paglipas ng panahon.' means 'Social structures change over time.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-067-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Society is composed of different kinds of people with diverse cultures.'",
+        "options": [
+          "tao",
+          "iba't",
+          "na",
+          "uri",
+          "kultura",
+          "ng",
+          "binubuo",
+          "lipunan",
+          "ibang",
+          "Ang",
+          "ng",
+          "ay",
+          "may",
+          "magkakaibang"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "lipunan",
+          "ay",
+          "binubuo",
+          "ng",
+          "iba't",
+          "ibang",
+          "uri",
+          "ng",
+          "tao",
+          "na",
+          "may",
+          "magkakaibang",
+          "kultura"
+        ],
+        "explanation": "The correct sentence is: 'Ang lipunan ay binubuo ng iba't ibang uri ng tao na may magkakaibang kultura.' — Society is composed of different kinds of people with diverse cultures.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-067-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Equality is a fundamental principle of a just society.'",
+        "options": [
+          "lipunan",
+          "pagkakapantay-pantay",
+          "isang",
+          "makatarungang",
+          "ay",
+          "pangunahing",
+          "Ang",
+          "prinsipyo",
+          "ng"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "pagkakapantay-pantay",
+          "ay",
+          "isang",
+          "pangunahing",
+          "prinsipyo",
+          "ng",
+          "makatarungang",
+          "lipunan"
+        ],
+        "explanation": "The correct sentence is: 'Ang pagkakapantay-pantay ay isang pangunahing prinsipyo ng makatarungang lipunan.' — Equality is a fundamental principle of a just society.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-067-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Discrimination is a barrier to the development of society.'",
+        "options": [
+          "pag-unlad",
+          "sa",
+          "Ang",
+          "diskriminasyon",
+          "ay",
+          "hadlang",
+          "lipunan",
+          "ng"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "diskriminasyon",
+          "ay",
+          "hadlang",
+          "sa",
+          "pag-unlad",
+          "ng",
+          "lipunan"
+        ],
+        "explanation": "The correct sentence is: 'Ang diskriminasyon ay hadlang sa pag-unlad ng lipunan.' — Discrimination is a barrier to the development of society.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-067-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The culture of a nation reflects its history.'",
+        "options": [
+          "kultura",
+          "ng",
+          "nito",
+          "sa",
+          "kasaysayan",
+          "sumasalamin",
+          "bansa",
+          "Ang",
+          "isang",
+          "ay"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "kultura",
+          "ng",
+          "isang",
+          "bansa",
+          "ay",
+          "sumasalamin",
+          "sa",
+          "kasaysayan",
+          "nito"
+        ],
+        "explanation": "The correct sentence is: 'Ang kultura ng isang bansa ay sumasalamin sa kasaysayan nito.' — The culture of a nation reflects its history.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-067-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Social structures change over time.'",
+        "options": [
+          "sa",
+          "mga",
+          "panlipunan",
+          "ng",
+          "panahon",
+          "istrukturang",
+          "nagbabago",
+          "ay",
+          "Ang",
+          "paglipas"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "mga",
+          "istrukturang",
+          "panlipunan",
+          "ay",
+          "nagbabago",
+          "sa",
+          "paglipas",
+          "ng",
+          "panahon"
+        ],
+        "explanation": "The correct sentence is: 'Ang mga istrukturang panlipunan ay nagbabago sa paglipas ng panahon.' — Social structures change over time.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-067-ex-21",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'kultura'?",
+        "options": [
+          "lipunan",
+          "pagkakapantay-pantay",
+          "tradisyon",
+          "uri"
+        ],
+        "correctAnswer": "tradisyon",
+        "explanation": "'tradisyon' is related to 'kultura'. Culture or the customs, arts, social institutions, and achie. Related words include: tradisyon, kaugalian, pamana."
+      },
+      {
+        "id": "b2-067-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'pagkakapantay-pantay'?",
+        "options": [
+          "uri",
+          "lipunan",
+          "kultura",
+          "pantay"
+        ],
+        "correctAnswer": "pantay",
+        "explanation": "'pantay' is related to 'pagkakapantay-pantay'. Equality or the state of being equal in status, rights, and . Related words include: pantay, hustisya, karapatan."
+      }
+    ]
+  }
+}

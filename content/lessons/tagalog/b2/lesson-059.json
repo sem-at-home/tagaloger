@@ -1,0 +1,374 @@
+{
+  "id": "b2-lesson-059",
+  "tier": "B2",
+  "sequence": 59,
+  "type": "vocabulary",
+  "title": "Academic Research Terminology",
+  "content": {
+    "introduction": "This lesson covers B2-level academic research terminology in Tagalog. You will learn formal vocabulary used in professional, academic, and official contexts. Understanding these terms is essential for advanced communication in Filipino.",
+    "vocabularyNotes": [
+      {
+        "word": "pananaliksik",
+        "note": "Research or systematic investigation to establish facts and reach new conclusions in academic fields",
+        "relatedWords": [
+          "pag-aaral",
+          "imbestigasyon",
+          "pagsusuri"
+        ]
+      },
+      {
+        "word": "hipotesis",
+        "note": "Hypothesis or a proposed explanation for a phenomenon that serves as a starting point for investigation",
+        "relatedWords": [
+          "teorya",
+          "haka-haka",
+          "palagay"
+        ]
+      },
+      {
+        "word": "metodolohiya",
+        "note": "Methodology or the systematic approach and procedures used in conducting academic research studies",
+        "relatedWords": [
+          "pamamaraan",
+          "proseso",
+          "sistema"
+        ]
+      },
+      {
+        "word": "datos",
+        "note": "Data or factual information collected through observation and measurement for analysis in research",
+        "relatedWords": [
+          "impormasyon",
+          "estadistika",
+          "numero"
+        ]
+      },
+      {
+        "word": "konklusyon",
+        "note": "Conclusion or the final determination reached after analyzing all evidence and data in a research study",
+        "relatedWords": [
+          "wakas",
+          "resulta",
+          "buod"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "b2-059-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'pananaliksik' mean in formal Tagalog?",
+        "options": [
+          "Hypothesis",
+          "Research",
+          "Data",
+          "Methodology"
+        ],
+        "correctAnswer": "Research",
+        "explanation": "'pananaliksik' — Research or systematic investigation to establish facts and reach new conclusions in academic fields"
+      },
+      {
+        "id": "b2-059-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'hipotesis' mean in formal Tagalog?",
+        "options": [
+          "Methodology",
+          "Data",
+          "Hypothesis",
+          "Research"
+        ],
+        "correctAnswer": "Hypothesis",
+        "explanation": "'hipotesis' — Hypothesis or a proposed explanation for a phenomenon that serves as a starting point for investigation"
+      },
+      {
+        "id": "b2-059-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'metodolohiya' mean in formal Tagalog?",
+        "options": [
+          "Hypothesis",
+          "Data",
+          "Methodology",
+          "Research"
+        ],
+        "correctAnswer": "Methodology",
+        "explanation": "'metodolohiya' — Methodology or the systematic approach and procedures used in conducting academic research studies"
+      },
+      {
+        "id": "b2-059-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'datos' mean in formal Tagalog?",
+        "options": [
+          "Research",
+          "Data",
+          "Hypothesis",
+          "Methodology"
+        ],
+        "correctAnswer": "Data",
+        "explanation": "'datos' — Data or factual information collected through observation and measurement for analysis in research"
+      },
+      {
+        "id": "b2-059-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'konklusyon' mean in formal Tagalog?",
+        "options": [
+          "Hypothesis",
+          "Conclusion",
+          "Research",
+          "Methodology"
+        ],
+        "correctAnswer": "Conclusion",
+        "explanation": "'konklusyon' — Conclusion or the final determination reached after analyzing all evidence and data in a research study"
+      },
+      {
+        "id": "b2-059-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay nagpapakita na ang edukasyon ay susi sa pag-unlad.' (Research shows that education is the key to development.)",
+        "correctAnswer": "pananaliksik",
+        "explanation": "'pananaliksik' — Research or systematic investigation to establish facts and reach new conclusion. The complete sentence is: 'Ang pananaliksik ay nagpapakita na ang edukasyon ay susi sa pag-unlad.'"
+      },
+      {
+        "id": "b2-059-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ng pag-aaral ay napatunayan sa pamamagitan ng mga eksperimento.' (The hypothesis of the study was proven through experiments.)",
+        "correctAnswer": "hipotesis",
+        "explanation": "'hipotesis' — Hypothesis or a proposed explanation for a phenomenon that serves as a starting . The complete sentence is: 'Ang hipotesis ng pag-aaral ay napatunayan sa pamamagitan ng mga eksperimento.'"
+      },
+      {
+        "id": "b2-059-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ng pananaliksik ay dapat na malinaw at sistematiko.' (The research methodology must be clear and systematic.)",
+        "correctAnswer": "metodolohiya",
+        "explanation": "'metodolohiya' — Methodology or the systematic approach and procedures used in conducting academi. The complete sentence is: 'Ang metodolohiya ng pananaliksik ay dapat na malinaw at sistematiko.'"
+      },
+      {
+        "id": "b2-059-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang mga _____ ay sinuri gamit ang istatistikal na pamamaraan.' (The data was analyzed using statistical methods.)",
+        "correctAnswer": "datos",
+        "explanation": "'datos' — Data or factual information collected through observation and measurement for an. The complete sentence is: 'Ang mga datos ay sinuri gamit ang istatistikal na pamamaraan.'"
+      },
+      {
+        "id": "b2-059-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ng pag-aaral ay sumusuporta sa naunang mga teorya.' (The conclusion of the study supports previous theories.)",
+        "correctAnswer": "konklusyon",
+        "explanation": "'konklusyon' — Conclusion or the final determination reached after analyzing all evidence and d. The complete sentence is: 'Ang konklusyon ng pag-aaral ay sumusuporta sa naunang mga teorya.'"
+      },
+      {
+        "id": "b2-059-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pananaliksik ay nagpapakita na ang edukasyon ay susi sa pag-unlad.'",
+        "correctAnswer": "Research shows that education is the key to development.",
+        "explanation": "Translation: 'Ang pananaliksik ay nagpapakita na ang edukasyon ay susi sa pag-unlad.' means 'Research shows that education is the key to development.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-059-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang hipotesis ng pag-aaral ay napatunayan sa pamamagitan ng mga eksperimento.'",
+        "correctAnswer": "The hypothesis of the study was proven through experiments.",
+        "explanation": "Translation: 'Ang hipotesis ng pag-aaral ay napatunayan sa pamamagitan ng mga eksperimento.' means 'The hypothesis of the study was proven through experiments.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-059-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang metodolohiya ng pananaliksik ay dapat na malinaw at sistematiko.'",
+        "correctAnswer": "The research methodology must be clear and systematic.",
+        "explanation": "Translation: 'Ang metodolohiya ng pananaliksik ay dapat na malinaw at sistematiko.' means 'The research methodology must be clear and systematic.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-059-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang mga datos ay sinuri gamit ang istatistikal na pamamaraan.'",
+        "correctAnswer": "The data was analyzed using statistical methods.",
+        "explanation": "Translation: 'Ang mga datos ay sinuri gamit ang istatistikal na pamamaraan.' means 'The data was analyzed using statistical methods.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-059-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang konklusyon ng pag-aaral ay sumusuporta sa naunang mga teorya.'",
+        "correctAnswer": "The conclusion of the study supports previous theories.",
+        "explanation": "Translation: 'Ang konklusyon ng pag-aaral ay sumusuporta sa naunang mga teorya.' means 'The conclusion of the study supports previous theories.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-059-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Research shows that education is the key to development.'",
+        "options": [
+          "pag-unlad",
+          "nagpapakita",
+          "na",
+          "ay",
+          "pananaliksik",
+          "ang",
+          "sa",
+          "Ang",
+          "edukasyon",
+          "ay",
+          "susi"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "pananaliksik",
+          "ay",
+          "nagpapakita",
+          "na",
+          "ang",
+          "edukasyon",
+          "ay",
+          "susi",
+          "sa",
+          "pag-unlad"
+        ],
+        "explanation": "The correct sentence is: 'Ang pananaliksik ay nagpapakita na ang edukasyon ay susi sa pag-unlad.' — Research shows that education is the key to development.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-059-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The hypothesis of the study was proven through experiments.'",
+        "options": [
+          "ng",
+          "pag-aaral",
+          "Ang",
+          "napatunayan",
+          "eksperimento",
+          "mga",
+          "pamamagitan",
+          "ng",
+          "hipotesis",
+          "ay",
+          "sa"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "hipotesis",
+          "ng",
+          "pag-aaral",
+          "ay",
+          "napatunayan",
+          "sa",
+          "pamamagitan",
+          "ng",
+          "mga",
+          "eksperimento"
+        ],
+        "explanation": "The correct sentence is: 'Ang hipotesis ng pag-aaral ay napatunayan sa pamamagitan ng mga eksperimento.' — The hypothesis of the study was proven through experiments.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-059-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The research methodology must be clear and systematic.'",
+        "options": [
+          "malinaw",
+          "pananaliksik",
+          "at",
+          "metodolohiya",
+          "sistematiko",
+          "ng",
+          "dapat",
+          "ay",
+          "Ang",
+          "na"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "metodolohiya",
+          "ng",
+          "pananaliksik",
+          "ay",
+          "dapat",
+          "na",
+          "malinaw",
+          "at",
+          "sistematiko"
+        ],
+        "explanation": "The correct sentence is: 'Ang metodolohiya ng pananaliksik ay dapat na malinaw at sistematiko.' — The research methodology must be clear and systematic.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-059-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The data was analyzed using statistical methods.'",
+        "options": [
+          "pamamaraan",
+          "ang",
+          "mga",
+          "gamit",
+          "ay",
+          "datos",
+          "sinuri",
+          "na",
+          "istatistikal",
+          "Ang"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "mga",
+          "datos",
+          "ay",
+          "sinuri",
+          "gamit",
+          "ang",
+          "istatistikal",
+          "na",
+          "pamamaraan"
+        ],
+        "explanation": "The correct sentence is: 'Ang mga datos ay sinuri gamit ang istatistikal na pamamaraan.' — The data was analyzed using statistical methods.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-059-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The conclusion of the study supports previous theories.'",
+        "options": [
+          "teorya",
+          "sumusuporta",
+          "ay",
+          "Ang",
+          "sa",
+          "ng",
+          "pag-aaral",
+          "mga",
+          "naunang",
+          "konklusyon"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "konklusyon",
+          "ng",
+          "pag-aaral",
+          "ay",
+          "sumusuporta",
+          "sa",
+          "naunang",
+          "mga",
+          "teorya"
+        ],
+        "explanation": "The correct sentence is: 'Ang konklusyon ng pag-aaral ay sumusuporta sa naunang mga teorya.' — The conclusion of the study supports previous theories.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-059-ex-21",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'metodolohiya'?",
+        "options": [
+          "pamamaraan",
+          "datos",
+          "hipotesis",
+          "pananaliksik"
+        ],
+        "correctAnswer": "pamamaraan",
+        "explanation": "'pamamaraan' is related to 'metodolohiya'. Methodology or the systematic approach and procedures used i. Related words include: pamamaraan, proseso, sistema."
+      },
+      {
+        "id": "b2-059-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'datos'?",
+        "options": [
+          "pananaliksik",
+          "impormasyon",
+          "hipotesis",
+          "metodolohiya"
+        ],
+        "correctAnswer": "impormasyon",
+        "explanation": "'impormasyon' is related to 'datos'. Data or factual information collected through observation an. Related words include: impormasyon, estadistika, numero."
+      }
+    ]
+  }
+}

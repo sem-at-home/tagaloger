@@ -1,0 +1,313 @@
+{
+  "id": "b2-lesson-070",
+  "tier": "B2",
+  "sequence": 70,
+  "type": "conversation",
+  "title": "Conversation: Cultural Exchange",
+  "content": {
+    "introduction": "Learn cultural exchange discussion skills in Filipino. This conversation uses intercultural vocabulary, formal comparison language, and diplomatic courtesy expressions.",
+    "exercises": [
+      {
+        "id": "b2-070-ex-01",
+        "type": "multiple_choice",
+        "prompt": "In a cultural exchange context, what does 'Magandang araw po. Nais ko pong magtanong tungkol sa inyong serbisyo.' mean?",
+        "options": [
+          "Good day. I would like to ask about your services.",
+          "I am ordering food.",
+          "I want to go home.",
+          "The weather is nice today."
+        ],
+        "correctAnswer": "Good day. I would like to ask about your services.",
+        "explanation": "'Magandang araw po. Nais ko pong magtanong tungkol sa inyong serbisyo.' means 'Good day. I would like to ask about your services.'. This is a formal expression used in cultural exchange situations in Filipino."
+      },
+      {
+        "id": "b2-070-ex-02",
+        "type": "multiple_choice",
+        "prompt": "In a cultural exchange context, what does 'Maaari po bang ipaliwanag ninyo ang proseso nang mas detalyado?' mean?",
+        "options": [
+          "Could you please explain the process in more detail?",
+          "I am ordering food.",
+          "I want to go home.",
+          "The weather is nice today."
+        ],
+        "correctAnswer": "Could you please explain the process in more detail?",
+        "explanation": "'Maaari po bang ipaliwanag ninyo ang proseso nang mas detalyado?' means 'Could you please explain the process in more detail?'. This is a formal expression used in cultural exchange situations in Filipino."
+      },
+      {
+        "id": "b2-070-ex-03",
+        "type": "multiple_choice",
+        "prompt": "In a cultural exchange context, what does 'Salamat po sa inyong panahon at paliwanag.' mean?",
+        "options": [
+          "Thank you for your time and explanation.",
+          "I am ordering food.",
+          "I want to go home.",
+          "The weather is nice today."
+        ],
+        "correctAnswer": "Thank you for your time and explanation.",
+        "explanation": "'Salamat po sa inyong panahon at paliwanag.' means 'Thank you for your time and explanation.'. This is a formal expression used in cultural exchange situations in Filipino."
+      },
+      {
+        "id": "b2-070-ex-04",
+        "type": "multiple_choice",
+        "prompt": "In a cultural exchange context, what does 'Nais ko pong malaman kung ano ang mga kinakailangan para dito.' mean?",
+        "options": [
+          "I would like to know what the requirements are for this.",
+          "I am ordering food.",
+          "I want to go home.",
+          "The weather is nice today."
+        ],
+        "correctAnswer": "I would like to know what the requirements are for this.",
+        "explanation": "'Nais ko pong malaman kung ano ang mga kinakailangan para dito.' means 'I would like to know what the requirements are for this.'. This is a formal expression used in cultural exchange situations in Filipino."
+      },
+      {
+        "id": "b2-070-ex-05",
+        "type": "multiple_choice",
+        "prompt": "In a cultural exchange context, what does 'Sang-ayon po ako sa inyong mungkahi. Magandang ideya iyan.' mean?",
+        "options": [
+          "I agree with your suggestion. That is a good idea.",
+          "I am ordering food.",
+          "I want to go home.",
+          "The weather is nice today."
+        ],
+        "correctAnswer": "I agree with your suggestion. That is a good idea.",
+        "explanation": "'Sang-ayon po ako sa inyong mungkahi. Magandang ideya iyan.' means 'I agree with your suggestion. That is a good idea.'. This is a formal expression used in cultural exchange situations in Filipino."
+      },
+      {
+        "id": "b2-070-ex-06",
+        "type": "multiple_choice",
+        "prompt": "In a cultural exchange context, what does 'Magandang araw po. Nais ko pong magtanong tungkol sa inyong serbisyo.' mean?",
+        "options": [
+          "Good day. I would like to ask about your services.",
+          "I am ordering food.",
+          "I want to go home.",
+          "The weather is nice today."
+        ],
+        "correctAnswer": "Good day. I would like to ask about your services.",
+        "explanation": "'Magandang araw po. Nais ko pong magtanong tungkol sa inyong serbisyo.' means 'Good day. I would like to ask about your services.'. This is a formal expression used in cultural exchange situations in Filipino."
+      },
+      {
+        "id": "b2-070-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the dialogue: 'Magandang _____ po. Nais ko pong magtanong tungkol sa inyong serbisyo.' (Good day. I would like to ask about your services.)",
+        "correctAnswer": "araw",
+        "explanation": "The missing word is 'araw'. The complete expression 'Magandang araw po. Nais ko pong magtanong tungkol sa inyong serbisyo.' means 'Good day. I would like to ask about your services.'. This is formal conversational Tagalog."
+      },
+      {
+        "id": "b2-070-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the dialogue: 'Maaari po _____ ipaliwanag ninyo ang proseso nang mas detalyado?' (Could you please explain the process in more detail?)",
+        "correctAnswer": "bang",
+        "explanation": "The missing word is 'bang'. The complete expression 'Maaari po bang ipaliwanag ninyo ang proseso nang mas detalyado?' means 'Could you please explain the process in more detail?'. This is formal conversational Tagalog."
+      },
+      {
+        "id": "b2-070-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the dialogue: 'Salamat po sa _____ panahon at paliwanag.' (Thank you for your time and explanation.)",
+        "correctAnswer": "inyong",
+        "explanation": "The missing word is 'inyong'. The complete expression 'Salamat po sa inyong panahon at paliwanag.' means 'Thank you for your time and explanation.'. This is formal conversational Tagalog."
+      },
+      {
+        "id": "b2-070-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the dialogue: 'Nais ko pong malaman _____ ano ang mga kinakailangan para dito.' (I would like to know what the requirements are for this.)",
+        "correctAnswer": "kung",
+        "explanation": "The missing word is 'kung'. The complete expression 'Nais ko pong malaman kung ano ang mga kinakailangan para dito.' means 'I would like to know what the requirements are for this.'. This is formal conversational Tagalog."
+      },
+      {
+        "id": "b2-070-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the dialogue: 'Sang-ayon po ako sa inyong _____ Magandang ideya iyan.' (I agree with your suggestion. That is a good idea.)",
+        "correctAnswer": "mungkahi.",
+        "explanation": "The missing word is 'mungkahi.'. The complete expression 'Sang-ayon po ako sa inyong mungkahi. Magandang ideya iyan.' means 'I agree with your suggestion. That is a good idea.'. This is formal conversational Tagalog."
+      },
+      {
+        "id": "b2-070-ex-12",
+        "type": "translation",
+        "prompt": "Translate this dialogue line to English: 'Magandang araw po. Nais ko pong magtanong tungkol sa inyong serbisyo.'",
+        "correctAnswer": "Good day. I would like to ask about your services.",
+        "explanation": "'Magandang araw po. Nais ko pong magtanong tungkol sa inyong serbisyo.' translates to 'Good day. I would like to ask about your services.'. This formal expression is commonly used in cultural exchange contexts."
+      },
+      {
+        "id": "b2-070-ex-13",
+        "type": "translation",
+        "prompt": "Translate this dialogue line to English: 'Maaari po bang ipaliwanag ninyo ang proseso nang mas detalyado?'",
+        "correctAnswer": "Could you please explain the process in more detail?",
+        "explanation": "'Maaari po bang ipaliwanag ninyo ang proseso nang mas detalyado?' translates to 'Could you please explain the process in more detail?'. This formal expression is commonly used in cultural exchange contexts."
+      },
+      {
+        "id": "b2-070-ex-14",
+        "type": "translation",
+        "prompt": "Translate this dialogue line to English: 'Salamat po sa inyong panahon at paliwanag.'",
+        "correctAnswer": "Thank you for your time and explanation.",
+        "explanation": "'Salamat po sa inyong panahon at paliwanag.' translates to 'Thank you for your time and explanation.'. This formal expression is commonly used in cultural exchange contexts."
+      },
+      {
+        "id": "b2-070-ex-15",
+        "type": "translation",
+        "prompt": "Translate this dialogue line to English: 'Nais ko pong malaman kung ano ang mga kinakailangan para dito.'",
+        "correctAnswer": "I would like to know what the requirements are for this.",
+        "explanation": "'Nais ko pong malaman kung ano ang mga kinakailangan para dito.' translates to 'I would like to know what the requirements are for this.'. This formal expression is commonly used in cultural exchange contexts."
+      },
+      {
+        "id": "b2-070-ex-16",
+        "type": "translation",
+        "prompt": "Translate this dialogue line to English: 'Sang-ayon po ako sa inyong mungkahi. Magandang ideya iyan.'",
+        "correctAnswer": "I agree with your suggestion. That is a good idea.",
+        "explanation": "'Sang-ayon po ako sa inyong mungkahi. Magandang ideya iyan.' translates to 'I agree with your suggestion. That is a good idea.'. This formal expression is commonly used in cultural exchange contexts."
+      },
+      {
+        "id": "b2-070-ex-17",
+        "type": "translation",
+        "prompt": "Translate this dialogue line to English: 'Magandang araw po. Nais ko pong magtanong tungkol sa inyong serbisyo.'",
+        "correctAnswer": "Good day. I would like to ask about your services.",
+        "explanation": "'Magandang araw po. Nais ko pong magtanong tungkol sa inyong serbisyo.' translates to 'Good day. I would like to ask about your services.'. This formal expression is commonly used in cultural exchange contexts."
+      },
+      {
+        "id": "b2-070-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form this dialogue line: 'Good day. I would like to ask about your services.'",
+        "options": [
+          "Nais",
+          "araw",
+          "ko",
+          "po",
+          "pong",
+          "tungkol",
+          "magtanong",
+          "serbisyo",
+          "sa",
+          "inyong",
+          "Magandang"
+        ],
+        "correctAnswer": [
+          "Magandang",
+          "araw",
+          "po",
+          "Nais",
+          "ko",
+          "pong",
+          "magtanong",
+          "tungkol",
+          "sa",
+          "inyong",
+          "serbisyo"
+        ],
+        "explanation": "The correct sentence is: 'Magandang araw po. Nais ko pong magtanong tungkol sa inyong serbisyo.' — 'Good day. I would like to ask about your services.'. This demonstrates formal conversational Tagalog at the B2 level."
+      },
+      {
+        "id": "b2-070-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form this dialogue line: 'Could you please explain the process in more detail?'",
+        "options": [
+          "ninyo",
+          "ipaliwanag",
+          "detalyado",
+          "mas",
+          "proseso",
+          "ang",
+          "po",
+          "bang",
+          "Maaari",
+          "nang"
+        ],
+        "correctAnswer": [
+          "Maaari",
+          "po",
+          "bang",
+          "ipaliwanag",
+          "ninyo",
+          "ang",
+          "proseso",
+          "nang",
+          "mas",
+          "detalyado"
+        ],
+        "explanation": "The correct sentence is: 'Maaari po bang ipaliwanag ninyo ang proseso nang mas detalyado?' — 'Could you please explain the process in more detail?'. This demonstrates formal conversational Tagalog at the B2 level."
+      },
+      {
+        "id": "b2-070-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form this dialogue line: 'Thank you for your time and explanation.'",
+        "options": [
+          "paliwanag",
+          "at",
+          "inyong",
+          "Salamat",
+          "sa",
+          "panahon",
+          "po"
+        ],
+        "correctAnswer": [
+          "Salamat",
+          "po",
+          "sa",
+          "inyong",
+          "panahon",
+          "at",
+          "paliwanag"
+        ],
+        "explanation": "The correct sentence is: 'Salamat po sa inyong panahon at paliwanag.' — 'Thank you for your time and explanation.'. This demonstrates formal conversational Tagalog at the B2 level."
+      },
+      {
+        "id": "b2-070-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form this dialogue line: 'I would like to know what the requirements are for this.'",
+        "options": [
+          "Nais",
+          "ano",
+          "malaman",
+          "mga",
+          "dito",
+          "kung",
+          "pong",
+          "kinakailangan",
+          "para",
+          "ang",
+          "ko"
+        ],
+        "correctAnswer": [
+          "Nais",
+          "ko",
+          "pong",
+          "malaman",
+          "kung",
+          "ano",
+          "ang",
+          "mga",
+          "kinakailangan",
+          "para",
+          "dito"
+        ],
+        "explanation": "The correct sentence is: 'Nais ko pong malaman kung ano ang mga kinakailangan para dito.' — 'I would like to know what the requirements are for this.'. This demonstrates formal conversational Tagalog at the B2 level."
+      },
+      {
+        "id": "b2-070-ex-22",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form this dialogue line: 'I agree with your suggestion. That is a good idea.'",
+        "options": [
+          "Magandang",
+          "po",
+          "ako",
+          "Sang-ayon",
+          "inyong",
+          "ideya",
+          "iyan",
+          "mungkahi",
+          "sa"
+        ],
+        "correctAnswer": [
+          "Sang-ayon",
+          "po",
+          "ako",
+          "sa",
+          "inyong",
+          "mungkahi",
+          "Magandang",
+          "ideya",
+          "iyan"
+        ],
+        "explanation": "The correct sentence is: 'Sang-ayon po ako sa inyong mungkahi. Magandang ideya iyan.' — 'I agree with your suggestion. That is a good idea.'. This demonstrates formal conversational Tagalog at the B2 level."
+      }
+    ]
+  }
+}

@@ -19,14 +19,14 @@
           "Weet je wat ik denk?"
         ],
         "correctAnswer": "Mijn standpunt is dat...",
-        "explanation": "'Mijn standpunt is dat...' = My position/standpoint is that... This is the most formal and appropriate phrase for introducing an argument in a debate. 'Ik denk dat' is acceptable but less formal. The others are too colloquial."
+        "explanation": "'Mijn standpunt is dat...' = My position/standpoint is that... This is the most formal and appropriate phrase for introducing an argument in a debate."
       },
       {
         "id": "dutch-b2-006-ex-02",
         "type": "translation",
         "prompt": "Translate to Dutch: 'I understand your point, but I would like to add a nuance.'",
         "correctAnswer": "Ik begrijp uw standpunt, maar ik zou een nuance willen toevoegen.",
-        "explanation": "'Uw standpunt' = your point/position (formal 'u'). 'Een nuance toevoegen' = to add a nuance. 'Zou willen' = would like to (polite conditional). Using 'u' instead of 'jij' signals formal register."
+        "explanation": "'Uw standpunt' = your point/position (formal 'u'). 'Een nuance toevoegen' = to add a nuance. 'Zou willen' = would like to (polite conditional)."
       },
       {
         "id": "dutch-b2-006-ex-03",
@@ -39,14 +39,14 @@
           "Dat is een interessante vraag."
         ],
         "correctAnswer": "Toegegeven, maar desalniettemin...",
-        "explanation": "'Toegegeven, maar desalniettemin...' = Granted/Admittedly, but nevertheless... This is a classic concession-and-rebuttal structure. 'Desalniettemin' = nevertheless (formal). It acknowledges the opponent's point while maintaining your position."
+        "explanation": "'Toegegeven, maar desalniettemin...' = Granted/Admittedly, but nevertheless... This is a classic concession-and-rebuttal structure. 'Desalniettemin' = nevertheless (formal)."
       },
       {
         "id": "dutch-b2-006-ex-04",
         "type": "fill_in_blank",
-        "prompt": "Fill in the correct formal phrase: 'Ik zou graag _____ op het argument van mijn collega.' (I would like to _____ on my colleague's argument.) — hint: to respond/react",
+        "prompt": "Fill in the correct formal phrase: 'Ik zou graag _____ op het argument van mijn collega.' (I would like to _____ on my colleague's argument.) — hint: to respond",
         "correctAnswer": "reageren",
-        "explanation": "'Reageren op' = to respond to / to react to. 'Ik zou graag reageren op het argument van mijn collega' = I would like to respond to my colleague's argument. This is a standard phrase for taking the floor in a formal discussion."
+        "explanation": "'Reageren op' = to respond to / to react to. 'Ik zou graag reageren op het argument van mijn collega' is a standard phrase for taking the floor in a formal discussion."
       },
       {
         "id": "dutch-b2-006-ex-05",
@@ -59,7 +59,7 @@
           "Huh, wat zei je?"
         ],
         "correctAnswer": "Kunt u dat nader toelichten?",
-        "explanation": "'Kunt u dat nader toelichten?' = Could you elaborate on that? / Could you clarify that further? 'Nader' = further/more closely. 'Toelichten' = to clarify/elucidate. This is the formal register appropriate for debates and professional settings."
+        "explanation": "'Kunt u dat nader toelichten?' = Could you elaborate on that? 'Nader' = further/more closely. 'Toelichten' = to clarify/elucidate. This is the formal register appropriate for debates."
       },
       {
         "id": "dutch-b2-006-ex-06",
@@ -67,14 +67,14 @@
         "prompt": "Arrange the words to say: 'The evidence does not support this conclusion.'",
         "options": ["Het", "bewijs", "ondersteunt", "deze", "conclusie", "niet"],
         "correctAnswer": ["Het", "bewijs", "ondersteunt", "deze", "conclusie", "niet"],
-        "explanation": "'Het bewijs ondersteunt deze conclusie niet.' = The evidence does not support this conclusion. 'Bewijs' = evidence. 'Ondersteunt' = supports. 'Conclusie' = conclusion. Negation 'niet' goes at the end."
+        "explanation": "'Het bewijs ondersteunt deze conclusie niet.' = The evidence does not support this conclusion. 'Bewijs' = evidence. 'Ondersteunt' = supports. Negation 'niet' goes at the end."
       },
       {
         "id": "dutch-b2-006-ex-07",
         "type": "translation",
         "prompt": "Translate to Dutch: 'On the contrary, the data shows that the situation is improving.'",
         "correctAnswer": "Integendeel, de gegevens tonen aan dat de situatie verbetert.",
-        "explanation": "'Integendeel' = on the contrary. 'Gegevens' = data. 'Aantonen' = to demonstrate/show (separable verb: 'tonen...aan'). 'Verbetert' = is improving. 'Integendeel' is a strong formal counter-argument marker."
+        "explanation": "'Integendeel' = on the contrary. 'Gegevens' = data. 'Aantonen' = to demonstrate/show (separable verb: 'tonen...aan'). 'Verbetert' = is improving."
       },
       {
         "id": "dutch-b2-006-ex-08",
@@ -87,21 +87,118 @@
           "Ik hoop dat jullie het nu begrijpen."
         ],
         "correctAnswer": "Samenvattend kan ik stellen dat...",
-        "explanation": "'Samenvattend kan ik stellen dat...' = In summary, I can state that... 'Samenvattend' = summarising/in summary. 'Stellen' = to state/assert (formal). This is the standard closing formula for a formal argument in Dutch."
+        "explanation": "'Samenvattend kan ik stellen dat...' = In summary, I can state that... 'Samenvattend' = summarising. 'Stellen' = to state/assert (formal). Standard closing formula."
       },
       {
         "id": "dutch-b2-006-ex-09",
         "type": "fill_in_blank",
         "prompt": "Fill in the correct word: 'Ik wil _____ dat dit een complex vraagstuk is dat meerdere perspectieven vereist.' (I want to _____ that this is a complex issue that requires multiple perspectives.)",
         "correctAnswer": "benadrukken",
-        "explanation": "'Benadrukken' = to emphasise/stress. 'Ik wil benadrukken dat...' = I want to emphasise that... This is a common phrase in formal Dutch discourse to highlight an important point. 'Vraagstuk' = issue/problem."
+        "explanation": "'Benadrukken' = to emphasise/stress. 'Ik wil benadrukken dat...' = I want to emphasise that... 'Vraagstuk' = issue/problem. Common in formal Dutch discourse."
       },
       {
         "id": "dutch-b2-006-ex-10",
         "type": "translation",
         "prompt": "Translate to Dutch: 'Although I respect your opinion, I fundamentally disagree with your reasoning.'",
         "correctAnswer": "Hoewel ik uw mening respecteer, ben ik het fundamenteel oneens met uw redenering.",
-        "explanation": "'Hoewel' = although (subordinating conjunction — verb goes to end of clause). 'Fundamenteel oneens zijn met' = to fundamentally disagree with. 'Redenering' = reasoning/argumentation. 'Uw' = your (formal)."
+        "explanation": "'Hoewel' = although (subordinating conjunction). 'Fundamenteel oneens zijn met' = to fundamentally disagree with. 'Redenering' = reasoning/argumentation."
+      },
+      {
+        "id": "dutch-b2-006-ex-11",
+        "type": "multiple_choice",
+        "prompt": "Which phrase is used to politely interrupt someone in a formal discussion?",
+        "options": [
+          "Wacht even!",
+          "Mag ik u even onderbreken?",
+          "Stop, ik wil iets zeggen.",
+          "Luister naar mij!"
+        ],
+        "correctAnswer": "Mag ik u even onderbreken?",
+        "explanation": "'Mag ik u even onderbreken?' = May I interrupt you for a moment? 'Onderbreken' = to interrupt. Using 'mag ik' (may I) and 'u' (formal you) makes this polite and appropriate for formal settings."
+      },
+      {
+        "id": "dutch-b2-006-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Ik ben het op dit punt met u _____.' (I agree with you on this point.)",
+        "correctAnswer": "eens",
+        "explanation": "'Het eens zijn met' = to agree with. 'Op dit punt' = on this point. 'Ik ben het met u eens' is the standard formal expression for agreement in Dutch."
+      },
+      {
+        "id": "dutch-b2-006-ex-13",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I would like to add something to what my colleague just said.'",
+        "options": ["Ik", "zou", "graag", "iets", "willen", "toevoegen", "aan", "wat", "mijn", "collega", "zojuist", "zei"],
+        "correctAnswer": ["Ik", "zou", "graag", "iets", "willen", "toevoegen", "aan", "wat", "mijn", "collega", "zojuist", "zei"],
+        "explanation": "'Toevoegen aan' = to add to. 'Zojuist' = just now. 'Zou graag willen' = would like to (double polite form). This is a standard way to build on a colleague's point."
+      },
+      {
+        "id": "dutch-b2-006-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'With all due respect, I believe your analysis overlooks an important factor.'",
+        "correctAnswer": "Met alle respect, ik geloof dat uw analyse een belangrijke factor over het hoofd ziet.",
+        "explanation": "'Met alle respect' = with all due respect. 'Over het hoofd zien' = to overlook (idiom). 'Analyse' = analysis. 'Belangrijke factor' = important factor."
+      },
+      {
+        "id": "dutch-b2-006-ex-15",
+        "type": "multiple_choice",
+        "prompt": "Which phrase signals that you are about to present supporting evidence?",
+        "options": [
+          "Ik denk gewoon dat...",
+          "Ter ondersteuning van mijn argument wil ik wijzen op...",
+          "Iedereen weet dat...",
+          "Het is duidelijk dat..."
+        ],
+        "correctAnswer": "Ter ondersteuning van mijn argument wil ik wijzen op...",
+        "explanation": "'Ter ondersteuning van mijn argument wil ik wijzen op...' = In support of my argument, I would like to point to... 'Wijzen op' = to point to. This is formal academic/debate language."
+      },
+      {
+        "id": "dutch-b2-006-ex-16",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Laten wij de voor- en _____ van dit voorstel afwegen.' (Let us weigh the pros and _____ of this proposal.)",
+        "correctAnswer": "nadelen",
+        "explanation": "'Nadelen' = disadvantages/cons. 'Voordelen en nadelen' = pros and cons. 'Afwegen' = to weigh/consider. 'Laten wij' = let us (formal). Standard phrase for balanced discussion."
+      },
+      {
+        "id": "dutch-b2-006-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'To conclude, I would like to reiterate my main point.'",
+        "correctAnswer": "Tot slot wil ik mijn hoofdpunt nogmaals benadrukken.",
+        "explanation": "'Tot slot' = to conclude/finally. 'Hoofdpunt' = main point. 'Nogmaals benadrukken' = to reiterate/emphasise once more. Standard closing formula in formal presentations."
+      },
+      {
+        "id": "dutch-b2-006-ex-18",
+        "type": "multiple_choice",
+        "prompt": "What does 'een drogreden' mean?",
+        "options": [
+          "a valid argument",
+          "a fallacy / false reasoning",
+          "a compromise",
+          "a hypothesis"
+        ],
+        "correctAnswer": "a fallacy / false reasoning",
+        "explanation": "'Een drogreden' = a fallacy, false reasoning. 'Drog-' = deceptive/false + 'reden' = reason. Identifying fallacies is an important skill in formal debate."
+      },
+      {
+        "id": "dutch-b2-006-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'This argument is based on a false premise.'",
+        "options": ["Dit", "argument", "is", "gebaseerd", "op", "een", "onjuiste", "premisse"],
+        "correctAnswer": ["Dit", "argument", "is", "gebaseerd", "op", "een", "onjuiste", "premisse"],
+        "explanation": "'Gebaseerd op' = based on. 'Onjuiste premisse' = false/incorrect premise. 'Premisse' = premise. This is a formal way to challenge the foundation of an argument."
+      },
+      {
+        "id": "dutch-b2-006-ex-20",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I propose that we take a different approach to this problem.'",
+        "correctAnswer": "Ik stel voor dat wij een andere benadering van dit probleem kiezen.",
+        "explanation": "'Voorstellen' = to propose (separable: 'stel...voor'). 'Benadering' = approach. 'Kiezen' = to choose. 'Ik stel voor dat' introduces a formal suggestion."
+      },
+      {
+        "id": "dutch-b2-006-ex-21",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Uw argument is _____, maar het houdt geen rekening met de praktische bezwaren.' (Your argument is _____, but it does not take into account the practical objections.) — hint: convincing",
+        "correctAnswer": "overtuigend",
+        "explanation": "'Overtuigend' = convincing/persuasive. 'Rekening houden met' = to take into account. 'Bezwaren' = objections. This acknowledges the strength of an argument while raising concerns."
       }
     ]
   }

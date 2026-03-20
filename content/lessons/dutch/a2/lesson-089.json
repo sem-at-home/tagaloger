@@ -1,0 +1,234 @@
+{
+  "id": "dutch-a2-lesson-089",
+  "tier": "A2",
+  "sequence": 89,
+  "type": "reading",
+  "languageCode": "dutch",
+  "title": "Reading: The Library",
+  "content": {
+    "introduction": "Read the following passage about visiting a Dutch library. Pay attention to library vocabulary, borrowing procedures, and how Dutch libraries serve as community centers for learning and culture.",
+    "exercises": [
+      {
+        "id": "dutch-a2-089-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'street' in Dutch?",
+        "options": [
+          "straat",
+          "plein",
+          "brug",
+          "gracht"
+        ],
+        "correctAnswer": "straat",
+        "explanation": "'Straat' means street. De straat uses the common article de."
+      },
+      {
+        "id": "dutch-a2-089-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is 'ziekenhuis' in English?",
+        "options": [
+          "School",
+          "Hospital",
+          "Library",
+          "Museum"
+        ],
+        "correctAnswer": "Hospital",
+        "explanation": "'Ziekenhuis' means hospital. It is a compound word: ziek (sick) + huis (house)."
+      },
+      {
+        "id": "dutch-a2-089-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'huis' mean?",
+        "options": [
+          "House",
+          "Car",
+          "Tree",
+          "Dog"
+        ],
+        "correctAnswer": "House",
+        "explanation": "'Huis' means house in Dutch. Het huis uses the neuter article het."
+      },
+      {
+        "id": "dutch-a2-089-ex-04",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to eat' in Dutch?",
+        "options": [
+          "drinken",
+          "eten",
+          "slapen",
+          "lopen"
+        ],
+        "correctAnswer": "eten",
+        "explanation": "'Eten' means to eat. It is a regular verb: ik eet, jij eet, hij eet."
+      },
+      {
+        "id": "dutch-a2-089-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What is 'school' in Dutch?",
+        "options": [
+          "School",
+          "Werk",
+          "Huis",
+          "Winkel"
+        ],
+        "correctAnswer": "School",
+        "explanation": "'School' is the same in Dutch and English. De school uses the common article de."
+      },
+      {
+        "id": "dutch-a2-089-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'big' in Dutch?",
+        "options": [
+          "klein",
+          "groot",
+          "lang",
+          "kort"
+        ],
+        "correctAnswer": "groot",
+        "explanation": "'Groot' means big or large. The opposite is klein (small)."
+      },
+      {
+        "id": "dutch-a2-089-ex-07",
+        "type": "multiple_choice",
+        "prompt": "What does 'mooi' mean?",
+        "options": [
+          "Ugly",
+          "Small",
+          "Beautiful",
+          "Fast"
+        ],
+        "correctAnswer": "Beautiful",
+        "explanation": "'Mooi' means beautiful or nice. It is commonly used to describe weather, people, and objects."
+      },
+      {
+        "id": "dutch-a2-089-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Wij _____ in Amsterdam' (live)",
+        "correctAnswer": "wonen",
+        "explanation": "'wonen' means live. The full sentence 'Wij wonen in Amsterdam' means 'We live in Amsterdam'."
+      },
+      {
+        "id": "dutch-a2-089-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Hij werkt op _____' (office)",
+        "correctAnswer": "kantoor",
+        "explanation": "'kantoor' means office. The full sentence 'Hij werkt op kantoor' means 'He works at the office'."
+      },
+      {
+        "id": "dutch-a2-089-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'De kinderen spelen _____' (outside)",
+        "correctAnswer": "buiten",
+        "explanation": "'buiten' means outside. The full sentence 'De kinderen spelen buiten' means 'The children play outside'."
+      },
+      {
+        "id": "dutch-a2-089-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Ik drink _____ in de ochtend' (coffee)",
+        "correctAnswer": "koffie",
+        "explanation": "'koffie' means coffee. The full sentence 'Ik drink koffie in de ochtend' means 'I drink coffee in the morning'."
+      },
+      {
+        "id": "dutch-a2-089-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Zij kookt het _____' (dinner)",
+        "correctAnswer": "avondeten",
+        "explanation": "'avondeten' means dinner. The full sentence 'Zij kookt het avondeten' means 'She cooks dinner'."
+      },
+      {
+        "id": "dutch-a2-089-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ik drink koffie in de ochtend'",
+        "correctAnswer": "I drink coffee in the morning",
+        "explanation": "'Ik drink koffie in de ochtend' means 'I drink coffee in the morning'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-089-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Zij kookt het avondeten'",
+        "correctAnswer": "She cooks dinner",
+        "explanation": "'Zij kookt het avondeten' means 'She cooks dinner'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-089-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Wij fietsen naar school'",
+        "correctAnswer": "We cycle to school",
+        "explanation": "'Wij fietsen naar school' means 'We cycle to school'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-089-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Het weer is mooi vandaag'",
+        "correctAnswer": "The weather is nice today",
+        "explanation": "'Het weer is mooi vandaag' means 'The weather is nice today'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-089-ex-17",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ik heb twee katten'",
+        "correctAnswer": "I have two cats",
+        "explanation": "'Ik heb twee katten' means 'I have two cats'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-089-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I have two cats'",
+        "options": [
+          "twee",
+          "Ik",
+          "katten",
+          "heb"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "heb",
+          "twee",
+          "katten"
+        ],
+        "explanation": "'Ik heb twee katten' means 'I have two cats'. Remember the Dutch V2 word order rule."
+      },
+      {
+        "id": "dutch-a2-089-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The train departs at three o'clock'",
+        "options": [
+          "vertrekt",
+          "om",
+          "drie",
+          "trein",
+          "De",
+          "uur"
+        ],
+        "correctAnswer": [
+          "De",
+          "trein",
+          "vertrekt",
+          "om",
+          "drie",
+          "uur"
+        ],
+        "explanation": "'De trein vertrekt om drie uur' means 'The train departs at three o'clock'. Remember the Dutch V2 word order rule."
+      },
+      {
+        "id": "dutch-a2-089-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'My brother studies in Leiden'",
+        "options": [
+          "broer",
+          "Leiden",
+          "in",
+          "Mijn",
+          "studeert"
+        ],
+        "correctAnswer": [
+          "Mijn",
+          "broer",
+          "studeert",
+          "in",
+          "Leiden"
+        ],
+        "explanation": "'Mijn broer studeert in Leiden' means 'My brother studies in Leiden'. Remember the Dutch V2 word order rule."
+      }
+    ]
+  }
+}

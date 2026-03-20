@@ -1,0 +1,230 @@
+{
+  "id": "a2-lesson-040",
+  "tier": "A2",
+  "sequence": 40,
+  "type": "grammar",
+  "title": "Linkers: Na and -ng",
+  "content": {
+    "introduction": "Linkers are small but essential words in Tagalog that connect adjectives to nouns or clauses together. The two linkers are na and -ng. This lesson teaches you when to use each one.",
+    "exercises": [
+      {
+        "id": "a2-040-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'magandang' mean in English?",
+        "explanation": "'magandang' means beautiful (with linker). maganda plus -ng after vowel.",
+        "options": [
+          "big (with linker)",
+          "tall (with linker)",
+          "beautiful (with linker)",
+          "kind (with linker)"
+        ],
+        "correctAnswer": "beautiful (with linker)"
+      },
+      {
+        "id": "a2-040-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'kind (with linker)': 'Ang _____ ay importante.'",
+        "explanation": "'mabait na' means kind (with linker) in Tagalog. mabait plus na after consonant.",
+        "correctAnswer": "mabait na"
+      },
+      {
+        "id": "a2-040-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'malaking'",
+        "explanation": "'malaking' translates to 'big (with linker)' in English. malaki plus -ng after vowel.",
+        "correctAnswer": "big (with linker)"
+      },
+      {
+        "id": "a2-040-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'tall (with linker)'.",
+        "explanation": "The correct arrangement means 'tall (with linker)' in Tagalog. mataas plus na after consonant.",
+        "options": [
+          "mataas",
+          "na"
+        ],
+        "correctAnswer": [
+          "mataas",
+          "na"
+        ]
+      },
+      {
+        "id": "a2-040-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'masarap na' mean in English?",
+        "explanation": "'masarap na' means delicious (with linker). masarap plus na after consonant.",
+        "options": [
+          "delicious (with linker)",
+          "old (with linker)",
+          "hot (with linker)",
+          "new (with linker)"
+        ],
+        "correctAnswer": "delicious (with linker)"
+      },
+      {
+        "id": "a2-040-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'new (with linker)': 'Ang _____ ay importante.'",
+        "explanation": "'bagong' means new (with linker) in Tagalog. bago plus -ng after vowel.",
+        "correctAnswer": "bagong"
+      },
+      {
+        "id": "a2-040-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'old (with linker)'",
+        "explanation": "'old (with linker)' translates to 'lumang' in Tagalog. luma plus -ng after vowel.",
+        "correctAnswer": "lumang"
+      },
+      {
+        "id": "a2-040-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'hot (with linker)'.",
+        "explanation": "The correct arrangement means 'hot (with linker)' in Tagalog. mainit plus na after consonant.",
+        "options": [
+          "mainit",
+          "na"
+        ],
+        "correctAnswer": [
+          "mainit",
+          "na"
+        ]
+      },
+      {
+        "id": "a2-040-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'tatlong' mean in English?",
+        "explanation": "'tatlong' means three (with linker). tatlo plus -ng after vowel.",
+        "options": [
+          "three (with linker)",
+          "fast (with linker)",
+          "five (with linker)",
+          "one (with linker)"
+        ],
+        "correctAnswer": "three (with linker)"
+      },
+      {
+        "id": "a2-040-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'one (with linker)': 'Ang _____ ay importante.'",
+        "explanation": "'isang' means one (with linker) in Tagalog. isa plus -ng after vowel.",
+        "correctAnswer": "isang"
+      },
+      {
+        "id": "a2-040-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'limang'",
+        "explanation": "'limang' translates to 'five (with linker)' in English. lima plus -ng after vowel.",
+        "correctAnswer": "five (with linker)"
+      },
+      {
+        "id": "a2-040-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'fast (with linker)'.",
+        "explanation": "The correct arrangement means 'fast (with linker)' in Tagalog. mabilis plus na after consonant.",
+        "options": [
+          "na",
+          "mabilis"
+        ],
+        "correctAnswer": [
+          "mabilis",
+          "na"
+        ]
+      },
+      {
+        "id": "a2-040-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'mahabang' mean in English?",
+        "explanation": "'mahabang' means long (with linker). mahaba plus -ng after vowel.",
+        "options": [
+          "clean (with linker)",
+          "two (with linker)",
+          "long (with linker)",
+          "small (with linker)"
+        ],
+        "correctAnswer": "long (with linker)"
+      },
+      {
+        "id": "a2-040-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'small (with linker)': 'Ang _____ ay importante.'",
+        "explanation": "'maliit na' means small (with linker) in Tagalog. maliit plus na after consonant.",
+        "correctAnswer": "maliit na"
+      },
+      {
+        "id": "a2-040-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'clean (with linker)'",
+        "explanation": "'clean (with linker)' translates to 'malinis na' in Tagalog. malinis plus na after consonant.",
+        "correctAnswer": "malinis na"
+      },
+      {
+        "id": "a2-040-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'two (with linker)'.",
+        "explanation": "The correct arrangement means 'two (with linker)' in Tagalog. dalawa plus -ng after vowel.",
+        "options": [
+          "dalawang",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "dalawang",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-040-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'malapad na' mean in English?",
+        "explanation": "'malapad na' means wide (with linker). malapad plus na after consonant.",
+        "options": [
+          "wide (with linker)",
+          "hardworking (with linker)",
+          "beautiful (with linker)",
+          "sweet (with linker)"
+        ],
+        "correctAnswer": "wide (with linker)"
+      },
+      {
+        "id": "a2-040-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'sweet (with linker)': 'Ang _____ ay importante.'",
+        "explanation": "'matamis na' means sweet (with linker) in Tagalog. matamis plus na after consonant.",
+        "correctAnswer": "matamis na"
+      },
+      {
+        "id": "a2-040-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'masipag na'",
+        "explanation": "'masipag na' translates to 'hardworking (with linker)' in English. masipag plus na after consonant.",
+        "correctAnswer": "hardworking (with linker)"
+      },
+      {
+        "id": "a2-040-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'beautiful (with linker)'.",
+        "explanation": "The correct arrangement means 'beautiful (with linker)' in Tagalog. connects adjective to noun.",
+        "options": [
+          "magandang",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "magandang",
+          "ay",
+          "ito"
+        ]
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Tagalog uses two linkers: na and -ng. Use -ng when the preceding word ends in a vowel: magandang bulaklak (beautiful flower). Use na when the preceding word ends in a consonant: mabait na bata (kind child).",
+    "examples": [
+      "Magandang bulaklak (beautiful flower — vowel ending use -ng)",
+      "Mabait na bata (kind child — consonant ending use na)",
+      "Tatlong araw (three days — vowel ending use -ng)",
+      "Malaking bahay (big house — vowel ending use -ng)"
+    ]
+  }
+}

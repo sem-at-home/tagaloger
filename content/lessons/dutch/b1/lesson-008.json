@@ -68,6 +68,111 @@
         "options": ["Nederland", "staat", "bekend", "om", "zijn", "tulpen", "en", "molens"],
         "correctAnswer": ["Nederland", "staat", "bekend", "om", "zijn", "tulpen", "en", "molens"],
         "explanation": "'Nederland staat bekend om zijn tulpen en molens.' — 'staan bekend om' = to be known for, 'tulpen' = tulips, 'molens' = windmills. This is a fixed expression used to describe reputation."
+      },
+      {
+        "id": "dutch-b1-008-ex-07",
+        "type": "translation",
+        "prompt": "Translate from the passage: 'Nederlanders staan bekend om hun directheid en eerlijkheid.'",
+        "correctAnswer": "Dutch people are known for their directness and honesty.",
+        "explanation": "'Staan bekend om' = to be known for. 'Directheid' = directness. 'Eerlijkheid' = honesty. This is a key cultural observation about the Netherlands mentioned in the passage."
+      },
+      {
+        "id": "dutch-b1-008-ex-08",
+        "type": "multiple_choice",
+        "prompt": "When is Koningsdag (King's Day) celebrated?",
+        "options": ["5 December", "27 April", "31 December", "1 January"],
+        "correctAnswer": "27 April",
+        "explanation": "The passage states 'Koningsdag op 27 april, de verjaardag van de koning' — King's Day on 27 April, the birthday of the king. It is a national holiday celebrated with orange clothing and street markets."
+      },
+      {
+        "id": "dutch-b1-008-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Op Koningsdag dragen veel mensen _____ kleding.' (On King's Day many people wear orange clothing.)",
+        "correctAnswer": "oranje",
+        "explanation": "'Oranje' = orange. On Koningsdag, Dutch people traditionally wear orange to celebrate the royal family (the House of Orange). 'Oranje kleding dragen' = to wear orange clothing."
+      },
+      {
+        "id": "dutch-b1-008-ex-10",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The Netherlands has more bicycles than inhabitants.'",
+        "correctAnswer": "Nederland heeft meer fietsen dan inwoners.",
+        "explanation": "'Meer...dan' = more...than. 'Fietsen' = bicycles. 'Inwoners' = inhabitants/residents. This is a well-known fact about the Netherlands mentioned in the passage."
+      },
+      {
+        "id": "dutch-b1-008-ex-11",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Gezelligheid is found in a café with friends.'",
+        "options": ["Gezelligheid", "vind", "je", "in", "een", "café", "met", "vrienden"],
+        "correctAnswer": ["Gezelligheid", "vind", "je", "in", "een", "café", "met", "vrienden"],
+        "explanation": "'Gezelligheid vind je in een café met vrienden.' — 'vinden' = to find. 'Je' = you (general/impersonal). 'In een café met vrienden' = in a café with friends. From the passage."
+      },
+      {
+        "id": "dutch-b1-008-ex-12",
+        "type": "multiple_choice",
+        "prompt": "What does 'saamhorigheid' mean according to the passage?",
+        "options": ["directness", "solidarity/sense of community", "cleanliness", "thriftiness"],
+        "correctAnswer": "solidarity/sense of community",
+        "explanation": "'Saamhorigheid' = solidarity or sense of community. The passage links it to 'gezelligheid' as part of Dutch social values. 'Saam' = together, 'horigheid' relates to belonging."
+      },
+      {
+        "id": "dutch-b1-008-ex-13",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Sinterklaas wordt gevierd op _____ december.' (Sinterklaas is celebrated on the fifth of December.)",
+        "correctAnswer": "vijf",
+        "explanation": "'Vijf december' = the fifth of December. The passage states 'op 5 december wordt gevierd' — celebrated on 5 December. 'Gevierd worden' = to be celebrated."
+      },
+      {
+        "id": "dutch-b1-008-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Dutch people cycle to work, school, and shops.'",
+        "correctAnswer": "Nederlanders fietsen naar hun werk, school en winkels.",
+        "explanation": "'Fietsen' = to cycle. 'Naar hun werk' = to their work. 'Winkels' = shops. This is a direct paraphrase from the passage about Dutch cycling culture."
+      },
+      {
+        "id": "dutch-b1-008-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The Netherlands is also famous for the paintings of Rembrandt.'",
+        "options": ["Nederland", "is", "ook", "beroemd", "om", "de", "schilderijen", "van", "Rembrandt"],
+        "correctAnswer": ["Nederland", "is", "ook", "beroemd", "om", "de", "schilderijen", "van", "Rembrandt"],
+        "explanation": "'Nederland is ook beroemd om de schilderijen van Rembrandt.' — 'beroemd om' = famous for. 'Schilderijen' = paintings. 'Ook' = also. From the final sentence of the passage."
+      },
+      {
+        "id": "dutch-b1-008-ex-16",
+        "type": "multiple_choice",
+        "prompt": "What does 'tradities' mean?",
+        "options": ["celebrations", "traditions", "customs", "holidays"],
+        "correctAnswer": "traditions",
+        "explanation": "'Tradities' = traditions. 'Nederland heeft een rijke cultuur met veel unieke tradities' = The Netherlands has a rich culture with many unique traditions. Singular: 'de traditie'."
+      },
+      {
+        "id": "dutch-b1-008-ex-17",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Zijn directheid wordt soms als _____ ervaren.' (His directness is sometimes experienced as rude.)",
+        "correctAnswer": "onbeleefd",
+        "explanation": "'Onbeleefd' = rude/impolite. 'Beleefd' = polite, 'on-' = un-/not. 'Als onbeleefd ervaren' = experienced as rude. The passage notes that Dutch directness can seem rude to people from other cultures."
+      },
+      {
+        "id": "dutch-b1-008-ex-18",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Children receive gifts and sweets from Sinterklaas.'",
+        "correctAnswer": "Kinderen ontvangen cadeaus en snoep van Sinterklaas.",
+        "explanation": "'Ontvangen' = to receive. 'Cadeaus' = gifts/presents. 'Snoep' = sweets/candy. 'Van Sinterklaas' = from Sinterklaas. This is directly from the passage about the Sinterklaas tradition."
+      },
+      {
+        "id": "dutch-b1-008-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'They say what they think, even if it sometimes seems impolite.'",
+        "options": ["Zij", "zeggen", "wat", "zij", "denken", "ook", "als", "dat", "soms", "onbeleefd", "lijkt"],
+        "correctAnswer": ["Zij", "zeggen", "wat", "zij", "denken", "ook", "als", "dat", "soms", "onbeleefd", "lijkt"],
+        "explanation": "'Zij zeggen wat zij denken, ook als dat soms onbeleefd lijkt.' — 'ook als' = even if. 'Lijken' = to seem. Subordinate clause after 'ook als': verb 'lijkt' goes to end. From the passage."
+      },
+      {
+        "id": "dutch-b1-008-ex-20",
+        "type": "multiple_choice",
+        "prompt": "What does 'inwoners' mean?",
+        "options": ["tourists", "inhabitants/residents", "neighbours", "citizens"],
+        "correctAnswer": "inhabitants/residents",
+        "explanation": "'Inwoners' = inhabitants or residents. 'Amsterdam heeft meer dan 800.000 inwoners' = Amsterdam has more than 800,000 inhabitants. Singular: 'de inwoner'. 'In' = in, 'woner' = dweller."
       }
     ]
   },

@@ -6,7 +6,29 @@
   "languageCode": "dutch",
   "title": "Colors and Descriptions",
   "content": {
-    "introduction": "In this lesson you will learn Dutch color words and descriptive adjectives. You will also practise how adjectives change form when placed before a noun.",
+    "introduction": "In this lesson you will learn Dutch color words and descriptive adjectives. You will also practise how adjectives change form when placed before a noun. Understanding adjective inflection is essential for describing people, places, and things in Dutch.",
+    "vocabularyNotes": [
+      {
+        "word": "blauw",
+        "note": "The Dutch word for blue. When used before a de-word noun, it becomes 'blauwe': 'een blauwe auto' (a blue car). When used predicatively after 'zijn', it stays 'blauw': 'De auto is blauw'.",
+        "relatedWords": ["donkerblauw", "lichtblauw", "hemelsblauw"]
+      },
+      {
+        "word": "groot",
+        "note": "Means big or large. Before a de-word or any definite noun, it becomes 'grote'. Before an indefinite het-word, it stays 'groot': 'een groot huis'. This is the key adjective inflection rule in Dutch.",
+        "relatedWords": ["klein", "groter", "grootst", "enorm"]
+      },
+      {
+        "word": "mooi",
+        "note": "Means beautiful, pretty, or nice. Inflected form is 'mooie'. Used for people, places, and things. 'Wat mooi!' is an exclamation meaning 'How beautiful!' Very common in everyday Dutch.",
+        "relatedWords": ["lelijk", "prachtig", "knap", "aantrekkelijk"]
+      },
+      {
+        "word": "oud",
+        "note": "Means old (for things and people). Inflected form is 'oude'. The opposite is 'nieuw' (new) or 'jong' (young, for people). 'Hoe oud ben je?' means 'How old are you?'",
+        "relatedWords": ["nieuw", "jong", "antiek", "modern"]
+      }
+    ],
     "exercises": [
       {
         "id": "dutch-a2-009-ex-01",
@@ -34,21 +56,21 @@
           "De groten hond loopt in het park."
         ],
         "correctAnswer": "De grote hond loopt in het park.",
-        "explanation": "Adjectives before de-words (and before het-words with a definite article) add '-e': 'groot' → 'grote'. 'De grote hond' = the big dog."
+        "explanation": "Adjectives before de-words (and before het-words with a definite article) add '-e': 'groot' becomes 'grote'. 'De grote hond' = the big dog."
       },
       {
         "id": "dutch-a2-009-ex-04",
         "type": "translation",
         "prompt": "Translate to Dutch: 'I have a red car.'",
         "correctAnswer": "Ik heb een rode auto.",
-        "explanation": "'Auto' is a de-word. Adjectives before indefinite de-words also add '-e': 'rood' → 'rode'. 'Ik heb een rode auto.' Note: 'rood' → 'rode' (double vowel shortened before -e)."
+        "explanation": "'Auto' is a de-word. Adjectives before indefinite de-words also add '-e': 'rood' becomes 'rode'. 'Ik heb een rode auto.' Note: 'rood' shortens the double vowel before '-e'."
       },
       {
         "id": "dutch-a2-009-ex-05",
         "type": "fill_in_blank",
         "prompt": "Fill in the correct form: 'Zij draagt een _____ (wit) jurk.' (She is wearing a white dress.)",
         "correctAnswer": "witte",
-        "explanation": "'Jurk' (dress) is a de-word. Before an indefinite de-word, adjectives add '-e': 'wit' → 'witte' (consonant doubled to keep the short vowel sound). 'Een witte jurk' = a white dress."
+        "explanation": "'Jurk' (dress) is a de-word. Before an indefinite de-word, adjectives add '-e': 'wit' becomes 'witte' (consonant doubled to keep the short vowel sound). 'Een witte jurk' = a white dress."
       },
       {
         "id": "dutch-a2-009-ex-06",
@@ -56,7 +78,7 @@
         "prompt": "Arrange the words to say: 'The small yellow house is very old.'",
         "options": ["Het", "kleine", "gele", "huis", "is", "heel", "oud"],
         "correctAnswer": ["Het", "kleine", "gele", "huis", "is", "heel", "oud"],
-        "explanation": "'Het kleine gele huis is heel oud.' — 'Huis' is a het-word. Both adjectives before a definite het-word add '-e': 'klein' → 'kleine', 'geel' → 'gele'. 'Heel' means very."
+        "explanation": "'Het kleine gele huis is heel oud.' — 'Huis' is a het-word. Both adjectives before a definite het-word add '-e': 'klein' becomes 'kleine', 'geel' becomes 'gele'. 'Heel' means very."
       },
       {
         "id": "dutch-a2-009-ex-07",
@@ -69,7 +91,121 @@
           "een mooie groen tuin"
         ],
         "correctAnswer": "een mooie groene tuin",
-        "explanation": "'Tuin' (garden) is a de-word. Before an indefinite de-word, all adjectives add '-e': 'mooi' → 'mooie', 'groen' → 'groene'. So: 'een mooie groene tuin'."
+        "explanation": "'Tuin' (garden) is a de-word. Before an indefinite de-word, all adjectives add '-e': 'mooi' becomes 'mooie', 'groen' becomes 'groene'. So: 'een mooie groene tuin'."
+      },
+      {
+        "id": "dutch-a2-009-ex-08",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The black cat is sleeping.'",
+        "correctAnswer": "De zwarte kat slaapt.",
+        "explanation": "'Zwart' (black) before a definite de-word adds '-e': 'zwarte'. 'Kat' is a de-word. 'Slaapt' is the third-person singular of 'slapen' (to sleep). 'De zwarte kat slaapt.'"
+      },
+      {
+        "id": "dutch-a2-009-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct form: 'Hij heeft een _____ (nieuw) fiets.' (He has a new bicycle.)",
+        "correctAnswer": "nieuwe",
+        "explanation": "'Fiets' (bicycle) is a de-word. Before an indefinite de-word, adjectives add '-e': 'nieuw' becomes 'nieuwe'. 'Hij heeft een nieuwe fiets' = He has a new bicycle."
+      },
+      {
+        "id": "dutch-a2-009-ex-10",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses 'groot' before an indefinite het-word?",
+        "options": [
+          "Ik heb een grote huis.",
+          "Ik heb een groot huis.",
+          "Ik heb een groote huis.",
+          "Ik heb een groten huis."
+        ],
+        "correctAnswer": "Ik heb een groot huis.",
+        "explanation": "Before an indefinite het-word, adjectives do NOT add '-e': 'een groot huis' (a big house). This is the key exception: indefinite het-words keep the base adjective form."
+      },
+      {
+        "id": "dutch-a2-009-ex-11",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She is wearing a long blue dress.'",
+        "options": ["Zij", "draagt", "een", "lange", "blauwe", "jurk"],
+        "correctAnswer": ["Zij", "draagt", "een", "lange", "blauwe", "jurk"],
+        "explanation": "'Zij draagt een lange blauwe jurk.' — 'Jurk' is a de-word. Both adjectives before an indefinite de-word add '-e': 'lang' becomes 'lange', 'blauw' becomes 'blauwe'."
+      },
+      {
+        "id": "dutch-a2-009-ex-12",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The orange is sweet and the lemon is sour.'",
+        "correctAnswer": "De sinaasappel is zoet en de citroen is zuur.",
+        "explanation": "Predicative adjectives (after 'zijn') do not add '-e': 'zoet' (sweet) and 'zuur' (sour) stay unchanged. 'Sinaasappel' = orange (fruit), 'citroen' = lemon. Both are de-words."
+      },
+      {
+        "id": "dutch-a2-009-ex-13",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct color: 'Gras is _____.' (Grass is green.)",
+        "correctAnswer": "groen",
+        "explanation": "'Groen' means green. 'Gras is groen' = Grass is green. Predicative adjective after 'zijn' — no '-e' ending needed. 'Gras' is a het-word."
+      },
+      {
+        "id": "dutch-a2-009-ex-14",
+        "type": "multiple_choice",
+        "prompt": "What is the Dutch word for 'purple'?",
+        "options": ["roze", "paars", "bruin", "grijs"],
+        "correctAnswer": "paars",
+        "explanation": "'Paars' means purple. Other colors: 'roze' (pink), 'bruin' (brown), 'grijs' (grey), 'beige' (beige). These are all useful for describing clothing and objects."
+      },
+      {
+        "id": "dutch-a2-009-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I want a new red jacket.'",
+        "options": ["Ik", "wil", "een", "nieuwe", "rode", "jas"],
+        "correctAnswer": ["Ik", "wil", "een", "nieuwe", "rode", "jas"],
+        "explanation": "'Ik wil een nieuwe rode jas.' — 'Jas' (jacket) is a de-word. Both adjectives before an indefinite de-word add '-e': 'nieuw' becomes 'nieuwe', 'rood' becomes 'rode'."
+      },
+      {
+        "id": "dutch-a2-009-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The old grey building is very beautiful.'",
+        "correctAnswer": "Het oude grijze gebouw is heel mooi.",
+        "explanation": "'Gebouw' (building) is a het-word. Before a definite het-word, adjectives add '-e': 'oud' becomes 'oude', 'grijs' becomes 'grijze'. Predicative 'mooi' stays unchanged."
+      },
+      {
+        "id": "dutch-a2-009-ex-17",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct form: 'Ik zie een _____ (klein) vogel.' (I see a small bird.)",
+        "correctAnswer": "kleine",
+        "explanation": "'Vogel' (bird) is a de-word. Before an indefinite de-word, adjectives add '-e': 'klein' becomes 'kleine'. 'Ik zie een kleine vogel' = I see a small bird."
+      },
+      {
+        "id": "dutch-a2-009-ex-18",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly describes 'a big new book' in Dutch?",
+        "options": [
+          "een grote nieuwe boek",
+          "een groot nieuw boek",
+          "een groot nieuwe boek",
+          "een grote nieuw boek"
+        ],
+        "correctAnswer": "een groot nieuw boek",
+        "explanation": "'Boek' (book) is a het-word. Before an indefinite het-word, adjectives do NOT add '-e': 'groot' stays 'groot', 'nieuw' stays 'nieuw'. So: 'een groot nieuw boek'."
+      },
+      {
+        "id": "dutch-a2-009-ex-19",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'My favourite colour is yellow.'",
+        "correctAnswer": "Mijn lievelingskleur is geel.",
+        "explanation": "'Lievelingskleur' = favourite colour. 'Geel' = yellow. Predicative adjective after 'zijn' — no '-e' ending. 'Mijn lievelingskleur is geel' = My favourite colour is yellow."
+      },
+      {
+        "id": "dutch-a2-009-ex-20",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct form: 'De _____ (oud) man loopt langzaam.' (The old man walks slowly.)",
+        "correctAnswer": "oude",
+        "explanation": "'Man' is a de-word. Before a definite de-word, adjectives add '-e': 'oud' becomes 'oude'. 'De oude man loopt langzaam' = The old man walks slowly. 'Langzaam' means slowly."
+      },
+      {
+        "id": "dutch-a2-009-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The white snow is very cold.'",
+        "options": ["De", "witte", "sneeuw", "is", "heel", "koud"],
+        "correctAnswer": ["De", "witte", "sneeuw", "is", "heel", "koud"],
+        "explanation": "'De witte sneeuw is heel koud.' — 'Sneeuw' (snow) is a de-word. Before a definite de-word, 'wit' becomes 'witte'. Predicative 'koud' (cold) stays unchanged after 'is'."
       }
     ]
   }

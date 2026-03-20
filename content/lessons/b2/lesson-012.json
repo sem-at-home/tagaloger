@@ -1,0 +1,297 @@
+{
+  "id": "b2-lesson-012",
+  "tier": "B2",
+  "sequence": 12,
+  "type": "grammar",
+  "title": "Causative Verb Forms (Magpa- and Pa-)",
+  "content": {
+    "introduction": "This lesson covers causative verb forms (magpa- and pa-) in formal Tagalog. Understanding this grammar pattern is essential for constructing complex sentences in academic, professional, and literary contexts at the B2 level.",
+    "exercises": [
+      {
+        "id": "b2-012-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Nagpagawa ang pamahalaan ng bagong tulay sa lalawigan.'?",
+        "options": [
+          "The government had a new bridge built in the province.",
+          "The government had a new bridge built in the province incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "The government had a new bridge built in the province.",
+        "explanation": "'Nagpagawa ang pamahalaan ng bagong tulay sa lalawigan.' correctly translates to 'The government had a new bridge built in the province.'. This demonstrates the causative verb forms (magpa- and pa-) pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-012-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Magpapakonsulta ako sa doktor bukas.'?",
+        "options": [
+          "I will have a consultation with the doctor tomorrow.",
+          "I will have a consultation with the doctor tomorrow incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "I will have a consultation with the doctor tomorrow.",
+        "explanation": "'Magpapakonsulta ako sa doktor bukas.' correctly translates to 'I will have a consultation with the doctor tomorrow.'. This demonstrates the causative verb forms (magpa- and pa-) pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-012-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Ipinasuri niya ang dokumento sa abogado.'?",
+        "options": [
+          "She had the document reviewed by the lawyer.",
+          "She had the document reviewed by the lawyer incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "She had the document reviewed by the lawyer.",
+        "explanation": "'Ipinasuri niya ang dokumento sa abogado.' correctly translates to 'She had the document reviewed by the lawyer.'. This demonstrates the causative verb forms (magpa- and pa-) pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-012-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Nagpaalam siya sa kanyang mga magulang bago umalis.'?",
+        "options": [
+          "He asked permission from his parents before leaving.",
+          "He asked permission from his parents before leaving incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "He asked permission from his parents before leaving.",
+        "explanation": "'Nagpaalam siya sa kanyang mga magulang bago umalis.' correctly translates to 'He asked permission from his parents before leaving.'. This demonstrates the causative verb forms (magpa- and pa-) pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-012-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Pinapagawa ng guro ang takdang-aralin sa mga estudyante.'?",
+        "options": [
+          "The teacher has the students do the homework.",
+          "The teacher has the students do the homework incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "The teacher has the students do the homework.",
+        "explanation": "'Pinapagawa ng guro ang takdang-aralin sa mga estudyante.' correctly translates to 'The teacher has the students do the homework.'. This demonstrates the causative verb forms (magpa- and pa-) pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-012-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: '_____ ang pamahalaan ng bagong tulay sa lalawigan.' (The government had a new bridge built in the province.)",
+        "correctAnswer": "Nagpagawa",
+        "explanation": "The missing word is 'Nagpagawa'. The complete sentence 'Nagpagawa ang pamahalaan ng bagong tulay sa lalawigan.' means 'The government had a new bridge built in the province.'. This illustrates causative verb forms (magpa- and pa-)."
+      },
+      {
+        "id": "b2-012-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Magpap_____nsulta ako sa doktor bukas.' (I will have a consultation with the doctor tomorrow.)",
+        "correctAnswer": "ako",
+        "explanation": "The missing word is 'ako'. The complete sentence 'Magpapakonsulta ako sa doktor bukas.' means 'I will have a consultation with the doctor tomorrow.'. This illustrates causative verb forms (magpa- and pa-)."
+      },
+      {
+        "id": "b2-012-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ipinasuri niya _____ dokumento sa abogado.' (She had the document reviewed by the lawyer.)",
+        "correctAnswer": "ang",
+        "explanation": "The missing word is 'ang'. The complete sentence 'Ipinasuri niya ang dokumento sa abogado.' means 'She had the document reviewed by the lawyer.'. This illustrates causative verb forms (magpa- and pa-)."
+      },
+      {
+        "id": "b2-012-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Nagpaalam siya sa _____ mga magulang bago umalis.' (He asked permission from his parents before leaving.)",
+        "correctAnswer": "kanyang",
+        "explanation": "The missing word is 'kanyang'. The complete sentence 'Nagpaalam siya sa kanyang mga magulang bago umalis.' means 'He asked permission from his parents before leaving.'. This illustrates causative verb forms (magpa- and pa-)."
+      },
+      {
+        "id": "b2-012-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Pinapagawa ng guro ang _____ sa mga estudyante.' (The teacher has the students do the homework.)",
+        "correctAnswer": "takdang-aralin",
+        "explanation": "The missing word is 'takdang-aralin'. The complete sentence 'Pinapagawa ng guro ang takdang-aralin sa mga estudyante.' means 'The teacher has the students do the homework.'. This illustrates causative verb forms (magpa- and pa-)."
+      },
+      {
+        "id": "b2-012-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Nagpagawa ang pamahalaan ng bagong _____ sa lalawigan.' (The government had a new bridge built in the province.)",
+        "correctAnswer": "tulay",
+        "explanation": "The missing word is 'tulay'. The complete sentence 'Nagpagawa ang pamahalaan ng bagong tulay sa lalawigan.' means 'The government had a new bridge built in the province.'. This illustrates causative verb forms (magpa- and pa-)."
+      },
+      {
+        "id": "b2-012-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Nagpagawa ang pamahalaan ng bagong tulay sa lalawigan.'",
+        "correctAnswer": "The government had a new bridge built in the province.",
+        "explanation": "'Nagpagawa ang pamahalaan ng bagong tulay sa lalawigan.' means 'The government had a new bridge built in the province.'. This sentence demonstrates causative verb forms (magpa- and pa-) in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-012-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Magpapakonsulta ako sa doktor bukas.'",
+        "correctAnswer": "I will have a consultation with the doctor tomorrow.",
+        "explanation": "'Magpapakonsulta ako sa doktor bukas.' means 'I will have a consultation with the doctor tomorrow.'. This sentence demonstrates causative verb forms (magpa- and pa-) in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-012-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ipinasuri niya ang dokumento sa abogado.'",
+        "correctAnswer": "She had the document reviewed by the lawyer.",
+        "explanation": "'Ipinasuri niya ang dokumento sa abogado.' means 'She had the document reviewed by the lawyer.'. This sentence demonstrates causative verb forms (magpa- and pa-) in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-012-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Nagpaalam siya sa kanyang mga magulang bago umalis.'",
+        "correctAnswer": "He asked permission from his parents before leaving.",
+        "explanation": "'Nagpaalam siya sa kanyang mga magulang bago umalis.' means 'He asked permission from his parents before leaving.'. This sentence demonstrates causative verb forms (magpa- and pa-) in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-012-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Pinapagawa ng guro ang takdang-aralin sa mga estudyante.'",
+        "correctAnswer": "The teacher has the students do the homework.",
+        "explanation": "'Pinapagawa ng guro ang takdang-aralin sa mga estudyante.' means 'The teacher has the students do the homework.'. This sentence demonstrates causative verb forms (magpa- and pa-) in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-012-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The government had a new bridge built in the province.'",
+        "options": [
+          "lalawigan",
+          "bagong",
+          "pamahalaan",
+          "ang",
+          "Nagpagawa",
+          "tulay",
+          "sa",
+          "ng"
+        ],
+        "correctAnswer": [
+          "Nagpagawa",
+          "ang",
+          "pamahalaan",
+          "ng",
+          "bagong",
+          "tulay",
+          "sa",
+          "lalawigan"
+        ],
+        "explanation": "The correct sentence is: 'Nagpagawa ang pamahalaan ng bagong tulay sa lalawigan.' — 'The government had a new bridge built in the province.'. This demonstrates causative verb forms (magpa- and pa-) in Tagalog."
+      },
+      {
+        "id": "b2-012-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'I will have a consultation with the doctor tomorrow.'",
+        "options": [
+          "bukas",
+          "doktor",
+          "sa",
+          "Magpapakonsulta",
+          "ako"
+        ],
+        "correctAnswer": [
+          "Magpapakonsulta",
+          "ako",
+          "sa",
+          "doktor",
+          "bukas"
+        ],
+        "explanation": "The correct sentence is: 'Magpapakonsulta ako sa doktor bukas.' — 'I will have a consultation with the doctor tomorrow.'. This demonstrates causative verb forms (magpa- and pa-) in Tagalog."
+      },
+      {
+        "id": "b2-012-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'She had the document reviewed by the lawyer.'",
+        "options": [
+          "dokumento",
+          "abogado",
+          "niya",
+          "sa",
+          "Ipinasuri",
+          "ang"
+        ],
+        "correctAnswer": [
+          "Ipinasuri",
+          "niya",
+          "ang",
+          "dokumento",
+          "sa",
+          "abogado"
+        ],
+        "explanation": "The correct sentence is: 'Ipinasuri niya ang dokumento sa abogado.' — 'She had the document reviewed by the lawyer.'. This demonstrates causative verb forms (magpa- and pa-) in Tagalog."
+      },
+      {
+        "id": "b2-012-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'He asked permission from his parents before leaving.'",
+        "options": [
+          "umalis",
+          "mga",
+          "siya",
+          "Nagpaalam",
+          "kanyang",
+          "bago",
+          "magulang",
+          "sa"
+        ],
+        "correctAnswer": [
+          "Nagpaalam",
+          "siya",
+          "sa",
+          "kanyang",
+          "mga",
+          "magulang",
+          "bago",
+          "umalis"
+        ],
+        "explanation": "The correct sentence is: 'Nagpaalam siya sa kanyang mga magulang bago umalis.' — 'He asked permission from his parents before leaving.'. This demonstrates causative verb forms (magpa- and pa-) in Tagalog."
+      },
+      {
+        "id": "b2-012-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The teacher has the students do the homework.'",
+        "options": [
+          "estudyante",
+          "sa",
+          "mga",
+          "ng",
+          "guro",
+          "ang",
+          "Pinapagawa",
+          "takdang-aralin"
+        ],
+        "correctAnswer": [
+          "Pinapagawa",
+          "ng",
+          "guro",
+          "ang",
+          "takdang-aralin",
+          "sa",
+          "mga",
+          "estudyante"
+        ],
+        "explanation": "The correct sentence is: 'Pinapagawa ng guro ang takdang-aralin sa mga estudyante.' — 'The teacher has the students do the homework.'. This demonstrates causative verb forms (magpa- and pa-) in Tagalog."
+      },
+      {
+        "id": "b2-012-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following best describes causative verb forms (magpa- and pa-)?",
+        "options": [
+          "The causative verb forms in Tagalog use the prefix 'magpa-' ...",
+          "A type of Filipino food",
+          "A traditional dance form",
+          "A geographical feature"
+        ],
+        "correctAnswer": "The causative verb forms in Tagalog use the prefix 'magpa-' ...",
+        "explanation": "Causative Verb Forms (Magpa- and Pa-) — The causative verb forms in Tagalog use the prefix 'magpa-' (actor focus) and 'pa-' combined with '-. This is a key grammar concept at the B2 level."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "The causative verb forms in Tagalog use the prefix 'magpa-' (actor focus) and 'pa-' combined with '-in' or 'i-' (object focus) to express causing someone to do an action. For example, 'magpagawa' means 'to have something built' and 'magpakain' means 'to have someone fed'. These forms are essential in formal and professional Tagalog for expressing delegation, requests, and indirect actions.",
+    "examples": [
+      "Nagpagawa siya ng bahay. (He had a house built.)",
+      "Magpapakain ako sa mga bisita. (I will have the guests fed.)",
+      "Ipinagawa niya ang proyekto sa kanyang kasamahan. (He had the project done by his colleague.)",
+      "Nagpatulong siya sa kanyang guro. (She asked for help from her teacher.)",
+      "Pinapagawa ng boss ang ulat sa empleyado. (The boss has the employee make the report.)"
+    ]
+  }
+}

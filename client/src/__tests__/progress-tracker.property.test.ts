@@ -63,6 +63,7 @@ const lessonArb: fc.Arbitrary<Lesson> = fc.record({
   ),
   title: fc.string({ minLength: 1, maxLength: 30 }),
   content: fc.record({
+    introduction: fc.constant('A'.repeat(50)),
     exercises: fc.constant([]),
   }),
 });

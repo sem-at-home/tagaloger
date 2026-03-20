@@ -1,0 +1,249 @@
+{
+  "id": "dutch-a2-lesson-036",
+  "tier": "A2",
+  "sequence": 36,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Modal Verbs",
+  "content": {
+    "introduction": "This lesson teaches you Dutch modal verbs which express ability, desire, obligation, and permission. Modal verbs are used constantly in Dutch and change the word order by sending the main verb to the end.",
+    "exercises": [
+      {
+        "id": "dutch-a2-036-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'big' in Dutch?",
+        "options": [
+          "klein",
+          "groot",
+          "lang",
+          "kort"
+        ],
+        "correctAnswer": "groot",
+        "explanation": "'Groot' means big or large. The opposite is klein (small)."
+      },
+      {
+        "id": "dutch-a2-036-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'mooi' mean?",
+        "options": [
+          "Ugly",
+          "Small",
+          "Beautiful",
+          "Fast"
+        ],
+        "correctAnswer": "Beautiful",
+        "explanation": "'Mooi' means beautiful or nice. It is commonly used to describe weather, people, and objects."
+      },
+      {
+        "id": "dutch-a2-036-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'water' in Dutch?",
+        "options": [
+          "melk",
+          "sap",
+          "water",
+          "bier"
+        ],
+        "correctAnswer": "water",
+        "explanation": "'Water' is the same word in Dutch and English though the pronunciation differs slightly."
+      },
+      {
+        "id": "dutch-a2-036-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What is 'fiets' in English?",
+        "options": [
+          "Car",
+          "Bicycle",
+          "Train",
+          "Bus"
+        ],
+        "correctAnswer": "Bicycle",
+        "explanation": "'Fiets' means bicycle. The Netherlands has more bicycles than people."
+      },
+      {
+        "id": "dutch-a2-036-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'good' in Dutch?",
+        "options": [
+          "slecht",
+          "goed",
+          "mooi",
+          "groot"
+        ],
+        "correctAnswer": "goed",
+        "explanation": "'Goed' means good. It is used in many expressions like goedemorgen (good morning)."
+      },
+      {
+        "id": "dutch-a2-036-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'duur' mean?",
+        "options": [
+          "Cheap",
+          "Free",
+          "Expensive",
+          "New"
+        ],
+        "correctAnswer": "Expensive",
+        "explanation": "'Duur' means expensive. The opposite is goedkoop (cheap)."
+      },
+      {
+        "id": "dutch-a2-036-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Wij eten samen in een _____' (restaurant)",
+        "correctAnswer": "restaurant",
+        "explanation": "The correct answer is 'restaurant' which means restaurant. Wij eten samen in een restaurant means 'We eat together in a restaurant'."
+      },
+      {
+        "id": "dutch-a2-036-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Zij spreekt drie _____' (languages)",
+        "correctAnswer": "talen",
+        "explanation": "The correct answer is 'talen' which means languages. Zij spreekt drie talen means 'She speaks three languages'."
+      },
+      {
+        "id": "dutch-a2-036-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'De _____ zijn heel mooi' (flowers)",
+        "correctAnswer": "bloemen",
+        "explanation": "The correct answer is 'bloemen' which means flowers. De bloemen zijn heel mooi means 'The flowers are very beautiful'."
+      },
+      {
+        "id": "dutch-a2-036-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ik ga morgen naar de _____' (market)",
+        "correctAnswer": "markt",
+        "explanation": "The correct answer is 'markt' which means market. Ik ga morgen naar de markt means 'I go to the market tomorrow'."
+      },
+      {
+        "id": "dutch-a2-036-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Hij _____ elke zaterdag' (swims)",
+        "correctAnswer": "zwemt",
+        "explanation": "The correct answer is 'zwemt' which means swims. Hij zwemt elke zaterdag means 'He swims every Saturday'."
+      },
+      {
+        "id": "dutch-a2-036-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'De kat _____ op de bank' (sleeps)",
+        "correctAnswer": "slaapt",
+        "explanation": "The correct answer is 'slaapt' which means sleeps. De kat slaapt op de bank means 'The cat sleeps on the couch'."
+      },
+      {
+        "id": "dutch-a2-036-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Het kind speelt in het park'",
+        "correctAnswer": "The child plays in the park",
+        "explanation": "'Het kind speelt in het park' translates to 'The child plays in the park'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-036-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Wij drinken thee na het eten'",
+        "correctAnswer": "We drink tea after eating",
+        "explanation": "'Wij drinken thee na het eten' translates to 'We drink tea after eating'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-036-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ik ga naar de winkel'",
+        "correctAnswer": "I go to the shop",
+        "explanation": "'Ik ga naar de winkel' translates to 'I go to the shop'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-036-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Zij leest een boek'",
+        "correctAnswer": "She reads a book",
+        "explanation": "'Zij leest een boek' translates to 'She reads a book'. Practice this sentence pattern for fluency."
+      },
+      {
+        "id": "dutch-a2-036-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'My brother studies in Leiden'",
+        "options": [
+          "Leiden",
+          "in",
+          "Mijn",
+          "studeert",
+          "broer"
+        ],
+        "correctAnswer": [
+          "Mijn",
+          "broer",
+          "studeert",
+          "in",
+          "Leiden"
+        ],
+        "explanation": "'Mijn broer studeert in Leiden' means 'My brother studies in Leiden'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-036-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'We eat together in a restaurant'",
+        "options": [
+          "Wij",
+          "een",
+          "in",
+          "eten",
+          "samen",
+          "restaurant"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "eten",
+          "samen",
+          "in",
+          "een",
+          "restaurant"
+        ],
+        "explanation": "'Wij eten samen in een restaurant' means 'We eat together in a restaurant'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-036-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'She speaks three languages'",
+        "options": [
+          "Zij",
+          "spreekt",
+          "drie",
+          "talen"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "spreekt",
+          "drie",
+          "talen"
+        ],
+        "explanation": "'Zij spreekt drie talen' means 'She speaks three languages'. The verb takes the second position in Dutch main clauses."
+      },
+      {
+        "id": "dutch-a2-036-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'The flowers are very beautiful'",
+        "options": [
+          "zijn",
+          "mooi",
+          "heel",
+          "De",
+          "bloemen"
+        ],
+        "correctAnswer": [
+          "De",
+          "bloemen",
+          "zijn",
+          "heel",
+          "mooi"
+        ],
+        "explanation": "'De bloemen zijn heel mooi' means 'The flowers are very beautiful'. The verb takes the second position in Dutch main clauses."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Dutch modal verbs express ability, permission, obligation, or desire. The main modals are: kunnen (can), willen (want), moeten (must), mogen (may). The main verb goes to the end in infinitive form.",
+    "examples": [
+      "Ik kan zwemmen (I can swim) — ability",
+      "Jij moet studeren (You must study) — obligation",
+      "Wij willen eten (We want to eat) — desire"
+    ]
+  }
+}

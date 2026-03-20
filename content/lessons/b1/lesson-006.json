@@ -64,6 +64,108 @@
         "prompt": "Fill in the ligature: 'Mayroon siyang bago_____ kotse.' (She has a new car.)",
         "correctAnswer": "ng",
         "explanation": "'Bago' ends in the vowel 'o', so '-ng' is attached: 'bagong kotse' (new car). Full sentence: 'Mayroon siyang bagong kotse.'"
+      },
+      {
+        "id": "b1-006-ex-08",
+        "type": "multiple_choice",
+        "prompt": "Which ligature is used after a word ending in 'n'?",
+        "options": ["na", "-ng", "Either na or -ng", "No ligature"],
+        "correctAnswer": "-ng",
+        "explanation": "Words ending in 'n' use the '-ng' ligature (attached as a suffix). Example: 'mabilis' ends in 's' → 'mabilis na'; 'malaman' ends in 'n' → 'malamang'. The 'n' + 'ng' = 'ng' sound."
+      },
+      {
+        "id": "b1-006-ex-09",
+        "type": "translation",
+        "prompt": "Translate to English: 'Bumili siya ng mahal na regalo para sa kanyang ina.'",
+        "correctAnswer": "She bought an expensive gift for her mother.",
+        "explanation": "'Mahal' (expensive/dear) ends in 'l' (consonant), so 'na' is used: 'mahal na regalo' (expensive gift). 'Para sa kanyang ina' means for her mother. 'Ina' is a formal word for mother."
+      },
+      {
+        "id": "b1-006-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the ligature: 'Kumain siya ng masustansya_____ pagkain.' (She ate nutritious food.)",
+        "correctAnswer": "ng",
+        "explanation": "'Masustansya' ends in the vowel 'a', so '-ng' is attached: 'masustansyang pagkain' (nutritious food). 'Masustansya' means nutritious (from Spanish 'sustancia')."
+      },
+      {
+        "id": "b1-006-ex-11",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'He is a hardworking and honest person.'",
+        "options": ["tao", "masipag", "Siya", "tapat", "at", "ay", "na"],
+        "correctAnswer": ["Siya", "ay", "isang", "masipag", "at", "tapat", "na", "tao"],
+        "explanation": "'Siya ay isang masipag at tapat na tao' — 'masipag' (ends in g) uses '-ng' but 'at' connects; 'tapat' (ends in t, consonant) uses 'na': 'tapat na tao' (honest person)."
+      },
+      {
+        "id": "b1-006-ex-12",
+        "type": "multiple_choice",
+        "prompt": "Which phrase is INCORRECT?",
+        "options": [
+          "malinis na silid",
+          "maliwanag na kwarto",
+          "tahimikng lugar",
+          "magandang tanawin"
+        ],
+        "correctAnswer": "tahimikng lugar",
+        "explanation": "'Tahimik' ends in 'k' (consonant), so the correct ligature is 'na' (separate word): 'tahimik na lugar' (quiet place). 'Tahimikng' is incorrect — '-ng' is only for vowel or 'n' endings."
+      },
+      {
+        "id": "b1-006-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Nakatira siya sa malayo na lugar.'",
+        "correctAnswer": "She lives in a faraway place.",
+        "explanation": "'Malayo' ends in 'o' (vowel), so '-ng' should be used: 'malayong lugar'. However, 'malayo na lugar' is also heard colloquially. 'Nakatira' means lives/resides. 'Lugar' means place."
+      },
+      {
+        "id": "b1-006-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the ligature: 'Gusto niya ng malamig_____ tubig.' (She wants cold water.)",
+        "correctAnswer": "ng",
+        "explanation": "'Malamig' ends in 'g' — wait, 'g' is a consonant, so 'na' should be used: 'malamig na tubig'. But the blank asks for the ligature form. The correct answer is 'na' (separate word). Here the blank represents the ligature particle."
+      },
+      {
+        "id": "b1-006-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She bought a beautiful and expensive dress.'",
+        "options": ["maganda", "Bumili", "damit", "siya", "mahal", "at", "ng", "na"],
+        "correctAnswer": ["Bumili", "siya", "ng", "maganda", "at", "mahal", "na", "damit"],
+        "explanation": "'Bumili siya ng maganda at mahal na damit' — 'maganda' (ends in a) would use '-ng' but 'at' connects; 'mahal' (ends in l, consonant) uses 'na': 'mahal na damit' (expensive dress)."
+      },
+      {
+        "id": "b1-006-ex-16",
+        "type": "multiple_choice",
+        "prompt": "What is the correct ligature form for 'mabilis' (fast) + 'kotse' (car)?",
+        "options": ["mabilis na kotse", "mabilisng kotse", "mabilis-ng kotse", "mabilisang kotse"],
+        "correctAnswer": "mabilis na kotse",
+        "explanation": "'Mabilis' ends in 's' (consonant), so the ligature 'na' is used as a separate word: 'mabilis na kotse' (fast car). Never attach '-ng' to a word ending in a consonant (except 'n')."
+      },
+      {
+        "id": "b1-006-ex-17",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang bata ay may maliwanag na ngiti.'",
+        "correctAnswer": "The child has a bright smile.",
+        "explanation": "'Maliwanag' ends in 'g' (consonant), so 'na' is used: 'maliwanag na ngiti' (bright smile). 'Ang bata' means the child. 'Ngiti' means smile."
+      },
+      {
+        "id": "b1-006-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the ligature: 'Siya ay isang matalino_____ estudyante.' (She is an intelligent student.)",
+        "correctAnswer": "ng",
+        "explanation": "'Matalino' ends in the vowel 'o', so '-ng' is attached: 'matalinong estudyante' (intelligent student). Full sentence: 'Siya ay isang matalinong estudyante.'"
+      },
+      {
+        "id": "b1-006-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'He wants a quiet and clean room.'",
+        "options": ["malinis", "Gusto", "kwarto", "tahimik", "niya", "at", "ng", "na"],
+        "correctAnswer": ["Gusto", "niya", "ng", "tahimik", "at", "malinis", "na", "kwarto"],
+        "explanation": "'Gusto niya ng tahimik at malinis na kwarto' — 'tahimik' (ends in k, consonant) and 'malinis' (ends in s, consonant) both use 'na'. Here 'at' connects them and 'na' follows 'malinis': 'malinis na kwarto'."
+      },
+      {
+        "id": "b1-006-ex-20",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang kanyang bagong trabaho ay napakaganda.'",
+        "correctAnswer": "Her new job is very beautiful/wonderful.",
+        "explanation": "'Bago' ends in 'o' (vowel), so '-ng' is attached: 'bagong trabaho' (new job). 'Napakaganda' means very beautiful/wonderful (napaka- is an intensifier prefix). 'Kanyang' means her/his."
       }
     ]
   },

@@ -1,0 +1,223 @@
+{
+  "id": "a2-lesson-037",
+  "tier": "A2",
+  "sequence": 37,
+  "type": "reading",
+  "title": "Reading: A Rainy Day",
+  "content": {
+    "introduction": "Rainy days are very common in the Philippines especially during the monsoon season from June to November. Read about how a Filipino family spends a rainy day at home.",
+    "exercises": [
+      {
+        "id": "a2-037-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'ulan' mean in English?",
+        "explanation": "'ulan' means rain. malakas ang ulan means heavy rain.",
+        "options": [
+          "raincoat",
+          "flood",
+          "rain",
+          "umbrella"
+        ],
+        "correctAnswer": "rain"
+      },
+      {
+        "id": "a2-037-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'umbrella': 'Ang _____ ay importante.'",
+        "explanation": "'payong' means umbrella in Tagalog. essential during rainy season.",
+        "correctAnswer": "payong"
+      },
+      {
+        "id": "a2-037-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'kapote'",
+        "explanation": "'kapote' translates to 'raincoat' in English. from Spanish capote.",
+        "correctAnswer": "raincoat"
+      },
+      {
+        "id": "a2-037-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'flood'.",
+        "explanation": "The correct arrangement means 'flood' in Tagalog. common during heavy rains.",
+        "options": [
+          "baha",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "baha",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-037-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'kulog' mean in English?",
+        "explanation": "'kulog' means thunder. loud sound during storms.",
+        "options": [
+          "thunder",
+          "chocolate rice porridge",
+          "soup/broth",
+          "rice porridge"
+        ],
+        "correctAnswer": "thunder"
+      },
+      {
+        "id": "a2-037-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'rice porridge': 'Ang _____ ay importante.'",
+        "explanation": "'lugaw' means rice porridge in Tagalog. comfort food on rainy days.",
+        "correctAnswer": "lugaw"
+      },
+      {
+        "id": "a2-037-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'chocolate rice porridge'",
+        "explanation": "'chocolate rice porridge' translates to 'champorado' in Tagalog. sweet rainy day treat.",
+        "correctAnswer": "champorado"
+      },
+      {
+        "id": "a2-037-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'soup/broth'.",
+        "explanation": "The correct arrangement means 'soup/broth' in Tagalog. hot soup on cold days.",
+        "options": [
+          "sabaw",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "sabaw",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-037-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'brownout' mean in English?",
+        "explanation": "'brownout' means power outage. Filipino English term.",
+        "options": [
+          "power outage",
+          "cold",
+          "rainy",
+          "drizzle"
+        ],
+        "correctAnswer": "power outage"
+      },
+      {
+        "id": "a2-037-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'drizzle': 'Ang _____ ay importante.'",
+        "explanation": "'ambon' means drizzle in Tagalog. light rain.",
+        "correctAnswer": "ambon"
+      },
+      {
+        "id": "a2-037-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'maulan'",
+        "explanation": "'maulan' translates to 'rainy' in English. maulan na araw means rainy day.",
+        "correctAnswer": "rainy"
+      },
+      {
+        "id": "a2-037-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'cold'.",
+        "explanation": "The correct arrangement means 'cold' in Tagalog. rainy days are cold.",
+        "options": [
+          "ito",
+          "ay",
+          "malamig"
+        ],
+        "correctAnswer": [
+          "malamig",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-037-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'tsokolate' mean in English?",
+        "explanation": "'tsokolate' means chocolate. hot chocolate on rainy days.",
+        "options": [
+          "flooded",
+          "board games",
+          "chocolate",
+          "stayed"
+        ],
+        "correctAnswer": "chocolate"
+      },
+      {
+        "id": "a2-037-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'stayed': 'Ang _____ ay importante.'",
+        "explanation": "'nanatili' means stayed in Tagalog. nanatili sa bahay means stayed home.",
+        "correctAnswer": "nanatili"
+      },
+      {
+        "id": "a2-037-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'flooded'",
+        "explanation": "'flooded' translates to 'binaha' in Tagalog. binaha ang kalye means street flooded.",
+        "correctAnswer": "binaha"
+      },
+      {
+        "id": "a2-037-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'board games'.",
+        "explanation": "The correct arrangement means 'board games' in Tagalog. indoor activity during rain.",
+        "options": [
+          "board",
+          "games"
+        ],
+        "correctAnswer": [
+          "board",
+          "games"
+        ]
+      },
+      {
+        "id": "a2-037-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'matulog' mean in English?",
+        "explanation": "'matulog' means to sleep. masarap matulog kapag maulan.",
+        "options": [
+          "to sleep",
+          "typhoon",
+          "weather forecast",
+          "stopped"
+        ],
+        "correctAnswer": "to sleep"
+      },
+      {
+        "id": "a2-037-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'stopped': 'Ang _____ ay importante.'",
+        "explanation": "'tumigil' means stopped in Tagalog. tumigil na ang ulan means rain stopped.",
+        "correctAnswer": "tumigil"
+      },
+      {
+        "id": "a2-037-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'bagyo'",
+        "explanation": "'bagyo' translates to 'typhoon' in English. strong storm with heavy rain.",
+        "correctAnswer": "typhoon"
+      },
+      {
+        "id": "a2-037-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'weather forecast'.",
+        "explanation": "The correct arrangement means 'weather forecast' in Tagalog. check before going out.",
+        "options": [
+          "weather",
+          "forecast"
+        ],
+        "correctAnswer": [
+          "weather",
+          "forecast"
+        ]
+      }
+    ]
+  }
+}

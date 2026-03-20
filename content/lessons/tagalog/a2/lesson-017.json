@@ -1,0 +1,227 @@
+{
+  "id": "a2-lesson-017",
+  "tier": "A2",
+  "sequence": 17,
+  "type": "reading",
+  "title": "Reading: A Filipino Birthday Party",
+  "content": {
+    "introduction": "Filipino birthday celebrations are known for their festive atmosphere and abundant food. Read about a typical Filipino birthday party and learn vocabulary related to celebrations and gatherings.",
+    "exercises": [
+      {
+        "id": "a2-017-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'kaarawan' mean in English?",
+        "explanation": "'kaarawan' means birthday. from araw (day). Maligayang kaarawan means happy birthday.",
+        "options": [
+          "cake",
+          "candle",
+          "birthday",
+          "gift"
+        ],
+        "correctAnswer": "birthday"
+      },
+      {
+        "id": "a2-017-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'gift': 'Ang _____ ay importante.'",
+        "explanation": "'regalo' means gift in Tagalog. from Spanish regalo. Giving gifts is important at parties.",
+        "correctAnswer": "regalo"
+      },
+      {
+        "id": "a2-017-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'cake'",
+        "explanation": "'cake' translates to 'cake' in English. borrowed from English. Birthday cake with candles.",
+        "correctAnswer": "cake"
+      },
+      {
+        "id": "a2-017-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'candle'.",
+        "explanation": "The correct arrangement means 'candle' in Tagalog. from Spanish candela. Blown out on birthday cake.",
+        "options": [
+          "kandila",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "kandila",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-017-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'bisita' mean in English?",
+        "explanation": "'bisita' means guest. from Spanish visita. Party guests.",
+        "options": [
+          "guest",
+          "spaghetti",
+          "roasted pig",
+          "feast/celebration"
+        ],
+        "correctAnswer": "guest"
+      },
+      {
+        "id": "a2-017-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'feast/celebration': 'Ang _____ ay importante.'",
+        "explanation": "'handaan' means feast/celebration in Tagalog. from handa (prepare). Party with lots of food.",
+        "correctAnswer": "handaan"
+      },
+      {
+        "id": "a2-017-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'spaghetti'",
+        "explanation": "'spaghetti' translates to 'spaghetti' in Tagalog. Filipino-style is sweeter with banana ketchup.",
+        "correctAnswer": "spaghetti"
+      },
+      {
+        "id": "a2-017-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'roasted pig'.",
+        "explanation": "The correct arrangement means 'roasted pig' in Tagalog. centerpiece of celebrations. From Spanish lechon.",
+        "options": [
+          "lechon",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "lechon",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-017-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'pancit' mean in English?",
+        "explanation": "'pancit' means noodles. symbolizes long life. Served at birthdays.",
+        "options": [
+          "noodles",
+          "music",
+          "dance",
+          "game"
+        ],
+        "correctAnswer": "noodles"
+      },
+      {
+        "id": "a2-017-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'game': 'Ang _____ ay importante.'",
+        "explanation": "'laro' means game in Tagalog. party games for children. Naglalaro means playing.",
+        "correctAnswer": "laro"
+      },
+      {
+        "id": "a2-017-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'sayaw'",
+        "explanation": "'sayaw' translates to 'dance' in English. sumasayaw means dancing. Common at parties.",
+        "correctAnswer": "dance"
+      },
+      {
+        "id": "a2-017-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'music'.",
+        "explanation": "The correct arrangement means 'music' in Tagalog. from Spanish musica. Essential at celebrations.",
+        "options": [
+          "ito",
+          "ay",
+          "musika"
+        ],
+        "correctAnswer": [
+          "musika",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-017-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'paputok' mean in English?",
+        "explanation": "'paputok' means fireworks. used at big celebrations. Nanood ng paputok means watching fireworks.",
+        "options": [
+          "happy/joyful",
+          "festival",
+          "fireworks",
+          "procession"
+        ],
+        "correctAnswer": "fireworks"
+      },
+      {
+        "id": "a2-017-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'procession': 'Ang _____ ay importante.'",
+        "explanation": "'prusisyon' means procession in Tagalog. from Spanish procesion. For religious celebrations.",
+        "correctAnswer": "prusisyon"
+      },
+      {
+        "id": "a2-017-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'happy/joyful'",
+        "explanation": "'happy/joyful' translates to 'maligaya' in Tagalog. maligayang kaarawan means happy birthday.",
+        "correctAnswer": "maligaya"
+      },
+      {
+        "id": "a2-017-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'festival'.",
+        "explanation": "The correct arrangement means 'festival' in Tagalog. from Spanish fiesta. Town celebrations.",
+        "options": [
+          "pista",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "pista",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-017-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'tradisyon' mean in English?",
+        "explanation": "'tradisyon' means tradition. from Spanish tradicion. Cultural practices.",
+        "options": [
+          "tradition",
+          "surprise",
+          "happy/fun",
+          "celebration"
+        ],
+        "correctAnswer": "tradition"
+      },
+      {
+        "id": "a2-017-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'celebration': 'Ang _____ ay importante.'",
+        "explanation": "'selebrasyon' means celebration in Tagalog. from Spanish celebracion. Any festive event.",
+        "correctAnswer": "selebrasyon"
+      },
+      {
+        "id": "a2-017-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'sorpresa'",
+        "explanation": "'sorpresa' translates to 'surprise' in English. from Spanish sorpresa. Surprise party.",
+        "correctAnswer": "surprise"
+      },
+      {
+        "id": "a2-017-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'happy/fun'.",
+        "explanation": "The correct arrangement means 'happy/fun' in Tagalog. masayang party means fun party.",
+        "options": [
+          "masaya",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "masaya",
+          "ay",
+          "ito"
+        ]
+      }
+    ]
+  }
+}

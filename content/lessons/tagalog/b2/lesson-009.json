@@ -6,6 +6,33 @@
   "title": "Abstract Concepts and Philosophy",
   "content": {
     "introduction": "At the B2 level, you can discuss abstract ideas, philosophy, and complex concepts in Tagalog. This lesson introduces vocabulary for discussing values, ethics, and abstract ideas.",
+    "vocabularyNotes": [
+      {
+        "word": "katarungan",
+        "note": "Justice; the quality of being fair and reasonable. An important concept in Filipino philosophy and society. Related to 'hustisya' (from Spanish 'justicia').",
+        "relatedWords": ["kalayaan", "katotohanan", "pagkakapantay-pantay"]
+      },
+      {
+        "word": "bayanihan",
+        "note": "A core Filipino value referring to community spirit and mutual assistance. From 'bayan' (community/nation). Traditionally referred to neighbors helping each other move a house.",
+        "relatedWords": ["tulong", "pagkakaisa", "komunidad"]
+      },
+      {
+        "word": "kapwa",
+        "note": "A uniquely Filipino concept meaning 'shared identity' or 'fellow person'. It expresses the idea that the self and others are not separate — we are all connected. Central to Filipino ethics.",
+        "relatedWords": ["pagmamahal", "pagkakaisa", "komunidad"]
+      },
+      {
+        "word": "kabutihan",
+        "note": "Goodness; the quality of being morally good or virtuous. From 'mabuti' (good). Used in philosophical and ethical discussions about values and character.",
+        "relatedWords": ["kasamaan", "birtud", "moralidad"]
+      },
+      {
+        "word": "katotohanan",
+        "note": "Truth; the quality of being true or in accordance with reality. From 'totoo' (true/real). An important philosophical concept. 'Ang katotohanan ay palaging mananalo' (Truth always wins).",
+        "relatedWords": ["kasinungalingan", "katiyakan", "katibayan"]
+      }
+    ],
     "exercises": [
       {
         "id": "b2-009-ex-01",
@@ -49,6 +76,141 @@
         "options": ["at", "Ang", "katarungan", "katotohanan", "pundasyon", "ng", "mabuting", "lipunan", "ay"],
         "correctAnswer": ["Ang", "katotohanan", "at", "katarungan", "ay", "pundasyon", "ng", "mabuting", "lipunan"],
         "explanation": "'Ang katotohanan at katarungan ay pundasyon ng mabuting lipunan' — 'katotohanan' (truth), 'katarungan' (justice), 'pundasyon' (foundation), 'mabuting lipunan' (good society)."
+      },
+      {
+        "id": "b2-009-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'kalayaan' mean?",
+        "options": ["Justice", "Freedom / Liberty", "Truth", "Equality"],
+        "correctAnswer": "Freedom / Liberty",
+        "explanation": "'Kalayaan' means freedom or liberty. It is one of the most important values in Filipino culture and history. 'Ang kalayaan ay karapatan ng bawat tao' = 'Freedom is the right of every person.'"
+      },
+      {
+        "id": "b2-009-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay nagpapalakas ng ugnayan ng mga tao sa isang komunidad.' (Bayanihan strengthens the bonds of people in a community.)",
+        "correctAnswer": "bayanihan",
+        "explanation": "'Bayanihan' is the Filipino value of community spirit and mutual help. 'Nagpapalakas' means strengthens. 'Ugnayan' means bonds/connections. 'Komunidad' means community."
+      },
+      {
+        "id": "b2-009-ex-08",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang kabutihan ng tao ay makikita sa kanyang mga gawa, hindi sa kanyang mga salita.'",
+        "correctAnswer": "The goodness of a person can be seen in their actions, not in their words.",
+        "explanation": "'Kabutihan ng tao' means goodness of a person. 'Makikita' means can be seen. 'Mga gawa' means actions/deeds. 'Mga salita' means words. This is a philosophical statement about character."
+      },
+      {
+        "id": "b2-009-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'pagpapahalaga' mean?",
+        "options": [
+          "Disrespect",
+          "Valuing / appreciation",
+          "Criticism",
+          "Indifference"
+        ],
+        "correctAnswer": "Valuing / appreciation",
+        "explanation": "'Pagpapahalaga' means valuing or appreciation (nominalized form of 'magpahalaga'). 'Ang pagpapahalaga sa kultura ay mahalaga' = 'Valuing culture is important.' It expresses the act of giving value to something."
+      },
+      {
+        "id": "b2-009-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay isang birtud na dapat taglayin ng bawat tao.' (Honesty is a virtue that every person should possess.)",
+        "correctAnswer": "katapatan",
+        "explanation": "'Katapatan' means honesty/loyalty/faithfulness. 'Birtud' means virtue. 'Taglayin' means to possess/have. 'Ang katapatan ay isang birtud' = 'Honesty is a virtue.'"
+      },
+      {
+        "id": "b2-009-ex-11",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The concept of kapwa is central to Filipino ethics.'",
+        "options": ["kapwa", "Ang", "sentro", "konsepto", "ng", "etika", "Pilipino", "ng", "ay"],
+        "correctAnswer": ["Ang", "konsepto", "ng", "kapwa", "ay", "sentro", "ng", "etikang", "Pilipino"],
+        "explanation": "'Ang konsepto ng kapwa ay sentro ng etikang Pilipino' — 'konsepto' (concept), 'kapwa' (shared identity/fellow person), 'sentro' (center/central), 'etikang Pilipino' (Filipino ethics)."
+      },
+      {
+        "id": "b2-009-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang katotohanan ay palaging mananalo laban sa kasinungalingan.'",
+        "correctAnswer": "Truth will always win against lies.",
+        "explanation": "'Katotohanan' means truth. 'Palaging mananalo' means will always win. 'Laban sa' means against. 'Kasinungalingan' means lies/falsehood. This is a common philosophical statement in Filipino culture."
+      },
+      {
+        "id": "b2-009-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'dangal' mean?",
+        "options": ["Wealth", "Honor / Dignity", "Power", "Intelligence"],
+        "correctAnswer": "Honor / Dignity",
+        "explanation": "'Dangal' means honor or dignity. It is a central concept in Filipino culture. 'Ang dangal ay hindi mabibili ng pera' = 'Honor cannot be bought with money.' Related: 'karangalan' (honor/glory)."
+      },
+      {
+        "id": "b2-009-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ng buhay ay isang tanong na pinag-isipan ng mga pilosopo sa buong mundo.' (The meaning of life is a question pondered by philosophers around the world.)",
+        "correctAnswer": "kahulugan",
+        "explanation": "'Kahulugan' means meaning/definition. 'Pinag-isipan' means pondered/thought about. 'Pilosopo' means philosopher. 'Sa buong mundo' means around the world. This is philosophical vocabulary."
+      },
+      {
+        "id": "b2-009-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Respect for elders is an important value in Filipino culture.'",
+        "options": ["matatanda", "Ang", "mahalagang", "paggalang", "sa", "halaga", "kulturang", "Pilipino", "sa", "ay"],
+        "correctAnswer": ["Ang", "paggalang", "sa", "mga", "matatanda", "ay", "isang", "mahalagang", "halaga", "sa", "kulturang", "Pilipino"],
+        "explanation": "'Ang paggalang sa mga matatanda ay isang mahalagang halaga sa kulturang Pilipino' — 'paggalang' (respect), 'matatanda' (elders), 'mahalagang halaga' (important value), 'kulturang Pilipino' (Filipino culture)."
+      },
+      {
+        "id": "b2-009-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pagkakapantay-pantay ay nangangahulugang ang bawat tao ay may pantay na karapatan.'",
+        "correctAnswer": "Equality means that every person has equal rights.",
+        "explanation": "'Pagkakapantay-pantay' means equality. 'Nangangahulugang' means means/signifies. 'Bawat tao' means every person. 'Pantay na karapatan' means equal rights. This is a philosophical definition."
+      },
+      {
+        "id": "b2-009-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'utang na loob' mean in Filipino culture?",
+        "options": [
+          "Financial debt",
+          "Debt of gratitude / sense of obligation",
+          "Emotional burden",
+          "Social responsibility"
+        ],
+        "correctAnswer": "Debt of gratitude / sense of obligation",
+        "explanation": "'Utang na loob' literally means 'debt of the inner self' but refers to a deep sense of gratitude and obligation. It is a core Filipino value — when someone helps you, you feel a deep obligation to reciprocate."
+      },
+      {
+        "id": "b2-009-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay nagpapakita ng mataas na antas ng moralidad.' (Integrity shows a high level of morality.)",
+        "correctAnswer": "integridad",
+        "explanation": "'Integridad' means integrity (from Spanish/English). 'Nagpapakita' means shows. 'Mataas na antas' means high level. 'Moralidad' means morality. This is formal philosophical vocabulary."
+      },
+      {
+        "id": "b2-009-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The search for truth is the foundation of philosophy.'",
+        "options": ["katotohanan", "Ang", "pundasyon", "paghahanap", "ng", "pilosopiya", "ng", "ay"],
+        "correctAnswer": ["Ang", "paghahanap", "ng", "katotohanan", "ay", "pundasyon", "ng", "pilosopiya"],
+        "explanation": "'Ang paghahanap ng katotohanan ay pundasyon ng pilosopiya' — 'paghahanap' (search/seeking), 'katotohanan' (truth), 'pundasyon' (foundation), 'pilosopiya' (philosophy)."
+      },
+      {
+        "id": "b2-009-ex-20",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang konsepto ng hiya ay isang mahalagang bahagi ng kulturang Pilipino.'",
+        "correctAnswer": "The concept of shame/propriety is an important part of Filipino culture.",
+        "explanation": "'Hiya' means shame or a sense of propriety — a core Filipino value. 'Konsepto' means concept. 'Mahalagang bahagi' means important part. 'Kulturang Pilipino' means Filipino culture."
+      },
+      {
+        "id": "b2-009-ex-21",
+        "type": "multiple_choice",
+        "prompt": "What does 'kalikasan' mean in a philosophical context?",
+        "options": [
+          "Human nature",
+          "Nature (environment) and natural order",
+          "Supernatural forces",
+          "Scientific laws"
+        ],
+        "correctAnswer": "Nature (environment) and natural order",
+        "explanation": "'Kalikasan' means nature — both the natural environment and the natural order of things. In Filipino philosophy, harmony with 'kalikasan' is important. 'Ang pangangalaga ng kalikasan ay tungkulin ng lahat' = 'Protecting nature is everyone's duty.'"
       }
     ]
   }

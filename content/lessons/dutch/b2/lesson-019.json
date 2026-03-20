@@ -1,0 +1,273 @@
+{
+  "id": "dutch-b2-lesson-019",
+  "tier": "B2",
+  "sequence": 19,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Environmental and Climate Vocabulary",
+  "content": {
+    "introduction": "Environmental issues dominate Dutch public discourse. This lesson covers the vocabulary needed to discuss climate change, sustainability, and ecological policy at a B2 level of sophistication.",
+    "vocabularyNotes": [
+      {
+        "word": "de esthetiek",
+        "note": "'De esthetiek' = aesthetics — the philosophy of beauty and taste.",
+        "relatedWords": [
+          "synoniem",
+          "verwant woord",
+          "alternatief"
+        ]
+      },
+      {
+        "word": "de redactie",
+        "note": "'De redactie' = the editorial board or the editing process.",
+        "relatedWords": [
+          "synoniem",
+          "verwant woord",
+          "alternatief"
+        ]
+      },
+      {
+        "word": "de ethiek",
+        "note": "'De ethiek' = ethics — the branch of philosophy dealing with moral principles.",
+        "relatedWords": [
+          "synoniem",
+          "verwant woord",
+          "alternatief"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Every citizen has the right to a fair trial.'",
+        "options": [
+          "Iedere",
+          "burger",
+          "heeft",
+          "recht",
+          "op",
+          "een",
+          "eerlijk",
+          "proces"
+        ],
+        "correctAnswer": [
+          "Iedere",
+          "burger",
+          "heeft",
+          "recht",
+          "op",
+          "een",
+          "eerlijk",
+          "proces"
+        ],
+        "explanation": "'Recht op' = right to. 'Een eerlijk proces' = a fair trial. A fundamental legal principle.",
+        "id": "dutch-b2-019-ex-01"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de duurzaamheid' mean?",
+        "options": [
+          "durability",
+          "sustainability",
+          "endurance",
+          "permanence"
+        ],
+        "correctAnswer": "sustainability",
+        "explanation": "'De duurzaamheid' = sustainability. 'Duurzaam' = sustainable/lasting. Central to Dutch environmental policy.",
+        "id": "dutch-b2-019-ex-02"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Climate change threatens biodiversity worldwide.'",
+        "correctAnswer": "Klimaatverandering bedreigt de biodiversiteit wereldwijd.",
+        "explanation": "'Klimaatverandering' = climate change. 'Bedreigen' = to threaten. 'Biodiversiteit' = biodiversity.",
+        "id": "dutch-b2-019-ex-03"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De _____ van broeikasgassen moet drastisch worden verminderd.' (The _____ of greenhouse gases must be drastically reduced.)",
+        "correctAnswer": "uitstoot",
+        "explanation": "'De uitstoot' = the emission. 'Broeikasgassen' = greenhouse gases. 'Verminderen' = to reduce.",
+        "id": "dutch-b2-019-ex-04"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which word means 'renewable energy'?",
+        "options": [
+          "hernieuwbare energie",
+          "kernenergie",
+          "fossiele brandstof",
+          "windkracht"
+        ],
+        "correctAnswer": "hernieuwbare energie",
+        "explanation": "'Hernieuwbare energie' = renewable energy. 'Hernieuwbaar' = renewable. Includes solar, wind, and hydropower.",
+        "id": "dutch-b2-019-ex-05"
+      },
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The Netherlands must transition to a circular economy.'",
+        "options": [
+          "Nederland",
+          "moet",
+          "overgaan",
+          "naar",
+          "een",
+          "circulaire",
+          "economie"
+        ],
+        "correctAnswer": [
+          "Nederland",
+          "moet",
+          "overgaan",
+          "naar",
+          "een",
+          "circulaire",
+          "economie"
+        ],
+        "explanation": "'Overgaan naar' = to transition to. 'Circulaire economie' = circular economy. A key Dutch policy goal.",
+        "id": "dutch-b2-019-ex-06"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The patient was referred to a specialist.'",
+        "correctAnswer": "De patiënt werd doorverwezen naar een specialist.",
+        "explanation": "'Doorverwijzen' = to refer (medical). 'De patiënt' = the patient. 'De specialist' = the specialist.",
+        "id": "dutch-b2-019-ex-07"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de huisarts' mean?",
+        "options": [
+          "the house artist",
+          "the general practitioner",
+          "the hospital doctor",
+          "the nurse"
+        ],
+        "correctAnswer": "the general practitioner",
+        "explanation": "'De huisarts' = the GP / general practitioner. 'Huis' = house, 'arts' = doctor. The first point of contact in Dutch healthcare.",
+        "id": "dutch-b2-019-ex-08"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De _____ stelde een nauwkeurige diagnose.' (The _____ made an accurate diagnosis.)",
+        "correctAnswer": "arts",
+        "explanation": "'De arts' = the doctor/physician. 'Nauwkeurig' = accurate/precise. 'Diagnose stellen' = to make a diagnosis.",
+        "id": "dutch-b2-019-ex-09"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de begroting' mean?",
+        "options": [
+          "the budget",
+          "the calculation",
+          "the profit",
+          "the investment"
+        ],
+        "correctAnswer": "the budget",
+        "explanation": "'De begroting' = the budget (especially government budget). 'Begroten' = to budget/estimate costs.",
+        "id": "dutch-b2-019-ex-10"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Inflation has risen sharply this year.'",
+        "correctAnswer": "De inflatie is dit jaar sterk gestegen.",
+        "explanation": "'De inflatie' = inflation. 'Sterk gestegen' = risen sharply. 'Stijgen' = to rise (past participle: 'gestegen').",
+        "id": "dutch-b2-019-ex-11"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De _____ op de beurs daalde met tien procent.' (The _____ on the stock exchange fell by ten percent.)",
+        "correctAnswer": "koers",
+        "explanation": "'De koers' = the exchange rate / stock price. 'De beurs' = the stock exchange. 'Dalen' = to fall/decline.",
+        "id": "dutch-b2-019-ex-12"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'het meesterwerk' mean?",
+        "options": [
+          "the master's degree",
+          "the masterpiece",
+          "the master plan",
+          "the workshop"
+        ],
+        "correctAnswer": "the masterpiece",
+        "explanation": "'Het meesterwerk' = the masterpiece. 'Meester' = master, 'werk' = work. Used for exceptional works of art.",
+        "id": "dutch-b2-019-ex-13"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The exhibition showcases contemporary Dutch art.'",
+        "correctAnswer": "De tentoonstelling toont hedendaagse Nederlandse kunst.",
+        "explanation": "'De tentoonstelling' = the exhibition. 'Hedendaags' = contemporary. 'Tonen' = to show/showcase.",
+        "id": "dutch-b2-019-ex-14"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De _____ publiceerde een kritisch artikel over de regering.' (The _____ published a critical article about the government.)",
+        "correctAnswer": "redactie",
+        "explanation": "'De redactie' = the editorial board. 'Kritisch' = critical. 'Publiceren' = to publish.",
+        "id": "dutch-b2-019-ex-15"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de berichtgeving' mean?",
+        "options": [
+          "the messaging app",
+          "the news coverage/reporting",
+          "the announcement",
+          "the notification"
+        ],
+        "correctAnswer": "the news coverage/reporting",
+        "explanation": "'De berichtgeving' = news coverage/reporting. 'Bericht' = report/message, 'geving' = giving.",
+        "id": "dutch-b2-019-ex-16"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Ethics examines what is morally right and wrong.'",
+        "correctAnswer": "De ethiek onderzoekt wat moreel juist en onjuist is.",
+        "explanation": "'De ethiek' = ethics. 'Moreel' = morally. 'Juist' = right/correct. 'Onjuist' = wrong/incorrect.",
+        "id": "dutch-b2-019-ex-17"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'het geweten' mean?",
+        "options": [
+          "the knowledge",
+          "the conscience",
+          "the witness",
+          "the awareness"
+        ],
+        "correctAnswer": "the conscience",
+        "explanation": "'Het geweten' = the conscience — the inner sense of right and wrong. Related to 'weten' (to know).",
+        "id": "dutch-b2-019-ex-18"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Kunstmatige _____ verandert de manier waarop wij werken.' (Artificial _____ is changing the way we work.)",
+        "correctAnswer": "intelligentie",
+        "explanation": "'Kunstmatige intelligentie' = artificial intelligence (AI). 'Kunstmatig' = artificial. A major topic in Dutch tech discourse.",
+        "id": "dutch-b2-019-ex-19"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de digitalisering' mean?",
+        "options": [
+          "the digital divide",
+          "digitalisation",
+          "the digital age",
+          "digital marketing"
+        ],
+        "correctAnswer": "digitalisation",
+        "explanation": "'De digitalisering' = digitalisation — the process of converting to digital technology. A key policy area.",
+        "id": "dutch-b2-019-ex-20"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The ambassador presented her credentials to the king.'",
+        "correctAnswer": "De ambassadeur overhandigde haar geloofsbrieven aan de koning.",
+        "explanation": "'De ambassadeur' = the ambassador. 'Geloofsbrieven' = credentials. 'Overhandigen' = to present/hand over.",
+        "id": "dutch-b2-019-ex-21"
+      }
+    ]
+  }
+}

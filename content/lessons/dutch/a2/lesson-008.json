@@ -6,7 +6,7 @@
   "languageCode": "dutch",
   "title": "Reading: My Family",
   "content": {
-    "introduction": "Read the following passage about a Dutch family. Pay attention to family vocabulary and how relationships are described in Dutch.",
+    "introduction": "Read the following passage about a Dutch family. Pay attention to family vocabulary and how relationships are described in Dutch. After reading, complete the exercises to test your comprehension, vocabulary, translation skills, and sentence construction.",
     "exercises": [
       {
         "id": "dutch-a2-008-ex-01",
@@ -27,9 +27,9 @@
       {
         "id": "dutch-a2-008-ex-03",
         "type": "translation",
-        "prompt": "Translate from the passage: 'Haar broer woont in België.'",
+        "prompt": "Translate from the passage: 'Haar broer woont in Belgie.'",
         "correctAnswer": "Her brother lives in Belgium.",
-        "explanation": "'Broer' means brother, 'woont' is the third-person singular of 'wonen' (to live), 'België' means Belgium."
+        "explanation": "'Broer' means brother, 'woont' is the third-person singular of 'wonen' (to live), 'Belgie' means Belgium."
       },
       {
         "id": "dutch-a2-008-ex-04",
@@ -53,11 +53,115 @@
         "options": ["Mother", "Aunt", "Grandmother", "Sister"],
         "correctAnswer": "Grandmother",
         "explanation": "'Oma' means grandmother in Dutch. The corresponding word for grandfather is 'opa'. These informal terms are widely used in Dutch families."
+      },
+      {
+        "id": "dutch-a2-008-ex-07",
+        "type": "translation",
+        "prompt": "Translate from the passage: 'Mijn oma bakt altijd een taart voor de kinderen.'",
+        "correctAnswer": "My grandmother always bakes a cake for the children.",
+        "explanation": "'Oma' = grandmother, 'bakt' = bakes (third-person singular of 'bakken'), 'altijd' = always, 'taart' = cake, 'voor de kinderen' = for the children."
+      },
+      {
+        "id": "dutch-a2-008-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Emma woont in Den _____ met haar man.' (Emma lives in The Hague with her husband.)",
+        "correctAnswer": "Haag",
+        "explanation": "'Den Haag' is The Hague, the seat of the Dutch government. 'Emma woont in Den Haag met haar man Thomas.' The passage begins with this information."
+      },
+      {
+        "id": "dutch-a2-008-ex-09",
+        "type": "multiple_choice",
+        "prompt": "How old is Liam according to the passage?",
+        "options": ["Five", "Six", "Eight", "Ten"],
+        "correctAnswer": "Eight",
+        "explanation": "The passage says 'Liam is acht jaar oud' — Liam is eight years old. His sister Sophie is five years old."
+      },
+      {
+        "id": "dutch-a2-008-ex-10",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Her brother lives in Belgium with his wife.'",
+        "options": ["Haar", "broer", "woont", "in", "Belgie", "met", "zijn", "vrouw"],
+        "correctAnswer": ["Haar", "broer", "woont", "in", "Belgie", "met", "zijn", "vrouw"],
+        "explanation": "'Haar broer woont in Belgie met zijn vrouw.' — 'Haar' = her, 'broer' = brother, 'woont' = lives, 'met zijn vrouw' = with his wife. This comes directly from the passage."
+      },
+      {
+        "id": "dutch-a2-008-ex-11",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'My father is called Pieter and my mother is called Anna.'",
+        "correctAnswer": "Mijn vader heet Pieter en mijn moeder heet Anna.",
+        "explanation": "'Vader' = father, 'moeder' = mother, 'heet' = is called (third-person singular of 'heten'). This sentence is taken directly from the reading passage."
+      },
+      {
+        "id": "dutch-a2-008-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Emma heeft een _____ en een dochter.' (Emma has a son and a daughter.)",
+        "correctAnswer": "zoon",
+        "explanation": "'Zoon' means son. 'Emma heeft een zoon en een dochter' = Emma has a son and a daughter. 'Dochter' means daughter. Both are from the passage."
+      },
+      {
+        "id": "dutch-a2-008-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'dorp' mean in the passage?",
+        "options": ["City", "Street", "Village", "Country"],
+        "correctAnswer": "Village",
+        "explanation": "'Dorp' means village. 'Haar ouders wonen in een dorp bij Utrecht' = Her parents live in a village near Utrecht. 'Bij' means near or by."
+      },
+      {
+        "id": "dutch-a2-008-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The grandmother always bakes a cake on Sundays.'",
+        "correctAnswer": "De oma bakt altijd een taart op zondag.",
+        "explanation": "'Altijd' = always, 'bakt' = bakes, 'taart' = cake, 'op zondag' = on Sunday. 'Altijd' is placed after the verb in Dutch. 'Oma' is a de-word."
+      },
+      {
+        "id": "dutch-a2-008-ex-15",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Emma's broer heeft _____ kinderen.' (Emma's brother has three children.)",
+        "correctAnswer": "drie",
+        "explanation": "The passage says 'hun drie kinderen' — their three children. Emma's brother and his wife have three children. 'Drie' = three."
+      },
+      {
+        "id": "dutch-a2-008-ex-16",
+        "type": "multiple_choice",
+        "prompt": "What does 'ouders' mean?",
+        "options": ["Children", "Grandparents", "Parents", "Siblings"],
+        "correctAnswer": "Parents",
+        "explanation": "'Ouders' means parents. It is the plural of 'ouder'. 'Mijn ouders wonen in een dorp bij Utrecht' = My parents live in a village near Utrecht."
+      },
+      {
+        "id": "dutch-a2-008-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Sophie is five years old and Liam is eight years old.'",
+        "options": ["Sophie", "is", "vijf", "jaar", "oud", "en", "Liam", "is", "acht", "jaar", "oud"],
+        "correctAnswer": ["Sophie", "is", "vijf", "jaar", "oud", "en", "Liam", "is", "acht", "jaar", "oud"],
+        "explanation": "'Sophie is vijf jaar oud en Liam is acht jaar oud.' — Age in Dutch: 'zijn' (to be) + number + 'jaar oud'. Both children are mentioned in the passage."
+      },
+      {
+        "id": "dutch-a2-008-ex-18",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We eat together at my parents' house every Sunday.'",
+        "correctAnswer": "We eten elke zondag samen bij mijn ouders thuis.",
+        "explanation": "'Elke zondag' = every Sunday, 'samen' = together, 'bij mijn ouders thuis' = at my parents' house. This is based on the passage sentence about Sunday family meals."
+      },
+      {
+        "id": "dutch-a2-008-ex-19",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Haar man _____ Thomas.' (Her husband is called Thomas.)",
+        "correctAnswer": "heet",
+        "explanation": "'Heet' is the third-person singular of 'heten' (to be called). 'Haar man heet Thomas' = Her husband is called Thomas. 'Haar' = her, 'man' = husband."
+      },
+      {
+        "id": "dutch-a2-008-ex-20",
+        "type": "multiple_choice",
+        "prompt": "What does 'taart' mean?",
+        "options": ["Bread", "Cake", "Cookie", "Pie"],
+        "correctAnswer": "Cake",
+        "explanation": "'Taart' means cake or tart. 'Mijn oma bakt altijd een taart voor de kinderen' = My grandmother always bakes a cake for the children. 'De taart' is a de-word."
       }
     ]
   },
   "readingPassage": {
-    "text": "Mijn naam is Emma. Ik woon in Den Haag met mijn man Thomas en onze twee kinderen. Onze zoon heet Liam en onze dochter heet Sophie. Liam is acht jaar oud en Sophie is vijf jaar oud. Mijn ouders wonen in een dorp bij Utrecht. Mijn vader heet Pieter en mijn moeder heet Anna. Ik heb ook een broer. Mijn broer woont in België met zijn vrouw en hun drie kinderen. Elke zondag eet de hele familie samen bij mijn ouders thuis. Mijn oma bakt altijd een taart voor de kinderen.",
+    "text": "Mijn naam is Emma. Ik woon in Den Haag met mijn man Thomas en onze twee kinderen. Onze zoon heet Liam en onze dochter heet Sophie. Liam is acht jaar oud en Sophie is vijf jaar oud. Mijn ouders wonen in een dorp bij Utrecht. Mijn vader heet Pieter en mijn moeder heet Anna. Ik heb ook een broer. Mijn broer woont in Belgie met zijn vrouw en hun drie kinderen. Elke zondag eet de hele familie samen bij mijn ouders thuis. Mijn oma bakt altijd een taart voor de kinderen.",
     "wordMap": {
       "man": {
         "id": "dutch-word-r2-01",

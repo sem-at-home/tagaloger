@@ -1,0 +1,260 @@
+{
+  "id": "dutch-a2-lesson-011",
+  "tier": "A2",
+  "sequence": 11,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Food and Drinks",
+  "content": {
+    "introduction": "In this lesson you will learn common Dutch words for food and drinks. These words are essential for shopping, ordering at restaurants, and discussing meals with friends and family in the Netherlands.",
+    "vocabularyNotes": [
+      {
+        "word": "brood",
+        "note": "The Dutch word for bread, a staple of Dutch cuisine eaten at breakfast and lunch daily.",
+        "relatedWords": [
+          "boterham",
+          "beschuit"
+        ]
+      },
+      {
+        "word": "kaas",
+        "note": "Means cheese — the Netherlands is world-famous for Gouda and Edam cheese varieties.",
+        "relatedWords": [
+          "Gouda",
+          "Edammer"
+        ]
+      },
+      {
+        "word": "melk",
+        "note": "The Dutch word for milk. Dairy is very popular in the Netherlands with many varieties available.",
+        "relatedWords": [
+          "yoghurt",
+          "karnemelk"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "dutch-a2-011-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'brood' mean in English?",
+        "options": [
+          "cheese",
+          "bread",
+          "apple",
+          "milk"
+        ],
+        "correctAnswer": "bread",
+        "explanation": "'brood' means bread in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-011-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'kaas' mean in English?",
+        "options": [
+          "milk",
+          "cheese",
+          "bread",
+          "apple"
+        ],
+        "correctAnswer": "cheese",
+        "explanation": "'kaas' means cheese in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-011-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'melk' mean in English?",
+        "options": [
+          "bread",
+          "milk",
+          "apple",
+          "cheese"
+        ],
+        "correctAnswer": "milk",
+        "explanation": "'melk' means milk in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-011-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'appel' mean in English?",
+        "options": [
+          "bread",
+          "cheese",
+          "apple",
+          "milk"
+        ],
+        "correctAnswer": "apple",
+        "explanation": "'appel' means apple in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-011-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'soep' mean in English?",
+        "options": [
+          "cheese",
+          "milk",
+          "bread",
+          "soup"
+        ],
+        "correctAnswer": "soup",
+        "explanation": "'soep' means soup in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-011-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'rijst' mean in English?",
+        "options": [
+          "bread",
+          "milk",
+          "rice",
+          "cheese"
+        ],
+        "correctAnswer": "rice",
+        "explanation": "'rijst' means rice in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-011-ex-07",
+        "type": "multiple_choice",
+        "prompt": "What does 'kip' mean in English?",
+        "options": [
+          "bread",
+          "chicken",
+          "milk",
+          "cheese"
+        ],
+        "correctAnswer": "chicken",
+        "explanation": "'kip' means chicken in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-011-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'apple': 'Ik zie de/het _____ daar.' (I see the apple there.)",
+        "correctAnswer": "appel",
+        "explanation": "'appel' is the Dutch word for apple. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-011-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'soup': 'Ik zie de/het _____ daar.' (I see the soup there.)",
+        "correctAnswer": "soep",
+        "explanation": "'soep' is the Dutch word for soup. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-011-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'rice': 'Ik zie de/het _____ daar.' (I see the rice there.)",
+        "correctAnswer": "rijst",
+        "explanation": "'rijst' is the Dutch word for rice. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-011-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'chicken': 'Ik zie de/het _____ daar.' (I see the chicken there.)",
+        "correctAnswer": "kip",
+        "explanation": "'kip' is the Dutch word for chicken. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-011-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'fish': 'Ik zie de/het _____ daar.' (I see the fish there.)",
+        "correctAnswer": "vis",
+        "explanation": "'vis' is the Dutch word for fish. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-011-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'rice'",
+        "correctAnswer": "rijst",
+        "explanation": "'rice' translates to 'rijst' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-011-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'chicken'",
+        "correctAnswer": "kip",
+        "explanation": "'chicken' translates to 'kip' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-011-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'fish'",
+        "correctAnswer": "vis",
+        "explanation": "'fish' translates to 'vis' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-011-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'egg'",
+        "correctAnswer": "ei",
+        "explanation": "'egg' translates to 'ei' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-011-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'butter'",
+        "correctAnswer": "boter",
+        "explanation": "'butter' translates to 'boter' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-011-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'My brother studies in Leiden'",
+        "options": [
+          "Mijn",
+          "studeert",
+          "Leiden",
+          "in",
+          "broer"
+        ],
+        "correctAnswer": [
+          "Mijn",
+          "broer",
+          "studeert",
+          "in",
+          "Leiden"
+        ],
+        "explanation": "'Mijn broer studeert in Leiden' means 'My brother studies in Leiden'. Pay attention to Dutch word order in this sentence."
+      },
+      {
+        "id": "dutch-a2-011-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'We eat together in a restaurant'",
+        "options": [
+          "een",
+          "in",
+          "restaurant",
+          "samen",
+          "eten",
+          "Wij"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "eten",
+          "samen",
+          "in",
+          "een",
+          "restaurant"
+        ],
+        "explanation": "'Wij eten samen in een restaurant' means 'We eat together in a restaurant'. Pay attention to Dutch word order in this sentence."
+      },
+      {
+        "id": "dutch-a2-011-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She speaks three languages'",
+        "options": [
+          "talen",
+          "spreekt",
+          "drie",
+          "Zij"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "spreekt",
+          "drie",
+          "talen"
+        ],
+        "explanation": "'Zij spreekt drie talen' means 'She speaks three languages'. Pay attention to Dutch word order in this sentence."
+      }
+    ]
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "id": "dutch-a2-lesson-059",
+  "tier": "A2",
+  "sequence": 59,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Emotions and Feelings",
+  "content": {
+    "introduction": "In this lesson you will learn Dutch words for emotions and feelings. Being able to express how you feel is essential for meaningful conversations. These words help you describe your emotional state in Dutch.",
+    "vocabularyNotes": [
+      {
+        "word": "blij",
+        "note": "The Dutch word for happy or glad. A common expression is ik ben blij meaning I am happy or glad.",
+        "relatedWords": [
+          "blijdschap",
+          "gelukkig"
+        ]
+      },
+      {
+        "word": "boos",
+        "note": "Means angry in Dutch. Boos worden means to get angry. It is a commonly used emotion word in daily conversation.",
+        "relatedWords": [
+          "kwaad",
+          "woedend"
+        ]
+      },
+      {
+        "word": "moe",
+        "note": "The Dutch word for tired. Ik ben moe means I am tired. Very common in everyday Dutch conversation.",
+        "relatedWords": [
+          "vermoeid",
+          "uitgeput"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "dutch-a2-059-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'blij' mean in English?",
+        "options": [
+          "angry",
+          "scared",
+          "sad",
+          "happy"
+        ],
+        "correctAnswer": "happy",
+        "explanation": "'blij' means happy in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-059-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'verdrietig' mean in English?",
+        "options": [
+          "sad",
+          "angry",
+          "scared",
+          "happy"
+        ],
+        "correctAnswer": "sad",
+        "explanation": "'verdrietig' means sad in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-059-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'boos' mean in English?",
+        "options": [
+          "happy",
+          "sad",
+          "scared",
+          "angry"
+        ],
+        "correctAnswer": "angry",
+        "explanation": "'boos' means angry in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-059-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'bang' mean in English?",
+        "options": [
+          "happy",
+          "scared",
+          "sad",
+          "angry"
+        ],
+        "correctAnswer": "scared",
+        "explanation": "'bang' means scared in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-059-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'moe' mean in English?",
+        "options": [
+          "tired",
+          "sad",
+          "angry",
+          "happy"
+        ],
+        "correctAnswer": "tired",
+        "explanation": "'moe' means tired in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-059-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'zenuwachtig' mean in English?",
+        "options": [
+          "nervous",
+          "happy",
+          "sad",
+          "angry"
+        ],
+        "correctAnswer": "nervous",
+        "explanation": "'zenuwachtig' means nervous in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-059-ex-07",
+        "type": "multiple_choice",
+        "prompt": "What does 'trots' mean in English?",
+        "options": [
+          "sad",
+          "happy",
+          "proud",
+          "angry"
+        ],
+        "correctAnswer": "proud",
+        "explanation": "'trots' means proud in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-059-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'scared': 'Ik zie de/het _____ daar.' (I see the scared there.)",
+        "correctAnswer": "bang",
+        "explanation": "'bang' is the Dutch word for scared. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-059-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'tired': 'Ik zie de/het _____ daar.' (I see the tired there.)",
+        "correctAnswer": "moe",
+        "explanation": "'moe' is the Dutch word for tired. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-059-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'nervous': 'Ik zie de/het _____ daar.' (I see the nervous there.)",
+        "correctAnswer": "zenuwachtig",
+        "explanation": "'zenuwachtig' is the Dutch word for nervous. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-059-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'proud': 'Ik zie de/het _____ daar.' (I see the proud there.)",
+        "correctAnswer": "trots",
+        "explanation": "'trots' is the Dutch word for proud. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-059-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'surprised': 'Ik zie de/het _____ daar.' (I see the surprised there.)",
+        "correctAnswer": "verbaasd",
+        "explanation": "'verbaasd' is the Dutch word for surprised. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-059-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'nervous'",
+        "correctAnswer": "zenuwachtig",
+        "explanation": "'nervous' translates to 'zenuwachtig' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-059-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'proud'",
+        "correctAnswer": "trots",
+        "explanation": "'proud' translates to 'trots' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-059-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'surprised'",
+        "correctAnswer": "verbaasd",
+        "explanation": "'surprised' translates to 'verbaasd' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-059-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'jealous'",
+        "correctAnswer": "jaloers",
+        "explanation": "'jealous' translates to 'jaloers' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-059-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'satisfied'",
+        "correctAnswer": "tevreden",
+        "explanation": "'satisfied' translates to 'tevreden' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-059-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'We drink tea after eating'",
+        "options": [
+          "eten",
+          "na",
+          "Wij",
+          "thee",
+          "drinken",
+          "het"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "drinken",
+          "thee",
+          "na",
+          "het",
+          "eten"
+        ],
+        "explanation": "'Wij drinken thee na het eten' means 'We drink tea after eating'. Pay attention to Dutch word order in this sentence."
+      },
+      {
+        "id": "dutch-a2-059-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I go to the shop'",
+        "options": [
+          "Ik",
+          "naar",
+          "winkel",
+          "ga",
+          "de"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "ga",
+          "naar",
+          "de",
+          "winkel"
+        ],
+        "explanation": "'Ik ga naar de winkel' means 'I go to the shop'. Pay attention to Dutch word order in this sentence."
+      },
+      {
+        "id": "dutch-a2-059-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She reads a book'",
+        "options": [
+          "een",
+          "boek",
+          "leest",
+          "Zij"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "leest",
+          "een",
+          "boek"
+        ],
+        "explanation": "'Zij leest een boek' means 'She reads a book'. Pay attention to Dutch word order in this sentence."
+      }
+    ]
+  }
+}

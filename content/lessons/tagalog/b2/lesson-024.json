@@ -1,0 +1,311 @@
+{
+  "id": "b2-lesson-024",
+  "tier": "B2",
+  "sequence": 24,
+  "type": "grammar",
+  "title": "Conditional Clauses (Kung and Kapag)",
+  "content": {
+    "introduction": "This lesson covers conditional clauses (kung and kapag) in formal Tagalog. Understanding this grammar pattern is essential for constructing complex sentences in academic, professional, and literary contexts at the B2 level.",
+    "exercises": [
+      {
+        "id": "b2-024-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Kung magsisikap ka, maabot mo ang iyong mga pangarap.'?",
+        "options": [
+          "If you work hard, you can reach your dreams.",
+          "If you work hard, you can reach your dreams incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "If you work hard, you can reach your dreams.",
+        "explanation": "'Kung magsisikap ka, maabot mo ang iyong mga pangarap.' correctly translates to 'If you work hard, you can reach your dreams.'. This demonstrates the conditional clauses (kung and kapag) pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-024-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Kapag dumating ang tag-ulan, dapat maghanda sa baha.'?",
+        "options": [
+          "When the rainy season comes, one must prepare for floods.",
+          "When the rainy season comes, one must prepare for floods incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "When the rainy season comes, one must prepare for floods.",
+        "explanation": "'Kapag dumating ang tag-ulan, dapat maghanda sa baha.' correctly translates to 'When the rainy season comes, one must prepare for floods.'. This demonstrates the conditional clauses (kung and kapag) pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-024-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Kung sakaling magkaroon ng emergency, tumawag sa hotline.'?",
+        "options": [
+          "In case of an emergency, call the hotline.",
+          "In case of an emergency, call the hotline incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "In case of an emergency, call the hotline.",
+        "explanation": "'Kung sakaling magkaroon ng emergency, tumawag sa hotline.' correctly translates to 'In case of an emergency, call the hotline.'. This demonstrates the conditional clauses (kung and kapag) pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-024-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Kapag natapos ang pag-aaral, maghahanap siya ng trabaho.'?",
+        "options": [
+          "When studies are finished, he will look for a job.",
+          "When studies are finished, he will look for a job incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "When studies are finished, he will look for a job.",
+        "explanation": "'Kapag natapos ang pag-aaral, maghahanap siya ng trabaho.' correctly translates to 'When studies are finished, he will look for a job.'. This demonstrates the conditional clauses (kung and kapag) pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-024-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Kung hindi tayo kikilos ngayon, huli na ang lahat.'?",
+        "options": [
+          "If we do not act now, it will be too late.",
+          "If we do not act now, it will be too late incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "If we do not act now, it will be too late.",
+        "explanation": "'Kung hindi tayo kikilos ngayon, huli na ang lahat.' correctly translates to 'If we do not act now, it will be too late.'. This demonstrates the conditional clauses (kung and kapag) pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-024-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: '_____ magsisikap ka, maabot mo ang iyong mga pangarap.' (If you work hard, you can reach your dreams.)",
+        "correctAnswer": "Kung",
+        "explanation": "The missing word is 'Kung'. The complete sentence 'Kung magsisikap ka, maabot mo ang iyong mga pangarap.' means 'If you work hard, you can reach your dreams.'. This illustrates conditional clauses (kung and kapag)."
+      },
+      {
+        "id": "b2-024-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Kapag _____ ang tag-ulan, dapat maghanda sa baha.' (When the rainy season comes, one must prepare for floods.)",
+        "correctAnswer": "dumating",
+        "explanation": "The missing word is 'dumating'. The complete sentence 'Kapag dumating ang tag-ulan, dapat maghanda sa baha.' means 'When the rainy season comes, one must prepare for floods.'. This illustrates conditional clauses (kung and kapag)."
+      },
+      {
+        "id": "b2-024-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Kung sakaling _____ ng emergency, tumawag sa hotline.' (In case of an emergency, call the hotline.)",
+        "correctAnswer": "magkaroon",
+        "explanation": "The missing word is 'magkaroon'. The complete sentence 'Kung sakaling magkaroon ng emergency, tumawag sa hotline.' means 'In case of an emergency, call the hotline.'. This illustrates conditional clauses (kung and kapag)."
+      },
+      {
+        "id": "b2-024-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Kapag natapos ang _____ maghahanap siya ng trabaho.' (When studies are finished, he will look for a job.)",
+        "correctAnswer": "pag-aaral,",
+        "explanation": "The missing word is 'pag-aaral,'. The complete sentence 'Kapag natapos ang pag-aaral, maghahanap siya ng trabaho.' means 'When studies are finished, he will look for a job.'. This illustrates conditional clauses (kung and kapag)."
+      },
+      {
+        "id": "b2-024-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Kung hindi tayo kikilos _____ huli na ang lahat.' (If we do not act now, it will be too late.)",
+        "correctAnswer": "ngayon,",
+        "explanation": "The missing word is 'ngayon,'. The complete sentence 'Kung hindi tayo kikilos ngayon, huli na ang lahat.' means 'If we do not act now, it will be too late.'. This illustrates conditional clauses (kung and kapag)."
+      },
+      {
+        "id": "b2-024-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Kung magsisikap ka, maabot mo _____ iyong mga pangarap.' (If you work hard, you can reach your dreams.)",
+        "correctAnswer": "ang",
+        "explanation": "The missing word is 'ang'. The complete sentence 'Kung magsisikap ka, maabot mo ang iyong mga pangarap.' means 'If you work hard, you can reach your dreams.'. This illustrates conditional clauses (kung and kapag)."
+      },
+      {
+        "id": "b2-024-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kung magsisikap ka, maabot mo ang iyong mga pangarap.'",
+        "correctAnswer": "If you work hard, you can reach your dreams.",
+        "explanation": "'Kung magsisikap ka, maabot mo ang iyong mga pangarap.' means 'If you work hard, you can reach your dreams.'. This sentence demonstrates conditional clauses (kung and kapag) in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-024-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kapag dumating ang tag-ulan, dapat maghanda sa baha.'",
+        "correctAnswer": "When the rainy season comes, one must prepare for floods.",
+        "explanation": "'Kapag dumating ang tag-ulan, dapat maghanda sa baha.' means 'When the rainy season comes, one must prepare for floods.'. This sentence demonstrates conditional clauses (kung and kapag) in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-024-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kung sakaling magkaroon ng emergency, tumawag sa hotline.'",
+        "correctAnswer": "In case of an emergency, call the hotline.",
+        "explanation": "'Kung sakaling magkaroon ng emergency, tumawag sa hotline.' means 'In case of an emergency, call the hotline.'. This sentence demonstrates conditional clauses (kung and kapag) in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-024-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kapag natapos ang pag-aaral, maghahanap siya ng trabaho.'",
+        "correctAnswer": "When studies are finished, he will look for a job.",
+        "explanation": "'Kapag natapos ang pag-aaral, maghahanap siya ng trabaho.' means 'When studies are finished, he will look for a job.'. This sentence demonstrates conditional clauses (kung and kapag) in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-024-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kung hindi tayo kikilos ngayon, huli na ang lahat.'",
+        "correctAnswer": "If we do not act now, it will be too late.",
+        "explanation": "'Kung hindi tayo kikilos ngayon, huli na ang lahat.' means 'If we do not act now, it will be too late.'. This sentence demonstrates conditional clauses (kung and kapag) in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-024-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'If you work hard, you can reach your dreams.'",
+        "options": [
+          "maabot",
+          "iyong",
+          "mga",
+          "magsisikap",
+          "ang",
+          "Kung",
+          "ka",
+          "pangarap",
+          "mo"
+        ],
+        "correctAnswer": [
+          "Kung",
+          "magsisikap",
+          "ka",
+          "maabot",
+          "mo",
+          "ang",
+          "iyong",
+          "mga",
+          "pangarap"
+        ],
+        "explanation": "The correct sentence is: 'Kung magsisikap ka, maabot mo ang iyong mga pangarap.' — 'If you work hard, you can reach your dreams.'. This demonstrates conditional clauses (kung and kapag) in Tagalog."
+      },
+      {
+        "id": "b2-024-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'When the rainy season comes, one must prepare for floods.'",
+        "options": [
+          "baha",
+          "sa",
+          "dapat",
+          "ang",
+          "Kapag",
+          "dumating",
+          "maghanda",
+          "tag-ulan"
+        ],
+        "correctAnswer": [
+          "Kapag",
+          "dumating",
+          "ang",
+          "tag-ulan",
+          "dapat",
+          "maghanda",
+          "sa",
+          "baha"
+        ],
+        "explanation": "The correct sentence is: 'Kapag dumating ang tag-ulan, dapat maghanda sa baha.' — 'When the rainy season comes, one must prepare for floods.'. This demonstrates conditional clauses (kung and kapag) in Tagalog."
+      },
+      {
+        "id": "b2-024-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'In case of an emergency, call the hotline.'",
+        "options": [
+          "Kung",
+          "ng",
+          "sa",
+          "emergency",
+          "magkaroon",
+          "sakaling",
+          "tumawag",
+          "hotline"
+        ],
+        "correctAnswer": [
+          "Kung",
+          "sakaling",
+          "magkaroon",
+          "ng",
+          "emergency",
+          "tumawag",
+          "sa",
+          "hotline"
+        ],
+        "explanation": "The correct sentence is: 'Kung sakaling magkaroon ng emergency, tumawag sa hotline.' — 'In case of an emergency, call the hotline.'. This demonstrates conditional clauses (kung and kapag) in Tagalog."
+      },
+      {
+        "id": "b2-024-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'When studies are finished, he will look for a job.'",
+        "options": [
+          "pag-aaral",
+          "trabaho",
+          "natapos",
+          "ang",
+          "maghahanap",
+          "Kapag",
+          "ng",
+          "siya"
+        ],
+        "correctAnswer": [
+          "Kapag",
+          "natapos",
+          "ang",
+          "pag-aaral",
+          "maghahanap",
+          "siya",
+          "ng",
+          "trabaho"
+        ],
+        "explanation": "The correct sentence is: 'Kapag natapos ang pag-aaral, maghahanap siya ng trabaho.' — 'When studies are finished, he will look for a job.'. This demonstrates conditional clauses (kung and kapag) in Tagalog."
+      },
+      {
+        "id": "b2-024-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'If we do not act now, it will be too late.'",
+        "options": [
+          "hindi",
+          "na",
+          "Kung",
+          "tayo",
+          "kikilos",
+          "huli",
+          "lahat",
+          "ang",
+          "ngayon"
+        ],
+        "correctAnswer": [
+          "Kung",
+          "hindi",
+          "tayo",
+          "kikilos",
+          "ngayon",
+          "huli",
+          "na",
+          "ang",
+          "lahat"
+        ],
+        "explanation": "The correct sentence is: 'Kung hindi tayo kikilos ngayon, huli na ang lahat.' — 'If we do not act now, it will be too late.'. This demonstrates conditional clauses (kung and kapag) in Tagalog."
+      },
+      {
+        "id": "b2-024-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following best describes conditional clauses (kung and kapag)?",
+        "options": [
+          "Conditional clauses in Tagalog use 'kung' (if, for hypotheti...",
+          "A type of Filipino food",
+          "A traditional dance form",
+          "A geographical feature"
+        ],
+        "correctAnswer": "Conditional clauses in Tagalog use 'kung' (if, for hypotheti...",
+        "explanation": "Conditional Clauses (Kung and Kapag) — Conditional clauses in Tagalog use 'kung' (if, for hypothetical or uncertain conditions) and 'kapag'. This is a key grammar concept at the B2 level."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Conditional clauses in Tagalog use 'kung' (if, for hypothetical or uncertain conditions) and 'kapag' (when/if, for habitual or expected conditions). 'Kung' introduces conditions that may or may not happen, while 'kapag' implies a higher likelihood or habitual occurrence. In formal writing, 'sakali' (in case) and 'kung sakali' (if ever) add nuance to conditional expressions.",
+    "examples": [
+      "Kung mag-aaral ka, makakapasa ka. (If you study, you will pass.)",
+      "Kapag umuulan, nagdadala ako ng payong. (When it rains, I bring an umbrella.)",
+      "Kung sakaling hindi siya dumating, magpapatuloy tayo. (In case he does not come, we will continue.)",
+      "Kapag natapos na ang proyekto, magdiriwang tayo. (When the project is finished, we will celebrate.)",
+      "Kung mayroon kang tanong, huwag mag-atubiling magtanong. (If you have a question, do not hesitate to ask.)"
+    ]
+  }
+}

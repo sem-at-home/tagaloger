@@ -1,0 +1,376 @@
+{
+  "id": "b2-lesson-071",
+  "tier": "B2",
+  "sequence": 71,
+  "type": "vocabulary",
+  "title": "Linguistics and Language Study",
+  "content": {
+    "introduction": "This lesson covers B2-level linguistics and language study in Tagalog. You will learn formal vocabulary used in professional, academic, and official contexts. Understanding these terms is essential for advanced communication in Filipino.",
+    "vocabularyNotes": [
+      {
+        "word": "wika",
+        "note": "Language or a structured system of communication used by a community consisting of words and grammar rules",
+        "relatedWords": [
+          "lengguwahe",
+          "salita",
+          "diyalekto"
+        ]
+      },
+      {
+        "word": "gramatika",
+        "note": "Grammar or the set of structural rules governing the composition of clauses, phrases, and words in a language",
+        "relatedWords": [
+          "balarila",
+          "palaugnayan",
+          "palabuuan"
+        ]
+      },
+      {
+        "word": "ponolohiya",
+        "note": "Phonology or the study of the sound systems and patterns of a language including pronunciation rules",
+        "relatedWords": [
+          "tunog",
+          "bigkas",
+          "palatunugan"
+        ]
+      },
+      {
+        "word": "semantika",
+        "note": "Semantics or the study of meaning in language including word meanings and sentence interpretation",
+        "relatedWords": [
+          "kahulugan",
+          "pakahulugan",
+          "interpretasyon"
+        ]
+      },
+      {
+        "word": "pragmatika",
+        "note": "Pragmatics or the study of how context influences the interpretation of meaning in language use",
+        "relatedWords": [
+          "konteksto",
+          "gamit ng wika",
+          "komunikasyon"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "b2-071-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'wika' mean in formal Tagalog?",
+        "options": [
+          "Grammar",
+          "Language",
+          "Semantics",
+          "Phonology"
+        ],
+        "correctAnswer": "Language",
+        "explanation": "'wika' — Language or a structured system of communication used by a community consisting of words and grammar rules"
+      },
+      {
+        "id": "b2-071-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'gramatika' mean in formal Tagalog?",
+        "options": [
+          "Semantics",
+          "Language",
+          "Phonology",
+          "Grammar"
+        ],
+        "correctAnswer": "Grammar",
+        "explanation": "'gramatika' — Grammar or the set of structural rules governing the composition of clauses, phrases, and words in a language"
+      },
+      {
+        "id": "b2-071-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'ponolohiya' mean in formal Tagalog?",
+        "options": [
+          "Semantics",
+          "Language",
+          "Phonology",
+          "Grammar"
+        ],
+        "correctAnswer": "Phonology",
+        "explanation": "'ponolohiya' — Phonology or the study of the sound systems and patterns of a language including pronunciation rules"
+      },
+      {
+        "id": "b2-071-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'semantika' mean in formal Tagalog?",
+        "options": [
+          "Phonology",
+          "Semantics",
+          "Grammar",
+          "Language"
+        ],
+        "correctAnswer": "Semantics",
+        "explanation": "'semantika' — Semantics or the study of meaning in language including word meanings and sentence interpretation"
+      },
+      {
+        "id": "b2-071-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'pragmatika' mean in formal Tagalog?",
+        "options": [
+          "Phonology",
+          "Pragmatics",
+          "Grammar",
+          "Language"
+        ],
+        "correctAnswer": "Pragmatics",
+        "explanation": "'pragmatika' — Pragmatics or the study of how context influences the interpretation of meaning in language use"
+      },
+      {
+        "id": "b2-071-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay isang buhay na sistema na patuloy na nagbabago.' (Language is a living system that continuously changes.)",
+        "correctAnswer": "wika",
+        "explanation": "'wika' — Language or a structured system of communication used by a community consisting . The complete sentence is: 'Ang wika ay isang buhay na sistema na patuloy na nagbabago.'"
+      },
+      {
+        "id": "b2-071-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ng Tagalog ay naiiba sa _____ ng Ingles.' (Tagalog grammar differs from English grammar.)",
+        "correctAnswer": "gramatika",
+        "explanation": "'gramatika' — Grammar or the set of structural rules governing the composition of clauses, phr. The complete sentence is: 'Ang gramatika ng Tagalog ay naiiba sa gramatika ng Ingles.'"
+      },
+      {
+        "id": "b2-071-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay nag-aaral ng mga tunog na ginagamit sa wika.' (Phonology studies the sounds used in language.)",
+        "correctAnswer": "ponolohiya",
+        "explanation": "'ponolohiya' — Phonology or the study of the sound systems and patterns of a language including. The complete sentence is: 'Ang ponolohiya ay nag-aaral ng mga tunog na ginagamit sa wika.'"
+      },
+      {
+        "id": "b2-071-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay tumutukoy sa kahulugan ng mga salita at pangungusap.' (Semantics refers to the meaning of words and sentences.)",
+        "correctAnswer": "semantika",
+        "explanation": "'semantika' — Semantics or the study of meaning in language including word meanings and senten. The complete sentence is: 'Ang semantika ay tumutukoy sa kahulugan ng mga salita at pangungusap.'"
+      },
+      {
+        "id": "b2-071-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay mahalaga sa pag-unawa ng konteksto ng komunikasyon.' (Pragmatics is important in understanding the context of communication.)",
+        "correctAnswer": "pragmatika",
+        "explanation": "'pragmatika' — Pragmatics or the study of how context influences the interpretation of meaning . The complete sentence is: 'Ang pragmatika ay mahalaga sa pag-unawa ng konteksto ng komunikasyon.'"
+      },
+      {
+        "id": "b2-071-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang wika ay isang buhay na sistema na patuloy na nagbabago.'",
+        "correctAnswer": "Language is a living system that continuously changes.",
+        "explanation": "Translation: 'Ang wika ay isang buhay na sistema na patuloy na nagbabago.' means 'Language is a living system that continuously changes.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-071-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang gramatika ng Tagalog ay naiiba sa gramatika ng Ingles.'",
+        "correctAnswer": "Tagalog grammar differs from English grammar.",
+        "explanation": "Translation: 'Ang gramatika ng Tagalog ay naiiba sa gramatika ng Ingles.' means 'Tagalog grammar differs from English grammar.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-071-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang ponolohiya ay nag-aaral ng mga tunog na ginagamit sa wika.'",
+        "correctAnswer": "Phonology studies the sounds used in language.",
+        "explanation": "Translation: 'Ang ponolohiya ay nag-aaral ng mga tunog na ginagamit sa wika.' means 'Phonology studies the sounds used in language.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-071-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang semantika ay tumutukoy sa kahulugan ng mga salita at pangungusap.'",
+        "correctAnswer": "Semantics refers to the meaning of words and sentences.",
+        "explanation": "Translation: 'Ang semantika ay tumutukoy sa kahulugan ng mga salita at pangungusap.' means 'Semantics refers to the meaning of words and sentences.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-071-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pragmatika ay mahalaga sa pag-unawa ng konteksto ng komunikasyon.'",
+        "correctAnswer": "Pragmatics is important in understanding the context of communication.",
+        "explanation": "Translation: 'Ang pragmatika ay mahalaga sa pag-unawa ng konteksto ng komunikasyon.' means 'Pragmatics is important in understanding the context of communication.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-071-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Language is a living system that continuously changes.'",
+        "options": [
+          "wika",
+          "patuloy",
+          "buhay",
+          "sistema",
+          "nagbabago",
+          "na",
+          "Ang",
+          "na",
+          "isang",
+          "na",
+          "ay"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "wika",
+          "ay",
+          "isang",
+          "buhay",
+          "na",
+          "sistema",
+          "na",
+          "patuloy",
+          "na",
+          "nagbabago"
+        ],
+        "explanation": "The correct sentence is: 'Ang wika ay isang buhay na sistema na patuloy na nagbabago.' — Language is a living system that continuously changes.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-071-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Tagalog grammar differs from English grammar.'",
+        "options": [
+          "sa",
+          "gramatika",
+          "Ingles",
+          "naiiba",
+          "gramatika",
+          "ng",
+          "ng",
+          "ay",
+          "Ang",
+          "Tagalog"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "gramatika",
+          "ng",
+          "Tagalog",
+          "ay",
+          "naiiba",
+          "sa",
+          "gramatika",
+          "ng",
+          "Ingles"
+        ],
+        "explanation": "The correct sentence is: 'Ang gramatika ng Tagalog ay naiiba sa gramatika ng Ingles.' — Tagalog grammar differs from English grammar.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-071-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Phonology studies the sounds used in language.'",
+        "options": [
+          "ng",
+          "Ang",
+          "tunog",
+          "ponolohiya",
+          "nag-aaral",
+          "wika",
+          "na",
+          "ginagamit",
+          "ay",
+          "mga",
+          "sa"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "ponolohiya",
+          "ay",
+          "nag-aaral",
+          "ng",
+          "mga",
+          "tunog",
+          "na",
+          "ginagamit",
+          "sa",
+          "wika"
+        ],
+        "explanation": "The correct sentence is: 'Ang ponolohiya ay nag-aaral ng mga tunog na ginagamit sa wika.' — Phonology studies the sounds used in language.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-071-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Semantics refers to the meaning of words and sentences.'",
+        "options": [
+          "salita",
+          "Ang",
+          "kahulugan",
+          "ng",
+          "mga",
+          "ay",
+          "tumutukoy",
+          "sa",
+          "at",
+          "pangungusap",
+          "semantika"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "semantika",
+          "ay",
+          "tumutukoy",
+          "sa",
+          "kahulugan",
+          "ng",
+          "mga",
+          "salita",
+          "at",
+          "pangungusap"
+        ],
+        "explanation": "The correct sentence is: 'Ang semantika ay tumutukoy sa kahulugan ng mga salita at pangungusap.' — Semantics refers to the meaning of words and sentences.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-071-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Pragmatics is important in understanding the context of communication.'",
+        "options": [
+          "pag-unawa",
+          "ng",
+          "mahalaga",
+          "ng",
+          "Ang",
+          "sa",
+          "pragmatika",
+          "konteksto",
+          "komunikasyon",
+          "ay"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "pragmatika",
+          "ay",
+          "mahalaga",
+          "sa",
+          "pag-unawa",
+          "ng",
+          "konteksto",
+          "ng",
+          "komunikasyon"
+        ],
+        "explanation": "The correct sentence is: 'Ang pragmatika ay mahalaga sa pag-unawa ng konteksto ng komunikasyon.' — Pragmatics is important in understanding the context of communication.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-071-ex-21",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'ponolohiya'?",
+        "options": [
+          "tunog",
+          "wika",
+          "semantika",
+          "gramatika"
+        ],
+        "correctAnswer": "tunog",
+        "explanation": "'tunog' is related to 'ponolohiya'. Phonology or the study of the sound systems and patterns of . Related words include: tunog, bigkas, palatunugan."
+      },
+      {
+        "id": "b2-071-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'semantika'?",
+        "options": [
+          "ponolohiya",
+          "wika",
+          "gramatika",
+          "kahulugan"
+        ],
+        "correctAnswer": "kahulugan",
+        "explanation": "'kahulugan' is related to 'semantika'. Semantics or the study of meaning in language including word. Related words include: kahulugan, pakahulugan, interpretasyon."
+      }
+    ]
+  }
+}

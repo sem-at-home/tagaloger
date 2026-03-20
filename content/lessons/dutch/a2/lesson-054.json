@@ -1,0 +1,247 @@
+{
+  "id": "dutch-a2-lesson-054",
+  "tier": "A2",
+  "sequence": 54,
+  "type": "conversation",
+  "languageCode": "dutch",
+  "title": "Conversation: At the Bank",
+  "content": {
+    "introduction": "In this lesson you will practise banking conversations in Dutch. You will learn vocabulary for common banking transactions, opening accounts, and discussing financial matters at a Dutch bank.",
+    "exercises": [
+      {
+        "id": "dutch-a2-054-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is 'ziekenhuis' in English?",
+        "options": [
+          "School",
+          "Hospital",
+          "Library",
+          "Museum"
+        ],
+        "correctAnswer": "Hospital",
+        "explanation": "'Ziekenhuis' means hospital. It is a compound word: ziek (sick) + huis (house)."
+      },
+      {
+        "id": "dutch-a2-054-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'huis' mean?",
+        "options": [
+          "House",
+          "Car",
+          "Tree",
+          "Dog"
+        ],
+        "correctAnswer": "House",
+        "explanation": "'Huis' means house in Dutch. Het huis uses the neuter article het."
+      },
+      {
+        "id": "dutch-a2-054-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to eat' in Dutch?",
+        "options": [
+          "drinken",
+          "eten",
+          "slapen",
+          "lopen"
+        ],
+        "correctAnswer": "eten",
+        "explanation": "'Eten' means to eat. It is a regular verb: ik eet, jij eet, hij eet."
+      },
+      {
+        "id": "dutch-a2-054-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What is 'school' in Dutch?",
+        "options": [
+          "School",
+          "Werk",
+          "Huis",
+          "Winkel"
+        ],
+        "correctAnswer": "School",
+        "explanation": "'School' is the same in Dutch and English. De school uses the common article de."
+      },
+      {
+        "id": "dutch-a2-054-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'big' in Dutch?",
+        "options": [
+          "klein",
+          "groot",
+          "lang",
+          "kort"
+        ],
+        "correctAnswer": "groot",
+        "explanation": "'Groot' means big or large. The opposite is klein (small)."
+      },
+      {
+        "id": "dutch-a2-054-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'mooi' mean?",
+        "options": [
+          "Ugly",
+          "Small",
+          "Beautiful",
+          "Fast"
+        ],
+        "correctAnswer": "Beautiful",
+        "explanation": "'Mooi' means beautiful or nice. It is commonly used to describe weather, people, and objects."
+      },
+      {
+        "id": "dutch-a2-054-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Wij eten samen in een _____' (restaurant)",
+        "correctAnswer": "restaurant",
+        "explanation": "The answer is 'restaurant' (restaurant). 'Wij eten samen in een restaurant' means 'We eat together in a restaurant'."
+      },
+      {
+        "id": "dutch-a2-054-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Zij spreekt drie _____' (languages)",
+        "correctAnswer": "talen",
+        "explanation": "The answer is 'talen' (languages). 'Zij spreekt drie talen' means 'She speaks three languages'."
+      },
+      {
+        "id": "dutch-a2-054-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De _____ zijn heel mooi' (flowers)",
+        "correctAnswer": "bloemen",
+        "explanation": "The answer is 'bloemen' (flowers). 'De bloemen zijn heel mooi' means 'The flowers are very beautiful'."
+      },
+      {
+        "id": "dutch-a2-054-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Ik ga morgen naar de _____' (market)",
+        "correctAnswer": "markt",
+        "explanation": "The answer is 'markt' (market). 'Ik ga morgen naar de markt' means 'I go to the market tomorrow'."
+      },
+      {
+        "id": "dutch-a2-054-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Hij _____ elke zaterdag' (swims)",
+        "correctAnswer": "zwemt",
+        "explanation": "The answer is 'zwemt' (swims). 'Hij zwemt elke zaterdag' means 'He swims every Saturday'."
+      },
+      {
+        "id": "dutch-a2-054-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De kat _____ op de bank' (sleeps)",
+        "correctAnswer": "slaapt",
+        "explanation": "The answer is 'slaapt' (sleeps). 'De kat slaapt op de bank' means 'The cat sleeps on the couch'."
+      },
+      {
+        "id": "dutch-a2-054-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I have two cats'",
+        "correctAnswer": "Ik heb twee katten",
+        "explanation": "'I have two cats' in Dutch is 'Ik heb twee katten'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-054-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The train departs at three o'clock'",
+        "correctAnswer": "De trein vertrekt om drie uur",
+        "explanation": "'The train departs at three o'clock' in Dutch is 'De trein vertrekt om drie uur'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-054-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'My brother studies in Leiden'",
+        "correctAnswer": "Mijn broer studeert in Leiden",
+        "explanation": "'My brother studies in Leiden' in Dutch is 'Mijn broer studeert in Leiden'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-054-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We eat together in a restaurant'",
+        "correctAnswer": "Wij eten samen in een restaurant",
+        "explanation": "'We eat together in a restaurant' in Dutch is 'Wij eten samen in een restaurant'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-054-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'Winter is cold in the Netherlands'",
+        "options": [
+          "koud",
+          "De",
+          "winter",
+          "Nederland",
+          "is",
+          "in"
+        ],
+        "correctAnswer": [
+          "De",
+          "winter",
+          "is",
+          "koud",
+          "in",
+          "Nederland"
+        ],
+        "explanation": "'De winter is koud in Nederland' means 'Winter is cold in the Netherlands'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-054-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'I pay with my debit card'",
+        "options": [
+          "Ik",
+          "betaal",
+          "pinpas",
+          "met",
+          "mijn"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "betaal",
+          "met",
+          "mijn",
+          "pinpas"
+        ],
+        "explanation": "'Ik betaal met mijn pinpas' means 'I pay with my debit card'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-054-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'The child plays in the park'",
+        "options": [
+          "kind",
+          "park",
+          "in",
+          "speelt",
+          "het",
+          "Het"
+        ],
+        "correctAnswer": [
+          "Het",
+          "kind",
+          "speelt",
+          "in",
+          "het",
+          "park"
+        ],
+        "explanation": "'Het kind speelt in het park' means 'The child plays in the park'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-054-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'We drink tea after eating'",
+        "options": [
+          "na",
+          "Wij",
+          "thee",
+          "eten",
+          "het",
+          "drinken"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "drinken",
+          "thee",
+          "na",
+          "het",
+          "eten"
+        ],
+        "explanation": "'Wij drinken thee na het eten' means 'We drink tea after eating'. This is a common conversational pattern in Dutch."
+      }
+    ]
+  }
+}

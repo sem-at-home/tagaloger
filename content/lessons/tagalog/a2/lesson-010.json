@@ -49,6 +49,118 @@
         "options": ["makakarating", "sa", "Paano", "estasyon", "ng", "tren", "ako"],
         "correctAnswer": ["Paano", "ako", "makakarating", "sa", "estasyon", "ng", "tren"],
         "explanation": "'Paano ako makakarating sa estasyon ng tren?' means 'How do I get to the train station?' 'Paano' means how, 'makakarating' means will be able to reach/get to."
+      },
+      {
+        "id": "a2-010-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'Kumaliwa' mean?",
+        "options": ["Go straight", "Turn right", "Turn left", "Go back"],
+        "correctAnswer": "Turn left",
+        "explanation": "'Kumaliwa' means turn left. 'Kumanan' means turn right. 'Kaliwa' means left and 'kanan' means right. The -um- infix makes them action verbs."
+      },
+      {
+        "id": "a2-010-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Ang bangko ay _____ sa tabi ng simbahan.' (The bank is right next to the church.)",
+        "correctAnswer": "nasa",
+        "explanation": "'Nasa' is the locative predicate meaning 'is at/in/on'. 'Tabi' means beside/next to. 'Nasa tabi ng simbahan' means 'next to the church'."
+      },
+      {
+        "id": "a2-010-ex-08",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'Turn right at the traffic light.'",
+        "correctAnswer": "Kumanan ka sa semaporo.",
+        "explanation": "'Kumanan' means turn right, 'ka' means you (informal), 'sa semaporo' means at the traffic light. 'Semaporo' comes from Spanish 'semáforo'."
+      },
+      {
+        "id": "a2-010-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'Malayo' mean?",
+        "options": ["Near", "Far", "Here", "There"],
+        "correctAnswer": "Far",
+        "explanation": "'Malayo' means far. The opposite is 'malapit' (near/close). 'Dito' means here, 'doon' means there (far), 'diyan' means there (near the listener)."
+      },
+      {
+        "id": "a2-010-ex-10",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to give directions: 'Go straight and then turn left.'",
+        "options": ["Diretso", "lang", "kumaliwa", "tapos"],
+        "correctAnswer": ["Diretso", "lang", "tapos", "kumaliwa"],
+        "explanation": "'Diretso lang, tapos kumaliwa' means 'Go straight, then turn left.' 'Tapos' means then/after that. This is a natural way to give step-by-step directions."
+      },
+      {
+        "id": "a2-010-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'Saan ang pinakamalapit na CR?'",
+        "correctAnswer": "Where is the nearest restroom?",
+        "explanation": "'Saan' means where, 'pinakamalapit' means nearest (superlative of 'malapit'), 'CR' stands for 'Comfort Room' (Filipino term for restroom/bathroom)."
+      },
+      {
+        "id": "a2-010-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Lumiko ka sa _____ na kanto.' (Turn at the first corner.)",
+        "correctAnswer": "unang",
+        "explanation": "'Unang' is the ordinal 'first' with the linker '-ng'. 'Lumiko' means to turn. 'Lumiko ka sa unang kanto' means 'Turn at the first corner.'"
+      },
+      {
+        "id": "a2-010-ex-13",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'I am lost' in Tagalog?",
+        "options": ["Nalilito ako.", "Nawawala ako.", "Pagod ako.", "Gutom ako."],
+        "correctAnswer": "Nawawala ako.",
+        "explanation": "'Nawawala ako' means 'I am lost' (literally 'I am disappearing/missing'). 'Nalilito ako' means 'I am confused'. Both can be used when lost."
+      },
+      {
+        "id": "a2-010-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'Is this the right way to the mall?'",
+        "correctAnswer": "Tama ba itong daan papunta sa mall?",
+        "explanation": "'Tama ba' means is this correct/right, 'itong daan' means this road/way, 'papunta sa mall' means going to the mall. 'Papunta' means going towards."
+      },
+      {
+        "id": "a2-010-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to ask for help: 'Excuse me, where is the bus stop?'",
+        "options": ["hintayan", "Saan", "Excuse me", "ng", "bus", "ang"],
+        "correctAnswer": ["Excuse me", "saan", "ang", "hintayan", "ng", "bus"],
+        "explanation": "'Excuse me, saan ang hintayan ng bus?' means 'Excuse me, where is the bus stop?' 'Hintayan' means waiting area/stop, 'ng bus' means of the bus."
+      },
+      {
+        "id": "a2-010-ex-16",
+        "type": "multiple_choice",
+        "prompt": "What does 'kanto' mean?",
+        "options": ["Street", "Corner", "Block", "Road"],
+        "correctAnswer": "Corner",
+        "explanation": "'Kanto' means corner (of a street). It comes from Spanish 'canto'. 'Sa kanto' means at the corner. 'Kalsada' means road/street."
+      },
+      {
+        "id": "a2-010-ex-17",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Ang palengke ay _____ dito.' (The market is far from here.)",
+        "correctAnswer": "malayo",
+        "explanation": "'Malayo' means far. 'Malayo mula dito' means 'far from here'. The opposite is 'malapit dito' (near here)."
+      },
+      {
+        "id": "a2-010-ex-18",
+        "type": "translation",
+        "prompt": "Translate to English: 'Lakad ka nang diretso hanggang sa ilaw.'",
+        "correctAnswer": "Walk straight until the light.",
+        "explanation": "'Lakad ka' means walk (you), 'nang diretso' means straight, 'hanggang sa ilaw' means until the light. 'Ilaw' means light (traffic light in this context)."
+      },
+      {
+        "id": "a2-010-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The school is two blocks from here.'",
+        "options": ["paaralan", "Ang", "dalawang", "mula", "dito", "bloke", "ay"],
+        "correctAnswer": ["Ang", "paaralan", "ay", "dalawang", "bloke", "mula", "dito"],
+        "explanation": "'Ang paaralan ay dalawang bloke mula dito' means 'The school is two blocks from here.' 'Paaralan' means school, 'bloke' means block (from English)."
+      },
+      {
+        "id": "a2-010-ex-20",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'Thank you for the directions.'",
+        "correctAnswer": "Salamat sa direksyon.",
+        "explanation": "'Salamat' means thank you, 'sa direksyon' means for the directions. 'Direksyon' comes from Spanish 'dirección'. You can also say 'Salamat sa pagtuturo ng daan.'"
       }
     ]
   }

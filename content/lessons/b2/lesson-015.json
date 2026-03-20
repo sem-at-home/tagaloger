@@ -1,0 +1,376 @@
+{
+  "id": "b2-lesson-015",
+  "tier": "B2",
+  "sequence": 15,
+  "type": "vocabulary",
+  "title": "Business and Corporate Language",
+  "content": {
+    "introduction": "This lesson covers B2-level business and corporate language in Tagalog. You will learn formal vocabulary used in professional, academic, and official contexts. Understanding these terms is essential for advanced communication in Filipino.",
+    "vocabularyNotes": [
+      {
+        "word": "korporasyon",
+        "note": "A corporation or large business entity registered under Philippine law with legal personality",
+        "relatedWords": [
+          "kompanya",
+          "negosyo",
+          "empresa"
+        ]
+      },
+      {
+        "word": "puhunan",
+        "note": "Capital or investment funds used to start or expand a business venture or enterprise",
+        "relatedWords": [
+          "kapital",
+          "pamumuhunan",
+          "salapi"
+        ]
+      },
+      {
+        "word": "kita",
+        "note": "Profit or income earned from business operations after deducting all expenses and costs",
+        "relatedWords": [
+          "tubo",
+          "kinalabasan",
+          "ganansiya"
+        ]
+      },
+      {
+        "word": "kontrata",
+        "note": "A formal legal contract or agreement between two or more parties with binding obligations",
+        "relatedWords": [
+          "kasunduan",
+          "tipan",
+          "usapan"
+        ]
+      },
+      {
+        "word": "pamamahala",
+        "note": "Management or administration of a business organization including planning and directing operations",
+        "relatedWords": [
+          "administrasyon",
+          "pamumuno",
+          "pangangasiwa"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "b2-015-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'korporasyon' mean in formal Tagalog?",
+        "options": [
+          "Capital",
+          "A corporation",
+          "A formal legal contract",
+          "Profit"
+        ],
+        "correctAnswer": "A corporation",
+        "explanation": "'korporasyon' — A corporation or large business entity registered under Philippine law with legal personality"
+      },
+      {
+        "id": "b2-015-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'puhunan' mean in formal Tagalog?",
+        "options": [
+          "A formal legal contract",
+          "A corporation",
+          "Profit",
+          "Capital"
+        ],
+        "correctAnswer": "Capital",
+        "explanation": "'puhunan' — Capital or investment funds used to start or expand a business venture or enterprise"
+      },
+      {
+        "id": "b2-015-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'kita' mean in formal Tagalog?",
+        "options": [
+          "A formal legal contract",
+          "Profit",
+          "A corporation",
+          "Capital"
+        ],
+        "correctAnswer": "Profit",
+        "explanation": "'kita' — Profit or income earned from business operations after deducting all expenses and costs"
+      },
+      {
+        "id": "b2-015-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'kontrata' mean in formal Tagalog?",
+        "options": [
+          "A corporation",
+          "Profit",
+          "A formal legal contract",
+          "Capital"
+        ],
+        "correctAnswer": "A formal legal contract",
+        "explanation": "'kontrata' — A formal legal contract or agreement between two or more parties with binding obligations"
+      },
+      {
+        "id": "b2-015-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'pamamahala' mean in formal Tagalog?",
+        "options": [
+          "Profit",
+          "Management",
+          "Capital",
+          "A corporation"
+        ],
+        "correctAnswer": "Management",
+        "explanation": "'pamamahala' — Management or administration of a business organization including planning and directing operations"
+      },
+      {
+        "id": "b2-015-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay naglabas ng taunang ulat sa mga mamumuhunan.' (The corporation released its annual report to the investors.)",
+        "correctAnswer": "korporasyon",
+        "explanation": "'korporasyon' — A corporation or large business entity registered under Philippine law with lega. The complete sentence is: 'Ang korporasyon ay naglabas ng taunang ulat sa mga mamumuhunan.'"
+      },
+      {
+        "id": "b2-015-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ na kailangan para sa proyekto ay limang milyong piso.' (The capital needed for the project is five million pesos.)",
+        "correctAnswer": "puhunan",
+        "explanation": "'puhunan' — Capital or investment funds used to start or expand a business venture or enterp. The complete sentence is: 'Ang puhunan na kailangan para sa proyekto ay limang milyong piso.'"
+      },
+      {
+        "id": "b2-015-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ng kompanya ay tumaas ng sampung porsiyento ngayong taon.' (The company profit increased by ten percent this year.)",
+        "correctAnswer": "kita",
+        "explanation": "'kita' — Profit or income earned from business operations after deducting all expenses an. The complete sentence is: 'Ang kita ng kompanya ay tumaas ng sampung porsiyento ngayong taon.'"
+      },
+      {
+        "id": "b2-015-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay nilagdaan ng dalawang partido sa harap ng abogado.' (The contract was signed by both parties in front of a lawyer.)",
+        "correctAnswer": "kontrata",
+        "explanation": "'kontrata' — A formal legal contract or agreement between two or more parties with binding ob. The complete sentence is: 'Ang kontrata ay nilagdaan ng dalawang partido sa harap ng abogado.'"
+      },
+      {
+        "id": "b2-015-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang mahusay na _____ ay susi sa tagumpay ng negosyo.' (Good management is the key to business success.)",
+        "correctAnswer": "pamamahala",
+        "explanation": "'pamamahala' — Management or administration of a business organization including planning and d. The complete sentence is: 'Ang mahusay na pamamahala ay susi sa tagumpay ng negosyo.'"
+      },
+      {
+        "id": "b2-015-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang korporasyon ay naglabas ng taunang ulat sa mga mamumuhunan.'",
+        "correctAnswer": "The corporation released its annual report to the investors.",
+        "explanation": "Translation: 'Ang korporasyon ay naglabas ng taunang ulat sa mga mamumuhunan.' means 'The corporation released its annual report to the investors.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-015-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang puhunan na kailangan para sa proyekto ay limang milyong piso.'",
+        "correctAnswer": "The capital needed for the project is five million pesos.",
+        "explanation": "Translation: 'Ang puhunan na kailangan para sa proyekto ay limang milyong piso.' means 'The capital needed for the project is five million pesos.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-015-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang kita ng kompanya ay tumaas ng sampung porsiyento ngayong taon.'",
+        "correctAnswer": "The company profit increased by ten percent this year.",
+        "explanation": "Translation: 'Ang kita ng kompanya ay tumaas ng sampung porsiyento ngayong taon.' means 'The company profit increased by ten percent this year.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-015-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang kontrata ay nilagdaan ng dalawang partido sa harap ng abogado.'",
+        "correctAnswer": "The contract was signed by both parties in front of a lawyer.",
+        "explanation": "Translation: 'Ang kontrata ay nilagdaan ng dalawang partido sa harap ng abogado.' means 'The contract was signed by both parties in front of a lawyer.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-015-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang mahusay na pamamahala ay susi sa tagumpay ng negosyo.'",
+        "correctAnswer": "Good management is the key to business success.",
+        "explanation": "Translation: 'Ang mahusay na pamamahala ay susi sa tagumpay ng negosyo.' means 'Good management is the key to business success.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-015-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The corporation released its annual report to the investors.'",
+        "options": [
+          "ng",
+          "mamumuhunan",
+          "ay",
+          "taunang",
+          "naglabas",
+          "korporasyon",
+          "Ang",
+          "sa",
+          "ulat",
+          "mga"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "korporasyon",
+          "ay",
+          "naglabas",
+          "ng",
+          "taunang",
+          "ulat",
+          "sa",
+          "mga",
+          "mamumuhunan"
+        ],
+        "explanation": "The correct sentence is: 'Ang korporasyon ay naglabas ng taunang ulat sa mga mamumuhunan.' — The corporation released its annual report to the investors.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-015-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The capital needed for the project is five million pesos.'",
+        "options": [
+          "para",
+          "Ang",
+          "ay",
+          "limang",
+          "kailangan",
+          "piso",
+          "sa",
+          "puhunan",
+          "proyekto",
+          "na",
+          "milyong"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "puhunan",
+          "na",
+          "kailangan",
+          "para",
+          "sa",
+          "proyekto",
+          "ay",
+          "limang",
+          "milyong",
+          "piso"
+        ],
+        "explanation": "The correct sentence is: 'Ang puhunan na kailangan para sa proyekto ay limang milyong piso.' — The capital needed for the project is five million pesos.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-015-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The company profit increased by ten percent this year.'",
+        "options": [
+          "ng",
+          "ngayong",
+          "tumaas",
+          "ay",
+          "Ang",
+          "kita",
+          "taon",
+          "sampung",
+          "kompanya",
+          "porsiyento",
+          "ng"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "kita",
+          "ng",
+          "kompanya",
+          "ay",
+          "tumaas",
+          "ng",
+          "sampung",
+          "porsiyento",
+          "ngayong",
+          "taon"
+        ],
+        "explanation": "The correct sentence is: 'Ang kita ng kompanya ay tumaas ng sampung porsiyento ngayong taon.' — The company profit increased by ten percent this year.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-015-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The contract was signed by both parties in front of a lawyer.'",
+        "options": [
+          "Ang",
+          "nilagdaan",
+          "ng",
+          "kontrata",
+          "partido",
+          "ng",
+          "ay",
+          "sa",
+          "dalawang",
+          "abogado",
+          "harap"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "kontrata",
+          "ay",
+          "nilagdaan",
+          "ng",
+          "dalawang",
+          "partido",
+          "sa",
+          "harap",
+          "ng",
+          "abogado"
+        ],
+        "explanation": "The correct sentence is: 'Ang kontrata ay nilagdaan ng dalawang partido sa harap ng abogado.' — The contract was signed by both parties in front of a lawyer.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-015-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Good management is the key to business success.'",
+        "options": [
+          "ay",
+          "sa",
+          "na",
+          "pamamahala",
+          "negosyo",
+          "tagumpay",
+          "ng",
+          "susi",
+          "mahusay",
+          "Ang"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "mahusay",
+          "na",
+          "pamamahala",
+          "ay",
+          "susi",
+          "sa",
+          "tagumpay",
+          "ng",
+          "negosyo"
+        ],
+        "explanation": "The correct sentence is: 'Ang mahusay na pamamahala ay susi sa tagumpay ng negosyo.' — Good management is the key to business success.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-015-ex-21",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'kita'?",
+        "options": [
+          "kontrata",
+          "tubo",
+          "korporasyon",
+          "puhunan"
+        ],
+        "correctAnswer": "tubo",
+        "explanation": "'tubo' is related to 'kita'. Profit or income earned from business operations after deduc. Related words include: tubo, kinalabasan, ganansiya."
+      },
+      {
+        "id": "b2-015-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'kontrata'?",
+        "options": [
+          "puhunan",
+          "korporasyon",
+          "kasunduan",
+          "kita"
+        ],
+        "correctAnswer": "kasunduan",
+        "explanation": "'kasunduan' is related to 'kontrata'. A formal legal contract or agreement between two or more par. Related words include: kasunduan, tipan, usapan."
+      }
+    ]
+  }
+}

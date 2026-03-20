@@ -1,0 +1,237 @@
+{
+  "id": "dutch-a2-lesson-042",
+  "tier": "A2",
+  "sequence": 42,
+  "type": "conversation",
+  "languageCode": "dutch",
+  "title": "Conversation: Talking About Hobbies",
+  "content": {
+    "introduction": "In this lesson you will practise talking about your hobbies and interests in Dutch. You will learn how to describe what you enjoy doing in your free time and ask others about their hobbies.",
+    "exercises": [
+      {
+        "id": "dutch-a2-042-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is 'school' in Dutch?",
+        "options": [
+          "School",
+          "Werk",
+          "Huis",
+          "Winkel"
+        ],
+        "correctAnswer": "School",
+        "explanation": "'School' is the same in Dutch and English. De school uses the common article de."
+      },
+      {
+        "id": "dutch-a2-042-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'big' in Dutch?",
+        "options": [
+          "klein",
+          "groot",
+          "lang",
+          "kort"
+        ],
+        "correctAnswer": "groot",
+        "explanation": "'Groot' means big or large. The opposite is klein (small)."
+      },
+      {
+        "id": "dutch-a2-042-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'mooi' mean?",
+        "options": [
+          "Ugly",
+          "Small",
+          "Beautiful",
+          "Fast"
+        ],
+        "correctAnswer": "Beautiful",
+        "explanation": "'Mooi' means beautiful or nice. It is commonly used to describe weather, people, and objects."
+      },
+      {
+        "id": "dutch-a2-042-ex-04",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'water' in Dutch?",
+        "options": [
+          "melk",
+          "sap",
+          "water",
+          "bier"
+        ],
+        "correctAnswer": "water",
+        "explanation": "'Water' is the same word in Dutch and English though the pronunciation differs slightly."
+      },
+      {
+        "id": "dutch-a2-042-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What is 'fiets' in English?",
+        "options": [
+          "Car",
+          "Bicycle",
+          "Train",
+          "Bus"
+        ],
+        "correctAnswer": "Bicycle",
+        "explanation": "'Fiets' means bicycle. The Netherlands has more bicycles than people."
+      },
+      {
+        "id": "dutch-a2-042-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'good' in Dutch?",
+        "options": [
+          "slecht",
+          "goed",
+          "mooi",
+          "groot"
+        ],
+        "correctAnswer": "goed",
+        "explanation": "'Goed' means good. It is used in many expressions like goedemorgen (good morning)."
+      },
+      {
+        "id": "dutch-a2-042-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Zij kookt het _____' (dinner)",
+        "correctAnswer": "avondeten",
+        "explanation": "The answer is 'avondeten' (dinner). 'Zij kookt het avondeten' means 'She cooks dinner'."
+      },
+      {
+        "id": "dutch-a2-042-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Wij _____ naar school' (cycle)",
+        "correctAnswer": "fietsen",
+        "explanation": "The answer is 'fietsen' (cycle). 'Wij fietsen naar school' means 'We cycle to school'."
+      },
+      {
+        "id": "dutch-a2-042-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Het weer is _____ vandaag' (nice)",
+        "correctAnswer": "mooi",
+        "explanation": "The answer is 'mooi' (nice). 'Het weer is mooi vandaag' means 'The weather is nice today'."
+      },
+      {
+        "id": "dutch-a2-042-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Ik heb twee _____' (cats)",
+        "correctAnswer": "katten",
+        "explanation": "The answer is 'katten' (cats). 'Ik heb twee katten' means 'I have two cats'."
+      },
+      {
+        "id": "dutch-a2-042-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De trein _____ om drie uur' (departs)",
+        "correctAnswer": "vertrekt",
+        "explanation": "The answer is 'vertrekt' (departs). 'De trein vertrekt om drie uur' means 'The train departs at three o'clock'."
+      },
+      {
+        "id": "dutch-a2-042-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Mijn broer _____ in Leiden' (studies)",
+        "correctAnswer": "studeert",
+        "explanation": "The answer is 'studeert' (studies). 'Mijn broer studeert in Leiden' means 'My brother studies in Leiden'."
+      },
+      {
+        "id": "dutch-a2-042-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I pay with my debit card'",
+        "correctAnswer": "Ik betaal met mijn pinpas",
+        "explanation": "'I pay with my debit card' in Dutch is 'Ik betaal met mijn pinpas'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-042-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The child plays in the park'",
+        "correctAnswer": "Het kind speelt in het park",
+        "explanation": "'The child plays in the park' in Dutch is 'Het kind speelt in het park'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-042-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We drink tea after eating'",
+        "correctAnswer": "Wij drinken thee na het eten",
+        "explanation": "'We drink tea after eating' in Dutch is 'Wij drinken thee na het eten'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-042-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I go to the shop'",
+        "correctAnswer": "Ik ga naar de winkel",
+        "explanation": "'I go to the shop' in Dutch is 'Ik ga naar de winkel'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-042-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'We live in Amsterdam'",
+        "options": [
+          "Amsterdam",
+          "wonen",
+          "Wij",
+          "in"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "wonen",
+          "in",
+          "Amsterdam"
+        ],
+        "explanation": "'Wij wonen in Amsterdam' means 'We live in Amsterdam'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-042-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'He works at the office'",
+        "options": [
+          "op",
+          "kantoor",
+          "Hij",
+          "werkt"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "werkt",
+          "op",
+          "kantoor"
+        ],
+        "explanation": "'Hij werkt op kantoor' means 'He works at the office'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-042-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'The children play outside'",
+        "options": [
+          "De",
+          "buiten",
+          "spelen",
+          "kinderen"
+        ],
+        "correctAnswer": [
+          "De",
+          "kinderen",
+          "spelen",
+          "buiten"
+        ],
+        "explanation": "'De kinderen spelen buiten' means 'The children play outside'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-042-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'I drink coffee in the morning'",
+        "options": [
+          "Ik",
+          "koffie",
+          "de",
+          "drink",
+          "in",
+          "ochtend"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "drink",
+          "koffie",
+          "in",
+          "de",
+          "ochtend"
+        ],
+        "explanation": "'Ik drink koffie in de ochtend' means 'I drink coffee in the morning'. This is a common conversational pattern in Dutch."
+      }
+    ]
+  }
+}

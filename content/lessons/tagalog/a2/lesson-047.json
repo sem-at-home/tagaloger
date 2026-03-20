@@ -1,0 +1,265 @@
+{
+  "id": "a2-lesson-047",
+  "tier": "A2",
+  "sequence": 47,
+  "type": "vocabulary",
+  "title": "Fruits and Vegetables",
+  "content": {
+    "introduction": "The Philippines is rich in tropical fruits and fresh vegetables. This lesson covers common Tagalog names for fruits and vegetables you will find at markets and grocery stores.",
+    "exercises": [
+      {
+        "id": "a2-047-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'mangga' mean in English?",
+        "explanation": "'mangga' means mango. Philippine mangoes are world-famous.",
+        "options": [
+          "papaya",
+          "pineapple",
+          "mango",
+          "banana"
+        ],
+        "correctAnswer": "mango"
+      },
+      {
+        "id": "a2-047-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'banana': 'Ang _____ ay importante.'",
+        "explanation": "'saging' means banana in Tagalog. many varieties in Philippines.",
+        "correctAnswer": "saging"
+      },
+      {
+        "id": "a2-047-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'papaya'",
+        "explanation": "'papaya' translates to 'papaya' in English. tropical fruit.",
+        "correctAnswer": "papaya"
+      },
+      {
+        "id": "a2-047-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'pineapple'.",
+        "explanation": "The correct arrangement means 'pineapple' in Tagalog. from Spanish pina.",
+        "options": [
+          "pinya",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "pinya",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-047-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'pakwan' mean in English?",
+        "explanation": "'pakwan' means watermelon. refreshing fruit.",
+        "options": [
+          "watermelon",
+          "apple",
+          "orange",
+          "grapes"
+        ],
+        "correctAnswer": "watermelon"
+      },
+      {
+        "id": "a2-047-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'grapes': 'Ang _____ ay importante.'",
+        "explanation": "'ubas' means grapes in Tagalog. from Spanish uvas.",
+        "correctAnswer": "ubas"
+      },
+      {
+        "id": "a2-047-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'apple'",
+        "explanation": "'apple' translates to 'mansanas' in Tagalog. from Spanish manzana.",
+        "correctAnswer": "mansanas"
+      },
+      {
+        "id": "a2-047-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'orange'.",
+        "explanation": "The correct arrangement means 'orange' in Tagalog. citrus fruit.",
+        "options": [
+          "dalandan",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "dalandan",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-047-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'kalamansi' mean in English?",
+        "explanation": "'kalamansi' means calamansi. small citrus unique to Philippines.",
+        "options": [
+          "calamansi",
+          "eggplant",
+          "string beans",
+          "water spinach"
+        ],
+        "correctAnswer": "calamansi"
+      },
+      {
+        "id": "a2-047-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'water spinach': 'Ang _____ ay importante.'",
+        "explanation": "'kangkong' means water spinach in Tagalog. common Filipino vegetable.",
+        "correctAnswer": "kangkong"
+      },
+      {
+        "id": "a2-047-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'sitaw'",
+        "explanation": "'sitaw' translates to 'string beans' in English. long green beans.",
+        "correctAnswer": "string beans"
+      },
+      {
+        "id": "a2-047-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'eggplant'.",
+        "explanation": "The correct arrangement means 'eggplant' in Tagalog. purple vegetable.",
+        "options": [
+          "ito",
+          "ay",
+          "talong"
+        ],
+        "correctAnswer": [
+          "talong",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-047-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'kamatis' mean in English?",
+        "explanation": "'kamatis' means tomato. from Spanish tomate.",
+        "options": [
+          "garlic",
+          "potato",
+          "tomato",
+          "onion"
+        ],
+        "correctAnswer": "tomato"
+      },
+      {
+        "id": "a2-047-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'onion': 'Ang _____ ay importante.'",
+        "explanation": "'sibuyas' means onion in Tagalog. from Spanish cebolla.",
+        "correctAnswer": "sibuyas"
+      },
+      {
+        "id": "a2-047-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'garlic'",
+        "explanation": "'garlic' translates to 'bawang' in Tagalog. essential cooking ingredient.",
+        "correctAnswer": "bawang"
+      },
+      {
+        "id": "a2-047-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'potato'.",
+        "explanation": "The correct arrangement means 'potato' in Tagalog. from Spanish patata.",
+        "options": [
+          "patatas",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "patatas",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-047-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'kalabasa' mean in English?",
+        "explanation": "'kalabasa' means squash. orange vegetable.",
+        "options": [
+          "squash",
+          "corn",
+          "cabbage",
+          "bitter melon"
+        ],
+        "correctAnswer": "squash"
+      },
+      {
+        "id": "a2-047-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'bitter melon': 'Ang _____ ay importante.'",
+        "explanation": "'ampalaya' means bitter melon in Tagalog. bitter but nutritious.",
+        "correctAnswer": "ampalaya"
+      },
+      {
+        "id": "a2-047-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'mais'",
+        "explanation": "'mais' translates to 'corn' in English. from Spanish maiz.",
+        "correctAnswer": "corn"
+      },
+      {
+        "id": "a2-047-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'cabbage'.",
+        "explanation": "The correct arrangement means 'cabbage' in Tagalog. from Spanish repollo.",
+        "options": [
+          "repolyo",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "repolyo",
+          "ay",
+          "ito"
+        ]
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "mangga",
+        "note": "Means mango. Philippine mangoes are considered among the sweetest in the world. Hinog means ripe and hilaw means unripe.",
+        "relatedWords": [
+          "hinog",
+          "hilaw",
+          "manggang hilaw"
+        ]
+      },
+      {
+        "word": "saging",
+        "note": "Means banana. The Philippines is one of the top banana exporters. Saging na saba is a cooking banana variety.",
+        "relatedWords": [
+          "saba",
+          "lakatan",
+          "latundan"
+        ]
+      },
+      {
+        "word": "gulay",
+        "note": "Means vegetable or vegetables. Kumain ka ng gulay means eat your vegetables. Gulay is essential in Filipino diet.",
+        "relatedWords": [
+          "kangkong",
+          "sitaw",
+          "talong"
+        ]
+      },
+      {
+        "word": "prutas",
+        "note": "Means fruit or fruits from Spanish frutas. The Philippines has many tropical fruits not found in other countries.",
+        "relatedWords": [
+          "mangga",
+          "saging",
+          "papaya"
+        ]
+      }
+    ]
+  }
+}

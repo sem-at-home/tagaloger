@@ -1,0 +1,293 @@
+{
+  "id": "dutch-b1-lesson-052",
+  "tier": "B1",
+  "sequence": 52,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Conjunctions: want, omdat, maar, hoewel",
+  "content": {
+    "introduction": "Connecting sentences with conjunctions is essential for fluent Dutch. This lesson covers coordinating and subordinating conjunctions and their effect on word order.",
+    "exercises": [
+      {
+        "id": "dutch-b1-052-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'furnished'?",
+        "options": [
+          "gemeubileerd",
+          "ongemeubileerd",
+          "gerenoveerd",
+          "beschikbaar"
+        ],
+        "correctAnswer": "gemeubileerd",
+        "explanation": "'Gemeubileerd' means furnished. 'Een gemeubileerd appartement' = a furnished apartment. 'Ongemeubileerd' = unfurnished."
+      },
+      {
+        "id": "dutch-b1-052-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'de verwarming' mean?",
+        "options": [
+          "the air conditioning",
+          "the heating",
+          "the insulation",
+          "the ventilation"
+        ],
+        "correctAnswer": "the heating",
+        "explanation": "'De verwarming' means the heating. 'De verwarming aanzetten' = to turn on the heating. Essential in Dutch winters."
+      },
+      {
+        "id": "dutch-b1-052-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'het diploma' mean?",
+        "options": [
+          "the report card",
+          "the diploma/degree",
+          "the textbook",
+          "the exam"
+        ],
+        "correctAnswer": "the diploma/degree",
+        "explanation": "'Het diploma' means the diploma or degree. 'Een diploma halen' = to obtain a diploma. Important in Dutch education."
+      },
+      {
+        "id": "dutch-b1-052-ex-04",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to graduate'?",
+        "options": [
+          "studeren",
+          "afstuderen",
+          "slagen",
+          "leren"
+        ],
+        "correctAnswer": "afstuderen",
+        "explanation": "'Afstuderen' means to graduate. 'Zij is vorig jaar afgestudeerd' = She graduated last year. 'Slagen' = to pass an exam."
+      },
+      {
+        "id": "dutch-b1-052-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'het wachtwoord' mean?",
+        "options": [
+          "the username",
+          "the password",
+          "the website",
+          "the email"
+        ],
+        "correctAnswer": "the password",
+        "explanation": "'Het wachtwoord' means the password. 'Wacht' = wait/guard, 'woord' = word. 'Uw wachtwoord wijzigen' = to change your password."
+      },
+      {
+        "id": "dutch-b1-052-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to download'?",
+        "options": [
+          "uploaden",
+          "downloaden",
+          "opslaan",
+          "verwijderen"
+        ],
+        "correctAnswer": "downloaden",
+        "explanation": "'Downloaden' means to download. 'Een bestand downloaden' = to download a file. 'Uploaden' = to upload."
+      },
+      {
+        "id": "dutch-b1-052-ex-07",
+        "type": "multiple_choice",
+        "prompt": "What does 'hernieuwbare energie' mean?",
+        "options": [
+          "nuclear energy",
+          "renewable energy",
+          "fossil fuel",
+          "solar panel"
+        ],
+        "correctAnswer": "renewable energy",
+        "explanation": "'Hernieuwbare energie' means renewable energy. 'Hernieuwbaar' = renewable. The Netherlands invests in wind and solar."
+      },
+      {
+        "id": "dutch-b1-052-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Ik heb een _____ nodig voor mijn computer. (I need a charger for my computer.)",
+        "correctAnswer": "oplader",
+        "explanation": "'De oplader' = the charger. 'Nodig hebben' = to need. 'Opladen' = to charge."
+      },
+      {
+        "id": "dutch-b1-052-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Wij hebben een nieuwe _____ in ons team. (We have a new colleague in our team.)",
+        "correctAnswer": "collega",
+        "explanation": "'De collega' = the colleague. 'In ons team' = in our team. Used for both genders."
+      },
+      {
+        "id": "dutch-b1-052-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "De _____ is heel druk in de ochtendspits. (The highway is very busy during rush hour.)",
+        "correctAnswer": "snelweg",
+        "explanation": "'De snelweg' = the highway. 'De ochtendspits' = the morning rush hour. Traffic jams are common."
+      },
+      {
+        "id": "dutch-b1-052-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Ik wil graag een _____ openen bij deze bank. (I would like to open an account at this bank.)",
+        "correctAnswer": "rekening",
+        "explanation": "'Een rekening openen' = to open an account. 'Bij deze bank' = at this bank."
+      },
+      {
+        "id": "dutch-b1-052-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Het _____ van de film was heel spannend. (The ending of the film was very exciting.)",
+        "correctAnswer": "einde",
+        "explanation": "'Het einde' = the ending. 'Spannend' = exciting. 'Van de film' = of the film."
+      },
+      {
+        "id": "dutch-b1-052-ex-13",
+        "type": "fill_in_blank",
+        "prompt": "De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
+        "correctAnswer": "architectuur",
+        "explanation": "'De architectuur' = the architecture. 'Heel modern' = very modern. The Netherlands has innovative architecture."
+      },
+      {
+        "id": "dutch-b1-052-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "De _____ van het concert begint om acht uur. (The show starts at eight o'clock.)",
+        "correctAnswer": "voorstelling",
+        "explanation": "'De voorstelling' = the performance/show. 'Beginnen om' = to start at. Used for concerts and theatre."
+      },
+      {
+        "id": "dutch-b1-052-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'They moved to Amsterdam last month.'",
+        "correctAnswer": "Zij zijn vorige maand naar Amsterdam verhuisd.",
+        "explanation": "'Verhuizen' = to move (house). Takes 'zijn'. Past participle: 'verhuisd'. 'Vorige maand' = last month."
+      },
+      {
+        "id": "dutch-b1-052-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I am looking for a job in marketing.'",
+        "correctAnswer": "Ik zoek een baan in de marketing.",
+        "explanation": "'Zoeken' = to look for. 'Een baan' = a job. 'In de marketing' = in marketing."
+      },
+      {
+        "id": "dutch-b1-052-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The meeting has been postponed to next week.'",
+        "correctAnswer": "De vergadering is uitgesteld naar volgende week.",
+        "explanation": "'Uitstellen' = to postpone. Passive: 'is uitgesteld'. 'Volgende week' = next week."
+      },
+      {
+        "id": "dutch-b1-052-ex-18",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She speaks three languages fluently.'",
+        "correctAnswer": "Zij spreekt drie talen vloeiend.",
+        "explanation": "'Spreken' = to speak. 'Talen' = languages. 'Vloeiend' = fluently. Multilingualism is common."
+      },
+      {
+        "id": "dutch-b1-052-ex-19",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I would like to make a reservation for two people.'",
+        "correctAnswer": "Ik wil graag een reservering maken voor twee personen.",
+        "explanation": "'Een reservering maken' = to make a reservation. 'Voor twee personen' = for two people."
+      },
+      {
+        "id": "dutch-b1-052-ex-20",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He has been working here since January.'",
+        "correctAnswer": "Hij werkt hier sinds januari.",
+        "explanation": "'Sinds' = since. Dutch uses present tense with 'sinds' for ongoing situations."
+      },
+      {
+        "id": "dutch-b1-052-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'We are going to the cinema this evening.'",
+        "options": [
+          "Wij",
+          "gaan",
+          "vanavond",
+          "naar",
+          "de",
+          "bioscoop"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "gaan",
+          "vanavond",
+          "naar",
+          "de",
+          "bioscoop"
+        ],
+        "explanation": "'Naar de bioscoop gaan' = to go to the cinema. 'Vanavond' = this evening."
+      },
+      {
+        "id": "dutch-b1-052-ex-22",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'She has to work overtime today.'",
+        "options": [
+          "Zij",
+          "moet",
+          "vandaag",
+          "overwerken"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "moet",
+          "vandaag",
+          "overwerken"
+        ],
+        "explanation": "'Overwerken' = to work overtime. 'Vandaag' = today. Infinitive at end after modal."
+      },
+      {
+        "id": "dutch-b1-052-ex-23",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The children have already done their homework.'",
+        "options": [
+          "De",
+          "kinderen",
+          "hebben",
+          "hun",
+          "huiswerk",
+          "al",
+          "gemaakt"
+        ],
+        "correctAnswer": [
+          "De",
+          "kinderen",
+          "hebben",
+          "hun",
+          "huiswerk",
+          "al",
+          "gemaakt"
+        ],
+        "explanation": "'Huiswerk maken' = to do homework. 'Al' = already. Perfect tense: 'hebben gemaakt'."
+      },
+      {
+        "id": "dutch-b1-052-ex-24",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Can you tell me where the station is?'",
+        "options": [
+          "Kun",
+          "je",
+          "mij",
+          "vertellen",
+          "waar",
+          "het",
+          "station",
+          "is"
+        ],
+        "correctAnswer": [
+          "Kun",
+          "je",
+          "mij",
+          "vertellen",
+          "waar",
+          "het",
+          "station",
+          "is"
+        ],
+        "explanation": "Indirect question: 'waar het station is' — verb at end. 'Vertellen' = to tell."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Coordinating conjunctions (no word order change): 'en' (and), 'maar' (but), 'want' (because), 'of' (or), 'dus' (so). Subordinating conjunctions (verb to end): 'omdat' (because), 'hoewel' (although), 'terwijl' (while), 'voordat' (before), 'nadat' (after). Key difference: 'want' keeps normal word order, 'omdat' sends the verb to the end.",
+    "examples": [
+      "Ik blijf thuis, want ik voel me niet lekker. (I stay home, because I don't feel well — 'want')",
+      "Ik blijf thuis omdat ik me niet lekker voel. (I stay home because I don't feel well — 'omdat')",
+      "Hoewel het regent, gaan we toch wandelen. (Although it rains, we go walking anyway — 'hoewel')"
+    ]
+  }
+}

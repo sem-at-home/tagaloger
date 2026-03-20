@@ -1,0 +1,301 @@
+{
+  "id": "dutch-b2-lesson-026",
+  "tier": "B2",
+  "sequence": 26,
+  "type": "conversation",
+  "languageCode": "dutch",
+  "title": "Presenting Research Findings",
+  "content": {
+    "introduction": "Presenting research findings in Dutch requires clear, formal language for describing methods, results, and implications. This lesson covers academic presentation phrases and structures.",
+    "exercises": [
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We need to find a compromise that satisfies all parties.'",
+        "correctAnswer": "Wij moeten een compromis vinden dat alle partijen tevreden stelt.",
+        "explanation": "'Een compromis vinden' = to find a compromise. 'Tevreden stellen' = to satisfy. 'Alle partijen' = all parties. Negotiation language.",
+        "id": "dutch-b2-026-ex-01"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which phrase expresses strong but polite disagreement?",
+        "options": [
+          "Dat is onzin.",
+          "Met alle respect, maar ik deel die mening niet.",
+          "Ik vind dat dom.",
+          "Dat kan niet waar zijn."
+        ],
+        "correctAnswer": "Met alle respect, maar ik deel die mening niet.",
+        "explanation": "'Met alle respect' = with all due respect. 'Ik deel die mening niet' = I do not share that opinion. Firm but diplomatic disagreement.",
+        "id": "dutch-b2-026-ex-02"
+      },
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Based on the available evidence, I would conclude that...'",
+        "options": [
+          "Op",
+          "basis",
+          "van",
+          "het",
+          "beschikbare",
+          "bewijs",
+          "zou",
+          "ik",
+          "concluderen",
+          "dat"
+        ],
+        "correctAnswer": [
+          "Op",
+          "basis",
+          "van",
+          "het",
+          "beschikbare",
+          "bewijs",
+          "zou",
+          "ik",
+          "concluderen",
+          "dat"
+        ],
+        "explanation": "'Op basis van' = based on. 'Beschikbaar bewijs' = available evidence. 'Zou concluderen' = would conclude. Academic argumentation.",
+        "id": "dutch-b2-026-ex-03"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Kunt u uw _____ met concrete voorbeelden onderbouwen?' (Can you support your _____ with concrete examples?)",
+        "correctAnswer": "standpunt",
+        "explanation": "'Het standpunt' = the position/viewpoint. 'Onderbouwen' = to support/substantiate. 'Concrete voorbeelden' = concrete examples. Critical thinking language.",
+        "id": "dutch-b2-026-ex-04"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I appreciate your feedback and will take it into consideration.'",
+        "correctAnswer": "Ik waardeer uw feedback en zal het in overweging nemen.",
+        "explanation": "'Waarderen' = to appreciate. 'In overweging nemen' = to take into consideration. Professional response to feedback.",
+        "id": "dutch-b2-026-ex-05"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which phrase is used to introduce your main argument in a presentation?",
+        "options": [
+          "Ik denk dat...",
+          "De kern van mijn betoog is dat...",
+          "Misschien is het zo dat...",
+          "Ik weet niet zeker, maar..."
+        ],
+        "correctAnswer": "De kern van mijn betoog is dat...",
+        "explanation": "'De kern van mijn betoog' = the core of my argument. 'Betoog' = argument/plea. Strong, confident opening for a formal presentation.",
+        "id": "dutch-b2-026-ex-06"
+      },
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'To conclude, I would like to emphasise the following points.'",
+        "options": [
+          "Tot",
+          "slot",
+          "wil",
+          "ik",
+          "de",
+          "volgende",
+          "punten",
+          "benadrukken"
+        ],
+        "correctAnswer": [
+          "Tot",
+          "slot",
+          "wil",
+          "ik",
+          "de",
+          "volgende",
+          "punten",
+          "benadrukken"
+        ],
+        "explanation": "'Tot slot' = to conclude/finally. 'Benadrukken' = to emphasise. 'De volgende punten' = the following points. Standard closing phrase.",
+        "id": "dutch-b2-026-ex-07"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Shall we schedule a follow-up meeting?'",
+        "correctAnswer": "Zullen wij een vervolgbijeenkomst plannen?",
+        "explanation": "'Vervolgbijeenkomst' = follow-up meeting. 'Plannen' = to schedule. 'Zullen wij' = shall we. Professional meeting language.",
+        "id": "dutch-b2-026-ex-08"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Ik zou het op prijs _____ als u mij laat uitspreken.' (I would _____ it if you let me finish speaking.)",
+        "correctAnswer": "stellen",
+        "explanation": "'Op prijs stellen' = to appreciate (formal). 'Laat uitspreken' = let finish speaking. Polite but firm request in a discussion.",
+        "id": "dutch-b2-026-ex-09"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which phrase is appropriate for acknowledging someone's expertise?",
+        "options": [
+          "U weet er niets van.",
+          "Als deskundige op dit gebied kunt u vast bevestigen dat...",
+          "Ik weet het beter dan u.",
+          "Dat is uw mening."
+        ],
+        "correctAnswer": "Als deskundige op dit gebied kunt u vast bevestigen dat...",
+        "explanation": "'Deskundige' = expert. 'Op dit gebied' = in this field. 'Vast bevestigen' = surely confirm. Respectful acknowledgment of expertise.",
+        "id": "dutch-b2-026-ex-10"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I think we are approaching this from different perspectives.'",
+        "correctAnswer": "Ik denk dat wij dit vanuit verschillende perspectieven benaderen.",
+        "explanation": "'Vanuit' = from (perspective). 'Verschillende perspectieven' = different perspectives. 'Benaderen' = to approach. Diplomatic framing of disagreement.",
+        "id": "dutch-b2-026-ex-11"
+      },
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Would you be willing to reconsider your position?'",
+        "options": [
+          "Zou",
+          "u",
+          "bereid",
+          "zijn",
+          "uw",
+          "standpunt",
+          "te",
+          "heroverwegen"
+        ],
+        "correctAnswer": [
+          "Zou",
+          "u",
+          "bereid",
+          "zijn",
+          "uw",
+          "standpunt",
+          "te",
+          "heroverwegen"
+        ],
+        "explanation": "'Bereid zijn' = to be willing. 'Heroverwegen' = to reconsider. 'Uw standpunt' = your position. Polite challenge in negotiation.",
+        "id": "dutch-b2-026-ex-12"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which phrase is most appropriate for politely disagreeing in a formal meeting?",
+        "options": [
+          "Dat klopt niet!",
+          "Ik begrijp uw standpunt, maar ik zie het anders.",
+          "Nee, dat is fout.",
+          "Dat slaat nergens op."
+        ],
+        "correctAnswer": "Ik begrijp uw standpunt, maar ik zie het anders.",
+        "explanation": "'Ik begrijp uw standpunt, maar ik zie het anders' = I understand your position, but I see it differently. Diplomatic disagreement in formal Dutch.",
+        "id": "dutch-b2-026-ex-13"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I would like to add a nuance to that point.'",
+        "correctAnswer": "Ik zou graag een nuance willen toevoegen aan dat punt.",
+        "explanation": "'Een nuance toevoegen' = to add a nuance. 'Zou graag willen' = would like to (double polite conditional). Formal discussion language.",
+        "id": "dutch-b2-026-ex-14"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Mag ik _____ op uw argument?' (May I _____ on your argument?) — hint: respond",
+        "correctAnswer": "reageren",
+        "explanation": "'Reageren op' = to respond to. 'Mag ik reageren op' = May I respond to — a polite way to take the floor in a formal discussion.",
+        "id": "dutch-b2-026-ex-15"
+      },
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'In my opinion, this approach deserves further consideration.'",
+        "options": [
+          "Naar",
+          "mijn",
+          "mening",
+          "verdient",
+          "deze",
+          "aanpak",
+          "nadere",
+          "overweging"
+        ],
+        "correctAnswer": [
+          "Naar",
+          "mijn",
+          "mening",
+          "verdient",
+          "deze",
+          "aanpak",
+          "nadere",
+          "overweging"
+        ],
+        "explanation": "'Naar mijn mening' = in my opinion (formal). 'Nadere overweging' = further consideration. 'Verdienen' = to deserve.",
+        "id": "dutch-b2-026-ex-16"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which phrase is used to concede a point while maintaining your argument?",
+        "options": [
+          "U heeft volkomen gelijk.",
+          "Toegegeven, maar desalniettemin...",
+          "Ik ben het er volledig mee eens.",
+          "Dat is een goed punt, laten we verdergaan."
+        ],
+        "correctAnswer": "Toegegeven, maar desalniettemin...",
+        "explanation": "'Toegegeven, maar desalniettemin...' = Granted, but nevertheless... Classic concession-and-rebuttal structure in Dutch debate.",
+        "id": "dutch-b2-026-ex-17"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Could you elaborate on that point?'",
+        "correctAnswer": "Zou u dat punt nader kunnen toelichten?",
+        "explanation": "'Nader toelichten' = to elaborate/explain further. 'Zou u kunnen' = could you (formal polite). Standard academic discussion phrase.",
+        "id": "dutch-b2-026-ex-18"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Ik zou graag een _____ willen maken.' (I would like to make a _____.) — hint: remark/observation",
+        "correctAnswer": "opmerking",
+        "explanation": "'Een opmerking maken' = to make a remark/observation. 'Ik zou graag willen' = I would like to (polite). Common in meetings and seminars.",
+        "id": "dutch-b2-026-ex-19"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which phrase best introduces a counterargument?",
+        "options": [
+          "Ik ben het ermee eens.",
+          "Daar staat tegenover dat...",
+          "Dat is interessant.",
+          "Laten we verdergaan."
+        ],
+        "correctAnswer": "Daar staat tegenover dat...",
+        "explanation": "'Daar staat tegenover dat...' = On the other hand... / Against that stands the fact that... Introduces a counterargument in formal debate.",
+        "id": "dutch-b2-026-ex-20"
+      },
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I understand your concern, but I believe we should proceed.'",
+        "options": [
+          "Ik",
+          "begrijp",
+          "uw",
+          "bezorgdheid",
+          "maar",
+          "ik",
+          "geloof",
+          "dat",
+          "wij",
+          "moeten",
+          "doorgaan"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "begrijp",
+          "uw",
+          "bezorgdheid",
+          "maar",
+          "ik",
+          "geloof",
+          "dat",
+          "wij",
+          "moeten",
+          "doorgaan"
+        ],
+        "explanation": "'Bezorgdheid' = concern. 'Doorgaan' = to proceed/continue. Acknowledging concerns before stating your position is key in Dutch professional communication.",
+        "id": "dutch-b2-026-ex-21"
+      }
+    ]
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "id": "dutch-b1-lesson-031",
+  "tier": "B1",
+  "sequence": 31,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Environment and Nature",
+  "content": {
+    "introduction": "This lesson covers Dutch vocabulary about the environment, sustainability, nature, and climate — topics increasingly important in Dutch society and conversation.",
+    "exercises": [
+      {
+        "id": "dutch-b1-031-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to graduate'?",
+        "options": [
+          "studeren",
+          "afstuderen",
+          "slagen",
+          "leren"
+        ],
+        "correctAnswer": "afstuderen",
+        "explanation": "'Afstuderen' means to graduate. 'Zij is vorig jaar afgestudeerd' = She graduated last year. 'Slagen' = to pass an exam."
+      },
+      {
+        "id": "dutch-b1-031-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'het wachtwoord' mean?",
+        "options": [
+          "the username",
+          "the password",
+          "the website",
+          "the email"
+        ],
+        "correctAnswer": "the password",
+        "explanation": "'Het wachtwoord' means the password. 'Wacht' = wait/guard, 'woord' = word. 'Uw wachtwoord wijzigen' = to change your password."
+      },
+      {
+        "id": "dutch-b1-031-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to download'?",
+        "options": [
+          "uploaden",
+          "downloaden",
+          "opslaan",
+          "verwijderen"
+        ],
+        "correctAnswer": "downloaden",
+        "explanation": "'Downloaden' means to download. 'Een bestand downloaden' = to download a file. 'Uploaden' = to upload."
+      },
+      {
+        "id": "dutch-b1-031-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'hernieuwbare energie' mean?",
+        "options": [
+          "nuclear energy",
+          "renewable energy",
+          "fossil fuel",
+          "solar panel"
+        ],
+        "correctAnswer": "renewable energy",
+        "explanation": "'Hernieuwbare energie' means renewable energy. 'Hernieuwbaar' = renewable. The Netherlands invests in wind and solar."
+      },
+      {
+        "id": "dutch-b1-031-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to recycle'?",
+        "options": [
+          "weggooien",
+          "recyclen",
+          "scheiden",
+          "vervuilen"
+        ],
+        "correctAnswer": "recyclen",
+        "explanation": "'Recyclen' means to recycle. Also: 'afval scheiden' = to separate waste. The Netherlands has extensive recycling."
+      },
+      {
+        "id": "dutch-b1-031-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'de rekening' mean?",
+        "options": [
+          "the receipt",
+          "the bill/account",
+          "the salary",
+          "the tax"
+        ],
+        "correctAnswer": "the bill/account",
+        "explanation": "'De rekening' can mean the bill or a bank account. 'De rekening betalen' = to pay the bill."
+      },
+      {
+        "id": "dutch-b1-031-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "De _____ begint om negen uur. (The lesson starts at nine o'clock.)",
+        "correctAnswer": "les",
+        "explanation": "'De les' = the lesson/class. 'Beginnen om' = to start at. 'Om negen uur' = at nine o'clock."
+      },
+      {
+        "id": "dutch-b1-031-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Ik moet mijn _____ verlengen bij de gemeente. (I have to renew my passport at the municipality.)",
+        "correctAnswer": "paspoort",
+        "explanation": "'Het paspoort' = the passport. 'Verlengen' = to renew. 'Bij de gemeente' = at the municipality."
+      },
+      {
+        "id": "dutch-b1-031-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Zij heeft een _____ gestuurd naar haar baas. (She sent an email to her boss.)",
+        "correctAnswer": "e-mail",
+        "explanation": "'Een e-mail sturen' = to send an email. 'Naar haar baas' = to her boss. Standard workplace communication."
+      },
+      {
+        "id": "dutch-b1-031-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Het _____ is vandaag erg slecht. (The weather is very bad today.)",
+        "correctAnswer": "weer",
+        "explanation": "'Het weer' = the weather. 'Erg slecht' = very bad. Discussing weather is a favourite Dutch pastime."
+      },
+      {
+        "id": "dutch-b1-031-ex-11",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The children are playing outside because the weather is nice.'",
+        "correctAnswer": "De kinderen spelen buiten omdat het mooi weer is.",
+        "explanation": "'Buiten spelen' = to play outside. 'Omdat' = because (subordinating). Verb at end in subordinate clause."
+      },
+      {
+        "id": "dutch-b1-031-ex-12",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Can you help me with my homework?'",
+        "correctAnswer": "Kun je mij helpen met mijn huiswerk?",
+        "explanation": "'Kunnen' = can. 'Helpen met' = to help with. 'Huiswerk' = homework. Question: verb first."
+      },
+      {
+        "id": "dutch-b1-031-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I think that he is right.'",
+        "correctAnswer": "Ik denk dat hij gelijk heeft.",
+        "explanation": "'Denken dat' = to think that. 'Gelijk hebben' = to be right. 'Heeft' goes to end in subordinate clause."
+      },
+      {
+        "id": "dutch-b1-031-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'They moved to Amsterdam last month.'",
+        "correctAnswer": "Zij zijn vorige maand naar Amsterdam verhuisd.",
+        "explanation": "'Verhuizen' = to move (house). Takes 'zijn'. Past participle: 'verhuisd'. 'Vorige maand' = last month."
+      },
+      {
+        "id": "dutch-b1-031-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I am looking for a job in marketing.'",
+        "correctAnswer": "Ik zoek een baan in de marketing.",
+        "explanation": "'Zoeken' = to look for. 'Een baan' = a job. 'In de marketing' = in marketing."
+      },
+      {
+        "id": "dutch-b1-031-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The meeting has been postponed to next week.'",
+        "correctAnswer": "De vergadering is uitgesteld naar volgende week.",
+        "explanation": "'Uitstellen' = to postpone. Passive: 'is uitgesteld'. 'Volgende week' = next week."
+      },
+      {
+        "id": "dutch-b1-031-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'She works at a hospital in Amsterdam.'",
+        "options": [
+          "Zij",
+          "werkt",
+          "in",
+          "een",
+          "ziekenhuis",
+          "in",
+          "Amsterdam"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "werkt",
+          "in",
+          "een",
+          "ziekenhuis",
+          "in",
+          "Amsterdam"
+        ],
+        "explanation": "'Werken in' = to work in/at. 'Een ziekenhuis' = a hospital."
+      },
+      {
+        "id": "dutch-b1-031-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Tomorrow I have an important meeting at work.'",
+        "options": [
+          "Morgen",
+          "heb",
+          "ik",
+          "een",
+          "belangrijke",
+          "vergadering",
+          "op",
+          "het",
+          "werk"
+        ],
+        "correctAnswer": [
+          "Morgen",
+          "heb",
+          "ik",
+          "een",
+          "belangrijke",
+          "vergadering",
+          "op",
+          "het",
+          "werk"
+        ],
+        "explanation": "Inversion after 'morgen': 'heb ik'. 'Belangrijke vergadering' = important meeting."
+      },
+      {
+        "id": "dutch-b1-031-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'We have been waiting for the bus for half an hour.'",
+        "options": [
+          "Wij",
+          "wachten",
+          "al",
+          "een",
+          "half",
+          "uur",
+          "op",
+          "de",
+          "bus"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "wachten",
+          "al",
+          "een",
+          "half",
+          "uur",
+          "op",
+          "de",
+          "bus"
+        ],
+        "explanation": "'Wachten op' = to wait for. 'Al een half uur' = for half an hour already."
+      },
+      {
+        "id": "dutch-b1-031-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'He does not know whether he can come.'",
+        "options": [
+          "Hij",
+          "weet",
+          "niet",
+          "of",
+          "hij",
+          "kan",
+          "komen"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "weet",
+          "niet",
+          "of",
+          "hij",
+          "kan",
+          "komen"
+        ],
+        "explanation": "'Weten' = to know. 'Of hij kan komen' = whether he can come. Subordinate clause."
+      },
+      {
+        "id": "dutch-b1-031-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The weather will be better next week.'",
+        "options": [
+          "Het",
+          "weer",
+          "wordt",
+          "volgende",
+          "week",
+          "beter"
+        ],
+        "correctAnswer": [
+          "Het",
+          "weer",
+          "wordt",
+          "volgende",
+          "week",
+          "beter"
+        ],
+        "explanation": "'Worden' = to become. 'Beter' = better. 'Volgende week' = next week."
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "hernieuwbare energie",
+        "note": "Renewable energy from sources like wind and solar. The Netherlands invests heavily in wind energy.",
+        "relatedWords": [
+          "zonne-energie",
+          "windenergie"
+        ]
+      },
+      {
+        "word": "recyclen",
+        "note": "To recycle waste materials. 'Afval recyclen' = to recycle waste. The Netherlands has extensive recycling programmes.",
+        "relatedWords": [
+          "afval scheiden",
+          "de container"
+        ]
+      },
+      {
+        "word": "de luchtvervuiling",
+        "note": "Air pollution — contamination of the air by harmful substances. A growing concern in Dutch cities.",
+        "relatedWords": [
+          "de uitstoot",
+          "het fijnstof"
+        ]
+      },
+      {
+        "word": "duurzaam",
+        "note": "Sustainable — able to continue without damaging the environment. 'Duurzaam leven' = to live sustainably.",
+        "relatedWords": [
+          "milieuvriendelijk",
+          "groen"
+        ]
+      },
+      {
+        "word": "het klimaat",
+        "note": "The climate — long-term weather patterns. 'Klimaatverandering' = climate change. Hot topic in Dutch politics.",
+        "relatedWords": [
+          "de opwarming",
+          "het broeikaseffect"
+        ]
+      }
+    ]
+  }
+}

@@ -44,6 +44,146 @@
         "options": ["Maria", "Ako", "si", "pangalan", "ang"],
         "correctAnswer": ["Ang", "pangalan", "ko", "ay", "Maria"],
         "explanation": "'Ang pangalan ko ay Maria' means 'My name is Maria.' The structure is: Ang (topic marker) + pangalan (name) + ko (my) + ay (is) + Maria."
+      },
+      {
+        "id": "a2-001-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which phrase means 'Good evening' in Tagalog?",
+        "options": ["Magandang umaga", "Magandang tanghali", "Magandang hapon", "Magandang gabi"],
+        "correctAnswer": "Magandang gabi",
+        "explanation": "'Magandang gabi' means 'Good evening'. 'Gabi' means night/evening. The four time-based greetings are: umaga (morning), tanghali (noon), hapon (afternoon), gabi (evening)."
+      },
+      {
+        "id": "a2-001-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Ako si _____.' (I am [name].) — fill in a common Filipino name",
+        "correctAnswer": "Juan",
+        "explanation": "'Ako si Juan' means 'I am Juan.' The particle 'si' is used before personal names. 'Ako' means 'I'."
+      },
+      {
+        "id": "a2-001-ex-08",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'Nice to meet you.'",
+        "correctAnswer": "Ikinagagalak kong makilala ka.",
+        "explanation": "'Ikinagagalak kong makilala ka' is the formal way to say 'Nice to meet you.' A shorter informal version is 'Nalulugod akong makilala ka.'"
+      },
+      {
+        "id": "a2-001-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'Paalam' mean?",
+        "options": ["Hello", "Thank you", "Goodbye", "Please"],
+        "correctAnswer": "Goodbye",
+        "explanation": "'Paalam' means goodbye. It comes from the Spanish 'para allá' (over there). 'Babay' is a more informal goodbye borrowed from English 'bye'."
+      },
+      {
+        "id": "a2-001-ex-10",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to ask: 'Where are you from?'",
+        "options": ["ka", "Saan", "galing"],
+        "correctAnswer": ["Saan", "ka", "galing"],
+        "explanation": "'Saan ka galing?' means 'Where are you from?' or 'Where did you come from?' 'Saan' means where, 'galing' means from/coming from."
+      },
+      {
+        "id": "a2-001-ex-11",
+        "type": "multiple_choice",
+        "prompt": "How do you respond to 'Kumusta ka?' when you are fine?",
+        "options": ["Gutom ako.", "Mabuti naman, salamat.", "Hindi ko alam.", "Oo, sige."],
+        "correctAnswer": "Mabuti naman, salamat.",
+        "explanation": "'Mabuti naman, salamat' means 'I'm fine, thank you.' 'Mabuti' means good/fine, 'naman' is a softening particle, and 'salamat' means thank you."
+      },
+      {
+        "id": "a2-001-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Taga-_____ ako.' (I am from Manila.)",
+        "correctAnswer": "Maynila",
+        "explanation": "'Taga-' is a prefix meaning 'from' or 'native of'. 'Taga-Maynila ako' means 'I am from Manila.' You can use this prefix with any place name."
+      },
+      {
+        "id": "a2-001-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Magkita tayo ulit.'",
+        "correctAnswer": "Let's see each other again.",
+        "explanation": "'Magkita' means to see each other, 'tayo' means we (inclusive), 'ulit' means again. This is a friendly farewell phrase."
+      },
+      {
+        "id": "a2-001-ex-14",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'please' in Tagalog?",
+        "options": ["Salamat", "Paki", "Oo", "Hindi"],
+        "correctAnswer": "Paki",
+        "explanation": "'Paki' is a prefix/word meaning 'please' used in requests. For example, 'Pakibigay ang asin' means 'Please pass the salt.' 'Salamat' means thank you."
+      },
+      {
+        "id": "a2-001-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I am a student.'",
+        "options": ["estudyante", "Ako", "ay", "isang"],
+        "correctAnswer": ["Ako", "ay", "isang", "estudyante"],
+        "explanation": "'Ako ay isang estudyante' means 'I am a student.' 'Isang' is the linker form of 'isa' (one), used before nouns like an indefinite article."
+      },
+      {
+        "id": "a2-001-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'How old are you?'",
+        "correctAnswer": "Ilang taon ka na?",
+        "explanation": "'Ilang taon ka na?' means 'How old are you?' 'Ilang' means how many, 'taon' means years, 'na' indicates a current state."
+      },
+      {
+        "id": "a2-001-ex-17",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Salamat _____.' (Thank you very much.)",
+        "correctAnswer": "po",
+        "explanation": "'Salamat po' is a polite way to say thank you, adding the respectful particle 'po'. You can also say 'Maraming salamat' for 'Thank you very much'."
+      },
+      {
+        "id": "a2-001-ex-18",
+        "type": "multiple_choice",
+        "prompt": "What does 'Oo' mean in Tagalog?",
+        "options": ["No", "Maybe", "Yes", "Please"],
+        "correctAnswer": "Yes",
+        "explanation": "'Oo' means yes. 'Hindi' means no. In formal speech, 'Opo' is the polite form of yes and 'Hindi po' is the polite form of no."
+      },
+      {
+        "id": "a2-001-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to introduce yourself: 'I am from Cebu and I am a teacher.'",
+        "options": ["Taga-Cebu", "guro", "ako", "at", "isang", "ako", "ay"],
+        "correctAnswer": ["Taga-Cebu", "ako", "at", "ako", "ay", "isang", "guro"],
+        "explanation": "'Taga-Cebu ako at ako ay isang guro' means 'I am from Cebu and I am a teacher.' 'At' means and, 'guro' means teacher."
+      },
+      {
+        "id": "a2-001-ex-20",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ano ang trabaho mo?'",
+        "correctAnswer": "What is your job?",
+        "explanation": "'Ano ang trabaho mo?' means 'What is your job/work?' 'Trabaho' comes from the Spanish 'trabajo' meaning work. This is a common question when meeting someone new."
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "Kumusta",
+        "note": "A greeting meaning 'How are you?' derived from the Spanish '¿Cómo está?'. Used at any time of day.",
+        "relatedWords": ["Kumusta ka?", "Kumusta po kayo?"]
+      },
+      {
+        "word": "pangalan",
+        "note": "Means 'name'. Used in the phrase 'Ano ang pangalan mo?' (What is your name?). The root word is 'ngalan'.",
+        "relatedWords": ["palayaw", "apelyido"]
+      },
+      {
+        "word": "salamat",
+        "note": "Means 'thank you'. Say 'Maraming salamat' for 'Thank you very much' and 'Salamat po' for a polite version.",
+        "relatedWords": ["Maraming salamat", "Walang anuman"]
+      },
+      {
+        "word": "po",
+        "note": "A respectful particle added to sentences when speaking to elders, strangers, or in formal situations. Shows politeness and respect.",
+        "relatedWords": ["opo", "ho"]
+      },
+      {
+        "word": "Paalam",
+        "note": "Means 'goodbye'. Used when parting ways. The informal version is 'Babay' borrowed from English 'bye'.",
+        "relatedWords": ["Babay", "Hanggang sa muli"]
       }
     ]
   }

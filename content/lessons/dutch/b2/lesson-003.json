@@ -7,6 +7,23 @@
   "title": "Abstract Concepts and Emotions",
   "content": {
     "introduction": "B2 Dutch requires the ability to discuss abstract ideas, nuanced emotional states, and psychological concepts. This lesson focuses on vocabulary that goes beyond basic feelings to express complex inner experiences, philosophical notions, and interpersonal dynamics — essential for literature, psychology, and sophisticated conversation.",
+    "vocabularyNotes": [
+      {
+        "word": "ambivalentie",
+        "note": "The state of having contradictory feelings toward something simultaneously. From Latin 'ambi' (both) + 'valentia' (strength).",
+        "relatedWords": ["de twijfel", "de onzekerheid", "dubbelzinnig"]
+      },
+      {
+        "word": "geborgenheid",
+        "note": "A distinctly Dutch/German concept describing a feeling of safety, warmth, and emotional shelter — no direct English equivalent exists.",
+        "relatedWords": ["de veiligheid", "de warmte", "het thuisgevoel"]
+      },
+      {
+        "word": "vervreemding",
+        "note": "Alienation or estrangement — feeling disconnected from society, others, or oneself. Used in both psychological and sociological contexts.",
+        "relatedWords": ["de eenzaamheid", "het isolement", "de onthechting"]
+      }
+    ],
     "exercises": [
       {
         "id": "dutch-b2-003-ex-01",
@@ -19,7 +36,7 @@
           "enthusiasm"
         ],
         "correctAnswer": "ambivalence / having mixed feelings",
-        "explanation": "'Ambivalentie' = ambivalence — the state of having contradictory feelings or attitudes toward something simultaneously. 'Ik voel ambivalentie over deze beslissing' = I feel ambivalent about this decision."
+        "explanation": "'Ambivalentie' = ambivalence — the state of having contradictory feelings or attitudes toward something simultaneously. 'Ik voel ambivalentie over deze beslissing.'"
       },
       {
         "id": "dutch-b2-003-ex-02",
@@ -39,7 +56,7 @@
           "anxiety"
         ],
         "correctAnswer": "a sense of safety, warmth, and belonging",
-        "explanation": "'Geborgenheid' is a distinctly Dutch/German concept describing a feeling of safety, warmth, and being sheltered — a sense of belonging and emotional security. It has no direct English equivalent."
+        "explanation": "'Geborgenheid' is a distinctly Dutch/German concept describing a feeling of safety, warmth, and being sheltered — a sense of belonging and emotional security."
       },
       {
         "id": "dutch-b2-003-ex-04",
@@ -59,7 +76,7 @@
           "empathy"
         ],
         "correctAnswer": "alienation / estrangement",
-        "explanation": "'Vervreemding' = alienation or estrangement — the feeling of being disconnected from society, others, or oneself. It is used in both psychological and sociological contexts. 'Vervreemding van de samenleving' = alienation from society."
+        "explanation": "'Vervreemding' = alienation or estrangement — the feeling of being disconnected from society, others, or oneself. 'Vervreemding van de samenleving' = alienation from society."
       },
       {
         "id": "dutch-b2-003-ex-06",
@@ -74,7 +91,7 @@
         "type": "translation",
         "prompt": "Translate to Dutch: 'His resilience in the face of adversity was remarkable.'",
         "correctAnswer": "Zijn veerkracht in het aangezicht van tegenspoed was opmerkelijk.",
-        "explanation": "'Veerkracht' = resilience (literally: spring-force). 'In het aangezicht van' = in the face of. 'Tegenspoed' = adversity/misfortune. 'Opmerkelijk' = remarkable/notable."
+        "explanation": "'Veerkracht' = resilience (literally: spring-force). 'In het aangezicht van' = in the face of. 'Tegenspoed' = adversity/misfortune. 'Opmerkelijk' = remarkable."
       },
       {
         "id": "dutch-b2-003-ex-08",
@@ -87,14 +104,14 @@
           "confusion"
         ],
         "correctAnswer": "disillusionment / sobering realisation",
-        "explanation": "'Ontnuchtering' = disillusionment, a sobering realisation, or the process of becoming disillusioned. From 'nuchter' (sober/clear-headed) + 'ont-' (prefix indicating removal). 'De ontnuchtering was groot' = The disillusionment was great."
+        "explanation": "'Ontnuchtering' = disillusionment, a sobering realisation. From 'nuchter' (sober/clear-headed) + 'ont-' (prefix indicating removal). 'De ontnuchtering was groot.'"
       },
       {
         "id": "dutch-b2-003-ex-09",
         "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Ze had moeite met het _____ van haar gevoelens.' (She had difficulty _____ her feelings.) — hint: expressing/articulating",
+        "prompt": "Fill in the correct word: 'Ze had moeite met het _____ van haar gevoelens.' (She had difficulty _____ her feelings.) — hint: expressing",
         "correctAnswer": "uiten",
-        "explanation": "'Uiten' = to express, to articulate (feelings, opinions). 'Moeite hebben met' = to have difficulty with. 'Ze had moeite met het uiten van haar gevoelens' = She had difficulty expressing her feelings."
+        "explanation": "'Uiten' = to express, to articulate (feelings, opinions). 'Moeite hebben met' = to have difficulty with. 'Ze had moeite met het uiten van haar gevoelens.'"
       },
       {
         "id": "dutch-b2-003-ex-10",
@@ -107,7 +124,104 @@
           "bewondering"
         ],
         "correctAnswer": "leedvermaak",
-        "explanation": "'Leedvermaak' = schadenfreude — pleasure derived from another's misfortune. 'Leed' = suffering/sorrow, 'vermaak' = entertainment/amusement. 'Medelijden' = compassion, 'jaloezie' = jealousy, 'bewondering' = admiration."
+        "explanation": "'Leedvermaak' = schadenfreude — pleasure derived from another's misfortune. 'Leed' = suffering, 'vermaak' = entertainment. 'Medelijden' = compassion, 'jaloezie' = jealousy."
+      },
+      {
+        "id": "dutch-b2-003-ex-11",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Nostalgia can be both comforting and painful.'",
+        "correctAnswer": "Nostalgie kan zowel troostend als pijnlijk zijn.",
+        "explanation": "'Nostalgie' = nostalgia. 'Zowel...als' = both...and. 'Troostend' = comforting (present participle of 'troosten'). 'Pijnlijk' = painful. This construction expresses duality."
+      },
+      {
+        "id": "dutch-b2-003-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Haar _____ voor anderen maakte haar tot een geliefd persoon.' (Her _____ for others made her a beloved person.) — hint: empathy/compassion",
+        "correctAnswer": "mededogen",
+        "explanation": "'Mededogen' = compassion/empathy. 'Geliefd' = beloved. 'Mededogen' is more formal than 'medelijden' and implies active caring rather than just feeling sorry."
+      },
+      {
+        "id": "dutch-b2-003-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'de weemoed' mean?",
+        "options": [
+          "anger",
+          "a gentle, bittersweet sadness or wistfulness",
+          "excitement",
+          "fear"
+        ],
+        "correctAnswer": "a gentle, bittersweet sadness or wistfulness",
+        "explanation": "'Weemoed' = wistfulness, a gentle melancholy — a bittersweet feeling of longing for something past. It is softer than 'verdriet' (grief) and more poetic. Common in Dutch literature."
+      },
+      {
+        "id": "dutch-b2-003-ex-14",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Self-awareness is the first step toward personal growth.'",
+        "options": ["Zelfbewustzijn", "is", "de", "eerste", "stap", "naar", "persoonlijke", "groei"],
+        "correctAnswer": ["Zelfbewustzijn", "is", "de", "eerste", "stap", "naar", "persoonlijke", "groei"],
+        "explanation": "'Zelfbewustzijn' = self-awareness. 'Persoonlijke groei' = personal growth. 'De eerste stap naar' = the first step toward. This is a common phrase in psychological and self-help contexts."
+      },
+      {
+        "id": "dutch-b2-003-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He struggled with feelings of guilt and shame.'",
+        "correctAnswer": "Hij worstelde met gevoelens van schuld en schaamte.",
+        "explanation": "'Worstelen met' = to struggle with. 'Schuld' = guilt. 'Schaamte' = shame. 'Gevoelens van' = feelings of. These are important psychological vocabulary items at B2 level."
+      },
+      {
+        "id": "dutch-b2-003-ex-16",
+        "type": "multiple_choice",
+        "prompt": "What does 'de onmacht' mean?",
+        "options": [
+          "power",
+          "powerlessness / helplessness",
+          "authority",
+          "patience"
+        ],
+        "correctAnswer": "powerlessness / helplessness",
+        "explanation": "'Onmacht' = powerlessness, helplessness, impotence. 'On-' = negative prefix + 'macht' = power. 'Een gevoel van onmacht' = a feeling of powerlessness. Used in both personal and political contexts."
+      },
+      {
+        "id": "dutch-b2-003-ex-17",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'De _____ tussen hoop en wanhoop bepaalde zijn dagelijks leven.' (The _____ between hope and despair defined his daily life.)",
+        "correctAnswer": "strijd",
+        "explanation": "'De strijd' = the struggle/battle. 'Hoop' = hope. 'Wanhoop' = despair. 'Bepalen' = to define/determine. 'De strijd tussen hoop en wanhoop' is a literary expression for inner conflict."
+      },
+      {
+        "id": "dutch-b2-003-ex-18",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Gratitude is an underestimated emotion in modern society.'",
+        "correctAnswer": "Dankbaarheid is een onderschatte emotie in de moderne samenleving.",
+        "explanation": "'Dankbaarheid' = gratitude. 'Onderschat' = underestimated. 'Emotie' = emotion. 'De moderne samenleving' = modern society. 'Onderschat' is the past participle of 'onderschatten'."
+      },
+      {
+        "id": "dutch-b2-003-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Loneliness is not the same as being alone.'",
+        "options": ["Eenzaamheid", "is", "niet", "hetzelfde", "als", "alleen", "zijn"],
+        "correctAnswer": ["Eenzaamheid", "is", "niet", "hetzelfde", "als", "alleen", "zijn"],
+        "explanation": "'Eenzaamheid' = loneliness. 'Alleen zijn' = being alone. 'Niet hetzelfde als' = not the same as. This distinction between loneliness (emotional) and solitude (physical) is important in psychology."
+      },
+      {
+        "id": "dutch-b2-003-ex-20",
+        "type": "multiple_choice",
+        "prompt": "What does 'de innerlijke rust' mean?",
+        "options": [
+          "inner conflict",
+          "inner peace / tranquillity",
+          "restlessness",
+          "boredom"
+        ],
+        "correctAnswer": "inner peace / tranquillity",
+        "explanation": "'Innerlijke rust' = inner peace, tranquillity. 'Innerlijk' = inner/internal. 'Rust' = peace/calm. 'Innerlijke rust vinden' = to find inner peace. A concept often discussed in mindfulness and philosophy."
+      },
+      {
+        "id": "dutch-b2-003-ex-21",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Zij toonde grote _____ toen zij het slechte nieuws hoorde.' (She showed great _____ when she heard the bad news.) — hint: composure",
+        "correctAnswer": "beheersing",
+        "explanation": "'Beheersing' = composure, self-control. 'Zelfbeheersing' is the full compound. 'Tonen' = to show/display. 'Zij toonde grote beheersing' = She showed great composure."
       }
     ]
   }

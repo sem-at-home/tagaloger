@@ -1,0 +1,264 @@
+{
+  "id": "dutch-b2-lesson-031",
+  "tier": "B2",
+  "sequence": 31,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Art and Cultural Criticism",
+  "content": {
+    "introduction": "Dutch art criticism has a rich tradition dating back to the Golden Age. This lesson introduces vocabulary for discussing visual arts, aesthetics, and cultural criticism in sophisticated Dutch.",
+    "vocabularyNotes": [
+      {
+        "word": "de pedagogiek",
+        "note": "'De pedagogiek' = pedagogy — the theory and practice of education.",
+        "relatedWords": [
+          "synoniem",
+          "verwant woord",
+          "alternatief"
+        ]
+      },
+      {
+        "word": "de historiografie",
+        "note": "'De historiografie' = historiography — the study of how history is written.",
+        "relatedWords": [
+          "synoniem",
+          "verwant woord",
+          "alternatief"
+        ]
+      },
+      {
+        "word": "het repertoire",
+        "note": "'Het repertoire' = repertoire — the range of works a performer can present.",
+        "relatedWords": [
+          "synoniem",
+          "verwant woord",
+          "alternatief"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'het verdrag' mean?",
+        "options": [
+          "the betrayal",
+          "the treaty",
+          "the verdict",
+          "the contract"
+        ],
+        "correctAnswer": "the treaty",
+        "explanation": "'Het verdrag' = the treaty — a formal agreement between nations. 'Verdragen' also means 'to tolerate'.",
+        "id": "dutch-b2-031-ex-01"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Het _____ van de patiënt verbeterde na de therapie.' (The _____ of the patient improved after therapy.)",
+        "correctAnswer": "welzijn",
+        "explanation": "'Het welzijn' = wellbeing. 'Verbeteren' = to improve. 'Therapie' = therapy. A key psychological outcome measure.",
+        "id": "dutch-b2-031-ex-02"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de veerkracht' mean in psychology?",
+        "options": [
+          "spring force",
+          "resilience",
+          "flexibility",
+          "elasticity"
+        ],
+        "correctAnswer": "resilience",
+        "explanation": "'De veerkracht' = resilience — the ability to recover from adversity. Literally 'spring-force'. A key concept in positive psychology.",
+        "id": "dutch-b2-031-ex-03"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The architect designed a sustainable building.'",
+        "correctAnswer": "De architect ontwierp een duurzaam gebouw.",
+        "explanation": "'Ontwerpen' = to design. 'Duurzaam' = sustainable. 'Het gebouw' = the building. Past tense: 'ontwierp'.",
+        "id": "dutch-b2-031-ex-04"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de verhaallijn' mean?",
+        "options": [
+          "the story line / plot",
+          "the narrative voice",
+          "the moral of the story",
+          "the chapter"
+        ],
+        "correctAnswer": "the story line / plot",
+        "explanation": "'De verhaallijn' = the storyline/plot. 'Verhaal' = story, 'lijn' = line. Used in literary analysis.",
+        "id": "dutch-b2-031-ex-05"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De _____ tussen arm en rijk wordt steeds groter.' (The _____ between rich and poor is growing.)",
+        "correctAnswer": "kloof",
+        "explanation": "'De kloof' = the gap/divide. 'Steeds groter' = ever larger. A key sociological concept.",
+        "id": "dutch-b2-031-ex-06"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'het leerplan' mean?",
+        "options": [
+          "the learning plan",
+          "the curriculum",
+          "the study guide",
+          "the lesson plan"
+        ],
+        "correctAnswer": "the curriculum",
+        "explanation": "'Het leerplan' = the curriculum — the subjects and content taught in a school. 'Leren' = to learn, 'plan' = plan.",
+        "id": "dutch-b2-031-ex-07"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The historian examined primary sources from the archive.'",
+        "correctAnswer": "De historicus onderzocht primaire bronnen uit het archief.",
+        "explanation": "'De historicus' = the historian. 'Primaire bronnen' = primary sources. 'Het archief' = the archive.",
+        "id": "dutch-b2-031-ex-08"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de uitvoering' mean in a musical context?",
+        "options": [
+          "the execution",
+          "the performance",
+          "the output",
+          "the export"
+        ],
+        "correctAnswer": "the performance",
+        "explanation": "'De uitvoering' = the performance (of a musical work). 'Uitvoeren' = to perform/execute.",
+        "id": "dutch-b2-031-ex-09"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Het _____ werd uitgevoerd in een gecontroleerde omgeving.' (The _____ was conducted in a controlled environment.)",
+        "correctAnswer": "experiment",
+        "explanation": "'Het experiment' = the experiment. 'Uitvoeren' = to conduct/carry out. 'Gecontroleerde omgeving' = controlled environment.",
+        "id": "dutch-b2-031-ex-10"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de inburgering' mean?",
+        "options": [
+          "citizenship",
+          "civic integration",
+          "immigration",
+          "naturalisation"
+        ],
+        "correctAnswer": "civic integration",
+        "explanation": "'De inburgering' = civic integration — the process by which newcomers learn Dutch language and society. Required by law.",
+        "id": "dutch-b2-031-ex-11"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The startup attracted significant venture capital.'",
+        "correctAnswer": "De startup trok aanzienlijk durfkapitaal aan.",
+        "explanation": "'Durfkapitaal' = venture capital. 'Aantrekken' = to attract (separable: 'trok aan'). 'Aanzienlijk' = significant.",
+        "id": "dutch-b2-031-ex-12"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de moedertaal' mean?",
+        "options": [
+          "the mother tongue",
+          "the main language",
+          "the official language",
+          "the spoken language"
+        ],
+        "correctAnswer": "the mother tongue",
+        "explanation": "'De moedertaal' = the mother tongue / native language. 'Moeder' = mother, 'taal' = language.",
+        "id": "dutch-b2-031-ex-13"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De _____ won de marathon met een persoonlijk record.' (The _____ won the marathon with a personal record.)",
+        "correctAnswer": "atleet",
+        "explanation": "'De atleet' = the athlete. 'Persoonlijk record' = personal record/best. 'Winnen' = to win (past: 'won').",
+        "id": "dutch-b2-031-ex-14"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de streekproducten' mean?",
+        "options": [
+          "street products",
+          "regional/local products",
+          "processed products",
+          "organic products"
+        ],
+        "correctAnswer": "regional/local products",
+        "explanation": "'De streekproducten' = regional/local products. 'Streek' = region, 'producten' = products. Important in Dutch food culture.",
+        "id": "dutch-b2-031-ex-15"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The chef prepared a traditional Dutch dish.'",
+        "correctAnswer": "De chef-kok bereidde een traditioneel Nederlands gerecht.",
+        "explanation": "'De chef-kok' = the chef. 'Bereiden' = to prepare (food). 'Gerecht' = dish. 'Traditioneel' = traditional.",
+        "id": "dutch-b2-031-ex-16"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de hypothese' mean?",
+        "options": [
+          "the theory",
+          "the hypothesis",
+          "the conclusion",
+          "the experiment"
+        ],
+        "correctAnswer": "the hypothesis",
+        "explanation": "'De hypothese' = hypothesis — a proposed explanation to be tested through research and experimentation.",
+        "id": "dutch-b2-031-ex-17"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The researcher analysed the data carefully.'",
+        "correctAnswer": "De onderzoeker analyseerde de gegevens zorgvuldig.",
+        "explanation": "'Analyseren' = to analyse. 'Gegevens' = data. 'Zorgvuldig' = carefully. Academic Dutch values precision.",
+        "id": "dutch-b2-031-ex-18"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De _____ van het onderzoek bevestigde de hypothese.' (The _____ of the research confirmed the hypothesis.)",
+        "correctAnswer": "uitkomst",
+        "explanation": "'De uitkomst' = the outcome/result. 'Bevestigen' = to confirm. A standard academic reporting phrase.",
+        "id": "dutch-b2-031-ex-19"
+      },
+      {
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The methodology must be clearly described.'",
+        "options": [
+          "De",
+          "methodologie",
+          "moet",
+          "duidelijk",
+          "worden",
+          "beschreven"
+        ],
+        "correctAnswer": [
+          "De",
+          "methodologie",
+          "moet",
+          "duidelijk",
+          "worden",
+          "beschreven"
+        ],
+        "explanation": "'Duidelijk beschreven worden' = to be clearly described. Passive construction with modal verb 'moet'.",
+        "id": "dutch-b2-031-ex-20"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which word means 'peer review' in Dutch?",
+        "options": [
+          "collegiale toetsing",
+          "persoonlijke mening",
+          "openbaar debat",
+          "zelfonderzoek"
+        ],
+        "correctAnswer": "collegiale toetsing",
+        "explanation": "'Collegiale toetsing' = peer review. 'Collegiaal' = collegial, 'toetsing' = assessment/review.",
+        "id": "dutch-b2-031-ex-21"
+      }
+    ]
+  }
+}

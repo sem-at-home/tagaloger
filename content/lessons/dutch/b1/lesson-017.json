@@ -1,0 +1,355 @@
+{
+  "id": "dutch-b1-lesson-017",
+  "tier": "B1",
+  "sequence": 17,
+  "type": "reading",
+  "languageCode": "dutch",
+  "title": "Reading: Moving to a New City",
+  "content": {
+    "introduction": "Read about someone's experience of moving to a new city in the Netherlands. Focus on housing vocabulary and expressions of feelings and opinions.",
+    "exercises": [
+      {
+        "id": "dutch-b1-017-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'de korting' mean?",
+        "options": [
+          "the price",
+          "the discount",
+          "the receipt",
+          "the change"
+        ],
+        "correctAnswer": "the discount",
+        "explanation": "'De korting' means the discount. 'Twintig procent korting' = twenty percent discount. Common in Dutch shops."
+      },
+      {
+        "id": "dutch-b1-017-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'de vertrektijd' mean?",
+        "options": [
+          "the arrival time",
+          "the departure time",
+          "the delay",
+          "the platform"
+        ],
+        "correctAnswer": "the departure time",
+        "explanation": "'De vertrektijd' means the departure time. 'Vertrek' = departure, 'tijd' = time. Check the vertrektijd on the departure board."
+      },
+      {
+        "id": "dutch-b1-017-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to book' a ticket or hotel?",
+        "options": [
+          "bestellen",
+          "boeken",
+          "kopen",
+          "reserveren"
+        ],
+        "correctAnswer": "boeken",
+        "explanation": "'Boeken' means to book. 'Een hotel boeken' = to book a hotel. 'Reserveren' is also used but more for restaurants."
+      },
+      {
+        "id": "dutch-b1-017-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'de bestemming' mean?",
+        "options": [
+          "the departure",
+          "the destination",
+          "the connection",
+          "the route"
+        ],
+        "correctAnswer": "the destination",
+        "explanation": "'De bestemming' means the destination. 'Wat is uw bestemming?' = What is your destination? Used in travel contexts."
+      },
+      {
+        "id": "dutch-b1-017-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'de huurder' mean?",
+        "options": [
+          "the landlord",
+          "the tenant",
+          "the agent",
+          "the neighbour"
+        ],
+        "correctAnswer": "the tenant",
+        "explanation": "'De huurder' means the tenant. 'De verhuurder' = the landlord. 'Huren' = to rent. The huurder pays rent."
+      },
+      {
+        "id": "dutch-b1-017-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'furnished'?",
+        "options": [
+          "gemeubileerd",
+          "ongemeubileerd",
+          "gerenoveerd",
+          "beschikbaar"
+        ],
+        "correctAnswer": "gemeubileerd",
+        "explanation": "'Gemeubileerd' means furnished. 'Een gemeubileerd appartement' = a furnished apartment. 'Ongemeubileerd' = unfurnished."
+      },
+      {
+        "id": "dutch-b1-017-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
+        "correctAnswer": "architectuur",
+        "explanation": "'De architectuur' = the architecture. 'Heel modern' = very modern. The Netherlands has innovative architecture."
+      },
+      {
+        "id": "dutch-b1-017-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "De _____ van het concert begint om acht uur. (The show starts at eight o'clock.)",
+        "correctAnswer": "voorstelling",
+        "explanation": "'De voorstelling' = the performance/show. 'Beginnen om' = to start at. Used for concerts and theatre."
+      },
+      {
+        "id": "dutch-b1-017-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "De _____ is elke dinsdag en vrijdag. (The market is every Tuesday and Friday.)",
+        "correctAnswer": "markt",
+        "explanation": "'De markt' = the market. Many Dutch cities have weekly outdoor markets for fresh produce."
+      },
+      {
+        "id": "dutch-b1-017-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "De _____ van de vergadering is gewijzigd. (The time of the meeting has been changed.)",
+        "correctAnswer": "tijd",
+        "explanation": "'De tijd' = the time. 'Gewijzigd' = changed. 'De vergadering' = the meeting."
+      },
+      {
+        "id": "dutch-b1-017-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Het _____ in Nederland is gematigd. (The climate in the Netherlands is temperate.)",
+        "correctAnswer": "klimaat",
+        "explanation": "'Het klimaat' = the climate. 'Gematigd' = temperate. Known for mild temperatures and frequent rain."
+      },
+      {
+        "id": "dutch-b1-017-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Ik heb een _____ gemaakt bij de tandarts. (I made an appointment with the dentist.)",
+        "correctAnswer": "afspraak",
+        "explanation": "'Een afspraak maken' = to make an appointment. 'Bij de tandarts' = with the dentist. Common scheduling phrase."
+      },
+      {
+        "id": "dutch-b1-017-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I have never been to Belgium.'",
+        "correctAnswer": "Ik ben nog nooit in België geweest.",
+        "explanation": "'Nog nooit' = never yet. 'Geweest' = been. 'Zijn' takes 'zijn' as auxiliary."
+      },
+      {
+        "id": "dutch-b1-017-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He is too tired to go out tonight.'",
+        "correctAnswer": "Hij is te moe om vanavond uit te gaan.",
+        "explanation": "'Te moe om...te' = too tired to. 'Uitgaan' = to go out. 'Om...te' construction."
+      },
+      {
+        "id": "dutch-b1-017-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The neighbours complained about the noise.'",
+        "correctAnswer": "De buren hebben geklaagd over het lawaai.",
+        "explanation": "'Klagen over' = to complain about. 'Het lawaai' = the noise. 'De buren' = the neighbours."
+      },
+      {
+        "id": "dutch-b1-017-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I am interested in Dutch history.'",
+        "correctAnswer": "Ik ben geïnteresseerd in de Nederlandse geschiedenis.",
+        "explanation": "'Geïnteresseerd zijn in' = to be interested in. 'De geschiedenis' = history."
+      },
+      {
+        "id": "dutch-b1-017-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Could you repeat that, please?'",
+        "correctAnswer": "Zou u dat kunnen herhalen, alstublieft?",
+        "explanation": "'Zou u' = could you (formal). 'Herhalen' = to repeat. 'Alstublieft' = please. Very polite."
+      },
+      {
+        "id": "dutch-b1-017-ex-18",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The train arrives at platform three.'",
+        "correctAnswer": "De trein komt aan op perron drie.",
+        "explanation": "'Aankomen' = to arrive (separable: 'komt...aan'). 'Op perron drie' = at platform three."
+      },
+      {
+        "id": "dutch-b1-017-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Although it is raining, we go for a walk.'",
+        "options": [
+          "Hoewel",
+          "het",
+          "regent",
+          "gaan",
+          "we",
+          "wandelen"
+        ],
+        "correctAnswer": [
+          "Hoewel",
+          "het",
+          "regent",
+          "gaan",
+          "we",
+          "wandelen"
+        ],
+        "explanation": "'Hoewel' = although. After subordinate clause, main clause starts with verb: 'gaan we'."
+      },
+      {
+        "id": "dutch-b1-017-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'He asked whether I wanted to come along.'",
+        "options": [
+          "Hij",
+          "vroeg",
+          "of",
+          "ik",
+          "mee",
+          "wilde",
+          "komen"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "vroeg",
+          "of",
+          "ik",
+          "mee",
+          "wilde",
+          "komen"
+        ],
+        "explanation": "'Vragen of' = to ask whether. 'Meekomen' = to come along. Subordinate clause word order."
+      },
+      {
+        "id": "dutch-b1-017-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The museum is open from Tuesday to Sunday.'",
+        "options": [
+          "Het",
+          "museum",
+          "is",
+          "open",
+          "van",
+          "dinsdag",
+          "tot",
+          "zondag"
+        ],
+        "correctAnswer": [
+          "Het",
+          "museum",
+          "is",
+          "open",
+          "van",
+          "dinsdag",
+          "tot",
+          "zondag"
+        ],
+        "explanation": "'Van...tot' = from...to. 'Open' = open. Common opening hours format."
+      },
+      {
+        "id": "dutch-b1-017-ex-22",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I am saving money to buy a new car.'",
+        "options": [
+          "Ik",
+          "spaar",
+          "geld",
+          "om",
+          "een",
+          "nieuwe",
+          "auto",
+          "te",
+          "kopen"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "spaar",
+          "geld",
+          "om",
+          "een",
+          "nieuwe",
+          "auto",
+          "te",
+          "kopen"
+        ],
+        "explanation": "'Sparen' = to save. 'Om...te kopen' = in order to buy. Purpose construction."
+      },
+      {
+        "id": "dutch-b1-017-ex-23",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'She works at a hospital in Amsterdam.'",
+        "options": [
+          "Zij",
+          "werkt",
+          "in",
+          "een",
+          "ziekenhuis",
+          "in",
+          "Amsterdam"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "werkt",
+          "in",
+          "een",
+          "ziekenhuis",
+          "in",
+          "Amsterdam"
+        ],
+        "explanation": "'Werken in' = to work in/at. 'Een ziekenhuis' = a hospital."
+      },
+      {
+        "id": "dutch-b1-017-ex-24",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Tomorrow I have an important meeting at work.'",
+        "options": [
+          "Morgen",
+          "heb",
+          "ik",
+          "een",
+          "belangrijke",
+          "vergadering",
+          "op",
+          "het",
+          "werk"
+        ],
+        "correctAnswer": [
+          "Morgen",
+          "heb",
+          "ik",
+          "een",
+          "belangrijke",
+          "vergadering",
+          "op",
+          "het",
+          "werk"
+        ],
+        "explanation": "Inversion after 'morgen': 'heb ik'. 'Belangrijke vergadering' = important meeting."
+      },
+      {
+        "id": "dutch-b1-017-ex-25",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'We have been waiting for the bus for half an hour.'",
+        "options": [
+          "Wij",
+          "wachten",
+          "al",
+          "een",
+          "half",
+          "uur",
+          "op",
+          "de",
+          "bus"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "wachten",
+          "al",
+          "een",
+          "half",
+          "uur",
+          "op",
+          "de",
+          "bus"
+        ],
+        "explanation": "'Wachten op' = to wait for. 'Al een half uur' = for half an hour already."
+      }
+    ]
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "id": "a2-lesson-027",
+  "tier": "A2",
+  "sequence": 27,
+  "type": "vocabulary",
+  "title": "Transportation and Travel",
+  "content": {
+    "introduction": "Getting around in the Philippines involves various modes of transportation from jeepneys to tricycles. This lesson covers essential Tagalog vocabulary for transportation and travel.",
+    "exercises": [
+      {
+        "id": "a2-027-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'jeepney' mean in English?",
+        "explanation": "'jeepney' means jeepney. iconic Filipino public transport.",
+        "options": [
+          "bus",
+          "train",
+          "jeepney",
+          "tricycle"
+        ],
+        "correctAnswer": "jeepney"
+      },
+      {
+        "id": "a2-027-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'tricycle': 'Ang _____ ay importante.'",
+        "explanation": "'tricycle' means tricycle in Tagalog. motorcycle with sidecar.",
+        "correctAnswer": "tricycle"
+      },
+      {
+        "id": "a2-027-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'bus'",
+        "explanation": "'bus' translates to 'bus' in English. for longer distances.",
+        "correctAnswer": "bus"
+      },
+      {
+        "id": "a2-027-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'train'.",
+        "explanation": "The correct arrangement means 'train' in Tagalog. from Spanish tren. MRT and LRT in Manila.",
+        "options": [
+          "tren",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "tren",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-027-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'taxi' mean in English?",
+        "explanation": "'taxi' means taxi. metered taxis in cities.",
+        "options": [
+          "taxi",
+          "stop/waiting area",
+          "road",
+          "fare"
+        ],
+        "correctAnswer": "taxi"
+      },
+      {
+        "id": "a2-027-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'fare': 'Ang _____ ay importante.'",
+        "explanation": "'pamasahe' means fare in Tagalog. transportation cost.",
+        "correctAnswer": "pamasahe"
+      },
+      {
+        "id": "a2-027-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'stop/waiting area'",
+        "explanation": "'stop/waiting area' translates to 'hintayan' in Tagalog. bus stop or waiting area.",
+        "correctAnswer": "hintayan"
+      },
+      {
+        "id": "a2-027-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'road'.",
+        "explanation": "The correct arrangement means 'road' in Tagalog. mag-ingat sa daan means be careful on road.",
+        "options": [
+          "daan",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "daan",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-027-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'traffic' mean in English?",
+        "explanation": "'traffic' means traffic. natraffic means stuck in traffic.",
+        "options": [
+          "traffic",
+          "passenger",
+          "driver",
+          "vehicle"
+        ],
+        "correctAnswer": "traffic"
+      },
+      {
+        "id": "a2-027-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'vehicle': 'Ang _____ ay importante.'",
+        "explanation": "'sasakyan' means vehicle in Tagalog. general term for any vehicle.",
+        "correctAnswer": "sasakyan"
+      },
+      {
+        "id": "a2-027-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'drayber'",
+        "explanation": "'drayber' translates to 'driver' in English. from English driver.",
+        "correctAnswer": "driver"
+      },
+      {
+        "id": "a2-027-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'passenger'.",
+        "explanation": "The correct arrangement means 'passenger' in Tagalog. from Spanish pasajero.",
+        "options": [
+          "ito",
+          "ay",
+          "pasahero"
+        ],
+        "correctAnswer": [
+          "pasahero",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-027-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'istasyon' mean in English?",
+        "explanation": "'istasyon' means station. from Spanish estacion.",
+        "options": [
+          "car",
+          "motorcycle",
+          "station",
+          "trip/journey"
+        ],
+        "correctAnswer": "station"
+      },
+      {
+        "id": "a2-027-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'trip/journey': 'Ang _____ ay importante.'",
+        "explanation": "'byahe' means trip/journey in Tagalog. from Spanish viaje.",
+        "correctAnswer": "byahe"
+      },
+      {
+        "id": "a2-027-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'car'",
+        "explanation": "'car' translates to 'kotse' in Tagalog. from Spanish coche.",
+        "correctAnswer": "kotse"
+      },
+      {
+        "id": "a2-027-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'motorcycle'.",
+        "explanation": "The correct arrangement means 'motorcycle' in Tagalog. from Spanish motocicleta.",
+        "options": [
+          "motorsiklo",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "motorsiklo",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-027-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'pedicab' mean in English?",
+        "explanation": "'pedicab' means pedicab. bicycle with sidecar.",
+        "options": [
+          "pedicab",
+          "airplane",
+          "airport",
+          "boat"
+        ],
+        "correctAnswer": "pedicab"
+      },
+      {
+        "id": "a2-027-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'boat': 'Ang _____ ay importante.'",
+        "explanation": "'bangka' means boat in Tagalog. for water transport.",
+        "correctAnswer": "bangka"
+      },
+      {
+        "id": "a2-027-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'eroplano'",
+        "explanation": "'eroplano' translates to 'airplane' in English. from Spanish aeroplano.",
+        "correctAnswer": "airplane"
+      },
+      {
+        "id": "a2-027-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'airport'.",
+        "explanation": "The correct arrangement means 'airport' in Tagalog. borrowed from English.",
+        "options": [
+          "airport",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "airport",
+          "ay",
+          "ito"
+        ]
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "jeepney",
+        "note": "The most iconic public transport in the Philippines. Originally made from US military jeeps. Very affordable with fixed routes.",
+        "relatedWords": [
+          "dyip",
+          "sasakyan",
+          "ruta"
+        ]
+      },
+      {
+        "word": "tricycle",
+        "note": "A motorcycle with an attached passenger sidecar. Tricycles serve as local transport within neighborhoods and short distances.",
+        "relatedWords": [
+          "traysikel",
+          "motorsiklo"
+        ]
+      },
+      {
+        "word": "sasakyan",
+        "note": "General word for vehicle from the root sakay meaning to ride. Sumakay means to ride and pasahero means passenger.",
+        "relatedWords": [
+          "kotse",
+          "bus",
+          "tren"
+        ]
+      },
+      {
+        "word": "byahe",
+        "note": "Means trip or journey from Spanish viaje. Magbyahe means to travel. Byahero means traveler. Used for any trip.",
+        "relatedWords": [
+          "lakbay",
+          "paglalakbay"
+        ]
+      }
+    ]
+  }
+}

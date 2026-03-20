@@ -1,0 +1,234 @@
+{
+  "id": "dutch-a2-lesson-033",
+  "tier": "A2",
+  "sequence": 33,
+  "type": "reading",
+  "languageCode": "dutch",
+  "title": "Reading: A Birthday Party",
+  "content": {
+    "introduction": "Read the following passage about a Dutch birthday celebration. Pay attention to party vocabulary, Dutch birthday traditions, and social expressions used when celebrating with friends and family.",
+    "exercises": [
+      {
+        "id": "dutch-a2-033-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is 'fiets' in English?",
+        "options": [
+          "Car",
+          "Bicycle",
+          "Train",
+          "Bus"
+        ],
+        "correctAnswer": "Bicycle",
+        "explanation": "'Fiets' means bicycle. The Netherlands has more bicycles than people."
+      },
+      {
+        "id": "dutch-a2-033-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'good' in Dutch?",
+        "options": [
+          "slecht",
+          "goed",
+          "mooi",
+          "groot"
+        ],
+        "correctAnswer": "goed",
+        "explanation": "'Goed' means good. It is used in many expressions like goedemorgen (good morning)."
+      },
+      {
+        "id": "dutch-a2-033-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'duur' mean?",
+        "options": [
+          "Cheap",
+          "Free",
+          "Expensive",
+          "New"
+        ],
+        "correctAnswer": "Expensive",
+        "explanation": "'Duur' means expensive. The opposite is goedkoop (cheap)."
+      },
+      {
+        "id": "dutch-a2-033-ex-04",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'friend' in Dutch?",
+        "options": [
+          "vriend",
+          "broer",
+          "buur",
+          "leraar"
+        ],
+        "correctAnswer": "vriend",
+        "explanation": "'Vriend' means friend (male). The female form is vriendin."
+      },
+      {
+        "id": "dutch-a2-033-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What is 'stad' in English?",
+        "options": [
+          "Village",
+          "Country",
+          "City",
+          "Street"
+        ],
+        "correctAnswer": "City",
+        "explanation": "'Stad' means city. De stad uses the common article de. Amsterdam is the largest stad."
+      },
+      {
+        "id": "dutch-a2-033-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to sleep' in Dutch?",
+        "options": [
+          "eten",
+          "werken",
+          "slapen",
+          "lopen"
+        ],
+        "correctAnswer": "slapen",
+        "explanation": "'Slapen' means to sleep. Ik slaap, jij slaapt, hij slaapt."
+      },
+      {
+        "id": "dutch-a2-033-ex-07",
+        "type": "multiple_choice",
+        "prompt": "What does 'nieuw' mean?",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Small"
+        ],
+        "correctAnswer": "New",
+        "explanation": "'Nieuw' means new. The opposite is oud (old)."
+      },
+      {
+        "id": "dutch-a2-033-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Zij kookt het _____' (dinner)",
+        "correctAnswer": "avondeten",
+        "explanation": "'avondeten' means dinner. The full sentence 'Zij kookt het avondeten' means 'She cooks dinner'."
+      },
+      {
+        "id": "dutch-a2-033-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Wij _____ naar school' (cycle)",
+        "correctAnswer": "fietsen",
+        "explanation": "'fietsen' means cycle. The full sentence 'Wij fietsen naar school' means 'We cycle to school'."
+      },
+      {
+        "id": "dutch-a2-033-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Het weer is _____ vandaag' (nice)",
+        "correctAnswer": "mooi",
+        "explanation": "'mooi' means nice. The full sentence 'Het weer is mooi vandaag' means 'The weather is nice today'."
+      },
+      {
+        "id": "dutch-a2-033-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Ik heb twee _____' (cats)",
+        "correctAnswer": "katten",
+        "explanation": "'katten' means cats. The full sentence 'Ik heb twee katten' means 'I have two cats'."
+      },
+      {
+        "id": "dutch-a2-033-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'De trein _____ om drie uur' (departs)",
+        "correctAnswer": "vertrekt",
+        "explanation": "'vertrekt' means departs. The full sentence 'De trein vertrekt om drie uur' means 'The train departs at three o'clock'."
+      },
+      {
+        "id": "dutch-a2-033-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Zij spreekt drie talen'",
+        "correctAnswer": "She speaks three languages",
+        "explanation": "'Zij spreekt drie talen' means 'She speaks three languages'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-033-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'De bloemen zijn heel mooi'",
+        "correctAnswer": "The flowers are very beautiful",
+        "explanation": "'De bloemen zijn heel mooi' means 'The flowers are very beautiful'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-033-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ik ga morgen naar de markt'",
+        "correctAnswer": "I go to the market tomorrow",
+        "explanation": "'Ik ga morgen naar de markt' means 'I go to the market tomorrow'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-033-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Hij zwemt elke zaterdag'",
+        "correctAnswer": "He swims every Saturday",
+        "explanation": "'Hij zwemt elke zaterdag' means 'He swims every Saturday'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-033-ex-17",
+        "type": "translation",
+        "prompt": "Translate to English: 'De kat slaapt op de bank'",
+        "correctAnswer": "The cat sleeps on the couch",
+        "explanation": "'De kat slaapt op de bank' means 'The cat sleeps on the couch'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-033-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'She speaks three languages'",
+        "options": [
+          "Zij",
+          "drie",
+          "spreekt",
+          "talen"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "spreekt",
+          "drie",
+          "talen"
+        ],
+        "explanation": "'Zij spreekt drie talen' means 'She speaks three languages'. Remember the Dutch V2 word order rule."
+      },
+      {
+        "id": "dutch-a2-033-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The flowers are very beautiful'",
+        "options": [
+          "De",
+          "zijn",
+          "heel",
+          "bloemen",
+          "mooi"
+        ],
+        "correctAnswer": [
+          "De",
+          "bloemen",
+          "zijn",
+          "heel",
+          "mooi"
+        ],
+        "explanation": "'De bloemen zijn heel mooi' means 'The flowers are very beautiful'. Remember the Dutch V2 word order rule."
+      },
+      {
+        "id": "dutch-a2-033-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I go to the market tomorrow'",
+        "options": [
+          "de",
+          "ga",
+          "markt",
+          "Ik",
+          "morgen",
+          "naar"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "ga",
+          "morgen",
+          "naar",
+          "de",
+          "markt"
+        ],
+        "explanation": "'Ik ga morgen naar de markt' means 'I go to the market tomorrow'. Remember the Dutch V2 word order rule."
+      }
+    ]
+  }
+}

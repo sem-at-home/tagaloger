@@ -44,6 +44,119 @@
         "options": ["jeepney", "sa", "Pumupunta", "trabaho", "si", "Ana", "sa"],
         "correctAnswer": ["Pumupunta", "si", "Ana", "sa", "trabaho", "sa", "jeepney"],
         "explanation": "'Pumupunta si Ana sa trabaho sa jeepney' means 'Ana goes to work by jeepney.' The jeepney is a popular mode of public transportation in the Philippines."
+      },
+      {
+        "id": "a2-006-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What is Ana's job according to the passage?",
+        "options": ["Nurse", "Teacher", "Doctor", "Engineer"],
+        "correctAnswer": "Teacher",
+        "explanation": "The passage says 'Masaya si Ana sa kanyang trabaho bilang guro' — Ana is happy in her work as a teacher. 'Guro' means teacher."
+      },
+      {
+        "id": "a2-006-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence from the passage: 'Sa gabi, nagluluto siya ng _____ para sa kanyang pamilya.' (In the evening, she cooks dinner for her family.)",
+        "correctAnswer": "hapunan",
+        "explanation": "'Hapunan' means dinner/supper. 'Nagluluto' means is cooking, 'para sa' means for, 'pamilya' means family."
+      },
+      {
+        "id": "a2-006-ex-08",
+        "type": "translation",
+        "prompt": "Translate to English: 'Nagsisipilyo siya ng ngipin pagkatapos kumain.'",
+        "correctAnswer": "She brushes her teeth after eating.",
+        "explanation": "'Nagsisipilyo' means brushes teeth (ongoing), 'ng ngipin' means teeth (object), 'pagkatapos' means after, 'kumain' means to eat."
+      },
+      {
+        "id": "a2-006-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What time does Ana wake up according to the passage?",
+        "options": ["Six o'clock", "Seven o'clock", "Eight o'clock", "Five o'clock"],
+        "correctAnswer": "Seven o'clock",
+        "explanation": "The passage says 'Gumigising si Ana nang alas-siyete' — Ana wakes up at seven o'clock. 'Alas-siyete' comes from Spanish 'a las siete' (at seven)."
+      },
+      {
+        "id": "a2-006-ex-10",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She washes her face every morning.'",
+        "options": ["mukha", "naghuhugas", "Siya", "ng", "tuwing", "umaga"],
+        "correctAnswer": ["Naghuhugas", "siya", "ng", "mukha", "tuwing", "umaga"],
+        "explanation": "'Naghuhugas siya ng mukha tuwing umaga' means 'She washes her face every morning.' 'Tuwing' means every, 'umaga' means morning."
+      },
+      {
+        "id": "a2-006-ex-11",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'Ana comes home at five in the afternoon.'",
+        "correctAnswer": "Bumabalik si Ana sa bahay nang alas-singko ng hapon.",
+        "explanation": "'Bumabalik' means returns/comes back, 'si Ana' is the proper noun subject, 'sa bahay' means to/at home, 'nang alas-singko ng hapon' means at five in the afternoon."
+      },
+      {
+        "id": "a2-006-ex-12",
+        "type": "multiple_choice",
+        "prompt": "What does 'Gumigising' mean?",
+        "options": ["Is sleeping", "Is waking up (ongoing)", "Woke up (completed)", "Will wake up"],
+        "correctAnswer": "Is waking up (ongoing)",
+        "explanation": "'Gumigising' is the ongoing aspect of 'gumising' (to wake up). The -um- infix with reduplication of the first syllable indicates ongoing action."
+      },
+      {
+        "id": "a2-006-ex-13",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Pumupunta siya sa trabaho sa _____.' (She goes to work by jeepney.)",
+        "correctAnswer": "jeepney",
+        "explanation": "The jeepney is the most iconic Filipino public transport. 'Pumupunta' means goes (ongoing), 'sa trabaho' means to work, 'sa jeepney' means by jeepney."
+      },
+      {
+        "id": "a2-006-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kumakain siya ng kanin at itlog sa umaga.'",
+        "correctAnswer": "She eats rice and eggs in the morning.",
+        "explanation": "'Kumakain' means eats (ongoing), 'ng kanin at itlog' means rice and eggs (objects), 'sa umaga' means in the morning."
+      },
+      {
+        "id": "a2-006-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She cooks dinner for her family in the evening.'",
+        "options": ["hapunan", "nagluluto", "pamilya", "Sa", "siya", "gabi", "ng", "para", "sa", "kanyang"],
+        "correctAnswer": ["Sa", "gabi", "nagluluto", "siya", "ng", "hapunan", "para", "sa", "kanyang", "pamilya"],
+        "explanation": "'Sa gabi, nagluluto siya ng hapunan para sa kanyang pamilya' means 'In the evening, she cooks dinner for her family.' 'Para sa' means for."
+      },
+      {
+        "id": "a2-006-ex-16",
+        "type": "multiple_choice",
+        "prompt": "What does 'bilang' mean in the passage?",
+        "options": ["Because", "As / in the role of", "With", "For"],
+        "correctAnswer": "As / in the role of",
+        "explanation": "'Bilang' means 'as' or 'in the capacity of'. 'Trabaho bilang guro' means 'work as a teacher'. It indicates a role or capacity."
+      },
+      {
+        "id": "a2-006-ex-17",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Bumabalik siya sa bahay nang alas-singko ng _____.' (She comes home at five in the afternoon.)",
+        "correctAnswer": "hapon",
+        "explanation": "'Hapon' means afternoon. 'Nang alas-singko ng hapon' means 'at five in the afternoon'. 'Nang' is used before time expressions."
+      },
+      {
+        "id": "a2-006-ex-18",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'Every morning, she brushes her teeth.'",
+        "correctAnswer": "Tuwing umaga, nagsisipilyo siya ng ngipin.",
+        "explanation": "'Tuwing umaga' means every morning, 'nagsisipilyo' means brushes teeth (ongoing), 'ng ngipin' means teeth (object marker + noun)."
+      },
+      {
+        "id": "a2-006-ex-19",
+        "type": "multiple_choice",
+        "prompt": "Which word in the passage means 'after'?",
+        "options": ["Bago", "Pagkatapos", "Habang", "Tuwing"],
+        "correctAnswer": "Pagkatapos",
+        "explanation": "'Pagkatapos' means after or afterwards. 'Bago' means before, 'habang' means while, 'tuwing' means every time/whenever."
+      },
+      {
+        "id": "a2-006-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to describe Ana's morning routine: 'She wakes up, washes her face, and eats breakfast.'",
+        "options": ["naghuhugas", "Gumigising", "ng", "siya", "kumakain", "mukha", "at", "ng", "almusal"],
+        "correctAnswer": ["Gumigising", "siya", "naghuhugas", "ng", "mukha", "at", "kumakain", "ng", "almusal"],
+        "explanation": "'Gumigising siya, naghuhugas ng mukha, at kumakain ng almusal' describes Ana's morning routine. 'At' means and, connecting the sequence of actions."
       }
     ]
   },

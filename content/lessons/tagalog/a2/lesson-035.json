@@ -1,0 +1,263 @@
+{
+  "id": "a2-lesson-035",
+  "tier": "A2",
+  "sequence": 35,
+  "type": "vocabulary",
+  "title": "House and Furniture",
+  "content": {
+    "introduction": "Your home is where you spend most of your time. This lesson covers essential Tagalog vocabulary for rooms furniture and household items so you can describe your living space.",
+    "exercises": [
+      {
+        "id": "a2-035-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'bahay' mean in English?",
+        "explanation": "'bahay' means house. one of the most basic Tagalog words.",
+        "options": [
+          "living room",
+          "kitchen",
+          "house",
+          "bedroom"
+        ],
+        "correctAnswer": "house"
+      },
+      {
+        "id": "a2-035-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'bedroom': 'Ang _____ ay importante.'",
+        "explanation": "'silid-tulugan' means bedroom in Tagalog. silid means room tulugan from tulog (sleep).",
+        "correctAnswer": "silid-tulugan"
+      },
+      {
+        "id": "a2-035-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'sala'",
+        "explanation": "'sala' translates to 'living room' in English. from Spanish sala.",
+        "correctAnswer": "living room"
+      },
+      {
+        "id": "a2-035-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'kitchen'.",
+        "explanation": "The correct arrangement means 'kitchen' in Tagalog. from Spanish cocina.",
+        "options": [
+          "kusina",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "kusina",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-035-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'banyo' mean in English?",
+        "explanation": "'banyo' means bathroom. from Spanish bano.",
+        "options": [
+          "bathroom",
+          "stairs",
+          "door",
+          "dining room"
+        ],
+        "correctAnswer": "bathroom"
+      },
+      {
+        "id": "a2-035-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'dining room': 'Ang _____ ay importante.'",
+        "explanation": "'kumedor' means dining room in Tagalog. from Spanish comedor.",
+        "correctAnswer": "kumedor"
+      },
+      {
+        "id": "a2-035-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'stairs'",
+        "explanation": "'stairs' translates to 'hagdan' in Tagalog. staircase in the house.",
+        "correctAnswer": "hagdan"
+      },
+      {
+        "id": "a2-035-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'door'.",
+        "explanation": "The correct arrangement means 'door' in Tagalog. isara ang pinto means close the door.",
+        "options": [
+          "pinto",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "pinto",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-035-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'bintana' mean in English?",
+        "explanation": "'bintana' means window. from Spanish ventana.",
+        "options": [
+          "window",
+          "wall",
+          "floor",
+          "roof"
+        ],
+        "correctAnswer": "window"
+      },
+      {
+        "id": "a2-035-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'roof': 'Ang _____ ay importante.'",
+        "explanation": "'bubong' means roof in Tagalog. top of the house.",
+        "correctAnswer": "bubong"
+      },
+      {
+        "id": "a2-035-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'sahig'",
+        "explanation": "'sahig' translates to 'floor' in English. bottom surface of room.",
+        "correctAnswer": "floor"
+      },
+      {
+        "id": "a2-035-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'wall'.",
+        "explanation": "The correct arrangement means 'wall' in Tagalog. vertical surface of room.",
+        "options": [
+          "ito",
+          "ay",
+          "dingding"
+        ],
+        "correctAnswer": [
+          "dingding",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-035-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'hardin' mean in English?",
+        "explanation": "'hardin' means garden. from Spanish jardin.",
+        "options": [
+          "sofa",
+          "bed",
+          "garden",
+          "garage"
+        ],
+        "correctAnswer": "garden"
+      },
+      {
+        "id": "a2-035-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'garage': 'Ang _____ ay importante.'",
+        "explanation": "'garahe' means garage in Tagalog. from Spanish garaje.",
+        "correctAnswer": "garahe"
+      },
+      {
+        "id": "a2-035-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'sofa'",
+        "explanation": "'sofa' translates to 'sofa' in Tagalog. main furniture in sala.",
+        "correctAnswer": "sofa"
+      },
+      {
+        "id": "a2-035-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'bed'.",
+        "explanation": "The correct arrangement means 'bed' in Tagalog. from Spanish cama.",
+        "options": [
+          "kama",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "kama",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-035-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'mesa' mean in English?",
+        "explanation": "'mesa' means table. from Spanish mesa.",
+        "options": [
+          "table",
+          "cabinet/wardrobe",
+          "faucet",
+          "chair"
+        ],
+        "correctAnswer": "table"
+      },
+      {
+        "id": "a2-035-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'chair': 'Ang _____ ay importante.'",
+        "explanation": "'silya' means chair in Tagalog. from Spanish silla.",
+        "correctAnswer": "silya"
+      },
+      {
+        "id": "a2-035-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'aparador'",
+        "explanation": "'aparador' translates to 'cabinet/wardrobe' in English. from Spanish aparador.",
+        "correctAnswer": "cabinet/wardrobe"
+      },
+      {
+        "id": "a2-035-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'faucet'.",
+        "explanation": "The correct arrangement means 'faucet' in Tagalog. from Spanish grifo.",
+        "options": [
+          "gripo",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "gripo",
+          "ay",
+          "ito"
+        ]
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "bahay",
+        "note": "Means house or home. Bahay is one of the most basic Tagalog words. Tahanan is a more formal word meaning dwelling.",
+        "relatedWords": [
+          "tahanan",
+          "tirahan"
+        ]
+      },
+      {
+        "word": "silya",
+        "note": "Means chair from Spanish silla. Upuan is the native Tagalog word for seat or chair. Silya is more commonly used.",
+        "relatedWords": [
+          "upuan",
+          "bangko",
+          "sofa"
+        ]
+      },
+      {
+        "word": "mesa",
+        "note": "Means table from Spanish mesa. Hapag is the native Tagalog word. Mesa is used in everyday speech.",
+        "relatedWords": [
+          "hapag",
+          "lamesa"
+        ]
+      },
+      {
+        "word": "kusina",
+        "note": "Means kitchen from Spanish cocina. The kitchen is the heart of a Filipino home where family meals are prepared.",
+        "relatedWords": [
+          "lutuan",
+          "kalan",
+          "palayok"
+        ]
+      }
+    ]
+  }
+}

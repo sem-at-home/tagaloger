@@ -1,0 +1,255 @@
+{
+  "id": "dutch-b1-lesson-060",
+  "tier": "B1",
+  "sequence": 60,
+  "type": "grammar",
+  "languageCode": "dutch",
+  "title": "Past Tense: Imperfect (Simple Past)",
+  "content": {
+    "introduction": "The Dutch imperfect tense is used for narratives, descriptions in the past, and habitual past actions. This lesson practises regular and irregular imperfect forms at B1 level.",
+    "exercises": [
+      {
+        "id": "dutch-b1-060-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'de vertrektijd' mean?",
+        "options": [
+          "the arrival time",
+          "the departure time",
+          "the delay",
+          "the platform"
+        ],
+        "correctAnswer": "the departure time",
+        "explanation": "'De vertrektijd' means the departure time. 'Vertrek' = departure, 'tijd' = time. Check the vertrektijd on the departure board."
+      },
+      {
+        "id": "dutch-b1-060-ex-02",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to book' a ticket or hotel?",
+        "options": [
+          "bestellen",
+          "boeken",
+          "kopen",
+          "reserveren"
+        ],
+        "correctAnswer": "boeken",
+        "explanation": "'Boeken' means to book. 'Een hotel boeken' = to book a hotel. 'Reserveren' is also used but more for restaurants."
+      },
+      {
+        "id": "dutch-b1-060-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'de bestemming' mean?",
+        "options": [
+          "the departure",
+          "the destination",
+          "the connection",
+          "the route"
+        ],
+        "correctAnswer": "the destination",
+        "explanation": "'De bestemming' means the destination. 'Wat is uw bestemming?' = What is your destination? Used in travel contexts."
+      },
+      {
+        "id": "dutch-b1-060-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'de huurder' mean?",
+        "options": [
+          "the landlord",
+          "the tenant",
+          "the agent",
+          "the neighbour"
+        ],
+        "correctAnswer": "the tenant",
+        "explanation": "'De huurder' means the tenant. 'De verhuurder' = the landlord. 'Huren' = to rent. The huurder pays rent."
+      },
+      {
+        "id": "dutch-b1-060-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'furnished'?",
+        "options": [
+          "gemeubileerd",
+          "ongemeubileerd",
+          "gerenoveerd",
+          "beschikbaar"
+        ],
+        "correctAnswer": "gemeubileerd",
+        "explanation": "'Gemeubileerd' means furnished. 'Een gemeubileerd appartement' = a furnished apartment. 'Ongemeubileerd' = unfurnished."
+      },
+      {
+        "id": "dutch-b1-060-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'de verwarming' mean?",
+        "options": [
+          "the air conditioning",
+          "the heating",
+          "the insulation",
+          "the ventilation"
+        ],
+        "correctAnswer": "the heating",
+        "explanation": "'De verwarming' means the heating. 'De verwarming aanzetten' = to turn on the heating. Essential in Dutch winters."
+      },
+      {
+        "id": "dutch-b1-060-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Ik heb een _____ gemaakt bij de tandarts. (I made an appointment with the dentist.)",
+        "correctAnswer": "afspraak",
+        "explanation": "'Een afspraak maken' = to make an appointment. 'Bij de tandarts' = with the dentist. Common scheduling phrase."
+      },
+      {
+        "id": "dutch-b1-060-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "De trein heeft twintig minuten _____. (The train has a twenty-minute delay.)",
+        "correctAnswer": "vertraging",
+        "explanation": "'Vertraging hebben' = to be delayed. 'Twintig minuten vertraging' = a twenty-minute delay."
+      },
+      {
+        "id": "dutch-b1-060-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Wij moeten de _____ voor vrijdag inleveren. (We have to submit the report by Friday.)",
+        "correctAnswer": "rapportage",
+        "explanation": "'De rapportage' = the report. 'Inleveren' = to submit. 'Voor vrijdag' = by Friday. Professional Dutch."
+      },
+      {
+        "id": "dutch-b1-060-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Hij is _____ geworden na het goede nieuws. (He became happy after the good news.)",
+        "correctAnswer": "blij",
+        "explanation": "'Blij worden' = to become happy. 'Na het goede nieuws' = after the good news. Common emotion adjective."
+      },
+      {
+        "id": "dutch-b1-060-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Kun je het _____ even opendoen? (Can you open the window?)",
+        "correctAnswer": "raam",
+        "explanation": "'Het raam' = the window. 'Opendoen' = to open. 'Even' softens the request. Common everyday request."
+      },
+      {
+        "id": "dutch-b1-060-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "De _____ begint om negen uur. (The lesson starts at nine o'clock.)",
+        "correctAnswer": "les",
+        "explanation": "'De les' = the lesson/class. 'Beginnen om' = to start at. 'Om negen uur' = at nine o'clock."
+      },
+      {
+        "id": "dutch-b1-060-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I have been living in the Netherlands for two years.'",
+        "correctAnswer": "Ik woon al twee jaar in Nederland.",
+        "explanation": "'Al twee jaar' = for two years already. Dutch uses present tense with 'al' for ongoing situations."
+      },
+      {
+        "id": "dutch-b1-060-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She would like to work part-time.'",
+        "correctAnswer": "Zij wil graag parttime werken.",
+        "explanation": "'Parttime werken' = to work part-time. 'Wil graag' = would like to. Infinitive at end after modal."
+      },
+      {
+        "id": "dutch-b1-060-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We have to leave before eight o'clock.'",
+        "correctAnswer": "Wij moeten voor acht uur vertrekken.",
+        "explanation": "'Moeten' = must. 'Voor acht uur' = before eight. 'Vertrekken' = to leave. Infinitive at end."
+      },
+      {
+        "id": "dutch-b1-060-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The children are playing outside because the weather is nice.'",
+        "correctAnswer": "De kinderen spelen buiten omdat het mooi weer is.",
+        "explanation": "'Buiten spelen' = to play outside. 'Omdat' = because (subordinating). Verb at end in subordinate clause."
+      },
+      {
+        "id": "dutch-b1-060-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I think that she is coming tomorrow.'",
+        "options": [
+          "Ik",
+          "denk",
+          "dat",
+          "zij",
+          "morgen",
+          "komt"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "denk",
+          "dat",
+          "zij",
+          "morgen",
+          "komt"
+        ],
+        "explanation": "Subordinate clause with 'dat': verb 'komt' goes to the end. 'Morgen' = tomorrow."
+      },
+      {
+        "id": "dutch-b1-060-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'He has lived in Utrecht for five years.'",
+        "options": [
+          "Hij",
+          "woont",
+          "al",
+          "vijf",
+          "jaar",
+          "in",
+          "Utrecht"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "woont",
+          "al",
+          "vijf",
+          "jaar",
+          "in",
+          "Utrecht"
+        ],
+        "explanation": "'Al vijf jaar' = for five years already. Dutch uses present tense with 'al' for ongoing situations."
+      },
+      {
+        "id": "dutch-b1-060-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'We are going to the cinema this evening.'",
+        "options": [
+          "Wij",
+          "gaan",
+          "vanavond",
+          "naar",
+          "de",
+          "bioscoop"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "gaan",
+          "vanavond",
+          "naar",
+          "de",
+          "bioscoop"
+        ],
+        "explanation": "'Naar de bioscoop gaan' = to go to the cinema. 'Vanavond' = this evening."
+      },
+      {
+        "id": "dutch-b1-060-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'She has to work overtime today.'",
+        "options": [
+          "Zij",
+          "moet",
+          "vandaag",
+          "overwerken"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "moet",
+          "vandaag",
+          "overwerken"
+        ],
+        "explanation": "'Overwerken' = to work overtime. 'Vandaag' = today. Infinitive at end after modal."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Regular imperfect: stem + 'te/ten' (kofschip consonants) or stem + 'de/den' (others). 'Werken → werkte', 'Leven → leefde'. Irregular verbs have unique forms: 'zijn → was/waren', 'hebben → had/hadden', 'gaan → ging/gingen'. Use imperfect for: narratives, background descriptions, habitual past. Use perfect for: completed actions relevant to now.",
+    "examples": [
+      "Vroeger woonde ik in een klein dorp. (I used to live in a small village — habitual past)",
+      "Het was koud en het regende hard. (It was cold and it was raining hard — background description)",
+      "Zij ging elke dag naar de markt. (She went to the market every day — habitual, irregular 'gaan')"
+    ]
+  }
+}

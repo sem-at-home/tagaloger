@@ -1,0 +1,319 @@
+{
+  "id": "b2-lesson-048",
+  "tier": "B2",
+  "sequence": 48,
+  "type": "grammar",
+  "title": "Subjunctive and Hypothetical Mood",
+  "content": {
+    "introduction": "This lesson covers subjunctive and hypothetical mood in formal Tagalog. Understanding this grammar pattern is essential for constructing complex sentences in academic, professional, and literary contexts at the B2 level.",
+    "exercises": [
+      {
+        "id": "b2-048-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Sana ay matupad ang mga pangarap ng bawat Pilipino.'?",
+        "options": [
+          "I hope the dreams of every Filipino will be fulfilled.",
+          "I hope the dreams of every Filipino will be fulfilled incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "I hope the dreams of every Filipino will be fulfilled.",
+        "explanation": "'Sana ay matupad ang mga pangarap ng bawat Pilipino.' correctly translates to 'I hope the dreams of every Filipino will be fulfilled.'. This demonstrates the subjunctive and hypothetical mood pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-048-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Kung mas maaga siyang nagsimula, natapos na sana niya.'?",
+        "options": [
+          "If he had started earlier, he would have finished already.",
+          "If he had started earlier, he would have finished already incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "If he had started earlier, he would have finished already.",
+        "explanation": "'Kung mas maaga siyang nagsimula, natapos na sana niya.' correctly translates to 'If he had started earlier, he would have finished already.'. This demonstrates the subjunctive and hypothetical mood pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-048-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Kung sakaling magkaroon ng lindol, lumabas agad sa gusali.'?",
+        "options": [
+          "In case of an earthquake, exit the building immediately.",
+          "In case of an earthquake, exit the building immediately incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "In case of an earthquake, exit the building immediately.",
+        "explanation": "'Kung sakaling magkaroon ng lindol, lumabas agad sa gusali.' correctly translates to 'In case of an earthquake, exit the building immediately.'. This demonstrates the subjunctive and hypothetical mood pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-048-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Sana ay mapabuti ang sistema ng edukasyon sa bansa.'?",
+        "options": [
+          "I hope the education system in the country will be improved.",
+          "I hope the education system in the country will be improved incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "I hope the education system in the country will be improved.",
+        "explanation": "'Sana ay mapabuti ang sistema ng edukasyon sa bansa.' correctly translates to 'I hope the education system in the country will be improved.'. This demonstrates the subjunctive and hypothetical mood pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-048-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Kung mayroon sanang mas maraming pondo, mas marami ang matutulungan.'?",
+        "options": [
+          "If only there were more funds, more people could be helped.",
+          "If only there were more funds, more people could be helped incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "If only there were more funds, more people could be helped.",
+        "explanation": "'Kung mayroon sanang mas maraming pondo, mas marami ang matutulungan.' correctly translates to 'If only there were more funds, more people could be helped.'. This demonstrates the subjunctive and hypothetical mood pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-048-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: '_____ ay matupad ang mga pangarap ng bawat Pilipino.' (I hope the dreams of every Filipino will be fulfilled.)",
+        "correctAnswer": "Sana",
+        "explanation": "The missing word is 'Sana'. The complete sentence 'Sana ay matupad ang mga pangarap ng bawat Pilipino.' means 'I hope the dreams of every Filipino will be fulfilled.'. This illustrates subjunctive and hypothetical mood."
+      },
+      {
+        "id": "b2-048-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Kung _____ maaga siyang nagsimula, natapos na sana niya.' (If he had started earlier, he would have finished already.)",
+        "correctAnswer": "mas",
+        "explanation": "The missing word is 'mas'. The complete sentence 'Kung mas maaga siyang nagsimula, natapos na sana niya.' means 'If he had started earlier, he would have finished already.'. This illustrates subjunctive and hypothetical mood."
+      },
+      {
+        "id": "b2-048-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Kung sakaling _____ ng lindol, lumabas agad sa gusali.' (In case of an earthquake, exit the building immediately.)",
+        "correctAnswer": "magkaroon",
+        "explanation": "The missing word is 'magkaroon'. The complete sentence 'Kung sakaling magkaroon ng lindol, lumabas agad sa gusali.' means 'In case of an earthquake, exit the building immediately.'. This illustrates subjunctive and hypothetical mood."
+      },
+      {
+        "id": "b2-048-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Sana ay mapabuti _____ sistema ng edukasyon sa bansa.' (I hope the education system in the country will be improved.)",
+        "correctAnswer": "ang",
+        "explanation": "The missing word is 'ang'. The complete sentence 'Sana ay mapabuti ang sistema ng edukasyon sa bansa.' means 'I hope the education system in the country will be improved.'. This illustrates subjunctive and hypothetical mood."
+      },
+      {
+        "id": "b2-048-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Kung mayroon sanang mas _____ pondo, mas marami ang matutulungan.' (If only there were more funds, more people could be helped.)",
+        "correctAnswer": "maraming",
+        "explanation": "The missing word is 'maraming'. The complete sentence 'Kung mayroon sanang mas maraming pondo, mas marami ang matutulungan.' means 'If only there were more funds, more people could be helped.'. This illustrates subjunctive and hypothetical mood."
+      },
+      {
+        "id": "b2-048-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Sana ay matupad ang mga _____ ng bawat Pilipino.' (I hope the dreams of every Filipino will be fulfilled.)",
+        "correctAnswer": "pangarap",
+        "explanation": "The missing word is 'pangarap'. The complete sentence 'Sana ay matupad ang mga pangarap ng bawat Pilipino.' means 'I hope the dreams of every Filipino will be fulfilled.'. This illustrates subjunctive and hypothetical mood."
+      },
+      {
+        "id": "b2-048-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Sana ay matupad ang mga pangarap ng bawat Pilipino.'",
+        "correctAnswer": "I hope the dreams of every Filipino will be fulfilled.",
+        "explanation": "'Sana ay matupad ang mga pangarap ng bawat Pilipino.' means 'I hope the dreams of every Filipino will be fulfilled.'. This sentence demonstrates subjunctive and hypothetical mood in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-048-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kung mas maaga siyang nagsimula, natapos na sana niya.'",
+        "correctAnswer": "If he had started earlier, he would have finished already.",
+        "explanation": "'Kung mas maaga siyang nagsimula, natapos na sana niya.' means 'If he had started earlier, he would have finished already.'. This sentence demonstrates subjunctive and hypothetical mood in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-048-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kung sakaling magkaroon ng lindol, lumabas agad sa gusali.'",
+        "correctAnswer": "In case of an earthquake, exit the building immediately.",
+        "explanation": "'Kung sakaling magkaroon ng lindol, lumabas agad sa gusali.' means 'In case of an earthquake, exit the building immediately.'. This sentence demonstrates subjunctive and hypothetical mood in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-048-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Sana ay mapabuti ang sistema ng edukasyon sa bansa.'",
+        "correctAnswer": "I hope the education system in the country will be improved.",
+        "explanation": "'Sana ay mapabuti ang sistema ng edukasyon sa bansa.' means 'I hope the education system in the country will be improved.'. This sentence demonstrates subjunctive and hypothetical mood in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-048-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kung mayroon sanang mas maraming pondo, mas marami ang matutulungan.'",
+        "correctAnswer": "If only there were more funds, more people could be helped.",
+        "explanation": "'Kung mayroon sanang mas maraming pondo, mas marami ang matutulungan.' means 'If only there were more funds, more people could be helped.'. This sentence demonstrates subjunctive and hypothetical mood in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-048-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'I hope the dreams of every Filipino will be fulfilled.'",
+        "options": [
+          "bawat",
+          "matupad",
+          "Sana",
+          "ang",
+          "ay",
+          "pangarap",
+          "Pilipino",
+          "mga",
+          "ng"
+        ],
+        "correctAnswer": [
+          "Sana",
+          "ay",
+          "matupad",
+          "ang",
+          "mga",
+          "pangarap",
+          "ng",
+          "bawat",
+          "Pilipino"
+        ],
+        "explanation": "The correct sentence is: 'Sana ay matupad ang mga pangarap ng bawat Pilipino.' — 'I hope the dreams of every Filipino will be fulfilled.'. This demonstrates subjunctive and hypothetical mood in Tagalog."
+      },
+      {
+        "id": "b2-048-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'If he had started earlier, he would have finished already.'",
+        "options": [
+          "niya",
+          "siyang",
+          "Kung",
+          "nagsimula",
+          "mas",
+          "natapos",
+          "na",
+          "maaga",
+          "sana"
+        ],
+        "correctAnswer": [
+          "Kung",
+          "mas",
+          "maaga",
+          "siyang",
+          "nagsimula",
+          "natapos",
+          "na",
+          "sana",
+          "niya"
+        ],
+        "explanation": "The correct sentence is: 'Kung mas maaga siyang nagsimula, natapos na sana niya.' — 'If he had started earlier, he would have finished already.'. This demonstrates subjunctive and hypothetical mood in Tagalog."
+      },
+      {
+        "id": "b2-048-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'In case of an earthquake, exit the building immediately.'",
+        "options": [
+          "magkaroon",
+          "ng",
+          "gusali",
+          "lindol",
+          "agad",
+          "sa",
+          "sakaling",
+          "Kung",
+          "lumabas"
+        ],
+        "correctAnswer": [
+          "Kung",
+          "sakaling",
+          "magkaroon",
+          "ng",
+          "lindol",
+          "lumabas",
+          "agad",
+          "sa",
+          "gusali"
+        ],
+        "explanation": "The correct sentence is: 'Kung sakaling magkaroon ng lindol, lumabas agad sa gusali.' — 'In case of an earthquake, exit the building immediately.'. This demonstrates subjunctive and hypothetical mood in Tagalog."
+      },
+      {
+        "id": "b2-048-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'I hope the education system in the country will be improved.'",
+        "options": [
+          "sa",
+          "bansa",
+          "ng",
+          "ang",
+          "ay",
+          "mapabuti",
+          "Sana",
+          "sistema",
+          "edukasyon"
+        ],
+        "correctAnswer": [
+          "Sana",
+          "ay",
+          "mapabuti",
+          "ang",
+          "sistema",
+          "ng",
+          "edukasyon",
+          "sa",
+          "bansa"
+        ],
+        "explanation": "The correct sentence is: 'Sana ay mapabuti ang sistema ng edukasyon sa bansa.' — 'I hope the education system in the country will be improved.'. This demonstrates subjunctive and hypothetical mood in Tagalog."
+      },
+      {
+        "id": "b2-048-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'If only there were more funds, more people could be helped.'",
+        "options": [
+          "mas",
+          "sanang",
+          "maraming",
+          "pondo",
+          "ang",
+          "marami",
+          "mas",
+          "matutulungan",
+          "Kung",
+          "mayroon"
+        ],
+        "correctAnswer": [
+          "Kung",
+          "mayroon",
+          "sanang",
+          "mas",
+          "maraming",
+          "pondo",
+          "mas",
+          "marami",
+          "ang",
+          "matutulungan"
+        ],
+        "explanation": "The correct sentence is: 'Kung mayroon sanang mas maraming pondo, mas marami ang matutulungan.' — 'If only there were more funds, more people could be helped.'. This demonstrates subjunctive and hypothetical mood in Tagalog."
+      },
+      {
+        "id": "b2-048-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following best describes subjunctive and hypothetical mood?",
+        "options": [
+          "The hypothetical mood in Tagalog is expressed using 'sana' (...",
+          "A type of Filipino food",
+          "A traditional dance form",
+          "A geographical feature"
+        ],
+        "correctAnswer": "The hypothetical mood in Tagalog is expressed using 'sana' (...",
+        "explanation": "Subjunctive and Hypothetical Mood — The hypothetical mood in Tagalog is expressed using 'sana' (wish/hope), 'kung' + contemplated aspect. This is a key grammar concept at the B2 level."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "The hypothetical mood in Tagalog is expressed using 'sana' (wish/hope), 'kung' + contemplated aspect, and 'kung sakali' (in case). 'Sana' expresses wishes and hopes, while 'kung' with contemplated verbs creates hypothetical scenarios. The combination 'sana kung' creates counterfactual conditions. These forms are important in formal discourse for expressing possibilities, wishes, and hypothetical situations.",
+    "examples": [
+      "Sana ay pumasa siya sa eksamen. (I hope she passes the exam.)",
+      "Kung ako ang tatanungin, hindi ko ito susuportahan. (If you ask me, I would not support this.)",
+      "Sana kung nag-aral siya, nakapasa sana siya. (If only she had studied, she would have passed.)",
+      "Kung sakaling hindi siya dumating, may kapalit na tao. (In case she does not come, there is a replacement.)",
+      "Sana ay magkaroon ng kapayapaan sa buong mundo. (I hope there will be peace in the whole world.)"
+    ]
+  }
+}

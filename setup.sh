@@ -5,10 +5,10 @@ echo "Installing root dependencies..."
 npm install
 
 echo "Installing and building client..."
-cd client && npm install && npm run build && cd ..
+(cd client && npm install && npm run build)
 
 echo "Installing and building server..."
-cd server && npm install && npm run build && cd ..
+(cd server && npm install && npm run build)
 
 # ── Tagalog content migration ──────────────────────────────────────────────────
 echo "Migrating Tagalog lesson content to language-scoped paths..."

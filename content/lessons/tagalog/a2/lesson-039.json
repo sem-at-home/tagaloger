@@ -1,0 +1,264 @@
+{
+  "id": "a2-lesson-039",
+  "tier": "A2",
+  "sequence": 39,
+  "type": "vocabulary",
+  "title": "School Supplies and Classroom",
+  "content": {
+    "introduction": "School supplies are essential for students in the Philippines. This lesson covers Tagalog vocabulary for common school supplies classroom objects and academic terms used in school life.",
+    "exercises": [
+      {
+        "id": "a2-039-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'lapis' mean in English?",
+        "explanation": "'lapis' means pencil. from Spanish lapiz.",
+        "options": [
+          "paper",
+          "notebook",
+          "pencil",
+          "ballpoint pen"
+        ],
+        "correctAnswer": "pencil"
+      },
+      {
+        "id": "a2-039-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'ballpoint pen': 'Ang _____ ay importante.'",
+        "explanation": "'bolpen' means ballpoint pen in Tagalog. from English ballpen.",
+        "correctAnswer": "bolpen"
+      },
+      {
+        "id": "a2-039-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'papel'",
+        "explanation": "'papel' translates to 'paper' in English. from Spanish papel.",
+        "correctAnswer": "paper"
+      },
+      {
+        "id": "a2-039-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'notebook'.",
+        "explanation": "The correct arrangement means 'notebook' in Tagalog. from Spanish cuaderno.",
+        "options": [
+          "kuwaderno",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "kuwaderno",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-039-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'libro' mean in English?",
+        "explanation": "'libro' means book. from Spanish libro.",
+        "options": [
+          "book",
+          "scissors",
+          "glue",
+          "blackboard"
+        ],
+        "correctAnswer": "book"
+      },
+      {
+        "id": "a2-039-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'blackboard': 'Ang _____ ay importante.'",
+        "explanation": "'pisara' means blackboard in Tagalog. from Spanish pizarra.",
+        "correctAnswer": "pisara"
+      },
+      {
+        "id": "a2-039-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'scissors'",
+        "explanation": "'scissors' translates to 'gunting' in Tagalog. for cutting paper.",
+        "correctAnswer": "gunting"
+      },
+      {
+        "id": "a2-039-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'glue'.",
+        "explanation": "The correct arrangement means 'glue' in Tagalog. from dikit (stick).",
+        "options": [
+          "pandikit",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "pandikit",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-039-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'pambura' mean in English?",
+        "explanation": "'pambura' means eraser. from bura (erase).",
+        "options": [
+          "eraser",
+          "chalk",
+          "school bag",
+          "ruler"
+        ],
+        "correctAnswer": "eraser"
+      },
+      {
+        "id": "a2-039-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'ruler': 'Ang _____ ay importante.'",
+        "explanation": "'ruler' means ruler in Tagalog. for measuring and drawing lines.",
+        "correctAnswer": "ruler"
+      },
+      {
+        "id": "a2-039-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'bag'",
+        "explanation": "'bag' translates to 'school bag' in English. carries books and supplies.",
+        "correctAnswer": "school bag"
+      },
+      {
+        "id": "a2-039-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'chalk'.",
+        "explanation": "The correct arrangement means 'chalk' in Tagalog. for writing on blackboard.",
+        "options": [
+          "ito",
+          "ay",
+          "chalk"
+        ],
+        "correctAnswer": [
+          "chalk",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-039-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'marker' mean in English?",
+        "explanation": "'marker' means marker. for whiteboard.",
+        "options": [
+          "stapler",
+          "class",
+          "marker",
+          "folder"
+        ],
+        "correctAnswer": "marker"
+      },
+      {
+        "id": "a2-039-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'folder': 'Ang _____ ay importante.'",
+        "explanation": "'folder' means folder in Tagalog. organizes papers.",
+        "correctAnswer": "folder"
+      },
+      {
+        "id": "a2-039-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'stapler'",
+        "explanation": "'stapler' translates to 'stapler' in Tagalog. for binding papers.",
+        "correctAnswer": "stapler"
+      },
+      {
+        "id": "a2-039-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'class'.",
+        "explanation": "The correct arrangement means 'class' in Tagalog. from Spanish clase.",
+        "options": [
+          "klase",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "klase",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-039-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'silid-aralan' mean in English?",
+        "explanation": "'silid-aralan' means classroom. room for learning.",
+        "options": [
+          "classroom",
+          "to sharpen",
+          "book (native)",
+          "things/belongings"
+        ],
+        "correctAnswer": "classroom"
+      },
+      {
+        "id": "a2-039-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'things/belongings': 'Ang _____ ay importante.'",
+        "explanation": "'gamit' means things/belongings in Tagalog. school supplies.",
+        "correctAnswer": "gamit"
+      },
+      {
+        "id": "a2-039-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'tasa'",
+        "explanation": "'tasa' translates to 'to sharpen' in English. itasa ang lapis means sharpen pencil.",
+        "correctAnswer": "to sharpen"
+      },
+      {
+        "id": "a2-039-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'book (native)'.",
+        "explanation": "The correct arrangement means 'book (native)' in Tagalog. native Tagalog for book.",
+        "options": [
+          "aklat",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "aklat",
+          "ay",
+          "ito"
+        ]
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "lapis",
+        "note": "Means pencil from Spanish lapiz. Lapis is one of the most basic school supplies every Filipino student needs.",
+        "relatedWords": [
+          "bolpen",
+          "panulat",
+          "pambura"
+        ]
+      },
+      {
+        "word": "papel",
+        "note": "Means paper from Spanish papel. Papel is used for writing drawing and printing. Kuwaderno means notebook.",
+        "relatedWords": [
+          "kuwaderno",
+          "bond paper"
+        ]
+      },
+      {
+        "word": "pisara",
+        "note": "Means blackboard or whiteboard from Spanish pizarra. The teacher writes lessons on the pisara for students.",
+        "relatedWords": [
+          "chalk",
+          "marker",
+          "eraser"
+        ]
+      },
+      {
+        "word": "aklat",
+        "note": "Means book. The native Tagalog word for book. Libro from Spanish is also commonly used. Aklatan means library.",
+        "relatedWords": [
+          "libro",
+          "kuwaderno",
+          "aklatan"
+        ]
+      }
+    ]
+  }
+}

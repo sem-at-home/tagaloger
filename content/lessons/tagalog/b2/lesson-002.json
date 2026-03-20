@@ -74,11 +74,136 @@
         "prompt": "Fill in the blank: 'Ang ospital _____ siya ipinanganak ay nasa Maynila.' (The hospital where she was born is in Manila.)",
         "correctAnswer": "kung saan",
         "explanation": "'Kung saan' is used for place relative clauses. 'Ang ospital kung saan siya ipinanganak ay nasa Maynila' = 'The hospital where she was born is in Manila.'"
+      },
+      {
+        "id": "b2-002-ex-08",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang guro na nagturo sa akin ng Tagalog ay napakabuti.'",
+        "correctAnswer": "The teacher who taught me Tagalog is very kind.",
+        "explanation": "'Ang guro na nagturo sa akin ng Tagalog' = 'the teacher who taught me Tagalog'. 'Nagturo' is completed aspect of 'magturo' (to teach). 'Napakabuti' means very kind/good."
+      },
+      {
+        "id": "b2-002-ex-09",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'the school where she studies' in Tagalog?",
+        "options": [
+          "ang paaralan na nag-aaral siya",
+          "ang paaralan kung saan siya nag-aaral",
+          "ang paaralan na siya nag-aaral",
+          "ang paaralan upang nag-aaral siya"
+        ],
+        "correctAnswer": "ang paaralan kung saan siya nag-aaral",
+        "explanation": "'Kung saan' is used for places. 'Ang paaralan kung saan siya nag-aaral' = 'the school where she studies'. 'Paaralan' means school. 'Nag-aaral' is ongoing aspect of 'mag-aral' (to study)."
+      },
+      {
+        "id": "b2-002-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang pelikula _____ napanood namin ay napakaganda.' (The movie that we watched was very beautiful.)",
+        "correctAnswer": "na",
+        "explanation": "'Na' connects the noun 'pelikula' (movie) to the relative clause 'napanood namin' (that we watched). 'Napanood' is completed aspect of 'manood' (to watch). 'Napakaganda' means very beautiful."
+      },
+      {
+        "id": "b2-002-ex-11",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The man who helped me is my neighbor.'",
+        "options": ["tao", "Ang", "tumulong", "na", "sa", "akin", "kapitbahay", "ko", "ay"],
+        "correctAnswer": ["Ang", "tao", "na", "tumulong", "sa", "akin", "ay", "aking", "kapitbahay"],
+        "explanation": "'Ang tao na tumulong sa akin ay aking kapitbahay' = 'The man who helped me is my neighbor.' 'Tumulong' is completed aspect of 'tumulong' (to help). 'Kapitbahay' means neighbor."
+      },
+      {
+        "id": "b2-002-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang bansa kung saan siya ipinanganak ay malayo.'",
+        "correctAnswer": "The country where she was born is far away.",
+        "explanation": "'Ang bansa kung saan siya ipinanganak' = 'the country where she was born'. 'Bansa' means country. 'Ipinanganak' means was born. 'Malayo' means far away."
+      },
+      {
+        "id": "b2-002-ex-13",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses 'kung saan'?",
+        "options": [
+          "Ang libro kung saan binasa ko ay kawili-wili.",
+          "Ang parke kung saan kami naglaro ay malaki.",
+          "Ang tao kung saan nagsalita ay guro.",
+          "Ang pagkain kung saan niluto niya ay masarap."
+        ],
+        "correctAnswer": "Ang parke kung saan kami naglaro ay malaki.",
+        "explanation": "'Kung saan' is used for places. 'Ang parke kung saan kami naglaro ay malaki' = 'The park where we played is big.' 'Parke' means park. 'Naglaro' means played."
+      },
+      {
+        "id": "b2-002-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang bahay _____ siya lumaki ay nasa probinsya.' (The house where she grew up is in the province.)",
+        "correctAnswer": "kung saan",
+        "explanation": "'Kung saan' is used for place relative clauses. 'Ang bahay kung saan siya lumaki ay nasa probinsya' = 'The house where she grew up is in the province.' 'Probinsya' means province."
+      },
+      {
+        "id": "b2-002-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The book that she wrote became famous.'",
+        "options": ["libro", "Ang", "isinulat", "na", "niya", "sikat", "naging", "ay"],
+        "correctAnswer": ["Ang", "libro", "na", "isinulat", "niya", "ay", "naging", "sikat"],
+        "explanation": "'Ang libro na isinulat niya ay naging sikat' = 'The book that she wrote became famous.' 'Isinulat' is completed aspect of 'isulat' (to write). 'Naging sikat' means became famous."
+      },
+      {
+        "id": "b2-002-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang kanta na kinanta niya ay nakakaantig ng puso.'",
+        "correctAnswer": "The song that she sang is heart-touching.",
+        "explanation": "'Ang kanta na kinanta niya' = 'the song that she sang'. 'Kinanta' is completed aspect of 'kumanta' (to sing). 'Nakakaantig ng puso' means heart-touching/moving."
+      },
+      {
+        "id": "b2-002-ex-17",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'the reason why she left' in Tagalog?",
+        "options": [
+          "ang dahilan na umalis siya",
+          "ang dahilan kung bakit siya umalis",
+          "ang dahilan kung saan siya umalis",
+          "ang dahilan na siya umalis"
+        ],
+        "correctAnswer": "ang dahilan kung bakit siya umalis",
+        "explanation": "'Kung bakit' is used for reason relative clauses (why). 'Ang dahilan kung bakit siya umalis' = 'the reason why she left'. 'Dahilan' means reason. 'Umalis' means left."
+      },
+      {
+        "id": "b2-002-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang mga estudyante _____ nagtapos ng pag-aaral ay naghanap ng trabaho.' (The students who finished their studies looked for work.)",
+        "correctAnswer": "na",
+        "explanation": "'Na' connects 'mga estudyante' (students) to the relative clause 'nagtapos ng pag-aaral' (who finished their studies). 'Nagtapos' is completed aspect of 'magtapos' (to finish/graduate)."
+      },
+      {
+        "id": "b2-002-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The company where he works is very large.'",
+        "options": ["kumpanya", "Ang", "nagtatrabaho", "saan", "kung", "siya", "malaki", "napaka", "ay"],
+        "correctAnswer": ["Ang", "kumpanya", "kung", "saan", "siya", "nagtatrabaho", "ay", "napakalaki"],
+        "explanation": "'Ang kumpanya kung saan siya nagtatrabaho ay napakalaki' = 'The company where he works is very large.' 'Kumpanya' means company. 'Nagtatrabaho' means works (ongoing). 'Napakalaki' means very large."
+      },
+      {
+        "id": "b2-002-ex-20",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pagkain na niluto ng aking ina ay masarap.'",
+        "correctAnswer": "The food that my mother cooked is delicious.",
+        "explanation": "'Ang pagkain na niluto ng aking ina' = 'the food that my mother cooked'. 'Niluto' is completed aspect of 'lutuin' (to cook). 'Masarap' means delicious."
+      },
+      {
+        "id": "b2-002-ex-21",
+        "type": "multiple_choice",
+        "prompt": "Which is the correct way to say 'the time when she arrived'?",
+        "options": [
+          "ang oras na dumating siya",
+          "ang oras kung saan siya dumating",
+          "ang oras kung kailan siya dumating",
+          "ang oras na siya dumating"
+        ],
+        "correctAnswer": "ang oras kung kailan siya dumating",
+        "explanation": "'Kung kailan' is used for time relative clauses (when). 'Ang oras kung kailan siya dumating' = 'the time when she arrived'. 'Dumating' means arrived."
       }
     ]
   },
   "grammarRule": {
-    "explanation": "Tagalog relative clauses are formed using the ligature 'na' (for people, things, and actions) or 'kung saan' (for places). The relative clause follows the noun it modifies. Unlike English, Tagalog does not use separate relative pronouns like 'who', 'which', or 'that' — the ligature 'na' serves all these functions for non-place referents.",
+    "explanation": "Tagalog relative clauses are formed using the ligature 'na' (for people, things, and actions) or 'kung saan' (for places). The relative clause follows the noun it modifies. Unlike English, Tagalog does not use separate relative pronouns like 'who', 'which', or 'that' — the ligature 'na' serves all these functions for non-place referents. For places use 'kung saan', for time use 'kung kailan', and for reasons use 'kung bakit'.",
     "examples": [
       "ang libro na binasa ko (the book that I read)",
       "ang tao na nagsalita (the person who spoke)",

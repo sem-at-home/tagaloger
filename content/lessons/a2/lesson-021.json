@@ -1,0 +1,225 @@
+{
+  "id": "a2-lesson-021",
+  "tier": "A2",
+  "sequence": 21,
+  "type": "reading",
+  "title": "Reading: Going to School",
+  "content": {
+    "introduction": "Education is highly valued in Filipino culture. Read about a student daily routine going to school and learn vocabulary related to education school life and daily activities.",
+    "exercises": [
+      {
+        "id": "a2-021-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'paaralan' mean in English?",
+        "explanation": "'paaralan' means school. from aral (study). Educational institution.",
+        "options": [
+          "student",
+          "class",
+          "school",
+          "teacher"
+        ],
+        "correctAnswer": "school"
+      },
+      {
+        "id": "a2-021-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'teacher': 'Ang _____ ay importante.'",
+        "explanation": "'guro' means teacher in Tagalog. native Tagalog word for teacher.",
+        "correctAnswer": "guro"
+      },
+      {
+        "id": "a2-021-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'estudyante'",
+        "explanation": "'estudyante' translates to 'student' in English. from Spanish estudiante.",
+        "correctAnswer": "student"
+      },
+      {
+        "id": "a2-021-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'class'.",
+        "explanation": "The correct arrangement means 'class' in Tagalog. from Spanish clase.",
+        "options": [
+          "klase",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "klase",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-021-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'takdang-aralin' mean in English?",
+        "explanation": "'takdang-aralin' means homework. takda means assigned aralin means lesson.",
+        "options": [
+          "homework",
+          "exam/test",
+          "recess",
+          "book"
+        ],
+        "correctAnswer": "homework"
+      },
+      {
+        "id": "a2-021-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'book': 'Ang _____ ay importante.'",
+        "explanation": "'libro' means book in Tagalog. from Spanish libro.",
+        "correctAnswer": "libro"
+      },
+      {
+        "id": "a2-021-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'exam/test'",
+        "explanation": "'exam/test' translates to 'pagsusulit' in Tagalog. from sulit meaning worth it.",
+        "correctAnswer": "pagsusulit"
+      },
+      {
+        "id": "a2-021-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'recess'.",
+        "explanation": "The correct arrangement means 'recess' in Tagalog. break time for students.",
+        "options": [
+          "recess",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "recess",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-021-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'pisara' mean in English?",
+        "explanation": "'pisara' means blackboard. from Spanish pizarra.",
+        "options": [
+          "blackboard",
+          "subject",
+          "to study",
+          "classroom"
+        ],
+        "correctAnswer": "blackboard"
+      },
+      {
+        "id": "a2-021-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'classroom': 'Ang _____ ay importante.'",
+        "explanation": "'silid-aralan' means classroom in Tagalog. silid means room aralan means study place.",
+        "correctAnswer": "silid-aralan"
+      },
+      {
+        "id": "a2-021-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'mag-aral'",
+        "explanation": "'mag-aral' translates to 'to study' in English. nag-aaral means studying.",
+        "correctAnswer": "to study"
+      },
+      {
+        "id": "a2-021-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'subject'.",
+        "explanation": "The correct arrangement means 'subject' in Tagalog. from Spanish asignatura.",
+        "options": [
+          "ito",
+          "ay",
+          "asignatura"
+        ],
+        "correctAnswer": [
+          "asignatura",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-021-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'agham' mean in English?",
+        "explanation": "'agham' means science. native Tagalog word for science.",
+        "options": [
+          "notebook",
+          "library",
+          "science",
+          "mathematics"
+        ],
+        "correctAnswer": "science"
+      },
+      {
+        "id": "a2-021-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'mathematics': 'Ang _____ ay importante.'",
+        "explanation": "'matematika' means mathematics in Tagalog. from Spanish matematica.",
+        "correctAnswer": "matematika"
+      },
+      {
+        "id": "a2-021-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'notebook'",
+        "explanation": "'notebook' translates to 'kuwaderno' in Tagalog. from Spanish cuaderno.",
+        "correctAnswer": "kuwaderno"
+      },
+      {
+        "id": "a2-021-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'library'.",
+        "explanation": "The correct arrangement means 'library' in Tagalog. silid means room aklatan from aklat (book).",
+        "options": [
+          "silid",
+          "aklatan"
+        ],
+        "correctAnswer": [
+          "silid",
+          "aklatan"
+        ]
+      },
+      {
+        "id": "a2-021-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'tanong' mean in English?",
+        "explanation": "'tanong' means question. sagot means answer.",
+        "options": [
+          "question",
+          "attendance/class",
+          "dismissal time",
+          "answer"
+        ],
+        "correctAnswer": "question"
+      },
+      {
+        "id": "a2-021-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'answer': 'Ang _____ ay importante.'",
+        "explanation": "'sagot' means answer in Tagalog. tanong means question.",
+        "correctAnswer": "sagot"
+      },
+      {
+        "id": "a2-021-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'pasok'",
+        "explanation": "'pasok' translates to 'attendance/class' in English. walang pasok means no class.",
+        "correctAnswer": "attendance/class"
+      },
+      {
+        "id": "a2-021-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'dismissal time'.",
+        "explanation": "The correct arrangement means 'dismissal time' in Tagalog. oras ng uwian means time to go home.",
+        "options": [
+          "uwian",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "uwian",
+          "ay",
+          "ito"
+        ]
+      }
+    ]
+  }
+}

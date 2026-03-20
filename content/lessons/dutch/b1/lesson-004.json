@@ -58,6 +58,111 @@
         "options": ["Emma", "legt", "uit", "waarom", "zij", "geschikt", "is", "voor", "deze", "functie"],
         "correctAnswer": ["Emma", "legt", "uit", "waarom", "zij", "geschikt", "is", "voor", "deze", "functie"],
         "explanation": "'Emma legt uit waarom zij geschikt is voor deze functie.' — 'uitleggen' is a separable verb (legt...uit), 'geschikt' = suitable, 'functie' = position/role."
+      },
+      {
+        "id": "dutch-b1-004-ex-07",
+        "type": "multiple_choice",
+        "prompt": "What does 'zelfverzekerd' mean as used in the passage?",
+        "options": ["nervous", "confident/self-assured", "disappointed", "surprised"],
+        "correctAnswer": "confident/self-assured",
+        "explanation": "'Zelfverzekerd' = confident or self-assured. 'Na het gesprek voelt Emma zich zelfverzekerd' = After the interview Emma feels confident. 'Zelf' = self, 'verzekerd' = assured/certain."
+      },
+      {
+        "id": "dutch-b1-004-ex-08",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She asks about the possibilities for professional development.'",
+        "correctAnswer": "Zij vraagt naar de mogelijkheden voor professionele ontwikkeling.",
+        "explanation": "'Vragen naar' = to ask about. 'De mogelijkheden' = the possibilities/opportunities. 'Professionele ontwikkeling' = professional development. This is a smart question to ask in a Dutch job interview."
+      },
+      {
+        "id": "dutch-b1-004-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'De interviewer is _____ de indruk van haar antwoorden.' (The interviewer is impressed by her answers.)",
+        "correctAnswer": "onder",
+        "explanation": "'Onder de indruk zijn van' = to be impressed by. This is a fixed expression. 'De interviewer is onder de indruk van haar antwoorden' = The interviewer is impressed by her answers."
+      },
+      {
+        "id": "dutch-b1-004-ex-10",
+        "type": "multiple_choice",
+        "prompt": "What does 'sollicitatiegesprek' mean?",
+        "options": ["work meeting", "job interview", "salary negotiation", "performance review"],
+        "correctAnswer": "job interview",
+        "explanation": "'Het sollicitatiegesprek' = job interview. It combines 'sollicitatie' (job application) + 'gesprek' (conversation/talk). 'Ik heb morgen een sollicitatiegesprek' = I have a job interview tomorrow."
+      },
+      {
+        "id": "dutch-b1-004-ex-11",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Emma hopes to receive a positive answer soon.'",
+        "options": ["Emma", "hoopt", "snel", "een", "positief", "antwoord", "te", "ontvangen"],
+        "correctAnswer": ["Emma", "hoopt", "snel", "een", "positief", "antwoord", "te", "ontvangen"],
+        "explanation": "'Emma hoopt snel een positief antwoord te ontvangen.' — 'hopen te' + infinitive = to hope to. 'Snel' = soon, 'positief antwoord' = positive answer, 'ontvangen' = to receive."
+      },
+      {
+        "id": "dutch-b1-004-ex-12",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The interviewer asks various questions about her background.'",
+        "correctAnswer": "De interviewer stelt haar verschillende vragen over haar achtergrond.",
+        "explanation": "'Vragen stellen' = to ask questions. 'Verschillende' = various/different. 'Achtergrond' = background. 'Stellen' is used with 'vragen' (to pose questions) in formal Dutch."
+      },
+      {
+        "id": "dutch-b1-004-ex-13",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Emma heeft eerder bij twee andere bedrijven _____.' (Emma has previously worked at two other companies.)",
+        "correctAnswer": "gewerkt",
+        "explanation": "'Werken' = to work. Past participle: 'gewerkt'. 'Eerder' = previously/earlier. 'Heeft gewerkt' = has worked (perfect tense with 'hebben')."
+      },
+      {
+        "id": "dutch-b1-004-ex-14",
+        "type": "multiple_choice",
+        "prompt": "What does 'motivatie' mean in the context of the passage?",
+        "options": ["salary", "motivation", "experience", "qualification"],
+        "correctAnswer": "motivation",
+        "explanation": "'De motivatie' = motivation. 'De interviewer stelt vragen over haar achtergrond en motivatie' = The interviewer asks questions about her background and motivation. Key word in job interviews."
+      },
+      {
+        "id": "dutch-b1-004-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I enjoy challenges and learn new things quickly.'",
+        "options": ["Ik", "hou", "van", "uitdagingen", "en", "leer", "snel", "nieuwe", "dingen"],
+        "correctAnswer": ["Ik", "hou", "van", "uitdagingen", "en", "leer", "snel", "nieuwe", "dingen"],
+        "explanation": "'Ik hou van uitdagingen en leer snel nieuwe dingen.' — 'houden van' = to like/enjoy, 'uitdagingen' = challenges, 'snel leren' = to learn quickly. This is Emma's quote from the passage."
+      },
+      {
+        "id": "dutch-b1-004-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She has five years of work experience in the marketing sector.'",
+        "correctAnswer": "Zij heeft vijf jaar werkervaring in de marketingsector.",
+        "explanation": "'Werkervaring' = work experience. 'De marketingsector' = the marketing sector. 'Vijf jaar' = five years. This is a direct sentence from the passage."
+      },
+      {
+        "id": "dutch-b1-004-ex-17",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Zij noemt haar communicatieve vaardigheden als haar grootste _____.' (She mentions her communication skills as her greatest strength.)",
+        "correctAnswer": "kracht",
+        "explanation": "'De kracht' = strength. 'Haar grootste kracht' = her greatest strength. 'Noemen als' = to mention as / to name as. This is a key phrase from the passage."
+      },
+      {
+        "id": "dutch-b1-004-ex-18",
+        "type": "multiple_choice",
+        "prompt": "Where does Emma's job interview take place?",
+        "options": ["Amsterdam", "Utrecht", "Rotterdam", "Den Haag"],
+        "correctAnswer": "Rotterdam",
+        "explanation": "The passage states 'Emma is vandaag op sollicitatiegesprek bij een groot marketingbedrijf in Rotterdam' — Emma is today at a job interview at a large marketing company in Rotterdam."
+      },
+      {
+        "id": "dutch-b1-004-ex-19",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I am motivated and I like working in a team.'",
+        "correctAnswer": "Ik ben gemotiveerd en werk graag in teamverband.",
+        "explanation": "'Gemotiveerd' = motivated. 'Graag werken' = to like working. 'In teamverband' = in a team context. This is Emma's direct quote from the passage — a model answer for Dutch job interviews."
+      },
+      {
+        "id": "dutch-b1-004-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The interviewer is impressed by her answers.'",
+        "options": ["De", "interviewer", "is", "onder", "de", "indruk", "van", "haar", "antwoorden"],
+        "correctAnswer": ["De", "interviewer", "is", "onder", "de", "indruk", "van", "haar", "antwoorden"],
+        "explanation": "'De interviewer is onder de indruk van haar antwoorden.' — 'onder de indruk zijn van' = to be impressed by. 'Antwoorden' = answers. Fixed expression used in formal Dutch."
       }
     ]
   },

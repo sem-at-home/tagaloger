@@ -6,7 +6,24 @@
   "languageCode": "dutch",
   "title": "Numbers and Counting",
   "content": {
-    "introduction": "In this lesson you will learn Dutch numbers from 1 to 100. Dutch numbers follow a logical pattern, though numbers 13–19 and the tens have their own forms.",
+    "introduction": "In this lesson you will learn Dutch numbers from 1 to 100 and beyond. Dutch numbers follow a logical pattern, though numbers 13–19 and the tens have their own forms. You will also practise using numbers in real-life contexts such as prices, ages, and quantities.",
+    "vocabularyNotes": [
+      {
+        "word": "twintig",
+        "note": "The Dutch word for 20. Compound numbers from 21–99 are formed by saying the unit first, then 'en' (and), then the ten: 'eenentwintig' (21), 'tweeëntwintig' (22). This is the reverse of English.",
+        "relatedWords": ["dertig", "veertig", "vijftig", "zestig", "zeventig", "tachtig", "negentig"]
+      },
+      {
+        "word": "honderd",
+        "note": "The Dutch word for 100. To form hundreds: 'tweehonderd' (200), 'driehonderd' (300). For numbers like 150: 'honderdvijftig'. For 1000: 'duizend'. These are used in prices and large quantities.",
+        "relatedWords": ["duizend", "miljoen", "tweehonderd", "driehonderd"]
+      },
+      {
+        "word": "eerste",
+        "note": "The Dutch ordinal number for 'first'. Ordinals are formed by adding '-de' or '-ste' to the cardinal: tweede (2nd), derde (3rd), vierde (4th), vijfde (5th). Used for dates, rankings, and sequences.",
+        "relatedWords": ["tweede", "derde", "vierde", "vijfde", "tiende", "twintigste"]
+      }
+    ],
     "exercises": [
       {
         "id": "dutch-a2-003-ex-01",
@@ -45,6 +62,126 @@
         "options": ["Ik", "ben", "tweeëndertig", "jaar", "oud"],
         "correctAnswer": ["Ik", "ben", "tweeëndertig", "jaar", "oud"],
         "explanation": "'Ik ben tweeëndertig jaar oud.' — In Dutch, compound numbers like 32 are formed as 'twee-en-dertig' (two-and-thirty). 'Jaar oud' means 'years old'."
+      },
+      {
+        "id": "dutch-a2-003-ex-06",
+        "type": "multiple_choice",
+        "prompt": "How do you say '50' in Dutch?",
+        "options": ["vijftien", "vijftig", "veertig", "zestig"],
+        "correctAnswer": "vijftig",
+        "explanation": "'Vijftig' is 50. The tens in Dutch: twintig (20), dertig (30), veertig (40), vijftig (50), zestig (60), zeventig (70), tachtig (80), negentig (90)."
+      },
+      {
+        "id": "dutch-a2-003-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'De trein vertrekt om _____ (8) uur.' (The train departs at eight o'clock.)",
+        "correctAnswer": "acht",
+        "explanation": "'Acht' is the Dutch word for 8. 'De trein vertrekt om acht uur' means 'The train departs at eight o'clock'. 'Vertrekt' means departs."
+      },
+      {
+        "id": "dutch-a2-003-ex-08",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The book costs twelve euros.'",
+        "correctAnswer": "Het boek kost twaalf euro.",
+        "explanation": "'Twaalf' is 12. 'Kost' is the third-person singular of 'kosten' (to cost). Note: 'euro' does not change in the plural in Dutch — 'twaalf euro' not 'twaalf euros'."
+      },
+      {
+        "id": "dutch-a2-003-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What is 'drieënveertig' in numbers?",
+        "options": ["34", "43", "33", "44"],
+        "correctAnswer": "43",
+        "explanation": "'Drieënveertig' = 43. Dutch compound numbers say the unit first: 'drie' (3) + 'en' (and) + 'veertig' (40) = 43. This is the reverse of English 'forty-three'."
+      },
+      {
+        "id": "dutch-a2-003-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Er zijn _____ (100) mensen in de zaal.' (There are one hundred people in the hall.)",
+        "correctAnswer": "honderd",
+        "explanation": "'Honderd' is 100. 'Er zijn honderd mensen in de zaal' means 'There are one hundred people in the hall'. 'Zaal' means hall or room."
+      },
+      {
+        "id": "dutch-a2-003-ex-11",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She has four brothers and two sisters.'",
+        "options": ["Zij", "heeft", "vier", "broers", "en", "twee", "zussen"],
+        "correctAnswer": ["Zij", "heeft", "vier", "broers", "en", "twee", "zussen"],
+        "explanation": "'Zij heeft vier broers en twee zussen.' — 'Broers' means brothers, 'zussen' means sisters. 'Heeft' is the third-person singular of 'hebben' (to have)."
+      },
+      {
+        "id": "dutch-a2-003-ex-12",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'the first' (ordinal) in Dutch?",
+        "options": ["één", "eerste", "eenste", "eersten"],
+        "correctAnswer": "eerste",
+        "explanation": "'Eerste' means 'first' (ordinal). Dutch ordinals: eerste (1st), tweede (2nd), derde (3rd), vierde (4th), vijfde (5th). Most ordinals add '-de' to the cardinal number."
+      },
+      {
+        "id": "dutch-a2-003-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I live on the third floor.'",
+        "correctAnswer": "Ik woon op de derde verdieping.",
+        "explanation": "'Derde' means third (ordinal). 'Verdieping' means floor/storey. 'Op de derde verdieping' = on the third floor. Ordinals are used for floors, dates, and rankings."
+      },
+      {
+        "id": "dutch-a2-003-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Mijn telefoonnummer is _____ (06) - 12345678.' (My phone number is 06-12345678.)",
+        "correctAnswer": "nul zes",
+        "explanation": "'Nul zes' = 06. 'Nul' means zero. Dutch mobile numbers often start with '06'. Phone numbers are usually read digit by digit or in pairs."
+      },
+      {
+        "id": "dutch-a2-003-ex-15",
+        "type": "multiple_choice",
+        "prompt": "What is 'zesentachtig' in numbers?",
+        "options": ["68", "86", "76", "96"],
+        "correctAnswer": "86",
+        "explanation": "'Zesentachtig' = 86. 'Zes' (6) + 'en' (and) + 'tachtig' (80) = 86. Remember: in Dutch compound numbers, the unit comes first."
+      },
+      {
+        "id": "dutch-a2-003-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The shop opens at nine o'clock.'",
+        "options": ["De", "winkel", "opent", "om", "negen", "uur"],
+        "correctAnswer": ["De", "winkel", "opent", "om", "negen", "uur"],
+        "explanation": "'De winkel opent om negen uur.' — 'Winkel' means shop, 'opent' means opens, 'om' means at (for time), 'negen uur' means nine o'clock."
+      },
+      {
+        "id": "dutch-a2-003-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I need five kilos of potatoes.'",
+        "correctAnswer": "Ik heb vijf kilo aardappelen nodig.",
+        "explanation": "'Vijf' is 5, 'kilo' stays the same in Dutch, 'aardappelen' means potatoes. 'Nodig hebben' means to need. 'Ik heb ... nodig' = I need ..."
+      },
+      {
+        "id": "dutch-a2-003-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Het huis heeft _____ (6) kamers.' (The house has six rooms.)",
+        "correctAnswer": "zes",
+        "explanation": "'Zes' is the Dutch word for 6. 'Het huis heeft zes kamers' means 'The house has six rooms'. 'Kamers' is the plural of 'kamer' (room)."
+      },
+      {
+        "id": "dutch-a2-003-ex-19",
+        "type": "multiple_choice",
+        "prompt": "How do you say '1000' in Dutch?",
+        "options": ["honderd", "duizend", "miljoen", "tienduizend"],
+        "correctAnswer": "duizend",
+        "explanation": "'Duizend' means 1000. 'Tweeduizend' = 2000, 'vijfduizend' = 5000. 'Miljoen' means million. These large numbers are used for prices, populations, and distances."
+      },
+      {
+        "id": "dutch-a2-003-ex-20",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Today is the fifteenth of March.'",
+        "correctAnswer": "Vandaag is het de vijftiende maart.",
+        "explanation": "'Vijftiende' means fifteenth (ordinal of 15). Dutch dates use ordinals: 'de vijftiende maart' = the fifteenth of March. 'Vandaag' means today."
+      },
+      {
+        "id": "dutch-a2-003-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The ticket costs nine euros and fifty cents.'",
+        "options": ["Het", "kaartje", "kost", "negen", "euro", "en", "vijftig", "cent"],
+        "correctAnswer": ["Het", "kaartje", "kost", "negen", "euro", "en", "vijftig", "cent"],
+        "explanation": "'Het kaartje kost negen euro en vijftig cent.' — 'Kaartje' means ticket (diminutive), 'kost' means costs. Prices in Dutch: euros first, then 'en' (and), then cents."
       }
     ]
   }

@@ -1,0 +1,382 @@
+{
+  "id": "b2-lesson-031",
+  "tier": "B2",
+  "sequence": 31,
+  "type": "vocabulary",
+  "title": "Philosophy and Abstract Thought",
+  "content": {
+    "introduction": "This lesson covers B2-level philosophy and abstract thought in Tagalog. You will learn formal vocabulary used in professional, academic, and official contexts. Understanding these terms is essential for advanced communication in Filipino.",
+    "vocabularyNotes": [
+      {
+        "word": "pilosopiya",
+        "note": "Philosophy or the study of fundamental questions about existence, knowledge, values, and reason",
+        "relatedWords": [
+          "karunungan",
+          "kaisipan",
+          "pagninilay"
+        ]
+      },
+      {
+        "word": "katotohanan",
+        "note": "Truth or the quality of being in accordance with fact or reality in philosophical discourse",
+        "relatedWords": [
+          "totoo",
+          "katunayan",
+          "realidad"
+        ]
+      },
+      {
+        "word": "katarungan",
+        "note": "Justice or the principle of moral rightness and fairness in the treatment of all individuals",
+        "relatedWords": [
+          "hustisya",
+          "pagkakapantay",
+          "katwiran"
+        ]
+      },
+      {
+        "word": "kalayaan",
+        "note": "Freedom or liberty; the state of being free from oppression and able to act according to one's will",
+        "relatedWords": [
+          "laya",
+          "kasarinlan",
+          "independensiya"
+        ]
+      },
+      {
+        "word": "moralidad",
+        "note": "Morality or the principles concerning the distinction between right and wrong behavior in society",
+        "relatedWords": [
+          "etika",
+          "kabutihan",
+          "kagandahang-asal"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "b2-031-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'pilosopiya' mean in formal Tagalog?",
+        "options": [
+          "Justice",
+          "Philosophy",
+          "Freedom",
+          "Truth"
+        ],
+        "correctAnswer": "Philosophy",
+        "explanation": "'pilosopiya' — Philosophy or the study of fundamental questions about existence, knowledge, values, and reason"
+      },
+      {
+        "id": "b2-031-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'katotohanan' mean in formal Tagalog?",
+        "options": [
+          "Philosophy",
+          "Truth",
+          "Freedom",
+          "Justice"
+        ],
+        "correctAnswer": "Truth",
+        "explanation": "'katotohanan' — Truth or the quality of being in accordance with fact or reality in philosophical discourse"
+      },
+      {
+        "id": "b2-031-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'katarungan' mean in formal Tagalog?",
+        "options": [
+          "Justice",
+          "Philosophy",
+          "Freedom",
+          "Truth"
+        ],
+        "correctAnswer": "Justice",
+        "explanation": "'katarungan' — Justice or the principle of moral rightness and fairness in the treatment of all individuals"
+      },
+      {
+        "id": "b2-031-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'kalayaan' mean in formal Tagalog?",
+        "options": [
+          "Truth",
+          "Philosophy",
+          "Justice",
+          "Freedom"
+        ],
+        "correctAnswer": "Freedom",
+        "explanation": "'kalayaan' — Freedom or liberty; the state of being free from oppression and able to act according to one's will"
+      },
+      {
+        "id": "b2-031-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'moralidad' mean in formal Tagalog?",
+        "options": [
+          "Philosophy",
+          "Truth",
+          "Justice",
+          "Morality"
+        ],
+        "correctAnswer": "Morality",
+        "explanation": "'moralidad' — Morality or the principles concerning the distinction between right and wrong behavior in society"
+      },
+      {
+        "id": "b2-031-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay nagtuturo sa atin na mag-isip nang malalim tungkol sa buhay.' (Philosophy teaches us to think deeply about life.)",
+        "correctAnswer": "pilosopiya",
+        "explanation": "'pilosopiya' — Philosophy or the study of fundamental questions about existence, knowledge, val. The complete sentence is: 'Ang pilosopiya ay nagtuturo sa atin na mag-isip nang malalim tungkol sa buhay.'"
+      },
+      {
+        "id": "b2-031-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay hindi palaging madaling tanggapin ng tao.' (The truth is not always easy for people to accept.)",
+        "correctAnswer": "katotohanan",
+        "explanation": "'katotohanan' — Truth or the quality of being in accordance with fact or reality in philosophica. The complete sentence is: 'Ang katotohanan ay hindi palaging madaling tanggapin ng tao.'"
+      },
+      {
+        "id": "b2-031-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay dapat na pantay-pantay para sa lahat ng mamamayan.' (Justice should be equal for all citizens.)",
+        "correctAnswer": "katarungan",
+        "explanation": "'katarungan' — Justice or the principle of moral rightness and fairness in the treatment of all. The complete sentence is: 'Ang katarungan ay dapat na pantay-pantay para sa lahat ng mamamayan.'"
+      },
+      {
+        "id": "b2-031-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ng isang tao ay nagtatapos kung saan nagsisimula ang _____ ng iba.' (One person's freedom ends where another's freedom begins.)",
+        "correctAnswer": "kalayaan",
+        "explanation": "'kalayaan' — Freedom or liberty; the state of being free from oppression and able to act acco. The complete sentence is: 'Ang kalayaan ng isang tao ay nagtatapos kung saan nagsisimula ang kalayaan ng iba.'"
+      },
+      {
+        "id": "b2-031-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay batayan ng mabuting pamumuhay sa lipunan.' (Morality is the foundation of good living in society.)",
+        "correctAnswer": "moralidad",
+        "explanation": "'moralidad' — Morality or the principles concerning the distinction between right and wrong be. The complete sentence is: 'Ang moralidad ay batayan ng mabuting pamumuhay sa lipunan.'"
+      },
+      {
+        "id": "b2-031-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pilosopiya ay nagtuturo sa atin na mag-isip nang malalim tungkol sa buhay.'",
+        "correctAnswer": "Philosophy teaches us to think deeply about life.",
+        "explanation": "Translation: 'Ang pilosopiya ay nagtuturo sa atin na mag-isip nang malalim tungkol sa buhay.' means 'Philosophy teaches us to think deeply about life.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-031-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang katotohanan ay hindi palaging madaling tanggapin ng tao.'",
+        "correctAnswer": "The truth is not always easy for people to accept.",
+        "explanation": "Translation: 'Ang katotohanan ay hindi palaging madaling tanggapin ng tao.' means 'The truth is not always easy for people to accept.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-031-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang katarungan ay dapat na pantay-pantay para sa lahat ng mamamayan.'",
+        "correctAnswer": "Justice should be equal for all citizens.",
+        "explanation": "Translation: 'Ang katarungan ay dapat na pantay-pantay para sa lahat ng mamamayan.' means 'Justice should be equal for all citizens.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-031-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang kalayaan ng isang tao ay nagtatapos kung saan nagsisimula ang kalayaan ng iba.'",
+        "correctAnswer": "One person's freedom ends where another's freedom begins.",
+        "explanation": "Translation: 'Ang kalayaan ng isang tao ay nagtatapos kung saan nagsisimula ang kalayaan ng iba.' means 'One person's freedom ends where another's freedom begins.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-031-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang moralidad ay batayan ng mabuting pamumuhay sa lipunan.'",
+        "correctAnswer": "Morality is the foundation of good living in society.",
+        "explanation": "Translation: 'Ang moralidad ay batayan ng mabuting pamumuhay sa lipunan.' means 'Morality is the foundation of good living in society.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-031-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Philosophy teaches us to think deeply about life.'",
+        "options": [
+          "ay",
+          "mag-isip",
+          "buhay",
+          "atin",
+          "pilosopiya",
+          "sa",
+          "na",
+          "nagtuturo",
+          "Ang",
+          "sa",
+          "malalim",
+          "tungkol",
+          "nang"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "pilosopiya",
+          "ay",
+          "nagtuturo",
+          "sa",
+          "atin",
+          "na",
+          "mag-isip",
+          "nang",
+          "malalim",
+          "tungkol",
+          "sa",
+          "buhay"
+        ],
+        "explanation": "The correct sentence is: 'Ang pilosopiya ay nagtuturo sa atin na mag-isip nang malalim tungkol sa buhay.' — Philosophy teaches us to think deeply about life.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-031-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The truth is not always easy for people to accept.'",
+        "options": [
+          "tao",
+          "tanggapin",
+          "ay",
+          "ng",
+          "madaling",
+          "hindi",
+          "katotohanan",
+          "palaging",
+          "Ang"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "katotohanan",
+          "ay",
+          "hindi",
+          "palaging",
+          "madaling",
+          "tanggapin",
+          "ng",
+          "tao"
+        ],
+        "explanation": "The correct sentence is: 'Ang katotohanan ay hindi palaging madaling tanggapin ng tao.' — The truth is not always easy for people to accept.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-031-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Justice should be equal for all citizens.'",
+        "options": [
+          "dapat",
+          "sa",
+          "ay",
+          "katarungan",
+          "mamamayan",
+          "para",
+          "lahat",
+          "na",
+          "ng",
+          "pantay-pantay",
+          "Ang"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "katarungan",
+          "ay",
+          "dapat",
+          "na",
+          "pantay-pantay",
+          "para",
+          "sa",
+          "lahat",
+          "ng",
+          "mamamayan"
+        ],
+        "explanation": "The correct sentence is: 'Ang katarungan ay dapat na pantay-pantay para sa lahat ng mamamayan.' — Justice should be equal for all citizens.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-031-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'One person's freedom ends where another's freedom begins.'",
+        "options": [
+          "ang",
+          "iba",
+          "ng",
+          "nagtatapos",
+          "Ang",
+          "saan",
+          "ay",
+          "nagsisimula",
+          "isang",
+          "kalayaan",
+          "kung",
+          "ng",
+          "tao",
+          "kalayaan"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "kalayaan",
+          "ng",
+          "isang",
+          "tao",
+          "ay",
+          "nagtatapos",
+          "kung",
+          "saan",
+          "nagsisimula",
+          "ang",
+          "kalayaan",
+          "ng",
+          "iba"
+        ],
+        "explanation": "The correct sentence is: 'Ang kalayaan ng isang tao ay nagtatapos kung saan nagsisimula ang kalayaan ng iba.' — One person's freedom ends where another's freedom begins.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-031-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Morality is the foundation of good living in society.'",
+        "options": [
+          "ay",
+          "pamumuhay",
+          "ng",
+          "moralidad",
+          "batayan",
+          "mabuting",
+          "lipunan",
+          "sa",
+          "Ang"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "moralidad",
+          "ay",
+          "batayan",
+          "ng",
+          "mabuting",
+          "pamumuhay",
+          "sa",
+          "lipunan"
+        ],
+        "explanation": "The correct sentence is: 'Ang moralidad ay batayan ng mabuting pamumuhay sa lipunan.' — Morality is the foundation of good living in society.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-031-ex-21",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'katarungan'?",
+        "options": [
+          "katotohanan",
+          "pilosopiya",
+          "hustisya",
+          "kalayaan"
+        ],
+        "correctAnswer": "hustisya",
+        "explanation": "'hustisya' is related to 'katarungan'. Justice or the principle of moral rightness and fairness in . Related words include: hustisya, pagkakapantay, katwiran."
+      },
+      {
+        "id": "b2-031-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'kalayaan'?",
+        "options": [
+          "pilosopiya",
+          "katarungan",
+          "laya",
+          "katotohanan"
+        ],
+        "correctAnswer": "laya",
+        "explanation": "'laya' is related to 'kalayaan'. Freedom or liberty; the state of being free from oppression . Related words include: laya, kasarinlan, independensiya."
+      }
+    ]
+  }
+}

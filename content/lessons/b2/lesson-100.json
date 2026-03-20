@@ -1,0 +1,307 @@
+{
+  "id": "b2-lesson-100",
+  "tier": "B2",
+  "sequence": 100,
+  "type": "grammar",
+  "title": "Infinitive and Gerund Constructions",
+  "content": {
+    "introduction": "This lesson covers infinitive and gerund constructions in formal Tagalog. Understanding this grammar pattern is essential for constructing complex sentences in academic, professional, and literary contexts at the B2 level.",
+    "exercises": [
+      {
+        "id": "b2-100-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Ang magturo ay isang marangal na propesyon.'?",
+        "options": [
+          "To teach is a noble profession.",
+          "To teach is a noble profession incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "To teach is a noble profession.",
+        "explanation": "'Ang magturo ay isang marangal na propesyon.' correctly translates to 'To teach is a noble profession.'. This demonstrates the infinitive and gerund constructions pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-100-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Ang pagsasagawa ng pananaliksik ay nangangailangan ng tiyaga.'?",
+        "options": [
+          "Conducting research requires patience.",
+          "Conducting research requires patience incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "Conducting research requires patience.",
+        "explanation": "'Ang pagsasagawa ng pananaliksik ay nangangailangan ng tiyaga.' correctly translates to 'Conducting research requires patience.'. This demonstrates the infinitive and gerund constructions pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-100-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Nais ng pamahalaan na mapabuti ang serbisyo publiko.'?",
+        "options": [
+          "The government wants to improve public services.",
+          "The government wants to improve public services incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "The government wants to improve public services.",
+        "explanation": "'Nais ng pamahalaan na mapabuti ang serbisyo publiko.' correctly translates to 'The government wants to improve public services.'. This demonstrates the infinitive and gerund constructions pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-100-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Ang pagbabago ng klima ay nangangailangan ng agarang aksyon.'?",
+        "options": [
+          "Climate change requires immediate action.",
+          "Climate change requires immediate action incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "Climate change requires immediate action.",
+        "explanation": "'Ang pagbabago ng klima ay nangangailangan ng agarang aksyon.' correctly translates to 'Climate change requires immediate action.'. This demonstrates the infinitive and gerund constructions pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-100-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Mahirap ang magpatupad ng reporma nang walang suporta.'?",
+        "options": [
+          "Implementing reform without support is difficult.",
+          "Implementing reform without support is difficult incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "Implementing reform without support is difficult.",
+        "explanation": "'Mahirap ang magpatupad ng reporma nang walang suporta.' correctly translates to 'Implementing reform without support is difficult.'. This demonstrates the infinitive and gerund constructions pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-100-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: '_____ magturo ay isang marangal na propesyon.' (To teach is a noble profession.)",
+        "correctAnswer": "Ang",
+        "explanation": "The missing word is 'Ang'. The complete sentence 'Ang magturo ay isang marangal na propesyon.' means 'To teach is a noble profession.'. This illustrates infinitive and gerund constructions."
+      },
+      {
+        "id": "b2-100-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ang _____ ng pananaliksik ay nangangailangan ng tiyaga.' (Conducting research requires patience.)",
+        "correctAnswer": "pagsasagawa",
+        "explanation": "The missing word is 'pagsasagawa'. The complete sentence 'Ang pagsasagawa ng pananaliksik ay nangangailangan ng tiyaga.' means 'Conducting research requires patience.'. This illustrates infinitive and gerund constructions."
+      },
+      {
+        "id": "b2-100-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Nais ng _____ na mapabuti ang serbisyo publiko.' (The government wants to improve public services.)",
+        "correctAnswer": "pamahalaan",
+        "explanation": "The missing word is 'pamahalaan'. The complete sentence 'Nais ng pamahalaan na mapabuti ang serbisyo publiko.' means 'The government wants to improve public services.'. This illustrates infinitive and gerund constructions."
+      },
+      {
+        "id": "b2-100-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ang pagbabago ng _____ ay nangangailangan ng agarang aksyon.' (Climate change requires immediate action.)",
+        "correctAnswer": "klima",
+        "explanation": "The missing word is 'klima'. The complete sentence 'Ang pagbabago ng klima ay nangangailangan ng agarang aksyon.' means 'Climate change requires immediate action.'. This illustrates infinitive and gerund constructions."
+      },
+      {
+        "id": "b2-100-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Mahirap ang magpatupad ng _____ nang walang suporta.' (Implementing reform without support is difficult.)",
+        "correctAnswer": "reporma",
+        "explanation": "The missing word is 'reporma'. The complete sentence 'Mahirap ang magpatupad ng reporma nang walang suporta.' means 'Implementing reform without support is difficult.'. This illustrates infinitive and gerund constructions."
+      },
+      {
+        "id": "b2-100-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Ang magturo ay isang marangal _____ propesyon.' (To teach is a noble profession.)",
+        "correctAnswer": "na",
+        "explanation": "The missing word is 'na'. The complete sentence 'Ang magturo ay isang marangal na propesyon.' means 'To teach is a noble profession.'. This illustrates infinitive and gerund constructions."
+      },
+      {
+        "id": "b2-100-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang magturo ay isang marangal na propesyon.'",
+        "correctAnswer": "To teach is a noble profession.",
+        "explanation": "'Ang magturo ay isang marangal na propesyon.' means 'To teach is a noble profession.'. This sentence demonstrates infinitive and gerund constructions in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-100-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pagsasagawa ng pananaliksik ay nangangailangan ng tiyaga.'",
+        "correctAnswer": "Conducting research requires patience.",
+        "explanation": "'Ang pagsasagawa ng pananaliksik ay nangangailangan ng tiyaga.' means 'Conducting research requires patience.'. This sentence demonstrates infinitive and gerund constructions in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-100-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Nais ng pamahalaan na mapabuti ang serbisyo publiko.'",
+        "correctAnswer": "The government wants to improve public services.",
+        "explanation": "'Nais ng pamahalaan na mapabuti ang serbisyo publiko.' means 'The government wants to improve public services.'. This sentence demonstrates infinitive and gerund constructions in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-100-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pagbabago ng klima ay nangangailangan ng agarang aksyon.'",
+        "correctAnswer": "Climate change requires immediate action.",
+        "explanation": "'Ang pagbabago ng klima ay nangangailangan ng agarang aksyon.' means 'Climate change requires immediate action.'. This sentence demonstrates infinitive and gerund constructions in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-100-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Mahirap ang magpatupad ng reporma nang walang suporta.'",
+        "correctAnswer": "Implementing reform without support is difficult.",
+        "explanation": "'Mahirap ang magpatupad ng reporma nang walang suporta.' means 'Implementing reform without support is difficult.'. This sentence demonstrates infinitive and gerund constructions in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-100-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'To teach is a noble profession.'",
+        "options": [
+          "marangal",
+          "na",
+          "ay",
+          "propesyon",
+          "magturo",
+          "Ang",
+          "isang"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "magturo",
+          "ay",
+          "isang",
+          "marangal",
+          "na",
+          "propesyon"
+        ],
+        "explanation": "The correct sentence is: 'Ang magturo ay isang marangal na propesyon.' — 'To teach is a noble profession.'. This demonstrates infinitive and gerund constructions in Tagalog."
+      },
+      {
+        "id": "b2-100-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Conducting research requires patience.'",
+        "options": [
+          "ay",
+          "Ang",
+          "pagsasagawa",
+          "pananaliksik",
+          "tiyaga",
+          "ng",
+          "ng",
+          "nangangailangan"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "pagsasagawa",
+          "ng",
+          "pananaliksik",
+          "ay",
+          "nangangailangan",
+          "ng",
+          "tiyaga"
+        ],
+        "explanation": "The correct sentence is: 'Ang pagsasagawa ng pananaliksik ay nangangailangan ng tiyaga.' — 'Conducting research requires patience.'. This demonstrates infinitive and gerund constructions in Tagalog."
+      },
+      {
+        "id": "b2-100-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The government wants to improve public services.'",
+        "options": [
+          "serbisyo",
+          "Nais",
+          "ang",
+          "publiko",
+          "na",
+          "pamahalaan",
+          "mapabuti",
+          "ng"
+        ],
+        "correctAnswer": [
+          "Nais",
+          "ng",
+          "pamahalaan",
+          "na",
+          "mapabuti",
+          "ang",
+          "serbisyo",
+          "publiko"
+        ],
+        "explanation": "The correct sentence is: 'Nais ng pamahalaan na mapabuti ang serbisyo publiko.' — 'The government wants to improve public services.'. This demonstrates infinitive and gerund constructions in Tagalog."
+      },
+      {
+        "id": "b2-100-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Climate change requires immediate action.'",
+        "options": [
+          "pagbabago",
+          "nangangailangan",
+          "ng",
+          "agarang",
+          "ng",
+          "klima",
+          "ay",
+          "Ang",
+          "aksyon"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "pagbabago",
+          "ng",
+          "klima",
+          "ay",
+          "nangangailangan",
+          "ng",
+          "agarang",
+          "aksyon"
+        ],
+        "explanation": "The correct sentence is: 'Ang pagbabago ng klima ay nangangailangan ng agarang aksyon.' — 'Climate change requires immediate action.'. This demonstrates infinitive and gerund constructions in Tagalog."
+      },
+      {
+        "id": "b2-100-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Implementing reform without support is difficult.'",
+        "options": [
+          "nang",
+          "walang",
+          "reporma",
+          "ang",
+          "ng",
+          "magpatupad",
+          "suporta",
+          "Mahirap"
+        ],
+        "correctAnswer": [
+          "Mahirap",
+          "ang",
+          "magpatupad",
+          "ng",
+          "reporma",
+          "nang",
+          "walang",
+          "suporta"
+        ],
+        "explanation": "The correct sentence is: 'Mahirap ang magpatupad ng reporma nang walang suporta.' — 'Implementing reform without support is difficult.'. This demonstrates infinitive and gerund constructions in Tagalog."
+      },
+      {
+        "id": "b2-100-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following best describes infinitive and gerund constructions?",
+        "options": [
+          "Tagalog uses the contemplated aspect of verbs as infinitives...",
+          "A type of Filipino food",
+          "A traditional dance form",
+          "A geographical feature"
+        ],
+        "correctAnswer": "Tagalog uses the contemplated aspect of verbs as infinitives...",
+        "explanation": "Infinitive and Gerund Constructions — Tagalog uses the contemplated aspect of verbs as infinitives (e.g., 'magsulat' — to write) and the o. This is a key grammar concept at the B2 level."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Tagalog uses the contemplated aspect of verbs as infinitives (e.g., 'magsulat' — to write) and the ongoing aspect with 'pag-' prefix as gerunds (e.g., 'pagsusulat' — writing). These forms are essential in formal writing for creating noun phrases from verbs. The 'pag-' nominalization is particularly important in academic discourse for discussing processes and activities abstractly.",
+    "examples": [
+      "Ang magsulat ay isang mahalagang kasanayan. (To write is an important skill.)",
+      "Ang pagsusulat ay nangangailangan ng pagsasanay. (Writing requires practice.)",
+      "Nais niyang matuto ng bagong wika. (She wants to learn a new language.)",
+      "Ang pagbabasa ay nagpapayaman ng kaalaman. (Reading enriches knowledge.)",
+      "Mahirap ang mag-aral ng abogasya. (Studying law is difficult.)"
+    ]
+  }
+}

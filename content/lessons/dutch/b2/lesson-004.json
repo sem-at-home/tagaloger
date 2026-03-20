@@ -19,7 +19,7 @@
           "Traditional media is more reliable than online news"
         ],
         "correctAnswer": "Social media algorithms threaten the quality of public debate",
-        "explanation": "The passage argues that social media algorithms create filter bubbles that fragment public debate and undermine the shared informational foundation necessary for democracy. This is the central thesis of the opinion piece."
+        "explanation": "The passage argues that social media algorithms create filter bubbles that fragment public debate and undermine the shared informational foundation necessary for democracy."
       },
       {
         "id": "dutch-b2-004-ex-02",
@@ -32,21 +32,21 @@
           "a bubble in the financial market"
         ],
         "correctAnswer": "a personalised information environment that excludes opposing views",
-        "explanation": "'Een filterbubbel' (filter bubble) refers to the phenomenon where algorithms show users only content that aligns with their existing views, creating an echo chamber that excludes alternative perspectives."
+        "explanation": "'Een filterbubbel' (filter bubble) refers to the phenomenon where algorithms show users only content that aligns with their existing views, creating an echo chamber."
       },
       {
         "id": "dutch-b2-004-ex-03",
         "type": "translation",
         "prompt": "Translate from the passage: 'Het publieke debat veronderstelt een gedeelde informatieruimte.'",
         "correctAnswer": "Public debate presupposes a shared information space.",
-        "explanation": "'Veronderstelt' = presupposes/assumes. 'Gedeelde' = shared. 'Informatieruimte' = information space. This is a key philosophical claim in the argument about democracy and media."
+        "explanation": "'Veronderstelt' = presupposes/assumes. 'Gedeelde' = shared. 'Informatieruimte' = information space. This is a key philosophical claim in the argument."
       },
       {
         "id": "dutch-b2-004-ex-04",
         "type": "fill_in_blank",
         "prompt": "According to the passage, what do algorithms optimise for? (Hint: 'betrokkenheid')",
         "correctAnswer": "engagement / betrokkenheid",
-        "explanation": "'Betrokkenheid' = engagement. The passage states that algorithms are designed to maximise engagement, which leads them to promote emotionally charged and polarising content rather than balanced information."
+        "explanation": "'Betrokkenheid' = engagement. The passage states that algorithms are designed to maximise engagement, promoting emotionally charged content rather than balanced information."
       },
       {
         "id": "dutch-b2-004-ex-05",
@@ -59,7 +59,7 @@
           "Educating children about media literacy only"
         ],
         "correctAnswer": "Regulating algorithms through democratic oversight",
-        "explanation": "The author argues for 'democratische regulering van algoritmen' — democratic regulation of algorithms. The author does not call for a ban but for transparent, accountable governance of how algorithms shape information flows."
+        "explanation": "The author argues for 'democratische regulering van algoritmen' — democratic regulation of algorithms. The author calls for transparent, accountable governance of how algorithms shape information flows."
       },
       {
         "id": "dutch-b2-004-ex-06",
@@ -74,7 +74,7 @@
         "type": "translation",
         "prompt": "Translate to Dutch: 'The author argues that transparency is essential for a healthy democracy.'",
         "correctAnswer": "De auteur betoogt dat transparantie essentieel is voor een gezonde democratie.",
-        "explanation": "'Betogen' = to argue/contend (formal). 'Transparantie' = transparency. 'Essentieel' = essential. 'Gezonde democratie' = healthy democracy. 'Betogen' is more formal than 'zeggen' and typical of academic/journalistic writing."
+        "explanation": "'Betogen' = to argue/contend (formal). 'Transparantie' = transparency. 'Essentieel' = essential. 'Gezonde democratie' = healthy democracy."
       },
       {
         "id": "dutch-b2-004-ex-08",
@@ -87,7 +87,117 @@
           "A personal anecdote"
         ],
         "correctAnswer": "A rhetorical question to challenge the reader",
-        "explanation": "This is a rhetorical question (retorische vraag) — a question asked for effect, not expecting a literal answer. The implied answer is 'no', challenging the reader to agree that such a situation is unacceptable."
+        "explanation": "This is a rhetorical question (retorische vraag) — a question asked for effect, not expecting a literal answer. The implied answer is 'no', challenging the reader to agree."
+      },
+      {
+        "id": "dutch-b2-004-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the word from the passage: 'Democratie vereist niet alleen vrije meningsuiting, maar ook de _____ om naar andersdenkenden te luisteren.' (Democracy requires not only free speech, but also the _____ to listen to dissenters.)",
+        "correctAnswer": "bereidheid",
+        "explanation": "'Bereidheid' = willingness/readiness. 'Andersdenkenden' = dissenters/those who think differently. The passage argues that democracy needs both free speech and willingness to engage with opposing views."
+      },
+      {
+        "id": "dutch-b2-004-ex-10",
+        "type": "multiple_choice",
+        "prompt": "What does 'een gemeenschappelijke basis van feiten' mean?",
+        "options": [
+          "a common database",
+          "a shared foundation of facts",
+          "a community centre",
+          "a basic fact-checking service"
+        ],
+        "correctAnswer": "a shared foundation of facts",
+        "explanation": "'Gemeenschappelijk' = shared/common. 'Basis' = foundation/basis. 'Feiten' = facts. The passage argues that democracy requires a shared factual foundation for meaningful debate."
+      },
+      {
+        "id": "dutch-b2-004-ex-11",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Filter bubbles prevent citizens from encountering diverse perspectives.'",
+        "correctAnswer": "Filterbubbels voorkomen dat burgers diverse perspectieven tegenkomen.",
+        "explanation": "'Voorkomen dat' = to prevent that. 'Tegenkomen' = to encounter. 'Diverse perspectieven' = diverse perspectives. 'Voorkomen dat' takes a subordinate clause with the verb at the end."
+      },
+      {
+        "id": "dutch-b2-004-ex-12",
+        "type": "multiple_choice",
+        "prompt": "What does 'standpunten die onze eigen overtuigingen bevestigen' mean?",
+        "options": [
+          "viewpoints that challenge our beliefs",
+          "viewpoints that confirm our own convictions",
+          "viewpoints that are scientifically proven",
+          "viewpoints that are politically neutral"
+        ],
+        "correctAnswer": "viewpoints that confirm our own convictions",
+        "explanation": "'Standpunten' = viewpoints. 'Overtuigingen' = convictions/beliefs. 'Bevestigen' = to confirm. This describes the echo chamber effect of filter bubbles."
+      },
+      {
+        "id": "dutch-b2-004-ex-13",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'De _____ is de zogenaamde filterbubbel.' (The _____ is the so-called filter bubble.) — hint: consequence/result",
+        "correctAnswer": "gevolg",
+        "explanation": "'Het gevolg' = the consequence/result. 'Zogenaamd' = so-called. The passage identifies the filter bubble as the consequence of algorithm-driven content curation."
+      },
+      {
+        "id": "dutch-b2-004-ex-14",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Meaningful dialogue becomes increasingly difficult when the shared space fragments.'",
+        "options": ["Zinvolle", "dialoog", "wordt", "steeds", "moeilijker", "wanneer", "de", "gedeelde", "ruimte", "fragmenteert"],
+        "correctAnswer": ["Zinvolle", "dialoog", "wordt", "steeds", "moeilijker", "wanneer", "de", "gedeelde", "ruimte", "fragmenteert"],
+        "explanation": "'Zinvolle dialoog' = meaningful dialogue. 'Steeds moeilijker' = increasingly difficult. 'Fragmenteert' = fragments. 'Wanneer' introduces a subordinate clause."
+      },
+      {
+        "id": "dutch-b2-004-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The rise of social media has fundamentally changed how we consume information.'",
+        "correctAnswer": "De opkomst van sociale media heeft de manier waarop wij informatie consumeren fundamenteel veranderd.",
+        "explanation": "'De opkomst' = the rise. 'De manier waarop' = the way in which. 'Consumeren' = to consume. 'Fundamenteel veranderd' = fundamentally changed. This is the opening claim of the passage."
+      },
+      {
+        "id": "dutch-b2-004-ex-16",
+        "type": "multiple_choice",
+        "prompt": "What does 'publieke verantwoording' mean in the context of the passage?",
+        "options": [
+          "public responsibility",
+          "public accountability",
+          "public relations",
+          "public opinion"
+        ],
+        "correctAnswer": "public accountability",
+        "explanation": "'Publieke verantwoording' = public accountability — the obligation to account for actions to the public. The author demands that platforms be publicly accountable for the societal effects of their algorithms."
+      },
+      {
+        "id": "dutch-b2-004-ex-17",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Algoritmen bepalen steeds vaker welke _____ wij te zien krijgen.' (Algorithms increasingly determine which _____ we get to see.)",
+        "correctAnswer": "berichten",
+        "explanation": "'Berichten' = messages/posts/news items. 'Bepalen' = to determine. 'Steeds vaker' = increasingly often. 'Te zien krijgen' = to get to see. This describes algorithmic content curation."
+      },
+      {
+        "id": "dutch-b2-004-ex-18",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The solution lies not in banning platforms, but in democratic regulation.'",
+        "correctAnswer": "De oplossing ligt niet in het verbieden van platforms, maar in democratische regulering.",
+        "explanation": "'De oplossing ligt in' = the solution lies in. 'Verbieden' = to ban. 'Democratische regulering' = democratic regulation. The 'niet...maar' construction contrasts two approaches."
+      },
+      {
+        "id": "dutch-b2-004-ex-19",
+        "type": "multiple_choice",
+        "prompt": "What does 'de maatschappelijke gevolgen van hun werking' mean?",
+        "options": [
+          "the social consequences of their operation",
+          "the economic benefits of their work",
+          "the technical specifications of their design",
+          "the legal implications of their existence"
+        ],
+        "correctAnswer": "the social consequences of their operation",
+        "explanation": "'Maatschappelijke gevolgen' = social/societal consequences. 'Werking' = operation/functioning. The passage demands accountability for the societal impact of algorithms."
+      },
+      {
+        "id": "dutch-b2-004-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Democracy requires not only free speech but also the willingness to listen.'",
+        "options": ["Democratie", "vereist", "niet", "alleen", "vrije", "meningsuiting", "maar", "ook", "de", "bereidheid", "om", "te", "luisteren"],
+        "correctAnswer": ["Democratie", "vereist", "niet", "alleen", "vrije", "meningsuiting", "maar", "ook", "de", "bereidheid", "om", "te", "luisteren"],
+        "explanation": "'Niet alleen...maar ook' = not only...but also. 'Vrije meningsuiting' = free speech. 'Bereidheid om te luisteren' = willingness to listen. This is a core argument of the passage."
       }
     ]
   },

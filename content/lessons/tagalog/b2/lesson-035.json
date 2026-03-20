@@ -1,0 +1,376 @@
+{
+  "id": "b2-lesson-035",
+  "tier": "B2",
+  "sequence": 35,
+  "type": "vocabulary",
+  "title": "Literary Criticism Vocabulary",
+  "content": {
+    "introduction": "This lesson covers B2-level literary criticism vocabulary in Tagalog. You will learn formal vocabulary used in professional, academic, and official contexts. Understanding these terms is essential for advanced communication in Filipino.",
+    "vocabularyNotes": [
+      {
+        "word": "panitikan",
+        "note": "Literature or the body of written works including poetry, prose, and drama in a particular language",
+        "relatedWords": [
+          "literatura",
+          "akda",
+          "sulatin"
+        ]
+      },
+      {
+        "word": "talinghaga",
+        "note": "Metaphor or figurative language used in literary works to create vivid imagery and deeper meaning",
+        "relatedWords": [
+          "metapora",
+          "paghahambing",
+          "simbolismo"
+        ]
+      },
+      {
+        "word": "paksain",
+        "note": "Theme or the central subject matter explored in a literary work through characters and plot",
+        "relatedWords": [
+          "tema",
+          "paksa",
+          "nilalaman"
+        ]
+      },
+      {
+        "word": "manunulat",
+        "note": "Writer or author who creates literary works such as novels, poems, essays, and short stories",
+        "relatedWords": [
+          "may-akda",
+          "makata",
+          "nobelista"
+        ]
+      },
+      {
+        "word": "kritisismo",
+        "note": "Criticism or the analysis and evaluation of literary works based on aesthetic and intellectual standards",
+        "relatedWords": [
+          "pagsusuri",
+          "pagtatasa",
+          "rebyu"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "b2-035-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'panitikan' mean in formal Tagalog?",
+        "options": [
+          "Metaphor",
+          "Writer",
+          "Literature",
+          "Theme"
+        ],
+        "correctAnswer": "Literature",
+        "explanation": "'panitikan' — Literature or the body of written works including poetry, prose, and drama in a particular language"
+      },
+      {
+        "id": "b2-035-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'talinghaga' mean in formal Tagalog?",
+        "options": [
+          "Metaphor",
+          "Writer",
+          "Literature",
+          "Theme"
+        ],
+        "correctAnswer": "Metaphor",
+        "explanation": "'talinghaga' — Metaphor or figurative language used in literary works to create vivid imagery and deeper meaning"
+      },
+      {
+        "id": "b2-035-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'paksain' mean in formal Tagalog?",
+        "options": [
+          "Metaphor",
+          "Literature",
+          "Writer",
+          "Theme"
+        ],
+        "correctAnswer": "Theme",
+        "explanation": "'paksain' — Theme or the central subject matter explored in a literary work through characters and plot"
+      },
+      {
+        "id": "b2-035-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'manunulat' mean in formal Tagalog?",
+        "options": [
+          "Theme",
+          "Literature",
+          "Writer",
+          "Metaphor"
+        ],
+        "correctAnswer": "Writer",
+        "explanation": "'manunulat' — Writer or author who creates literary works such as novels, poems, essays, and short stories"
+      },
+      {
+        "id": "b2-035-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'kritisismo' mean in formal Tagalog?",
+        "options": [
+          "Metaphor",
+          "Theme",
+          "Literature",
+          "Criticism"
+        ],
+        "correctAnswer": "Criticism",
+        "explanation": "'kritisismo' — Criticism or the analysis and evaluation of literary works based on aesthetic and intellectual standards"
+      },
+      {
+        "id": "b2-035-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____g Filipino ay mayaman sa mga talinghaga at simbolismo.' (Filipino literature is rich in metaphors and symbolism.)",
+        "correctAnswer": "panitikan",
+        "explanation": "'panitikan' — Literature or the body of written works including poetry, prose, and drama in a . The complete sentence is: 'Ang panitikang Filipino ay mayaman sa mga talinghaga at simbolismo.'"
+      },
+      {
+        "id": "b2-035-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang paksain ng nobela ay tungkol sa pakikibaka ng mga Pilipino.' (The theme of the novel is about the struggle of Filipinos.)",
+        "correctAnswer": "talinghaga",
+        "explanation": "'talinghaga' — Metaphor or figurative language used in literary works to create vivid imagery a. The complete sentence is: 'Ang paksain ng nobela ay tungkol sa pakikibaka ng mga Pilipino.'"
+      },
+      {
+        "id": "b2-035-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang manunulat ay gumamit ng talinghaga upang ilarawan ang lipunan.' (The writer used metaphor to describe society.)",
+        "correctAnswer": "paksain",
+        "explanation": "'paksain' — Theme or the central subject matter explored in a literary work through characte. The complete sentence is: 'Ang manunulat ay gumamit ng talinghaga upang ilarawan ang lipunan.'"
+      },
+      {
+        "id": "b2-035-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang kritisismo sa panitikan ay nakatutulong sa pag-unawa ng mga akda.' (Literary criticism helps in understanding literary works.)",
+        "correctAnswer": "manunulat",
+        "explanation": "'manunulat' — Writer or author who creates literary works such as novels, poems, essays, and s. The complete sentence is: 'Ang kritisismo sa panitikan ay nakatutulong sa pag-unawa ng mga akda.'"
+      },
+      {
+        "id": "b2-035-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang mga akda ni Rizal ay mahalagang bahagi ng panitikang Filipino.' (Rizal's works are an important part of Filipino literature.)",
+        "correctAnswer": "kritisismo",
+        "explanation": "'kritisismo' — Criticism or the analysis and evaluation of literary works based on aesthetic an. The complete sentence is: 'Ang mga akda ni Rizal ay mahalagang bahagi ng panitikang Filipino.'"
+      },
+      {
+        "id": "b2-035-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang panitikang Filipino ay mayaman sa mga talinghaga at simbolismo.'",
+        "correctAnswer": "Filipino literature is rich in metaphors and symbolism.",
+        "explanation": "Translation: 'Ang panitikang Filipino ay mayaman sa mga talinghaga at simbolismo.' means 'Filipino literature is rich in metaphors and symbolism.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-035-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang paksain ng nobela ay tungkol sa pakikibaka ng mga Pilipino.'",
+        "correctAnswer": "The theme of the novel is about the struggle of Filipinos.",
+        "explanation": "Translation: 'Ang paksain ng nobela ay tungkol sa pakikibaka ng mga Pilipino.' means 'The theme of the novel is about the struggle of Filipinos.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-035-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang manunulat ay gumamit ng talinghaga upang ilarawan ang lipunan.'",
+        "correctAnswer": "The writer used metaphor to describe society.",
+        "explanation": "Translation: 'Ang manunulat ay gumamit ng talinghaga upang ilarawan ang lipunan.' means 'The writer used metaphor to describe society.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-035-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang kritisismo sa panitikan ay nakatutulong sa pag-unawa ng mga akda.'",
+        "correctAnswer": "Literary criticism helps in understanding literary works.",
+        "explanation": "Translation: 'Ang kritisismo sa panitikan ay nakatutulong sa pag-unawa ng mga akda.' means 'Literary criticism helps in understanding literary works.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-035-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang mga akda ni Rizal ay mahalagang bahagi ng panitikang Filipino.'",
+        "correctAnswer": "Rizal's works are an important part of Filipino literature.",
+        "explanation": "Translation: 'Ang mga akda ni Rizal ay mahalagang bahagi ng panitikang Filipino.' means 'Rizal's works are an important part of Filipino literature.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-035-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Filipino literature is rich in metaphors and symbolism.'",
+        "options": [
+          "talinghaga",
+          "mayaman",
+          "panitikang",
+          "Filipino",
+          "Ang",
+          "mga",
+          "sa",
+          "at",
+          "simbolismo",
+          "ay"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "panitikang",
+          "Filipino",
+          "ay",
+          "mayaman",
+          "sa",
+          "mga",
+          "talinghaga",
+          "at",
+          "simbolismo"
+        ],
+        "explanation": "The correct sentence is: 'Ang panitikang Filipino ay mayaman sa mga talinghaga at simbolismo.' — Filipino literature is rich in metaphors and symbolism.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-035-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The theme of the novel is about the struggle of Filipinos.'",
+        "options": [
+          "pakikibaka",
+          "tungkol",
+          "mga",
+          "sa",
+          "nobela",
+          "Pilipino",
+          "ay",
+          "Ang",
+          "ng",
+          "ng",
+          "paksain"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "paksain",
+          "ng",
+          "nobela",
+          "ay",
+          "tungkol",
+          "sa",
+          "pakikibaka",
+          "ng",
+          "mga",
+          "Pilipino"
+        ],
+        "explanation": "The correct sentence is: 'Ang paksain ng nobela ay tungkol sa pakikibaka ng mga Pilipino.' — The theme of the novel is about the struggle of Filipinos.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-035-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The writer used metaphor to describe society.'",
+        "options": [
+          "gumamit",
+          "ay",
+          "upang",
+          "lipunan",
+          "Ang",
+          "ilarawan",
+          "ng",
+          "talinghaga",
+          "ang",
+          "manunulat"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "manunulat",
+          "ay",
+          "gumamit",
+          "ng",
+          "talinghaga",
+          "upang",
+          "ilarawan",
+          "ang",
+          "lipunan"
+        ],
+        "explanation": "The correct sentence is: 'Ang manunulat ay gumamit ng talinghaga upang ilarawan ang lipunan.' — The writer used metaphor to describe society.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-035-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Literary criticism helps in understanding literary works.'",
+        "options": [
+          "ay",
+          "nakatutulong",
+          "mga",
+          "kritisismo",
+          "Ang",
+          "akda",
+          "sa",
+          "ng",
+          "panitikan",
+          "sa",
+          "pag-unawa"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "kritisismo",
+          "sa",
+          "panitikan",
+          "ay",
+          "nakatutulong",
+          "sa",
+          "pag-unawa",
+          "ng",
+          "mga",
+          "akda"
+        ],
+        "explanation": "The correct sentence is: 'Ang kritisismo sa panitikan ay nakatutulong sa pag-unawa ng mga akda.' — Literary criticism helps in understanding literary works.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-035-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Rizal's works are an important part of Filipino literature.'",
+        "options": [
+          "mahalagang",
+          "bahagi",
+          "mga",
+          "Rizal",
+          "panitikang",
+          "ay",
+          "Filipino",
+          "ni",
+          "akda",
+          "Ang",
+          "ng"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "mga",
+          "akda",
+          "ni",
+          "Rizal",
+          "ay",
+          "mahalagang",
+          "bahagi",
+          "ng",
+          "panitikang",
+          "Filipino"
+        ],
+        "explanation": "The correct sentence is: 'Ang mga akda ni Rizal ay mahalagang bahagi ng panitikang Filipino.' — Rizal's works are an important part of Filipino literature.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-035-ex-21",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'paksain'?",
+        "options": [
+          "tema",
+          "panitikan",
+          "manunulat",
+          "talinghaga"
+        ],
+        "correctAnswer": "tema",
+        "explanation": "'tema' is related to 'paksain'. Theme or the central subject matter explored in a literary w. Related words include: tema, paksa, nilalaman."
+      },
+      {
+        "id": "b2-035-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'manunulat'?",
+        "options": [
+          "paksain",
+          "may-akda",
+          "panitikan",
+          "talinghaga"
+        ],
+        "correctAnswer": "may-akda",
+        "explanation": "'may-akda' is related to 'manunulat'. Writer or author who creates literary works such as novels, . Related words include: may-akda, makata, nobelista."
+      }
+    ]
+  }
+}

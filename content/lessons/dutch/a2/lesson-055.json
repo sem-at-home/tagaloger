@@ -1,0 +1,260 @@
+{
+  "id": "dutch-a2-lesson-055",
+  "tier": "A2",
+  "sequence": 55,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Jobs and Professions",
+  "content": {
+    "introduction": "This lesson teaches you Dutch words for common jobs and professions. Knowing these words helps you talk about your work, understand job listings, and discuss careers with Dutch speakers.",
+    "vocabularyNotes": [
+      {
+        "word": "dokter",
+        "note": "The Dutch word for doctor. You visit the huisarts (general practitioner) first before seeing a specialist in the Netherlands.",
+        "relatedWords": [
+          "arts",
+          "huisarts"
+        ]
+      },
+      {
+        "word": "leraar",
+        "note": "Means teacher (male). The female form is lerares. Teachers are respected professionals in Dutch society.",
+        "relatedWords": [
+          "lerares",
+          "docent"
+        ]
+      },
+      {
+        "word": "bakker",
+        "note": "The Dutch word for baker. Dutch bakeries are famous for their fresh bread, pastries, and traditional treats.",
+        "relatedWords": [
+          "bakkerij",
+          "brood"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "dutch-a2-055-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'dokter' mean in English?",
+        "options": [
+          "cook",
+          "teacher",
+          "doctor",
+          "police officer"
+        ],
+        "correctAnswer": "doctor",
+        "explanation": "'dokter' means doctor in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-055-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'leraar' mean in English?",
+        "options": [
+          "teacher",
+          "cook",
+          "doctor",
+          "police officer"
+        ],
+        "correctAnswer": "teacher",
+        "explanation": "'leraar' means teacher in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-055-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'kok' mean in English?",
+        "options": [
+          "cook",
+          "doctor",
+          "police officer",
+          "teacher"
+        ],
+        "correctAnswer": "cook",
+        "explanation": "'kok' means cook in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-055-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'politieagent' mean in English?",
+        "options": [
+          "doctor",
+          "teacher",
+          "police officer",
+          "cook"
+        ],
+        "correctAnswer": "police officer",
+        "explanation": "'politieagent' means police officer in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-055-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'verpleegkundige' mean in English?",
+        "options": [
+          "doctor",
+          "teacher",
+          "nurse",
+          "cook"
+        ],
+        "correctAnswer": "nurse",
+        "explanation": "'verpleegkundige' means nurse in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-055-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'bakker' mean in English?",
+        "options": [
+          "teacher",
+          "doctor",
+          "cook",
+          "baker"
+        ],
+        "correctAnswer": "baker",
+        "explanation": "'bakker' means baker in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-055-ex-07",
+        "type": "multiple_choice",
+        "prompt": "What does 'kapper' mean in English?",
+        "options": [
+          "doctor",
+          "hairdresser",
+          "cook",
+          "teacher"
+        ],
+        "correctAnswer": "hairdresser",
+        "explanation": "'kapper' means hairdresser in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-055-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'police officer': 'Ik zie de/het _____ daar.' (I see the police officer there.)",
+        "correctAnswer": "politieagent",
+        "explanation": "'politieagent' is the Dutch word for police officer. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-055-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'nurse': 'Ik zie de/het _____ daar.' (I see the nurse there.)",
+        "correctAnswer": "verpleegkundige",
+        "explanation": "'verpleegkundige' is the Dutch word for nurse. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-055-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'baker': 'Ik zie de/het _____ daar.' (I see the baker there.)",
+        "correctAnswer": "bakker",
+        "explanation": "'bakker' is the Dutch word for baker. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-055-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'hairdresser': 'Ik zie de/het _____ daar.' (I see the hairdresser there.)",
+        "correctAnswer": "kapper",
+        "explanation": "'kapper' is the Dutch word for hairdresser. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-055-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'mechanic': 'Ik zie de/het _____ daar.' (I see the mechanic there.)",
+        "correctAnswer": "monteur",
+        "explanation": "'monteur' is the Dutch word for mechanic. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-055-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'baker'",
+        "correctAnswer": "bakker",
+        "explanation": "'baker' translates to 'bakker' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-055-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'hairdresser'",
+        "correctAnswer": "kapper",
+        "explanation": "'hairdresser' translates to 'kapper' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-055-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'mechanic'",
+        "correctAnswer": "monteur",
+        "explanation": "'mechanic' translates to 'monteur' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-055-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'lawyer'",
+        "correctAnswer": "advocaat",
+        "explanation": "'lawyer' translates to 'advocaat' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-055-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'farmer'",
+        "correctAnswer": "boer",
+        "explanation": "'farmer' translates to 'boer' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-055-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She works as a nurse'",
+        "options": [
+          "werkt",
+          "Zij",
+          "verpleegkundige",
+          "als"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "werkt",
+          "als",
+          "verpleegkundige"
+        ],
+        "explanation": "'Zij werkt als verpleegkundige' means 'She works as a nurse'. Pay attention to Dutch word order in this sentence."
+      },
+      {
+        "id": "dutch-a2-055-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Winter is cold in the Netherlands'",
+        "options": [
+          "koud",
+          "De",
+          "Nederland",
+          "winter",
+          "is",
+          "in"
+        ],
+        "correctAnswer": [
+          "De",
+          "winter",
+          "is",
+          "koud",
+          "in",
+          "Nederland"
+        ],
+        "explanation": "'De winter is koud in Nederland' means 'Winter is cold in the Netherlands'. Pay attention to Dutch word order in this sentence."
+      },
+      {
+        "id": "dutch-a2-055-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I pay with my debit card'",
+        "options": [
+          "met",
+          "Ik",
+          "betaal",
+          "pinpas",
+          "mijn"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "betaal",
+          "met",
+          "mijn",
+          "pinpas"
+        ],
+        "explanation": "'Ik betaal met mijn pinpas' means 'I pay with my debit card'. Pay attention to Dutch word order in this sentence."
+      }
+    ]
+  }
+}

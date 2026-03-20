@@ -64,6 +64,114 @@
         "prompt": "Fill in the ongoing aspect: 'Ano ang _____ mo?' (What are you doing?)",
         "correctAnswer": "ginagawa",
         "explanation": "'Ginagawa' is the ongoing aspect of 'gawin' (to do). 'Ano ang ginagawa mo?' is a very common question meaning 'What are you doing?'"
+      },
+      {
+        "id": "b1-002-ex-08",
+        "type": "multiple_choice",
+        "prompt": "What is the completed aspect of 'bumili' (to buy)?",
+        "options": ["Bibili", "Bumibili", "Bumili", "Bilhin"],
+        "correctAnswer": "Bumili",
+        "explanation": "'Bumili' is the completed aspect — the purchase is done. 'Bumibili' is ongoing (is buying). 'Bibili' is contemplated (will buy). The -um- infix marks actor-focus verbs."
+      },
+      {
+        "id": "b1-002-ex-09",
+        "type": "translation",
+        "prompt": "Translate to English: 'Magluluto siya ng adobo para sa hapunan.'",
+        "correctAnswer": "She will cook adobo for dinner.",
+        "explanation": "'Magluluto' is the contemplated aspect of 'magluto' (to cook). 'Para sa hapunan' means for dinner. 'Adobo' is a popular Filipino dish."
+      },
+      {
+        "id": "b1-002-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank with the ongoing aspect of 'tumakbo' (to run): 'Ang bata ay _____ sa parke.' (The child is running in the park.)",
+        "correctAnswer": "tumatakbo",
+        "explanation": "'Tumatakbo' is the ongoing aspect of 'tumakbo' (to run). Formed by reduplicating the first syllable: ta- + takbo = tatatakbo → tumatakbo (with -um- infix)."
+      },
+      {
+        "id": "b1-002-ex-11",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'They will arrive tomorrow morning.'",
+        "options": ["bukas", "Darating", "ng", "sila", "umaga"],
+        "correctAnswer": ["Darating", "sila", "bukas", "ng", "umaga"],
+        "explanation": "'Darating sila bukas ng umaga' means 'They will arrive tomorrow morning.' 'Darating' is the contemplated aspect of 'dumating' (to arrive). 'Ng umaga' means in the morning."
+      },
+      {
+        "id": "b1-002-ex-12",
+        "type": "multiple_choice",
+        "prompt": "Which sentence uses the ONGOING aspect?",
+        "options": [
+          "Nagsalita siya sa pulong.",
+          "Nagsasalita siya sa pulong.",
+          "Magsasalita siya sa pulong.",
+          "Magsalita siya sa pulong."
+        ],
+        "correctAnswer": "Nagsasalita siya sa pulong.",
+        "explanation": "'Nagsasalita' is the ongoing aspect of 'magsalita' (to speak). Completed: nagsalita, Ongoing: nagsasalita, Contemplated: magsasalita. The ongoing aspect uses reduplication of the first syllable after the prefix."
+      },
+      {
+        "id": "b1-002-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kumain na ba siya?'",
+        "correctAnswer": "Has she already eaten?",
+        "explanation": "'Kumain' is completed aspect of 'kumain' (to eat). 'Na' means already. 'Ba' makes it a yes/no question. 'Kumain na ba siya?' is a common question asking if someone has eaten."
+      },
+      {
+        "id": "b1-002-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Hindi pa siya _____ ng kanyang takdang-aralin.' (She has not yet finished her homework.)",
+        "correctAnswer": "tapos",
+        "explanation": "'Hindi pa tapos' means 'not yet finished/done'. 'Tapos' means finished/done. 'Hindi pa' means not yet. 'Takdang-aralin' means homework."
+      },
+      {
+        "id": "b1-002-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'He was reading a book when I arrived.'",
+        "options": ["nagbabasa", "Siya", "nang", "dumating", "ng", "libro", "ako", "ay"],
+        "correctAnswer": ["Siya", "ay", "nagbabasa", "ng", "libro", "nang", "dumating", "ako"],
+        "explanation": "'Siya ay nagbabasa ng libro nang dumating ako' means 'He was reading a book when I arrived.' 'Nagbabasa' is ongoing aspect of 'magbasa' (to read). 'Nang' here means 'when'."
+      },
+      {
+        "id": "b1-002-ex-16",
+        "type": "multiple_choice",
+        "prompt": "What is the contemplated aspect of 'uminom' (to drink)?",
+        "options": ["Uminom", "Umiinom", "Iinom", "Inumin"],
+        "correctAnswer": "Iinom",
+        "explanation": "'Iinom' is the contemplated aspect of 'uminom' (to drink). Completed: uminom, Ongoing: umiinom, Contemplated: iinom. The -um- infix drops in the contemplated aspect for some verbs."
+      },
+      {
+        "id": "b1-002-ex-17",
+        "type": "translation",
+        "prompt": "Translate to English: 'Naglalaro pa rin ang mga bata kahit gabi na.'",
+        "correctAnswer": "The children are still playing even though it is already night.",
+        "explanation": "'Naglalaro' is ongoing aspect of 'maglaro' (to play). 'Pa rin' means still/yet. 'Kahit' means even though. 'Gabi na' means it is already night."
+      },
+      {
+        "id": "b1-002-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the completed aspect of 'matulog' (to sleep): 'Siya ay _____ nang maaga kagabi.' (She slept early last night.)",
+        "correctAnswer": "natulog",
+        "explanation": "'Natulog' is the completed aspect of 'matulog' (to sleep). 'Nang maaga' means early. 'Kagabi' means last night. Completed aspect of mag-/ma- verbs uses na- prefix."
+      },
+      {
+        "id": "b1-002-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I will study Tagalog every day.'",
+        "options": ["Tagalog", "Mag-aaral", "araw-araw", "ng", "ako"],
+        "correctAnswer": ["Mag-aaral", "ako", "ng", "Tagalog", "araw-araw"],
+        "explanation": "'Mag-aaral ako ng Tagalog araw-araw' means 'I will study Tagalog every day.' 'Mag-aaral' is contemplated aspect of 'mag-aral' (to study). 'Araw-araw' means every day."
+      },
+      {
+        "id": "b1-002-ex-20",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses all three aspects in sequence?",
+        "options": [
+          "Kumain siya, kumakain siya, kakain siya.",
+          "Kumain siya, kumakain siya, kumain siya.",
+          "Kakain siya, kumakain siya, kumain siya.",
+          "Kumakain siya, kumain siya, kakain siya."
+        ],
+        "correctAnswer": "Kumain siya, kumakain siya, kakain siya.",
+        "explanation": "The correct sequence is: Completed (kumain — ate), Ongoing (kumakain — is eating), Contemplated (kakain — will eat). This demonstrates all three aspects of 'kumain' (to eat)."
       }
     ]
   },

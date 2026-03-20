@@ -1,0 +1,372 @@
+{
+  "id": "b2-lesson-099",
+  "tier": "B2",
+  "sequence": 99,
+  "type": "vocabulary",
+  "title": "Religious and Spiritual Language",
+  "content": {
+    "introduction": "This lesson covers B2-level religious and spiritual language in Tagalog. You will learn formal vocabulary used in professional, academic, and official contexts. Understanding these terms is essential for advanced communication in Filipino.",
+    "vocabularyNotes": [
+      {
+        "word": "pananampalataya",
+        "note": "Faith or belief in a higher power and religious teachings that guide moral and spiritual life",
+        "relatedWords": [
+          "relihiyon",
+          "paniniwala",
+          "debosyon"
+        ]
+      },
+      {
+        "word": "dasal",
+        "note": "Prayer or a solemn request for help or expression of thanks addressed to a deity or higher power",
+        "relatedWords": [
+          "panalangin",
+          "orasyon",
+          "debosyon"
+        ]
+      },
+      {
+        "word": "simbahan",
+        "note": "Church or a building used for public Christian worship and religious ceremonies and gatherings",
+        "relatedWords": [
+          "kapilya",
+          "templo",
+          "katedral"
+        ]
+      },
+      {
+        "word": "espirituwalidad",
+        "note": "Spirituality or the quality of being concerned with the human spirit and soul rather than material things",
+        "relatedWords": [
+          "kaluluwa",
+          "pananampalataya",
+          "relihiyon"
+        ]
+      },
+      {
+        "word": "tradisyon",
+        "note": "Tradition or the transmission of customs and beliefs from generation to generation within a community",
+        "relatedWords": [
+          "kaugalian",
+          "pamana",
+          "kultura"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "b2-099-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'pananampalataya' mean in formal Tagalog?",
+        "options": [
+          "Prayer",
+          "Faith",
+          "Spirituality",
+          "Church"
+        ],
+        "correctAnswer": "Faith",
+        "explanation": "'pananampalataya' — Faith or belief in a higher power and religious teachings that guide moral and spiritual life"
+      },
+      {
+        "id": "b2-099-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'dasal' mean in formal Tagalog?",
+        "options": [
+          "Spirituality",
+          "Faith",
+          "Prayer",
+          "Church"
+        ],
+        "correctAnswer": "Prayer",
+        "explanation": "'dasal' — Prayer or a solemn request for help or expression of thanks addressed to a deity or higher power"
+      },
+      {
+        "id": "b2-099-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'simbahan' mean in formal Tagalog?",
+        "options": [
+          "Spirituality",
+          "Church",
+          "Prayer",
+          "Faith"
+        ],
+        "correctAnswer": "Church",
+        "explanation": "'simbahan' — Church or a building used for public Christian worship and religious ceremonies and gatherings"
+      },
+      {
+        "id": "b2-099-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'espirituwalidad' mean in formal Tagalog?",
+        "options": [
+          "Prayer",
+          "Spirituality",
+          "Faith",
+          "Church"
+        ],
+        "correctAnswer": "Spirituality",
+        "explanation": "'espirituwalidad' — Spirituality or the quality of being concerned with the human spirit and soul rather than material things"
+      },
+      {
+        "id": "b2-099-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'tradisyon' mean in formal Tagalog?",
+        "options": [
+          "Prayer",
+          "Church",
+          "Faith",
+          "Tradition"
+        ],
+        "correctAnswer": "Tradition",
+        "explanation": "'tradisyon' — Tradition or the transmission of customs and beliefs from generation to generation within a community"
+      },
+      {
+        "id": "b2-099-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay mahalagang bahagi ng buhay ng maraming Pilipino.' (Faith is an important part of the lives of many Filipinos.)",
+        "correctAnswer": "pananampalataya",
+        "explanation": "'pananampalataya' — Faith or belief in a higher power and religious teachings that guide moral and s. The complete sentence is: 'Ang pananampalataya ay mahalagang bahagi ng buhay ng maraming Pilipino.'"
+      },
+      {
+        "id": "b2-099-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay nagbibigay ng lakas at pag-asa sa mga panahon ng kahirapan.' (Prayer gives strength and hope in times of difficulty.)",
+        "correctAnswer": "dasal",
+        "explanation": "'dasal' — Prayer or a solemn request for help or expression of thanks addressed to a deity. The complete sentence is: 'Ang dasal ay nagbibigay ng lakas at pag-asa sa mga panahon ng kahirapan.'"
+      },
+      {
+        "id": "b2-099-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang mga _____ sa Pilipinas ay nagpapakita ng mayamang kasaysayan.' (Churches in the Philippines show a rich history.)",
+        "correctAnswer": "simbahan",
+        "explanation": "'simbahan' — Church or a building used for public Christian worship and religious ceremonies . The complete sentence is: 'Ang mga simbahan sa Pilipinas ay nagpapakita ng mayamang kasaysayan.'"
+      },
+      {
+        "id": "b2-099-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay hindi limitado sa relihiyon lamang.' (Spirituality is not limited to religion alone.)",
+        "correctAnswer": "espirituwalidad",
+        "explanation": "'espirituwalidad' — Spirituality or the quality of being concerned with the human spirit and soul ra. The complete sentence is: 'Ang espirituwalidad ay hindi limitado sa relihiyon lamang.'"
+      },
+      {
+        "id": "b2-099-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang mga _____ ay nagbubuklod sa mga pamilya at komunidad.' (Traditions bind families and communities together.)",
+        "correctAnswer": "tradisyon",
+        "explanation": "'tradisyon' — Tradition or the transmission of customs and beliefs from generation to generati. The complete sentence is: 'Ang mga tradisyon ay nagbubuklod sa mga pamilya at komunidad.'"
+      },
+      {
+        "id": "b2-099-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pananampalataya ay mahalagang bahagi ng buhay ng maraming Pilipino.'",
+        "correctAnswer": "Faith is an important part of the lives of many Filipinos.",
+        "explanation": "Translation: 'Ang pananampalataya ay mahalagang bahagi ng buhay ng maraming Pilipino.' means 'Faith is an important part of the lives of many Filipinos.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-099-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang dasal ay nagbibigay ng lakas at pag-asa sa mga panahon ng kahirapan.'",
+        "correctAnswer": "Prayer gives strength and hope in times of difficulty.",
+        "explanation": "Translation: 'Ang dasal ay nagbibigay ng lakas at pag-asa sa mga panahon ng kahirapan.' means 'Prayer gives strength and hope in times of difficulty.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-099-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang mga simbahan sa Pilipinas ay nagpapakita ng mayamang kasaysayan.'",
+        "correctAnswer": "Churches in the Philippines show a rich history.",
+        "explanation": "Translation: 'Ang mga simbahan sa Pilipinas ay nagpapakita ng mayamang kasaysayan.' means 'Churches in the Philippines show a rich history.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-099-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang espirituwalidad ay hindi limitado sa relihiyon lamang.'",
+        "correctAnswer": "Spirituality is not limited to religion alone.",
+        "explanation": "Translation: 'Ang espirituwalidad ay hindi limitado sa relihiyon lamang.' means 'Spirituality is not limited to religion alone.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-099-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang mga tradisyon ay nagbubuklod sa mga pamilya at komunidad.'",
+        "correctAnswer": "Traditions bind families and communities together.",
+        "explanation": "Translation: 'Ang mga tradisyon ay nagbubuklod sa mga pamilya at komunidad.' means 'Traditions bind families and communities together.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-099-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Faith is an important part of the lives of many Filipinos.'",
+        "options": [
+          "Pilipino",
+          "ng",
+          "ay",
+          "bahagi",
+          "mahalagang",
+          "ng",
+          "buhay",
+          "pananampalataya",
+          "maraming",
+          "Ang"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "pananampalataya",
+          "ay",
+          "mahalagang",
+          "bahagi",
+          "ng",
+          "buhay",
+          "ng",
+          "maraming",
+          "Pilipino"
+        ],
+        "explanation": "The correct sentence is: 'Ang pananampalataya ay mahalagang bahagi ng buhay ng maraming Pilipino.' — Faith is an important part of the lives of many Filipinos.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-099-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Prayer gives strength and hope in times of difficulty.'",
+        "options": [
+          "kahirapan",
+          "dasal",
+          "ay",
+          "ng",
+          "lakas",
+          "nagbibigay",
+          "ng",
+          "panahon",
+          "pag-asa",
+          "at",
+          "sa",
+          "mga",
+          "Ang"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "dasal",
+          "ay",
+          "nagbibigay",
+          "ng",
+          "lakas",
+          "at",
+          "pag-asa",
+          "sa",
+          "mga",
+          "panahon",
+          "ng",
+          "kahirapan"
+        ],
+        "explanation": "The correct sentence is: 'Ang dasal ay nagbibigay ng lakas at pag-asa sa mga panahon ng kahirapan.' — Prayer gives strength and hope in times of difficulty.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-099-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Churches in the Philippines show a rich history.'",
+        "options": [
+          "mayamang",
+          "Pilipinas",
+          "ng",
+          "kasaysayan",
+          "sa",
+          "ay",
+          "mga",
+          "nagpapakita",
+          "Ang",
+          "simbahan"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "mga",
+          "simbahan",
+          "sa",
+          "Pilipinas",
+          "ay",
+          "nagpapakita",
+          "ng",
+          "mayamang",
+          "kasaysayan"
+        ],
+        "explanation": "The correct sentence is: 'Ang mga simbahan sa Pilipinas ay nagpapakita ng mayamang kasaysayan.' — Churches in the Philippines show a rich history.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-099-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Spirituality is not limited to religion alone.'",
+        "options": [
+          "sa",
+          "hindi",
+          "relihiyon",
+          "Ang",
+          "espirituwalidad",
+          "lamang",
+          "ay",
+          "limitado"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "espirituwalidad",
+          "ay",
+          "hindi",
+          "limitado",
+          "sa",
+          "relihiyon",
+          "lamang"
+        ],
+        "explanation": "The correct sentence is: 'Ang espirituwalidad ay hindi limitado sa relihiyon lamang.' — Spirituality is not limited to religion alone.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-099-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Traditions bind families and communities together.'",
+        "options": [
+          "pamilya",
+          "Ang",
+          "komunidad",
+          "ay",
+          "sa",
+          "tradisyon",
+          "nagbubuklod",
+          "at",
+          "mga",
+          "mga"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "mga",
+          "tradisyon",
+          "ay",
+          "nagbubuklod",
+          "sa",
+          "mga",
+          "pamilya",
+          "at",
+          "komunidad"
+        ],
+        "explanation": "The correct sentence is: 'Ang mga tradisyon ay nagbubuklod sa mga pamilya at komunidad.' — Traditions bind families and communities together.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-099-ex-21",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'simbahan'?",
+        "options": [
+          "pananampalataya",
+          "kapilya",
+          "dasal",
+          "espirituwalidad"
+        ],
+        "correctAnswer": "kapilya",
+        "explanation": "'kapilya' is related to 'simbahan'. Church or a building used for public Christian worship and r. Related words include: kapilya, templo, katedral."
+      },
+      {
+        "id": "b2-099-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'espirituwalidad'?",
+        "options": [
+          "pananampalataya",
+          "kaluluwa",
+          "simbahan",
+          "dasal"
+        ],
+        "correctAnswer": "kaluluwa",
+        "explanation": "'kaluluwa' is related to 'espirituwalidad'. Spirituality or the quality of being concerned with the huma. Related words include: kaluluwa, pananampalataya, relihiyon."
+      }
+    ]
+  }
+}

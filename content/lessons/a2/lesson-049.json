@@ -1,0 +1,227 @@
+{
+  "id": "a2-lesson-049",
+  "tier": "A2",
+  "sequence": 49,
+  "type": "reading",
+  "title": "Reading: Cooking Adobo",
+  "content": {
+    "introduction": "Adobo is considered the national dish of the Philippines. Read a simple recipe for chicken adobo and learn cooking vocabulary and kitchen-related expressions in Tagalog.",
+    "exercises": [
+      {
+        "id": "a2-049-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'adobo' mean in English?",
+        "explanation": "'adobo' means adobo. national dish of Philippines.",
+        "options": [
+          "soy sauce",
+          "vinegar",
+          "adobo",
+          "ingredients"
+        ],
+        "correctAnswer": "adobo"
+      },
+      {
+        "id": "a2-049-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'ingredients': 'Ang _____ ay importante.'",
+        "explanation": "'sangkap' means ingredients in Tagalog. recipe ingredients.",
+        "correctAnswer": "sangkap"
+      },
+      {
+        "id": "a2-049-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'toyo'",
+        "explanation": "'toyo' translates to 'soy sauce' in English. key adobo ingredient.",
+        "correctAnswer": "soy sauce"
+      },
+      {
+        "id": "a2-049-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'vinegar'.",
+        "explanation": "The correct arrangement means 'vinegar' in Tagalog. key adobo ingredient.",
+        "options": [
+          "suka",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "suka",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-049-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'bawang' mean in English?",
+        "explanation": "'bawang' means garlic. essential seasoning.",
+        "options": [
+          "garlic",
+          "chicken",
+          "pork",
+          "onion"
+        ],
+        "correctAnswer": "garlic"
+      },
+      {
+        "id": "a2-049-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'onion': 'Ang _____ ay importante.'",
+        "explanation": "'sibuyas' means onion in Tagalog. base ingredient.",
+        "correctAnswer": "sibuyas"
+      },
+      {
+        "id": "a2-049-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'chicken'",
+        "explanation": "'chicken' translates to 'manok' in Tagalog. chicken adobo.",
+        "correctAnswer": "manok"
+      },
+      {
+        "id": "a2-049-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'pork'.",
+        "explanation": "The correct arrangement means 'pork' in Tagalog. pork adobo.",
+        "options": [
+          "baboy",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "baboy",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-049-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'dahon ng laurel' mean in English?",
+        "explanation": "'dahon ng laurel' means bay leaf. for flavor.",
+        "options": [
+          "bay leaf",
+          "cooking oil",
+          "salt",
+          "pepper"
+        ],
+        "correctAnswer": "bay leaf"
+      },
+      {
+        "id": "a2-049-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'pepper': 'Ang _____ ay importante.'",
+        "explanation": "'paminta' means pepper in Tagalog. black pepper seasoning.",
+        "correctAnswer": "paminta"
+      },
+      {
+        "id": "a2-049-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'asin'",
+        "explanation": "'asin' translates to 'salt' in English. for seasoning.",
+        "correctAnswer": "salt"
+      },
+      {
+        "id": "a2-049-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'cooking oil'.",
+        "explanation": "The correct arrangement means 'cooking oil' in Tagalog. for frying.",
+        "options": [
+          "ito",
+          "ay",
+          "mantika"
+        ],
+        "correctAnswer": [
+          "mantika",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-049-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'kaldero' mean in English?",
+        "explanation": "'kaldero' means pot. cooking pot.",
+        "options": [
+          "to mix",
+          "to saute",
+          "pot",
+          "frying pan"
+        ],
+        "correctAnswer": "pot"
+      },
+      {
+        "id": "a2-049-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'frying pan': 'Ang _____ ay importante.'",
+        "explanation": "'kawali' means frying pan in Tagalog. for frying.",
+        "correctAnswer": "kawali"
+      },
+      {
+        "id": "a2-049-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'to mix'",
+        "explanation": "'to mix' translates to 'ihalo' in Tagalog. mix ingredients together.",
+        "correctAnswer": "ihalo"
+      },
+      {
+        "id": "a2-049-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'to saute'.",
+        "explanation": "The correct arrangement means 'to saute' in Tagalog. saute garlic and onion.",
+        "options": [
+          "igisa",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "igisa",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-049-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'pakuluan' mean in English?",
+        "explanation": "'pakuluan' means to boil. boil the mixture.",
+        "options": [
+          "to boil",
+          "lower (heat)",
+          "to serve",
+          "to fry"
+        ],
+        "correctAnswer": "to boil"
+      },
+      {
+        "id": "a2-049-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'to fry': 'Ang _____ ay importante.'",
+        "explanation": "'prituhin' means to fry in Tagalog. fry until golden.",
+        "correctAnswer": "prituhin"
+      },
+      {
+        "id": "a2-049-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'hinaan'",
+        "explanation": "'hinaan' translates to 'lower (heat)' in English. lower the heat.",
+        "correctAnswer": "lower (heat)"
+      },
+      {
+        "id": "a2-049-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'to serve'.",
+        "explanation": "The correct arrangement means 'to serve' in Tagalog. serve the dish.",
+        "options": [
+          "ihain",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "ihain",
+          "ay",
+          "ito"
+        ]
+      }
+    ]
+  }
+}

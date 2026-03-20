@@ -1,0 +1,320 @@
+{
+  "id": "dutch-b1-lesson-026",
+  "tier": "B1",
+  "sequence": 26,
+  "type": "conversation",
+  "languageCode": "dutch",
+  "title": "Ordering at a Restaurant",
+  "content": {
+    "introduction": "Practise ordering food and drinks at a Dutch restaurant, asking about ingredients, making special requests, and handling the bill at B1 level.",
+    "exercises": [
+      {
+        "id": "dutch-b1-026-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'de bestemming' mean?",
+        "options": [
+          "the departure",
+          "the destination",
+          "the connection",
+          "the route"
+        ],
+        "correctAnswer": "the destination",
+        "explanation": "'De bestemming' means the destination. 'Wat is uw bestemming?' = What is your destination? Used in travel contexts."
+      },
+      {
+        "id": "dutch-b1-026-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'de huurder' mean?",
+        "options": [
+          "the landlord",
+          "the tenant",
+          "the agent",
+          "the neighbour"
+        ],
+        "correctAnswer": "the tenant",
+        "explanation": "'De huurder' means the tenant. 'De verhuurder' = the landlord. 'Huren' = to rent. The huurder pays rent."
+      },
+      {
+        "id": "dutch-b1-026-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'furnished'?",
+        "options": [
+          "gemeubileerd",
+          "ongemeubileerd",
+          "gerenoveerd",
+          "beschikbaar"
+        ],
+        "correctAnswer": "gemeubileerd",
+        "explanation": "'Gemeubileerd' means furnished. 'Een gemeubileerd appartement' = a furnished apartment. 'Ongemeubileerd' = unfurnished."
+      },
+      {
+        "id": "dutch-b1-026-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'de verwarming' mean?",
+        "options": [
+          "the air conditioning",
+          "the heating",
+          "the insulation",
+          "the ventilation"
+        ],
+        "correctAnswer": "the heating",
+        "explanation": "'De verwarming' means the heating. 'De verwarming aanzetten' = to turn on the heating. Essential in Dutch winters."
+      },
+      {
+        "id": "dutch-b1-026-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'het diploma' mean?",
+        "options": [
+          "the report card",
+          "the diploma/degree",
+          "the textbook",
+          "the exam"
+        ],
+        "correctAnswer": "the diploma/degree",
+        "explanation": "'Het diploma' means the diploma or degree. 'Een diploma halen' = to obtain a diploma. Important in Dutch education."
+      },
+      {
+        "id": "dutch-b1-026-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Ik heb gisteren een nieuwe _____ gekocht. (I bought a new bicycle yesterday.)",
+        "correctAnswer": "fiets",
+        "explanation": "'De fiets' = the bicycle. 'Kopen' → 'gekocht'. Cycling is central to Dutch culture and daily life."
+      },
+      {
+        "id": "dutch-b1-026-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "De kinderen spelen in de _____. (The children are playing in the garden.)",
+        "correctAnswer": "tuin",
+        "explanation": "'De tuin' = the garden. 'Spelen in' = to play in. Many Dutch homes have a garden."
+      },
+      {
+        "id": "dutch-b1-026-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Zij werkt als _____ op een basisschool. (She works as a teacher at a primary school.)",
+        "correctAnswer": "lerares",
+        "explanation": "'De lerares' = the female teacher. 'De basisschool' = primary school. 'Als' = as (profession)."
+      },
+      {
+        "id": "dutch-b1-026-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Ik moet mijn _____ nog betalen. (I still have to pay my rent.)",
+        "correctAnswer": "huur",
+        "explanation": "'De huur' = the rent. 'Betalen' = to pay. 'Nog' = still. Important in the Dutch rental market."
+      },
+      {
+        "id": "dutch-b1-026-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "De _____ heeft mij een recept gegeven. (The doctor gave me a prescription.)",
+        "correctAnswer": "dokter",
+        "explanation": "'De dokter' = the doctor. 'Een recept geven' = to give a prescription. 'Gegeven' = past participle of 'geven'."
+      },
+      {
+        "id": "dutch-b1-026-ex-11",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The exam was more difficult than I expected.'",
+        "correctAnswer": "Het examen was moeilijker dan ik had verwacht.",
+        "explanation": "'Moeilijker dan' = more difficult than. 'Had verwacht' = had expected. Comparative with 'dan'."
+      },
+      {
+        "id": "dutch-b1-026-ex-12",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She asked whether I could come to the party.'",
+        "correctAnswer": "Zij vroeg of ik naar het feest kon komen.",
+        "explanation": "'Vragen of' = to ask whether. 'Kon komen' = could come. Reported question with verb at end."
+      },
+      {
+        "id": "dutch-b1-026-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We need to save more energy.'",
+        "correctAnswer": "Wij moeten meer energie besparen.",
+        "explanation": "'Energie besparen' = to save energy. 'Meer' = more. 'Moeten' = need to. Environmental vocabulary."
+      },
+      {
+        "id": "dutch-b1-026-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I have never been to Belgium.'",
+        "correctAnswer": "Ik ben nog nooit in België geweest.",
+        "explanation": "'Nog nooit' = never yet. 'Geweest' = been. 'Zijn' takes 'zijn' as auxiliary."
+      },
+      {
+        "id": "dutch-b1-026-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He is too tired to go out tonight.'",
+        "correctAnswer": "Hij is te moe om vanavond uit te gaan.",
+        "explanation": "'Te moe om...te' = too tired to. 'Uitgaan' = to go out. 'Om...te' construction."
+      },
+      {
+        "id": "dutch-b1-026-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I have forgotten my keys at home.'",
+        "options": [
+          "Ik",
+          "ben",
+          "mijn",
+          "sleutels",
+          "thuis",
+          "vergeten"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "ben",
+          "mijn",
+          "sleutels",
+          "thuis",
+          "vergeten"
+        ],
+        "explanation": "'Vergeten' = to forget (takes 'zijn'). 'Sleutels' = keys. 'Thuis' = at home."
+      },
+      {
+        "id": "dutch-b1-026-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'She reads the newspaper every morning.'",
+        "options": [
+          "Zij",
+          "leest",
+          "elke",
+          "ochtend",
+          "de",
+          "krant"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "leest",
+          "elke",
+          "ochtend",
+          "de",
+          "krant"
+        ],
+        "explanation": "'Lezen' = to read. 'Elke ochtend' = every morning. 'De krant' = the newspaper."
+      },
+      {
+        "id": "dutch-b1-026-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'They decided to move to a bigger house.'",
+        "options": [
+          "Zij",
+          "hebben",
+          "besloten",
+          "om",
+          "naar",
+          "een",
+          "groter",
+          "huis",
+          "te",
+          "verhuizen"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "hebben",
+          "besloten",
+          "om",
+          "naar",
+          "een",
+          "groter",
+          "huis",
+          "te",
+          "verhuizen"
+        ],
+        "explanation": "'Besluiten om...te' = to decide to. 'Verhuizen' = to move. 'Om...te' construction."
+      },
+      {
+        "id": "dutch-b1-026-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I enjoy cycling along the canals.'",
+        "options": [
+          "Ik",
+          "fiets",
+          "graag",
+          "langs",
+          "de",
+          "grachten"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "fiets",
+          "graag",
+          "langs",
+          "de",
+          "grachten"
+        ],
+        "explanation": "'Fietsen' = to cycle. 'Graag' = gladly. 'Langs de grachten' = along the canals."
+      },
+      {
+        "id": "dutch-b1-026-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The doctor said that I should rest more.'",
+        "options": [
+          "De",
+          "dokter",
+          "zei",
+          "dat",
+          "ik",
+          "meer",
+          "moet",
+          "rusten"
+        ],
+        "correctAnswer": [
+          "De",
+          "dokter",
+          "zei",
+          "dat",
+          "ik",
+          "meer",
+          "moet",
+          "rusten"
+        ],
+        "explanation": "'Zeggen dat' = to say that. 'Meer rusten' = to rest more. Verb at end of subordinate clause."
+      },
+      {
+        "id": "dutch-b1-026-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'We are looking for a restaurant that serves Indonesian food.'",
+        "options": [
+          "Wij",
+          "zoeken",
+          "een",
+          "restaurant",
+          "dat",
+          "Indonesisch",
+          "eten",
+          "serveert"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "zoeken",
+          "een",
+          "restaurant",
+          "dat",
+          "Indonesisch",
+          "eten",
+          "serveert"
+        ],
+        "explanation": "Relative clause with 'dat' (het-word). 'Indonesisch eten' = Indonesian food."
+      },
+      {
+        "id": "dutch-b1-026-ex-22",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'Because of the rain, the match has been cancelled.'",
+        "options": [
+          "Vanwege",
+          "de",
+          "regen",
+          "is",
+          "de",
+          "wedstrijd",
+          "afgelast"
+        ],
+        "correctAnswer": [
+          "Vanwege",
+          "de",
+          "regen",
+          "is",
+          "de",
+          "wedstrijd",
+          "afgelast"
+        ],
+        "explanation": "'Vanwege' = because of. 'Afgelasten' = to cancel (event). Passive: 'is afgelast'."
+      }
+    ]
+  }
+}

@@ -5,7 +5,29 @@
   "type": "vocabulary",
   "title": "Emotions and Feelings",
   "content": {
-    "introduction": "Expressing emotions is an important part of communication. In this lesson, you will learn vocabulary for emotions and how to describe how you feel in Tagalog.",
+    "introduction": "Expressing emotions is an important part of communication. In this lesson, you will learn vocabulary for emotions and how to describe how you feel in Tagalog. Understanding emotional vocabulary helps you connect more deeply with Filipino speakers.",
+    "vocabularyNotes": [
+      {
+        "word": "nalungkot",
+        "note": "Completed aspect of 'malungkot' (to become sad). The 'na-' prefix on adjectives indicates a change of state. Used to describe when someone became sad due to a specific event.",
+        "relatedWords": ["lungkot", "malungkot", "kalungkutan"]
+      },
+      {
+        "word": "nag-aalala",
+        "note": "Ongoing aspect of 'mag-alala' (to worry). Commonly used to express concern for someone. 'Alala' means worry or concern. Very common in Filipino family conversations.",
+        "relatedWords": ["alalahanin", "pangamba", "takot"]
+      },
+      {
+        "word": "nahihiya",
+        "note": "Ongoing aspect of 'mahiya' (to be shy/embarrassed). 'Hiya' is a core Filipino cultural concept meaning shame or shyness. It plays an important role in Filipino social behavior.",
+        "relatedWords": ["hiya", "mahiyain", "mapagpakumbaba"]
+      },
+      {
+        "word": "nagulat",
+        "note": "Completed aspect of 'magulat' (to be surprised). Used when someone was surprised by something unexpected. 'Gulat' means surprise or shock.",
+        "relatedWords": ["gulat", "nagugulat", "magugulat"]
+      }
+    ],
     "exercises": [
       {
         "id": "b1-007-ex-01",
@@ -49,6 +71,123 @@
         "options": ["nang", "Nagulat", "balita", "marinig", "ang", "siya", "niya"],
         "correctAnswer": ["Nagulat", "siya", "nang", "marinig", "niya", "ang", "balita"],
         "explanation": "'Nagulat siya nang marinig niya ang balita' means 'He was surprised when he heard the news.' 'Nagulat' is completed aspect of 'magulat' (to be surprised). 'Nang' here means 'when'."
+      },
+      {
+        "id": "b1-007-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'naiinggit' mean?",
+        "options": ["Jealous/envious", "Angry", "Excited", "Nervous"],
+        "correctAnswer": "Jealous/envious",
+        "explanation": "'Naiinggit' is the ongoing aspect of 'mainggit' (to be jealous/envious). 'Inggit' means jealousy or envy. 'Naiinggit ako sa kanya' means 'I am jealous of him/her.'"
+      },
+      {
+        "id": "b1-007-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Lagi siyang _____ kapag may pagsubok.' (She is always nervous when there is a test.)",
+        "correctAnswer": "kinakabahan",
+        "explanation": "'Kinakabahan' is the ongoing aspect of 'mabahan' (to be nervous/anxious). 'Kabahan' means nervousness. 'Lagi' means always. 'Pagsubok' means test/exam."
+      },
+      {
+        "id": "b1-007-ex-08",
+        "type": "translation",
+        "prompt": "Translate to English: 'Nagagalit siya kapag hindi siya pinakikinggan.'",
+        "correctAnswer": "She gets angry when she is not listened to.",
+        "explanation": "'Nagagalit' is ongoing aspect of 'magalit' (to get angry). 'Kapag' means when/whenever. 'Hindi siya pinakikinggan' means she is not listened to (passive ongoing form)."
+      },
+      {
+        "id": "b1-007-ex-09",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'proud' in Tagalog?",
+        "options": ["Masaya", "Mapagmataas", "Marangal", "Ipinagmamalaki"],
+        "correctAnswer": "Ipinagmamalaki",
+        "explanation": "'Ipinagmamalaki' means to be proud of something (ongoing aspect). 'Proud' can also be expressed as 'proud' (loanword). 'Masaya' means happy, 'mapagmataas' means arrogant, 'marangal' means honorable."
+      },
+      {
+        "id": "b1-007-ex-10",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I feel lonely when I am far from my family.'",
+        "options": ["pamilya", "Nag-iisa", "malayo", "ako", "kapag", "sa", "ako", "aking"],
+        "correctAnswer": ["Nag-iisa", "ako", "kapag", "malayo", "ako", "sa", "aking", "pamilya"],
+        "explanation": "'Nag-iisa ako kapag malayo ako sa aking pamilya' means 'I feel lonely when I am far from my family.' 'Nag-iisa' means alone/lonely. 'Kapag malayo ako' means when I am far."
+      },
+      {
+        "id": "b1-007-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Natutuwa siya kapag nakikita niya ang kanyang mga _____.' (She is happy when she sees her grandchildren.)",
+        "correctAnswer": "apo",
+        "explanation": "'Apo' means grandchild (or grandchildren in context). 'Natutuwa' is ongoing aspect of 'matuwa' (to be happy/pleased). 'Nakikita' is ongoing aspect of 'makita' (to see)."
+      },
+      {
+        "id": "b1-007-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Natatakot siya sa dilim.'",
+        "correctAnswer": "She is afraid of the dark.",
+        "explanation": "'Natatakot' is ongoing aspect of 'matakot' (to be afraid). 'Sa dilim' means of the dark. 'Takot' means fear. 'Natatakot ako sa...' is a common way to express fear."
+      },
+      {
+        "id": "b1-007-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'natutuwa' mean?",
+        "options": ["Is sleeping", "Is pleased/happy", "Is tired", "Is bored"],
+        "correctAnswer": "Is pleased/happy",
+        "explanation": "'Natutuwa' is the ongoing aspect of 'matuwa' (to be pleased/happy). It expresses a feeling of delight or happiness. 'Natulog' means slept, 'pagod' means tired, 'nababagot' means bored."
+      },
+      {
+        "id": "b1-007-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Labis siyang _____ nang marinig niya ang magandang balita.' (She was very happy when she heard the good news.)",
+        "correctAnswer": "natuwa",
+        "explanation": "'Natuwa' is completed aspect of 'matuwa' (to be happy/pleased). 'Labis' means very/extremely. 'Magandang balita' means good news. 'Nang marinig niya' means when she heard."
+      },
+      {
+        "id": "b1-007-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'He feels embarrassed when he makes a mistake.'",
+        "options": ["nagkakamali", "Nahihiya", "kapag", "siya", "siya"],
+        "correctAnswer": ["Nahihiya", "siya", "kapag", "nagkakamali", "siya"],
+        "explanation": "'Nahihiya siya kapag nagkakamali siya' means 'He feels embarrassed when he makes a mistake.' 'Nahihiya' is ongoing aspect of 'mahiya' (to be embarrassed). 'Nagkakamali' means makes a mistake."
+      },
+      {
+        "id": "b1-007-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Masaya siya ngayon kumpara noong nakaraan.'",
+        "correctAnswer": "She is happier now compared to before.",
+        "explanation": "'Masaya' means happy. 'Ngayon' means now. 'Kumpara' means compared to (from Spanish 'comparar'). 'Noong nakaraan' means in the past/before."
+      },
+      {
+        "id": "b1-007-ex-17",
+        "type": "multiple_choice",
+        "prompt": "How do you express 'I feel relieved' in Tagalog?",
+        "options": [
+          "Nag-aalala ako.",
+          "Nakakarelax ako.",
+          "Nakaramdam ako ng ginhawa.",
+          "Natatakot ako."
+        ],
+        "correctAnswer": "Nakaramdam ako ng ginhawa.",
+        "explanation": "'Nakaramdam ng ginhawa' means felt relief/comfort. 'Ginhawa' means comfort, ease, or relief. 'Nakaramdam' is completed aspect of 'makaramdam' (to feel/sense)."
+      },
+      {
+        "id": "b1-007-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Lagi siyang _____ sa kanyang mga kaibigan.' (She is always grateful to her friends.)",
+        "correctAnswer": "nagpapasalamat",
+        "explanation": "'Nagpapasalamat' is ongoing aspect of 'magpasalamat' (to be grateful/thankful). 'Pasalamat' means gratitude. 'Lagi' means always. 'Sa kanyang mga kaibigan' means to her friends."
+      },
+      {
+        "id": "b1-007-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She cried because she was very sad.'",
+        "options": ["Umiyak", "lubos", "siya", "dahil", "nalungkot", "siya", "na"],
+        "correctAnswer": ["Umiyak", "siya", "dahil", "lubos", "na", "nalungkot", "siya"],
+        "explanation": "'Umiyak siya dahil lubos na nalungkot siya' means 'She cried because she was very sad.' 'Umiyak' is completed aspect of 'umiyak' (to cry). 'Lubos' means deeply/very. 'Nalungkot' means became sad."
+      },
+      {
+        "id": "b1-007-ex-20",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ipinagmamalaki niya ang kanyang mga anak.'",
+        "correctAnswer": "She is proud of her children.",
+        "explanation": "'Ipinagmamalaki' is ongoing aspect of 'ipagmalaki' (to be proud of). 'Kanyang mga anak' means her children. This is a very common expression in Filipino family culture."
       }
     ]
   }

@@ -1,0 +1,356 @@
+{
+  "id": "b2-lesson-055",
+  "tier": "B2",
+  "sequence": 55,
+  "type": "vocabulary",
+  "title": "Journalism and Media Language",
+  "content": {
+    "introduction": "This lesson covers B2-level journalism and media language in Tagalog. You will learn formal vocabulary used in professional, academic, and official contexts. Understanding these terms is essential for advanced communication in Filipino.",
+    "vocabularyNotes": [
+      {
+        "word": "pamamahayag",
+        "note": "Journalism or the profession of gathering, writing, and reporting news for newspapers and broadcast media",
+        "relatedWords": [
+          "balita",
+          "midya",
+          "pahayagan"
+        ]
+      },
+      {
+        "word": "pahayagan",
+        "note": "Newspaper or a printed publication containing news, articles, and advertisements distributed regularly",
+        "relatedWords": [
+          "diyaryo",
+          "tabloid",
+          "magasin"
+        ]
+      },
+      {
+        "word": "mamamahayag",
+        "note": "Journalist or reporter who investigates and writes news stories for publication or broadcast media",
+        "relatedWords": [
+          "reporter",
+          "manunulat",
+          "komentarista"
+        ]
+      },
+      {
+        "word": "editoryal",
+        "note": "Editorial or an opinion article written by the editor expressing the publication's stance on current issues",
+        "relatedWords": [
+          "opinyon",
+          "komentaryo",
+          "pananaw"
+        ]
+      },
+      {
+        "word": "kalayaan sa pamamahayag",
+        "note": "Freedom of the press; the right of journalists to report news without government censorship or interference",
+        "relatedWords": [
+          "press freedom",
+          "karapatan",
+          "laya"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "b2-055-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'pamamahayag' mean in formal Tagalog?",
+        "options": [
+          "Journalism",
+          "Journalist",
+          "Newspaper",
+          "Editorial"
+        ],
+        "correctAnswer": "Journalism",
+        "explanation": "'pamamahayag' — Journalism or the profession of gathering, writing, and reporting news for newspapers and broadcast media"
+      },
+      {
+        "id": "b2-055-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'pahayagan' mean in formal Tagalog?",
+        "options": [
+          "Newspaper",
+          "Editorial",
+          "Journalism",
+          "Journalist"
+        ],
+        "correctAnswer": "Newspaper",
+        "explanation": "'pahayagan' — Newspaper or a printed publication containing news, articles, and advertisements distributed regularly"
+      },
+      {
+        "id": "b2-055-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'mamamahayag' mean in formal Tagalog?",
+        "options": [
+          "Journalist",
+          "Journalism",
+          "Editorial",
+          "Newspaper"
+        ],
+        "correctAnswer": "Journalist",
+        "explanation": "'mamamahayag' — Journalist or reporter who investigates and writes news stories for publication or broadcast media"
+      },
+      {
+        "id": "b2-055-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'editoryal' mean in formal Tagalog?",
+        "options": [
+          "Newspaper",
+          "Editorial",
+          "Journalism",
+          "Journalist"
+        ],
+        "correctAnswer": "Editorial",
+        "explanation": "'editoryal' — Editorial or an opinion article written by the editor expressing the publication's stance on current issues"
+      },
+      {
+        "id": "b2-055-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'kalayaan sa pamamahayag' mean in formal Tagalog?",
+        "options": [
+          "Journalism",
+          "Freedom of the press",
+          "Journalist",
+          "Newspaper"
+        ],
+        "correctAnswer": "Freedom of the press",
+        "explanation": "'kalayaan sa pamamahayag' — Freedom of the press; the right of journalists to report news without government censorship or interference"
+      },
+      {
+        "id": "b2-055-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay mahalagang haligi ng demokrasya.' (Journalism is an important pillar of democracy.)",
+        "correctAnswer": "pamamahayag",
+        "explanation": "'pamamahayag' — Journalism or the profession of gathering, writing, and reporting news for newsp. The complete sentence is: 'Ang pamamahayag ay mahalagang haligi ng demokrasya.'"
+      },
+      {
+        "id": "b2-055-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay naglathala ng editoryal tungkol sa bagong batas.' (The newspaper published an editorial about the new law.)",
+        "correctAnswer": "pahayagan",
+        "explanation": "'pahayagan' — Newspaper or a printed publication containing news, articles, and advertisements. The complete sentence is: 'Ang pahayagan ay naglathala ng editoryal tungkol sa bagong batas.'"
+      },
+      {
+        "id": "b2-055-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay nag-imbestiga sa katiwalian sa gobyerno.' (The journalist investigated corruption in the government.)",
+        "correctAnswer": "mamamahayag",
+        "explanation": "'mamamahayag' — Journalist or reporter who investigates and writes news stories for publication . The complete sentence is: 'Ang mamamahayag ay nag-imbestiga sa katiwalian sa gobyerno.'"
+      },
+      {
+        "id": "b2-055-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang kalayaan sa pamamahayag ay karapatan ng bawat mamamayan.' (Freedom of the press is a right of every citizen.)",
+        "correctAnswer": "editoryal",
+        "explanation": "'editoryal' — Editorial or an opinion article written by the editor expressing the publication. The complete sentence is: 'Ang kalayaan sa pamamahayag ay karapatan ng bawat mamamayan.'"
+      },
+      {
+        "id": "b2-055-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang editoryal ay nagpahayag ng pagtutol sa bagong patakaran.' (The editorial expressed opposition to the new policy.)",
+        "correctAnswer": "kalayaan sa pamamahayag",
+        "explanation": "'kalayaan sa pamamahayag' — Freedom of the press; the right of journalists to report news without government. The complete sentence is: 'Ang editoryal ay nagpahayag ng pagtutol sa bagong patakaran.'"
+      },
+      {
+        "id": "b2-055-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pamamahayag ay mahalagang haligi ng demokrasya.'",
+        "correctAnswer": "Journalism is an important pillar of democracy.",
+        "explanation": "Translation: 'Ang pamamahayag ay mahalagang haligi ng demokrasya.' means 'Journalism is an important pillar of democracy.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-055-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pahayagan ay naglathala ng editoryal tungkol sa bagong batas.'",
+        "correctAnswer": "The newspaper published an editorial about the new law.",
+        "explanation": "Translation: 'Ang pahayagan ay naglathala ng editoryal tungkol sa bagong batas.' means 'The newspaper published an editorial about the new law.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-055-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang mamamahayag ay nag-imbestiga sa katiwalian sa gobyerno.'",
+        "correctAnswer": "The journalist investigated corruption in the government.",
+        "explanation": "Translation: 'Ang mamamahayag ay nag-imbestiga sa katiwalian sa gobyerno.' means 'The journalist investigated corruption in the government.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-055-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang kalayaan sa pamamahayag ay karapatan ng bawat mamamayan.'",
+        "correctAnswer": "Freedom of the press is a right of every citizen.",
+        "explanation": "Translation: 'Ang kalayaan sa pamamahayag ay karapatan ng bawat mamamayan.' means 'Freedom of the press is a right of every citizen.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-055-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang editoryal ay nagpahayag ng pagtutol sa bagong patakaran.'",
+        "correctAnswer": "The editorial expressed opposition to the new policy.",
+        "explanation": "Translation: 'Ang editoryal ay nagpahayag ng pagtutol sa bagong patakaran.' means 'The editorial expressed opposition to the new policy.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-055-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Journalism is an important pillar of democracy.'",
+        "options": [
+          "demokrasya",
+          "Ang",
+          "haligi",
+          "mahalagang",
+          "ng",
+          "pamamahayag",
+          "ay"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "pamamahayag",
+          "ay",
+          "mahalagang",
+          "haligi",
+          "ng",
+          "demokrasya"
+        ],
+        "explanation": "The correct sentence is: 'Ang pamamahayag ay mahalagang haligi ng demokrasya.' — Journalism is an important pillar of democracy.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-055-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The newspaper published an editorial about the new law.'",
+        "options": [
+          "Ang",
+          "sa",
+          "ng",
+          "editoryal",
+          "bagong",
+          "naglathala",
+          "pahayagan",
+          "tungkol",
+          "batas",
+          "ay"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "pahayagan",
+          "ay",
+          "naglathala",
+          "ng",
+          "editoryal",
+          "tungkol",
+          "sa",
+          "bagong",
+          "batas"
+        ],
+        "explanation": "The correct sentence is: 'Ang pahayagan ay naglathala ng editoryal tungkol sa bagong batas.' — The newspaper published an editorial about the new law.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-055-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The journalist investigated corruption in the government.'",
+        "options": [
+          "gobyerno",
+          "katiwalian",
+          "nag-imbestiga",
+          "ay",
+          "sa",
+          "mamamahayag",
+          "sa",
+          "Ang"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "mamamahayag",
+          "ay",
+          "nag-imbestiga",
+          "sa",
+          "katiwalian",
+          "sa",
+          "gobyerno"
+        ],
+        "explanation": "The correct sentence is: 'Ang mamamahayag ay nag-imbestiga sa katiwalian sa gobyerno.' — The journalist investigated corruption in the government.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-055-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Freedom of the press is a right of every citizen.'",
+        "options": [
+          "mamamayan",
+          "bawat",
+          "ay",
+          "kalayaan",
+          "karapatan",
+          "pamamahayag",
+          "ng",
+          "Ang",
+          "sa"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "kalayaan",
+          "sa",
+          "pamamahayag",
+          "ay",
+          "karapatan",
+          "ng",
+          "bawat",
+          "mamamayan"
+        ],
+        "explanation": "The correct sentence is: 'Ang kalayaan sa pamamahayag ay karapatan ng bawat mamamayan.' — Freedom of the press is a right of every citizen.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-055-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The editorial expressed opposition to the new policy.'",
+        "options": [
+          "patakaran",
+          "Ang",
+          "bagong",
+          "ng",
+          "sa",
+          "editoryal",
+          "ay",
+          "nagpahayag",
+          "pagtutol"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "editoryal",
+          "ay",
+          "nagpahayag",
+          "ng",
+          "pagtutol",
+          "sa",
+          "bagong",
+          "patakaran"
+        ],
+        "explanation": "The correct sentence is: 'Ang editoryal ay nagpahayag ng pagtutol sa bagong patakaran.' — The editorial expressed opposition to the new policy.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-055-ex-21",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'mamamahayag'?",
+        "options": [
+          "pamamahayag",
+          "pahayagan",
+          "editoryal",
+          "reporter"
+        ],
+        "correctAnswer": "reporter",
+        "explanation": "'reporter' is related to 'mamamahayag'. Journalist or reporter who investigates and writes news stor. Related words include: reporter, manunulat, komentarista."
+      },
+      {
+        "id": "b2-055-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'editoryal'?",
+        "options": [
+          "opinyon",
+          "pamamahayag",
+          "mamamahayag",
+          "pahayagan"
+        ],
+        "correctAnswer": "opinyon",
+        "explanation": "'opinyon' is related to 'editoryal'. Editorial or an opinion article written by the editor expres. Related words include: opinyon, komentaryo, pananaw."
+      }
+    ]
+  }
+}

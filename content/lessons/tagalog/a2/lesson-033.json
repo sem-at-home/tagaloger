@@ -1,0 +1,227 @@
+{
+  "id": "a2-lesson-033",
+  "tier": "A2",
+  "sequence": 33,
+  "type": "reading",
+  "title": "Reading: My Best Friend",
+  "content": {
+    "introduction": "Friendship is highly valued in Filipino culture. Read about a friendship between two classmates and learn vocabulary about relationships personality traits and activities friends do together.",
+    "exercises": [
+      {
+        "id": "a2-033-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'kaibigan' mean in English?",
+        "explanation": "'kaibigan' means friend. from ibig (love/desire).",
+        "options": [
+          "friend group",
+          "classmates",
+          "friend",
+          "close/intimate"
+        ],
+        "correctAnswer": "friend"
+      },
+      {
+        "id": "a2-033-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'close/intimate': 'Ang _____ ay importante.'",
+        "explanation": "'matalik' means close/intimate in Tagalog. matalik na kaibigan means best friend.",
+        "correctAnswer": "matalik"
+      },
+      {
+        "id": "a2-033-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'barkada'",
+        "explanation": "'barkada' translates to 'friend group' in English. common Filipino term.",
+        "correctAnswer": "friend group"
+      },
+      {
+        "id": "a2-033-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'classmates'.",
+        "explanation": "The correct arrangement means 'classmates' in Tagalog. magka- prefix for mutual.",
+        "options": [
+          "magkaklase",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "magkaklase",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-033-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'tiwala' mean in English?",
+        "explanation": "'tiwala' means trust. important in friendship.",
+        "options": [
+          "trust",
+          "together",
+          "secret",
+          "to help"
+        ],
+        "correctAnswer": "trust"
+      },
+      {
+        "id": "a2-033-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'to help': 'Ang _____ ay importante.'",
+        "explanation": "'tumulong' means to help in Tagalog. friends help each other.",
+        "correctAnswer": "tumulong"
+      },
+      {
+        "id": "a2-033-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'together'",
+        "explanation": "'together' translates to 'magkasama' in Tagalog. laging magkasama means always together.",
+        "correctAnswer": "magkasama"
+      },
+      {
+        "id": "a2-033-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'secret'.",
+        "explanation": "The correct arrangement means 'secret' in Tagalog. sharing secrets with friends.",
+        "options": [
+          "sikreto",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "sikreto",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-033-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'nag-away' mean in English?",
+        "explanation": "'nag-away' means had a fight. friends sometimes fight.",
+        "options": [
+          "had a fight",
+          "dream/aspiration",
+          "forgot",
+          "made up/reconciled"
+        ],
+        "correctAnswer": "had a fight"
+      },
+      {
+        "id": "a2-033-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'made up/reconciled': 'Ang _____ ay importante.'",
+        "explanation": "'nagbati' means made up/reconciled in Tagalog. after a fight.",
+        "correctAnswer": "nagbati"
+      },
+      {
+        "id": "a2-033-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'nakalimutan'",
+        "explanation": "'nakalimutan' translates to 'forgot' in English. nakalimutan ko means I forgot.",
+        "correctAnswer": "forgot"
+      },
+      {
+        "id": "a2-033-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'dream/aspiration'.",
+        "explanation": "The correct arrangement means 'dream/aspiration' in Tagalog. sharing dreams with friends.",
+        "options": [
+          "ito",
+          "ay",
+          "pangarap"
+        ],
+        "correctAnswer": [
+          "pangarap",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-033-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'tunay' mean in English?",
+        "explanation": "'tunay' means true/genuine. tunay na kaibigan means true friend.",
+        "options": [
+          "chatted",
+          "happy",
+          "true/genuine",
+          "trustworthy"
+        ],
+        "correctAnswer": "true/genuine"
+      },
+      {
+        "id": "a2-033-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'trustworthy': 'Ang _____ ay importante.'",
+        "explanation": "'mapagkakatiwalaan' means trustworthy in Tagalog. from tiwala (trust).",
+        "correctAnswer": "mapagkakatiwalaan"
+      },
+      {
+        "id": "a2-033-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'chatted'",
+        "explanation": "'chatted' translates to 'nagkwentuhan' in Tagalog. from kwento (story).",
+        "correctAnswer": "nagkwentuhan"
+      },
+      {
+        "id": "a2-033-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'happy'.",
+        "explanation": "The correct arrangement means 'happy' in Tagalog. masaya akong may kaibigan means happy to have a friend.",
+        "options": [
+          "masaya",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "masaya",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-033-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'tulong' mean in English?",
+        "explanation": "'tulong' means help. root word of tumulong.",
+        "options": [
+          "help",
+          "missing (someone)",
+          "friends (mutual)",
+          "always"
+        ],
+        "correctAnswer": "help"
+      },
+      {
+        "id": "a2-033-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'always': 'Ang _____ ay importante.'",
+        "explanation": "'palagi' means always in Tagalog. palaging magkasama means always together.",
+        "correctAnswer": "palagi"
+      },
+      {
+        "id": "a2-033-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'namimiss'",
+        "explanation": "'namimiss' translates to 'missing (someone)' in English. namimiss kita means I miss you.",
+        "correctAnswer": "missing (someone)"
+      },
+      {
+        "id": "a2-033-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'friends (mutual)'.",
+        "explanation": "The correct arrangement means 'friends (mutual)' in Tagalog. magka- prefix for mutual relationship.",
+        "options": [
+          "magkaibigan",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "magkaibigan",
+          "ay",
+          "ito"
+        ]
+      }
+    ]
+  }
+}

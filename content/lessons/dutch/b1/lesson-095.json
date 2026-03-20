@@ -1,0 +1,388 @@
+{
+  "id": "dutch-b1-lesson-095",
+  "tier": "B1",
+  "sequence": 95,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Celebrations and Traditions",
+  "content": {
+    "introduction": "This lesson covers Dutch vocabulary for discussing holidays, celebrations, traditions, and cultural events — from Sinterklaas to Koningsdag and beyond.",
+    "exercises": [
+      {
+        "id": "dutch-b1-095-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'de verwarming' mean?",
+        "options": [
+          "the air conditioning",
+          "the heating",
+          "the insulation",
+          "the ventilation"
+        ],
+        "correctAnswer": "the heating",
+        "explanation": "'De verwarming' means the heating. 'De verwarming aanzetten' = to turn on the heating. Essential in Dutch winters."
+      },
+      {
+        "id": "dutch-b1-095-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'het diploma' mean?",
+        "options": [
+          "the report card",
+          "the diploma/degree",
+          "the textbook",
+          "the exam"
+        ],
+        "correctAnswer": "the diploma/degree",
+        "explanation": "'Het diploma' means the diploma or degree. 'Een diploma halen' = to obtain a diploma. Important in Dutch education."
+      },
+      {
+        "id": "dutch-b1-095-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to graduate'?",
+        "options": [
+          "studeren",
+          "afstuderen",
+          "slagen",
+          "leren"
+        ],
+        "correctAnswer": "afstuderen",
+        "explanation": "'Afstuderen' means to graduate. 'Zij is vorig jaar afgestudeerd' = She graduated last year. 'Slagen' = to pass an exam."
+      },
+      {
+        "id": "dutch-b1-095-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'het wachtwoord' mean?",
+        "options": [
+          "the username",
+          "the password",
+          "the website",
+          "the email"
+        ],
+        "correctAnswer": "the password",
+        "explanation": "'Het wachtwoord' means the password. 'Wacht' = wait/guard, 'woord' = word. 'Uw wachtwoord wijzigen' = to change your password."
+      },
+      {
+        "id": "dutch-b1-095-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to download'?",
+        "options": [
+          "uploaden",
+          "downloaden",
+          "opslaan",
+          "verwijderen"
+        ],
+        "correctAnswer": "downloaden",
+        "explanation": "'Downloaden' means to download. 'Een bestand downloaden' = to download a file. 'Uploaden' = to upload."
+      },
+      {
+        "id": "dutch-b1-095-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'hernieuwbare energie' mean?",
+        "options": [
+          "nuclear energy",
+          "renewable energy",
+          "fossil fuel",
+          "solar panel"
+        ],
+        "correctAnswer": "renewable energy",
+        "explanation": "'Hernieuwbare energie' means renewable energy. 'Hernieuwbaar' = renewable. The Netherlands invests in wind and solar."
+      },
+      {
+        "id": "dutch-b1-095-ex-07",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to recycle'?",
+        "options": [
+          "weggooien",
+          "recyclen",
+          "scheiden",
+          "vervuilen"
+        ],
+        "correctAnswer": "recyclen",
+        "explanation": "'Recyclen' means to recycle. Also: 'afval scheiden' = to separate waste. The Netherlands has extensive recycling."
+      },
+      {
+        "id": "dutch-b1-095-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
+        "correctAnswer": "architectuur",
+        "explanation": "'De architectuur' = the architecture. 'Heel modern' = very modern. The Netherlands has innovative architecture."
+      },
+      {
+        "id": "dutch-b1-095-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "De _____ van het concert begint om acht uur. (The show starts at eight o'clock.)",
+        "correctAnswer": "voorstelling",
+        "explanation": "'De voorstelling' = the performance/show. 'Beginnen om' = to start at. Used for concerts and theatre."
+      },
+      {
+        "id": "dutch-b1-095-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "De _____ is elke dinsdag en vrijdag. (The market is every Tuesday and Friday.)",
+        "correctAnswer": "markt",
+        "explanation": "'De markt' = the market. Many Dutch cities have weekly outdoor markets for fresh produce."
+      },
+      {
+        "id": "dutch-b1-095-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "De _____ van de vergadering is gewijzigd. (The time of the meeting has been changed.)",
+        "correctAnswer": "tijd",
+        "explanation": "'De tijd' = the time. 'Gewijzigd' = changed. 'De vergadering' = the meeting."
+      },
+      {
+        "id": "dutch-b1-095-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Het _____ in Nederland is gematigd. (The climate in the Netherlands is temperate.)",
+        "correctAnswer": "klimaat",
+        "explanation": "'Het klimaat' = the climate. 'Gematigd' = temperate. Known for mild temperatures and frequent rain."
+      },
+      {
+        "id": "dutch-b1-095-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Do you know where the nearest pharmacy is?'",
+        "correctAnswer": "Weet je waar de dichtstbijzijnde apotheek is?",
+        "explanation": "'Weten' = to know. Subordinate clause: 'waar...is'. 'Dichtstbijzijnde' = nearest. 'De apotheek' = pharmacy."
+      },
+      {
+        "id": "dutch-b1-095-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'They are going to renovate their house next year.'",
+        "correctAnswer": "Zij gaan volgend jaar hun huis renoveren.",
+        "explanation": "'Gaan' + infinitive = going to. 'Renoveren' = to renovate. 'Volgend jaar' = next year."
+      },
+      {
+        "id": "dutch-b1-095-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I enjoy reading Dutch newspapers.'",
+        "correctAnswer": "Ik lees graag Nederlandse kranten.",
+        "explanation": "'Graag' + verb = to enjoy doing. 'Nederlandse kranten' = Dutch newspapers. 'Lezen' = to read."
+      },
+      {
+        "id": "dutch-b1-095-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The exam was more difficult than I expected.'",
+        "correctAnswer": "Het examen was moeilijker dan ik had verwacht.",
+        "explanation": "'Moeilijker dan' = more difficult than. 'Had verwacht' = had expected. Comparative with 'dan'."
+      },
+      {
+        "id": "dutch-b1-095-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She asked whether I could come to the party.'",
+        "correctAnswer": "Zij vroeg of ik naar het feest kon komen.",
+        "explanation": "'Vragen of' = to ask whether. 'Kon komen' = could come. Reported question with verb at end."
+      },
+      {
+        "id": "dutch-b1-095-ex-18",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We need to save more energy.'",
+        "correctAnswer": "Wij moeten meer energie besparen.",
+        "explanation": "'Energie besparen' = to save energy. 'Meer' = more. 'Moeten' = need to. Environmental vocabulary."
+      },
+      {
+        "id": "dutch-b1-095-ex-19",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I have never been to Belgium.'",
+        "correctAnswer": "Ik ben nog nooit in België geweest.",
+        "explanation": "'Nog nooit' = never yet. 'Geweest' = been. 'Zijn' takes 'zijn' as auxiliary."
+      },
+      {
+        "id": "dutch-b1-095-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'It is important to speak Dutch at work.'",
+        "options": [
+          "Het",
+          "is",
+          "belangrijk",
+          "om",
+          "op",
+          "het",
+          "werk",
+          "Nederlands",
+          "te",
+          "spreken"
+        ],
+        "correctAnswer": [
+          "Het",
+          "is",
+          "belangrijk",
+          "om",
+          "op",
+          "het",
+          "werk",
+          "Nederlands",
+          "te",
+          "spreken"
+        ],
+        "explanation": "'Het is belangrijk om...te' = it is important to. 'Nederlands spreken' = to speak Dutch."
+      },
+      {
+        "id": "dutch-b1-095-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'He promised that he would be on time.'",
+        "options": [
+          "Hij",
+          "beloofde",
+          "dat",
+          "hij",
+          "op",
+          "tijd",
+          "zou",
+          "zijn"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "beloofde",
+          "dat",
+          "hij",
+          "op",
+          "tijd",
+          "zou",
+          "zijn"
+        ],
+        "explanation": "'Beloven dat' = to promise that. 'Op tijd zijn' = to be on time. 'Zou zijn' = would be."
+      },
+      {
+        "id": "dutch-b1-095-ex-22",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'We have to separate our waste for recycling.'",
+        "options": [
+          "Wij",
+          "moeten",
+          "ons",
+          "afval",
+          "scheiden",
+          "voor",
+          "recycling"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "moeten",
+          "ons",
+          "afval",
+          "scheiden",
+          "voor",
+          "recycling"
+        ],
+        "explanation": "'Afval scheiden' = to separate waste. 'Voor recycling' = for recycling."
+      },
+      {
+        "id": "dutch-b1-095-ex-23",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I go to the gym three times a week.'",
+        "options": [
+          "Ik",
+          "ga",
+          "drie",
+          "keer",
+          "per",
+          "week",
+          "naar",
+          "de",
+          "sportschool"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "ga",
+          "drie",
+          "keer",
+          "per",
+          "week",
+          "naar",
+          "de",
+          "sportschool"
+        ],
+        "explanation": "'De sportschool' = the gym. 'Drie keer per week' = three times a week."
+      },
+      {
+        "id": "dutch-b1-095-ex-24",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I need to call the plumber because the tap is leaking.'",
+        "options": [
+          "Ik",
+          "moet",
+          "de",
+          "loodgieter",
+          "bellen",
+          "omdat",
+          "de",
+          "kraan",
+          "lekt"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "moet",
+          "de",
+          "loodgieter",
+          "bellen",
+          "omdat",
+          "de",
+          "kraan",
+          "lekt"
+        ],
+        "explanation": "'De loodgieter' = the plumber. 'De kraan' = the tap. 'Lekken' = to leak."
+      },
+      {
+        "id": "dutch-b1-095-ex-25",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I think that she is coming tomorrow.'",
+        "options": [
+          "Ik",
+          "denk",
+          "dat",
+          "zij",
+          "morgen",
+          "komt"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "denk",
+          "dat",
+          "zij",
+          "morgen",
+          "komt"
+        ],
+        "explanation": "Subordinate clause with 'dat': verb 'komt' goes to the end. 'Morgen' = tomorrow."
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "Sinterklaas",
+        "note": "The Dutch celebration on December 5th with gift-giving. 'Sinterklaas vieren' = to celebrate Sinterklaas. Major Dutch tradition.",
+        "relatedWords": [
+          "Zwarte Piet",
+          "het pakjesavond"
+        ]
+      },
+      {
+        "word": "Koningsdag",
+        "note": "King's Day on April 27th — the biggest national holiday. Everyone wears orange and celebrates outdoors.",
+        "relatedWords": [
+          "oranje",
+          "de vrijmarkt"
+        ]
+      },
+      {
+        "word": "de verjaardag",
+        "note": "A birthday. 'Gefeliciteerd met je verjaardag!' = Happy birthday! Dutch birthday traditions are unique.",
+        "relatedWords": [
+          "het cadeau",
+          "de taart"
+        ]
+      },
+      {
+        "word": "het vuurwerk",
+        "note": "Fireworks — traditionally set off on New Year's Eve. 'Vuurwerk afsteken' = to set off fireworks.",
+        "relatedWords": [
+          "Oud en Nieuw",
+          "de jaarwisseling"
+        ]
+      },
+      {
+        "word": "de traditie",
+        "note": "A tradition or custom. 'Het is een oude traditie' = it is an old tradition. The Netherlands has many unique traditions.",
+        "relatedWords": [
+          "het gebruik",
+          "de gewoonte"
+        ]
+      }
+    ]
+  }
+}

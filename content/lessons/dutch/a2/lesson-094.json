@@ -1,0 +1,239 @@
+{
+  "id": "dutch-a2-lesson-094",
+  "tier": "A2",
+  "sequence": 94,
+  "type": "conversation",
+  "languageCode": "dutch",
+  "title": "Conversation: At the Hairdresser",
+  "content": {
+    "introduction": "In this lesson you will practise conversations at a Dutch hairdresser. You will learn vocabulary for haircuts, styling preferences, and how to communicate what you want to your hairdresser.",
+    "exercises": [
+      {
+        "id": "dutch-a2-094-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'friend' in Dutch?",
+        "options": [
+          "vriend",
+          "broer",
+          "buur",
+          "leraar"
+        ],
+        "correctAnswer": "vriend",
+        "explanation": "'Vriend' means friend (male). The female form is vriendin."
+      },
+      {
+        "id": "dutch-a2-094-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is 'stad' in English?",
+        "options": [
+          "Village",
+          "Country",
+          "City",
+          "Street"
+        ],
+        "correctAnswer": "City",
+        "explanation": "'Stad' means city. De stad uses the common article de. Amsterdam is the largest stad."
+      },
+      {
+        "id": "dutch-a2-094-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to sleep' in Dutch?",
+        "options": [
+          "eten",
+          "werken",
+          "slapen",
+          "lopen"
+        ],
+        "correctAnswer": "slapen",
+        "explanation": "'Slapen' means to sleep. Ik slaap, jij slaapt, hij slaapt."
+      },
+      {
+        "id": "dutch-a2-094-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'nieuw' mean?",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Small"
+        ],
+        "correctAnswer": "New",
+        "explanation": "'Nieuw' means new. The opposite is oud (old)."
+      },
+      {
+        "id": "dutch-a2-094-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'street' in Dutch?",
+        "options": [
+          "straat",
+          "plein",
+          "brug",
+          "gracht"
+        ],
+        "correctAnswer": "straat",
+        "explanation": "'Straat' means street. De straat uses the common article de."
+      },
+      {
+        "id": "dutch-a2-094-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What is 'ziekenhuis' in English?",
+        "options": [
+          "School",
+          "Hospital",
+          "Library",
+          "Museum"
+        ],
+        "correctAnswer": "Hospital",
+        "explanation": "'Ziekenhuis' means hospital. It is a compound word: ziek (sick) + huis (house)."
+      },
+      {
+        "id": "dutch-a2-094-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Wij eten samen in een _____' (restaurant)",
+        "correctAnswer": "restaurant",
+        "explanation": "The answer is 'restaurant' (restaurant). 'Wij eten samen in een restaurant' means 'We eat together in a restaurant'."
+      },
+      {
+        "id": "dutch-a2-094-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Zij spreekt drie _____' (languages)",
+        "correctAnswer": "talen",
+        "explanation": "The answer is 'talen' (languages). 'Zij spreekt drie talen' means 'She speaks three languages'."
+      },
+      {
+        "id": "dutch-a2-094-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De _____ zijn heel mooi' (flowers)",
+        "correctAnswer": "bloemen",
+        "explanation": "The answer is 'bloemen' (flowers). 'De bloemen zijn heel mooi' means 'The flowers are very beautiful'."
+      },
+      {
+        "id": "dutch-a2-094-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Ik ga morgen naar de _____' (market)",
+        "correctAnswer": "markt",
+        "explanation": "The answer is 'markt' (market). 'Ik ga morgen naar de markt' means 'I go to the market tomorrow'."
+      },
+      {
+        "id": "dutch-a2-094-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Hij _____ elke zaterdag' (swims)",
+        "correctAnswer": "zwemt",
+        "explanation": "The answer is 'zwemt' (swims). 'Hij zwemt elke zaterdag' means 'He swims every Saturday'."
+      },
+      {
+        "id": "dutch-a2-094-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De kat _____ op de bank' (sleeps)",
+        "correctAnswer": "slaapt",
+        "explanation": "The answer is 'slaapt' (sleeps). 'De kat slaapt op de bank' means 'The cat sleeps on the couch'."
+      },
+      {
+        "id": "dutch-a2-094-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She buys new shoes'",
+        "correctAnswer": "Zij koopt nieuwe schoenen",
+        "explanation": "'She buys new shoes' in Dutch is 'Zij koopt nieuwe schoenen'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-094-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The museum is open today'",
+        "correctAnswer": "Het museum is open vandaag",
+        "explanation": "'The museum is open today' in Dutch is 'Het museum is open vandaag'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-094-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I learn Dutch at school'",
+        "correctAnswer": "Ik leer Nederlands op school",
+        "explanation": "'I learn Dutch at school' in Dutch is 'Ik leer Nederlands op school'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-094-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The bus comes in five minutes'",
+        "correctAnswer": "De bus komt over vijf minuten",
+        "explanation": "'The bus comes in five minutes' in Dutch is 'De bus komt over vijf minuten'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-094-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'He swims every Saturday'",
+        "options": [
+          "zaterdag",
+          "Hij",
+          "zwemt",
+          "elke"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "zwemt",
+          "elke",
+          "zaterdag"
+        ],
+        "explanation": "'Hij zwemt elke zaterdag' means 'He swims every Saturday'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-094-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'The cat sleeps on the couch'",
+        "options": [
+          "slaapt",
+          "de",
+          "De",
+          "bank",
+          "kat",
+          "op"
+        ],
+        "correctAnswer": [
+          "De",
+          "kat",
+          "slaapt",
+          "op",
+          "de",
+          "bank"
+        ],
+        "explanation": "'De kat slaapt op de bank' means 'The cat sleeps on the couch'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-094-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'We have a big garden'",
+        "options": [
+          "tuin",
+          "Wij",
+          "hebben",
+          "grote",
+          "een"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "hebben",
+          "een",
+          "grote",
+          "tuin"
+        ],
+        "explanation": "'Wij hebben een grote tuin' means 'We have a big garden'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-094-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'She buys new shoes'",
+        "options": [
+          "Zij",
+          "schoenen",
+          "koopt",
+          "nieuwe"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "koopt",
+          "nieuwe",
+          "schoenen"
+        ],
+        "explanation": "'Zij koopt nieuwe schoenen' means 'She buys new shoes'. This is a common conversational pattern in Dutch."
+      }
+    ]
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "id": "a2-lesson-019",
+  "tier": "A2",
+  "sequence": 19,
+  "type": "vocabulary",
+  "title": "Clothing and Accessories",
+  "content": {
+    "introduction": "Learning clothing vocabulary helps you describe what people are wearing and shop for clothes. This lesson covers common Tagalog words for clothing items and accessories worn in daily life.",
+    "exercises": [
+      {
+        "id": "a2-019-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'damit' mean in English?",
+        "explanation": "'damit' means clothes. general term for clothing.",
+        "options": [
+          "hat",
+          "skirt",
+          "clothes",
+          "shoes"
+        ],
+        "correctAnswer": "clothes"
+      },
+      {
+        "id": "a2-019-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'shoes': 'Ang _____ ay importante.'",
+        "explanation": "'sapatos' means shoes in Tagalog. from Spanish zapatos.",
+        "correctAnswer": "sapatos"
+      },
+      {
+        "id": "a2-019-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'sombrero'",
+        "explanation": "'sombrero' translates to 'hat' in English. from Spanish sombrero.",
+        "correctAnswer": "hat"
+      },
+      {
+        "id": "a2-019-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'skirt'.",
+        "explanation": "The correct arrangement means 'skirt' in Tagalog. from Spanish falda.",
+        "options": [
+          "palda",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "palda",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-019-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'polo' mean in English?",
+        "explanation": "'polo' means shirt. collared or formal shirt.",
+        "options": [
+          "shirt",
+          "socks",
+          "belt",
+          "blouse"
+        ],
+        "correctAnswer": "shirt"
+      },
+      {
+        "id": "a2-019-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'blouse': 'Ang _____ ay importante.'",
+        "explanation": "'blusa' means blouse in Tagalog. from Spanish blusa.",
+        "correctAnswer": "blusa"
+      },
+      {
+        "id": "a2-019-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'socks'",
+        "explanation": "'socks' translates to 'medyas' in Tagalog. from Spanish medias.",
+        "correctAnswer": "medyas"
+      },
+      {
+        "id": "a2-019-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'belt'.",
+        "explanation": "The correct arrangement means 'belt' in Tagalog. from Spanish cinturon.",
+        "options": [
+          "sinturon",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "sinturon",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-019-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'hikaw' mean in English?",
+        "explanation": "'hikaw' means earrings. jewelry for ears.",
+        "options": [
+          "earrings",
+          "watch",
+          "necklace",
+          "ring"
+        ],
+        "correctAnswer": "earrings"
+      },
+      {
+        "id": "a2-019-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'ring': 'Ang _____ ay importante.'",
+        "explanation": "'singsing' means ring in Tagalog. finger jewelry.",
+        "correctAnswer": "singsing"
+      },
+      {
+        "id": "a2-019-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'kuwintas'",
+        "explanation": "'kuwintas' translates to 'necklace' in English. neck jewelry.",
+        "correctAnswer": "necklace"
+      },
+      {
+        "id": "a2-019-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'watch'.",
+        "explanation": "The correct arrangement means 'watch' in Tagalog. from Spanish reloj.",
+        "options": [
+          "ito",
+          "ay",
+          "relo"
+        ],
+        "correctAnswer": [
+          "relo",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-019-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'bag' mean in English?",
+        "explanation": "'bag' means bag. borrowed from English.",
+        "options": [
+          "slippers",
+          "gloves",
+          "bag",
+          "raincoat"
+        ],
+        "correctAnswer": "bag"
+      },
+      {
+        "id": "a2-019-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'raincoat': 'Ang _____ ay importante.'",
+        "explanation": "'kapote' means raincoat in Tagalog. from Spanish capote.",
+        "correctAnswer": "kapote"
+      },
+      {
+        "id": "a2-019-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'slippers'",
+        "explanation": "'slippers' translates to 'tsinelas' in Tagalog. flip-flops most common footwear.",
+        "correctAnswer": "tsinelas"
+      },
+      {
+        "id": "a2-019-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'gloves'.",
+        "explanation": "The correct arrangement means 'gloves' in Tagalog. from Spanish guantes.",
+        "options": [
+          "guwantes",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "guwantes",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-019-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'kurbata' mean in English?",
+        "explanation": "'kurbata' means necktie. from Spanish corbata.",
+        "options": [
+          "necktie",
+          "pants",
+          "jacket",
+          "dress"
+        ],
+        "correctAnswer": "necktie"
+      },
+      {
+        "id": "a2-019-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'dress': 'Ang _____ ay importante.'",
+        "explanation": "'bestida' means dress in Tagalog. from Spanish vestida.",
+        "correctAnswer": "bestida"
+      },
+      {
+        "id": "a2-019-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'pantalon'",
+        "explanation": "'pantalon' translates to 'pants' in English. from Spanish pantalon.",
+        "correctAnswer": "pants"
+      },
+      {
+        "id": "a2-019-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'jacket'.",
+        "explanation": "The correct arrangement means 'jacket' in Tagalog. borrowed from English.",
+        "options": [
+          "jacket",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "jacket",
+          "ay",
+          "ito"
+        ]
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "damit",
+        "note": "Means clothes or clothing in general. It can refer to a single garment or clothing collectively. Damitan means wardrobe.",
+        "relatedWords": [
+          "kasuotan",
+          "bestida",
+          "polo"
+        ]
+      },
+      {
+        "word": "sapatos",
+        "note": "Means shoes from Spanish zapatos. Filipinos often remove shoes before entering homes. Tsinelas means slippers.",
+        "relatedWords": [
+          "tsinelas",
+          "sandalyas",
+          "bota"
+        ]
+      },
+      {
+        "word": "sombrero",
+        "note": "Means hat from Spanish sombrero. Filipinos wear hats for sun protection. A salakot is a traditional wide-brimmed hat.",
+        "relatedWords": [
+          "salakot",
+          "gora",
+          "cap"
+        ]
+      },
+      {
+        "word": "hikaw",
+        "note": "Means earrings. Filipino jewelry vocabulary includes singsing (ring) kuwintas (necklace) and pulseras (bracelet).",
+        "relatedWords": [
+          "singsing",
+          "kuwintas",
+          "pulseras"
+        ]
+      }
+    ]
+  }
+}

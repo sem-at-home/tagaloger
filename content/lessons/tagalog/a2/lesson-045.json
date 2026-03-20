@@ -1,0 +1,227 @@
+{
+  "id": "a2-lesson-045",
+  "tier": "A2",
+  "sequence": 45,
+  "type": "reading",
+  "title": "Reading: A Letter to a Friend",
+  "content": {
+    "introduction": "Letter writing is a traditional form of communication still valued in the Philippines. Read a letter between friends and learn vocabulary for expressing thoughts feelings and sharing news.",
+    "exercises": [
+      {
+        "id": "a2-045-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'sulat' mean in English?",
+        "explanation": "'sulat' means letter. native word for letter.",
+        "options": [
+          "news",
+          "how are you",
+          "letter",
+          "friend"
+        ],
+        "correctAnswer": "letter"
+      },
+      {
+        "id": "a2-045-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'friend': 'Ang _____ ay importante.'",
+        "explanation": "'kaibigan' means friend in Tagalog. writing to a friend.",
+        "correctAnswer": "kaibigan"
+      },
+      {
+        "id": "a2-045-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'balita'",
+        "explanation": "'balita' translates to 'news' in English. sharing news in letters.",
+        "correctAnswer": "news"
+      },
+      {
+        "id": "a2-045-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'how are you'.",
+        "explanation": "The correct arrangement means 'how are you' in Tagalog. common letter greeting.",
+        "options": [
+          "kamusta",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "kamusta",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-045-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'namimiss' mean in English?",
+        "explanation": "'namimiss' means missing. namimiss kita means I miss you.",
+        "options": [
+          "missing",
+          "thank you",
+          "hope/wish",
+          "happy"
+        ],
+        "correctAnswer": "missing"
+      },
+      {
+        "id": "a2-045-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'happy': 'Ang _____ ay importante.'",
+        "explanation": "'maligaya' means happy in Tagalog. glad to hear from you.",
+        "correctAnswer": "maligaya"
+      },
+      {
+        "id": "a2-045-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'thank you'",
+        "explanation": "'thank you' translates to 'salamat' in Tagalog. thanking in letters.",
+        "correctAnswer": "salamat"
+      },
+      {
+        "id": "a2-045-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'hope/wish'.",
+        "explanation": "The correct arrangement means 'hope/wish' in Tagalog. sana mabuti ka means I hope you are well.",
+        "options": [
+          "sana",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "sana",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-045-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'kwento' mean in English?",
+        "explanation": "'kwento' means story. sharing stories in letters.",
+        "options": [
+          "story",
+          "school",
+          "work",
+          "family"
+        ],
+        "correctAnswer": "story"
+      },
+      {
+        "id": "a2-045-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'family': 'Ang _____ ay importante.'",
+        "explanation": "'pamilya' means family in Tagalog. family news in letters.",
+        "correctAnswer": "pamilya"
+      },
+      {
+        "id": "a2-045-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'trabaho'",
+        "explanation": "'trabaho' translates to 'work' in English. work updates.",
+        "correctAnswer": "work"
+      },
+      {
+        "id": "a2-045-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'school'.",
+        "explanation": "The correct arrangement means 'school' in Tagalog. school news.",
+        "options": [
+          "ito",
+          "ay",
+          "paaralan"
+        ],
+        "correctAnswer": [
+          "paaralan",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-045-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'panahon' mean in English?",
+        "explanation": "'panahon' means weather. weather updates.",
+        "options": [
+          "visit",
+          "gift",
+          "weather",
+          "plan"
+        ],
+        "correctAnswer": "weather"
+      },
+      {
+        "id": "a2-045-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'plan': 'Ang _____ ay importante.'",
+        "explanation": "'plano' means plan in Tagalog. future plans.",
+        "correctAnswer": "plano"
+      },
+      {
+        "id": "a2-045-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'visit'",
+        "explanation": "'visit' translates to 'bisita' in Tagalog. planning visits.",
+        "correctAnswer": "bisita"
+      },
+      {
+        "id": "a2-045-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'gift'.",
+        "explanation": "The correct arrangement means 'gift' in Tagalog. sending gifts.",
+        "options": [
+          "regalo",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "regalo",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-045-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'larawan' mean in English?",
+        "explanation": "'larawan' means photo. sharing photos.",
+        "options": [
+          "photo",
+          "envelope",
+          "stamp",
+          "reply"
+        ],
+        "correctAnswer": "photo"
+      },
+      {
+        "id": "a2-045-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'reply': 'Ang _____ ay importante.'",
+        "explanation": "'sagot' means reply in Tagalog. waiting for reply.",
+        "correctAnswer": "sagot"
+      },
+      {
+        "id": "a2-045-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'sobre'",
+        "explanation": "'sobre' translates to 'envelope' in English. letter envelope.",
+        "correctAnswer": "envelope"
+      },
+      {
+        "id": "a2-045-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'stamp'.",
+        "explanation": "The correct arrangement means 'stamp' in Tagalog. postage stamp.",
+        "options": [
+          "selyo",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "selyo",
+          "ay",
+          "ito"
+        ]
+      }
+    ]
+  }
+}

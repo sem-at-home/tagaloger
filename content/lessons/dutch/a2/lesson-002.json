@@ -6,7 +6,7 @@
   "languageCode": "dutch",
   "title": "De and Het: Dutch Noun Gender",
   "content": {
-    "introduction": "Dutch nouns have two grammatical genders: common gender (using 'de') and neuter gender (using 'het'). Learning which article goes with which noun is one of the most important steps in Dutch grammar.",
+    "introduction": "Dutch nouns have two grammatical genders: common gender (using 'de') and neuter gender (using 'het'). Learning which article goes with which noun is one of the most important steps in Dutch grammar. About two-thirds of nouns are de-words and one-third are het-words.",
     "exercises": [
       {
         "id": "dutch-a2-002-ex-01",
@@ -65,11 +65,121 @@
         "options": ["De", "hond", "is", "in", "de", "tuin"],
         "correctAnswer": ["De", "hond", "is", "in", "de", "tuin"],
         "explanation": "'De hond is in de tuin.' — 'hond' (dog) is common gender (de), 'tuin' (garden) is also common gender (de)."
+      },
+      {
+        "id": "dutch-a2-002-ex-08",
+        "type": "multiple_choice",
+        "prompt": "Which article goes with 'meisje' (girl)?",
+        "options": ["de", "het", "een", "den"],
+        "correctAnswer": "het",
+        "explanation": "'Het meisje' — all diminutives ending in '-je' or '-tje' always take 'het', regardless of the base noun's gender. 'Meisje' is a diminutive, so it takes 'het'."
+      },
+      {
+        "id": "dutch-a2-002-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct article: '_____ water is koud.' (The water is cold.)",
+        "correctAnswer": "Het",
+        "explanation": "'Het water' — 'water' is a neuter noun. 'Het water is koud' means 'The water is cold'. Other neuter nouns: het brood (bread), het geld (money), het werk (work)."
+      },
+      {
+        "id": "dutch-a2-002-ex-10",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The table is in the kitchen.'",
+        "correctAnswer": "De tafel staat in de keuken.",
+        "explanation": "'Tafel' (table) and 'keuken' (kitchen) are both de-words. 'Staat' (stands) is used for furniture position in Dutch. 'De tafel staat in de keuken.'"
+      },
+      {
+        "id": "dutch-a2-002-ex-11",
+        "type": "multiple_choice",
+        "prompt": "In the plural, which article do ALL Dutch nouns use?",
+        "options": ["het", "de", "een", "den"],
+        "correctAnswer": "de",
+        "explanation": "In the plural, all Dutch nouns use 'de', regardless of their singular gender. 'Het boek' → 'de boeken', 'het kind' → 'de kinderen', 'de auto' → 'de auto's'."
+      },
+      {
+        "id": "dutch-a2-002-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct article: '_____ school begint om acht uur.' (The school starts at eight o'clock.)",
+        "correctAnswer": "De",
+        "explanation": "'De school' — 'school' is a common-gender noun. 'De school begint om acht uur' means 'The school starts at eight o'clock'."
+      },
+      {
+        "id": "dutch-a2-002-ex-13",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The window is open.'",
+        "options": ["Het", "raam", "is", "open"],
+        "correctAnswer": ["Het", "raam", "is", "open"],
+        "explanation": "'Het raam is open.' — 'raam' (window) is a neuter noun and takes 'het'. 'Open' means open. This is a simple sentence using the verb 'zijn' (to be)."
+      },
+      {
+        "id": "dutch-a2-002-ex-14",
+        "type": "multiple_choice",
+        "prompt": "Which article goes with 'fiets' (bicycle)?",
+        "options": ["het", "de", "een", "den"],
+        "correctAnswer": "de",
+        "explanation": "'De fiets' — 'fiets' (bicycle) is a common-gender noun. 'Ik heb een nieuwe fiets' = I have a new bicycle. Most concrete everyday objects are de-words."
+      },
+      {
+        "id": "dutch-a2-002-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The window is big and the door is small.'",
+        "correctAnswer": "Het raam is groot en de deur is klein.",
+        "explanation": "'Raam' (window) is a het-word, 'deur' (door) is a de-word. 'Groot' means big, 'klein' means small. Note the different articles for the two nouns."
+      },
+      {
+        "id": "dutch-a2-002-ex-16",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct article: '_____ stad heeft veel musea.' (The city has many museums.)",
+        "correctAnswer": "De",
+        "explanation": "'De stad' — 'stad' (city) is a common-gender noun. 'De stad heeft veel musea' means 'The city has many museums'. 'Musea' is the plural of 'museum'."
+      },
+      {
+        "id": "dutch-a2-002-ex-17",
+        "type": "multiple_choice",
+        "prompt": "Which sentence is correct?",
+        "options": [
+          "De probleem is groot.",
+          "Het probleem is groot.",
+          "Een probleem is groot.",
+          "De problemen is groot."
+        ],
+        "correctAnswer": "Het probleem is groot.",
+        "explanation": "'Het probleem' — 'probleem' (problem) is a neuter noun. 'Het probleem is groot' means 'The problem is big'. Many words ending in '-eem', '-oom', '-aam' are het-words."
+      },
+      {
+        "id": "dutch-a2-002-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The children play in the park.'",
+        "options": ["De", "kinderen", "spelen", "in", "het", "park"],
+        "correctAnswer": ["De", "kinderen", "spelen", "in", "het", "park"],
+        "explanation": "'De kinderen spelen in het park.' — 'kinderen' (children) is plural so uses 'de'. 'Park' is a het-word. 'Spelen' is the plural form of 'spelen' (to play)."
+      },
+      {
+        "id": "dutch-a2-002-ex-19",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The cat sits on the chair.'",
+        "correctAnswer": "De kat zit op de stoel.",
+        "explanation": "'Kat' (cat) and 'stoel' (chair) are both de-words. 'Zit' is the third-person singular of 'zitten' (to sit). 'Op' means on. 'De kat zit op de stoel.'"
+      },
+      {
+        "id": "dutch-a2-002-ex-20",
+        "type": "multiple_choice",
+        "prompt": "Which article goes with 'land' (country)?",
+        "options": ["de", "het", "een", "den"],
+        "correctAnswer": "het",
+        "explanation": "'Het land' — 'land' (country) is a neuter noun. 'Nederland is een mooi land' = The Netherlands is a beautiful country. Other het-words: het dorp (village), het eiland (island)."
+      },
+      {
+        "id": "dutch-a2-002-ex-21",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct article: '_____ vliegtuig vliegt hoog.' (The aeroplane flies high.)",
+        "correctAnswer": "Het",
+        "explanation": "'Het vliegtuig' — 'vliegtuig' (aeroplane) is a neuter noun. 'Het vliegtuig vliegt hoog' means 'The aeroplane flies high'. 'Vliegt' is the third-person singular of 'vliegen' (to fly)."
       }
     ]
   },
   "grammarRule": {
-    "explanation": "Dutch has two definite articles: 'de' for common-gender nouns and 'het' for neuter nouns. About two-thirds of Dutch nouns are common gender (de-words) and one-third are neuter (het-words). The indefinite article 'een' (a/an) is used for both genders. All diminutives (-je/-tje) always take 'het'. In plural, all nouns use 'de'.",
+    "explanation": "Dutch has two definite articles: 'de' for common-gender nouns and 'het' for neuter nouns. About two-thirds of Dutch nouns are common gender (de-words) and one-third are neuter (het-words). The indefinite article 'een' (a/an) is used for both genders. All diminutives (-je/-tje) always take 'het'. In plural, all nouns use 'de'. Key tip: when in doubt, guess 'de' — you will be right about 67% of the time.",
     "examples": [
       "De man drinkt koffie. (The man drinks coffee. — 'man' is common gender, uses 'de')",
       "Het kind slaapt. (The child sleeps. — 'kind' is neuter, uses 'het')",

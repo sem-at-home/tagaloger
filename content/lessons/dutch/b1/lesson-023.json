@@ -1,0 +1,378 @@
+{
+  "id": "dutch-b1-lesson-023",
+  "tier": "B1",
+  "sequence": 23,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Education and Learning",
+  "content": {
+    "introduction": "This lesson teaches vocabulary for discussing education, school systems, studying, and academic life in the Netherlands — important for students and parents alike.",
+    "exercises": [
+      {
+        "id": "dutch-b1-023-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to recycle'?",
+        "options": [
+          "weggooien",
+          "recyclen",
+          "scheiden",
+          "vervuilen"
+        ],
+        "correctAnswer": "recyclen",
+        "explanation": "'Recyclen' means to recycle. Also: 'afval scheiden' = to separate waste. The Netherlands has extensive recycling."
+      },
+      {
+        "id": "dutch-b1-023-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'de rekening' mean?",
+        "options": [
+          "the receipt",
+          "the bill/account",
+          "the salary",
+          "the tax"
+        ],
+        "correctAnswer": "the bill/account",
+        "explanation": "'De rekening' can mean the bill or a bank account. 'De rekening betalen' = to pay the bill."
+      },
+      {
+        "id": "dutch-b1-023-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to save money'?",
+        "options": [
+          "uitgeven",
+          "sparen",
+          "lenen",
+          "betalen"
+        ],
+        "correctAnswer": "sparen",
+        "explanation": "'Sparen' means to save money. 'Een spaarrekening' = a savings account. 'Ik spaar voor een vakantie.'"
+      },
+      {
+        "id": "dutch-b1-023-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'de belasting' mean?",
+        "options": [
+          "the salary",
+          "the tax",
+          "the fine",
+          "the discount"
+        ],
+        "correctAnswer": "the tax",
+        "explanation": "'De belasting' means tax. 'Belasting betalen' = to pay tax. 'De Belastingdienst' = the Dutch Tax Authority."
+      },
+      {
+        "id": "dutch-b1-023-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'het schilderij' mean?",
+        "options": [
+          "the sculpture",
+          "the painting",
+          "the photograph",
+          "the drawing"
+        ],
+        "correctAnswer": "the painting",
+        "explanation": "'Het schilderij' means the painting. The Netherlands is famous for paintings by Rembrandt and Vermeer."
+      },
+      {
+        "id": "dutch-b1-023-ex-06",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'exhibition'?",
+        "options": [
+          "de tentoonstelling",
+          "de voorstelling",
+          "de verzameling",
+          "de galerie"
+        ],
+        "correctAnswer": "de tentoonstelling",
+        "explanation": "'De tentoonstelling' means exhibition. 'Een tentoonstelling bezoeken' = to visit an exhibition."
+      },
+      {
+        "id": "dutch-b1-023-ex-07",
+        "type": "multiple_choice",
+        "prompt": "What does 'gezellig' mean?",
+        "options": [
+          "boring",
+          "cosy/convivial",
+          "expensive",
+          "traditional"
+        ],
+        "correctAnswer": "cosy/convivial",
+        "explanation": "'Gezellig' is a uniquely Dutch concept meaning cosy, convivial, or pleasant. Untranslatable but essential!"
+      },
+      {
+        "id": "dutch-b1-023-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
+        "correctAnswer": "architectuur",
+        "explanation": "'De architectuur' = the architecture. 'Heel modern' = very modern. The Netherlands has innovative architecture."
+      },
+      {
+        "id": "dutch-b1-023-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "De _____ van het concert begint om acht uur. (The show starts at eight o'clock.)",
+        "correctAnswer": "voorstelling",
+        "explanation": "'De voorstelling' = the performance/show. 'Beginnen om' = to start at. Used for concerts and theatre."
+      },
+      {
+        "id": "dutch-b1-023-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "De _____ is elke dinsdag en vrijdag. (The market is every Tuesday and Friday.)",
+        "correctAnswer": "markt",
+        "explanation": "'De markt' = the market. Many Dutch cities have weekly outdoor markets for fresh produce."
+      },
+      {
+        "id": "dutch-b1-023-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "De _____ van de vergadering is gewijzigd. (The time of the meeting has been changed.)",
+        "correctAnswer": "tijd",
+        "explanation": "'De tijd' = the time. 'Gewijzigd' = changed. 'De vergadering' = the meeting."
+      },
+      {
+        "id": "dutch-b1-023-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Het _____ in Nederland is gematigd. (The climate in the Netherlands is temperate.)",
+        "correctAnswer": "klimaat",
+        "explanation": "'Het klimaat' = the climate. 'Gematigd' = temperate. Known for mild temperatures and frequent rain."
+      },
+      {
+        "id": "dutch-b1-023-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She speaks three languages fluently.'",
+        "correctAnswer": "Zij spreekt drie talen vloeiend.",
+        "explanation": "'Spreken' = to speak. 'Talen' = languages. 'Vloeiend' = fluently. Multilingualism is common."
+      },
+      {
+        "id": "dutch-b1-023-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I would like to make a reservation for two people.'",
+        "correctAnswer": "Ik wil graag een reservering maken voor twee personen.",
+        "explanation": "'Een reservering maken' = to make a reservation. 'Voor twee personen' = for two people."
+      },
+      {
+        "id": "dutch-b1-023-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He has been working here since January.'",
+        "correctAnswer": "Hij werkt hier sinds januari.",
+        "explanation": "'Sinds' = since. Dutch uses present tense with 'sinds' for ongoing situations."
+      },
+      {
+        "id": "dutch-b1-023-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We should leave now if we want to be on time.'",
+        "correctAnswer": "We moeten nu vertrekken als we op tijd willen zijn.",
+        "explanation": "'Moeten' = should. 'Als' = if. 'Op tijd zijn' = to be on time. Subordinate clause: verb at end."
+      },
+      {
+        "id": "dutch-b1-023-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The supermarket is closed on Sundays.'",
+        "correctAnswer": "De supermarkt is op zondag gesloten.",
+        "explanation": "'Gesloten' = closed. 'Op zondag' = on Sundays. Many Dutch supermarkets now open on Sundays."
+      },
+      {
+        "id": "dutch-b1-023-ex-18",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I forgot to bring my umbrella.'",
+        "correctAnswer": "Ik ben vergeten mijn paraplu mee te nemen.",
+        "explanation": "'Vergeten' = to forget (takes 'zijn'). 'Meenemen' = to bring along. 'Mee te nemen' — 'te' between prefix and stem."
+      },
+      {
+        "id": "dutch-b1-023-ex-19",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Do you know where the nearest pharmacy is?'",
+        "correctAnswer": "Weet je waar de dichtstbijzijnde apotheek is?",
+        "explanation": "'Weten' = to know. Subordinate clause: 'waar...is'. 'Dichtstbijzijnde' = nearest. 'De apotheek' = pharmacy."
+      },
+      {
+        "id": "dutch-b1-023-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'We have been waiting for the bus for half an hour.'",
+        "options": [
+          "Wij",
+          "wachten",
+          "al",
+          "een",
+          "half",
+          "uur",
+          "op",
+          "de",
+          "bus"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "wachten",
+          "al",
+          "een",
+          "half",
+          "uur",
+          "op",
+          "de",
+          "bus"
+        ],
+        "explanation": "'Wachten op' = to wait for. 'Al een half uur' = for half an hour already."
+      },
+      {
+        "id": "dutch-b1-023-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'He does not know whether he can come.'",
+        "options": [
+          "Hij",
+          "weet",
+          "niet",
+          "of",
+          "hij",
+          "kan",
+          "komen"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "weet",
+          "niet",
+          "of",
+          "hij",
+          "kan",
+          "komen"
+        ],
+        "explanation": "'Weten' = to know. 'Of hij kan komen' = whether he can come. Subordinate clause."
+      },
+      {
+        "id": "dutch-b1-023-ex-22",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The weather will be better next week.'",
+        "options": [
+          "Het",
+          "weer",
+          "wordt",
+          "volgende",
+          "week",
+          "beter"
+        ],
+        "correctAnswer": [
+          "Het",
+          "weer",
+          "wordt",
+          "volgende",
+          "week",
+          "beter"
+        ],
+        "explanation": "'Worden' = to become. 'Beter' = better. 'Volgende week' = next week."
+      },
+      {
+        "id": "dutch-b1-023-ex-23",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I have forgotten my keys at home.'",
+        "options": [
+          "Ik",
+          "ben",
+          "mijn",
+          "sleutels",
+          "thuis",
+          "vergeten"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "ben",
+          "mijn",
+          "sleutels",
+          "thuis",
+          "vergeten"
+        ],
+        "explanation": "'Vergeten' = to forget (takes 'zijn'). 'Sleutels' = keys. 'Thuis' = at home."
+      },
+      {
+        "id": "dutch-b1-023-ex-24",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'She reads the newspaper every morning.'",
+        "options": [
+          "Zij",
+          "leest",
+          "elke",
+          "ochtend",
+          "de",
+          "krant"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "leest",
+          "elke",
+          "ochtend",
+          "de",
+          "krant"
+        ],
+        "explanation": "'Lezen' = to read. 'Elke ochtend' = every morning. 'De krant' = the newspaper."
+      },
+      {
+        "id": "dutch-b1-023-ex-25",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'They decided to move to a bigger house.'",
+        "options": [
+          "Zij",
+          "hebben",
+          "besloten",
+          "om",
+          "naar",
+          "een",
+          "groter",
+          "huis",
+          "te",
+          "verhuizen"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "hebben",
+          "besloten",
+          "om",
+          "naar",
+          "een",
+          "groter",
+          "huis",
+          "te",
+          "verhuizen"
+        ],
+        "explanation": "'Besluiten om...te' = to decide to. 'Verhuizen' = to move. 'Om...te' construction."
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "het diploma",
+        "note": "The diploma or degree. 'Een diploma halen' = to obtain a diploma. Important in the Dutch education system.",
+        "relatedWords": [
+          "afstuderen",
+          "het certificaat"
+        ]
+      },
+      {
+        "word": "de beurs",
+        "note": "A scholarship or grant for studying. 'Een studiebeurs aanvragen' = to apply for a scholarship.",
+        "relatedWords": [
+          "de studiefinanciering",
+          "de lening"
+        ]
+      },
+      {
+        "word": "het huiswerk",
+        "note": "Homework — school assignments to complete at home. 'Huiswerk maken' = to do homework.",
+        "relatedWords": [
+          "de opdracht",
+          "het werkstuk"
+        ]
+      },
+      {
+        "word": "de toets",
+        "note": "A test or exam at school. 'Een toets maken' = to take a test. 'Slagen voor een toets' = to pass a test.",
+        "relatedWords": [
+          "het examen",
+          "het cijfer"
+        ]
+      },
+      {
+        "word": "de docent",
+        "note": "A teacher or lecturer, especially at secondary school or university level. More formal than 'leraar'.",
+        "relatedWords": [
+          "de leraar",
+          "de professor"
+        ]
+      }
+    ]
+  }
+}

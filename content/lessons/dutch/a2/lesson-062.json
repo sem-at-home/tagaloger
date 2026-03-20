@@ -1,0 +1,243 @@
+{
+  "id": "dutch-a2-lesson-062",
+  "tier": "A2",
+  "sequence": 62,
+  "type": "conversation",
+  "languageCode": "dutch",
+  "title": "Conversation: Inviting Someone",
+  "content": {
+    "introduction": "In this lesson you will practise inviting someone to an event in Dutch. You will learn how to extend invitations, accept or decline politely, and discuss event details like time and location.",
+    "exercises": [
+      {
+        "id": "dutch-a2-062-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'good' in Dutch?",
+        "options": [
+          "slecht",
+          "goed",
+          "mooi",
+          "groot"
+        ],
+        "correctAnswer": "goed",
+        "explanation": "'Goed' means good. It is used in many expressions like goedemorgen (good morning)."
+      },
+      {
+        "id": "dutch-a2-062-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'duur' mean?",
+        "options": [
+          "Cheap",
+          "Free",
+          "Expensive",
+          "New"
+        ],
+        "correctAnswer": "Expensive",
+        "explanation": "'Duur' means expensive. The opposite is goedkoop (cheap)."
+      },
+      {
+        "id": "dutch-a2-062-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'friend' in Dutch?",
+        "options": [
+          "vriend",
+          "broer",
+          "buur",
+          "leraar"
+        ],
+        "correctAnswer": "vriend",
+        "explanation": "'Vriend' means friend (male). The female form is vriendin."
+      },
+      {
+        "id": "dutch-a2-062-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What is 'stad' in English?",
+        "options": [
+          "Village",
+          "Country",
+          "City",
+          "Street"
+        ],
+        "correctAnswer": "City",
+        "explanation": "'Stad' means city. De stad uses the common article de. Amsterdam is the largest stad."
+      },
+      {
+        "id": "dutch-a2-062-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'to sleep' in Dutch?",
+        "options": [
+          "eten",
+          "werken",
+          "slapen",
+          "lopen"
+        ],
+        "correctAnswer": "slapen",
+        "explanation": "'Slapen' means to sleep. Ik slaap, jij slaapt, hij slaapt."
+      },
+      {
+        "id": "dutch-a2-062-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'nieuw' mean?",
+        "options": [
+          "Old",
+          "New",
+          "Big",
+          "Small"
+        ],
+        "correctAnswer": "New",
+        "explanation": "'Nieuw' means new. The opposite is oud (old)."
+      },
+      {
+        "id": "dutch-a2-062-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Zij kookt het _____' (dinner)",
+        "correctAnswer": "avondeten",
+        "explanation": "The answer is 'avondeten' (dinner). 'Zij kookt het avondeten' means 'She cooks dinner'."
+      },
+      {
+        "id": "dutch-a2-062-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Wij _____ naar school' (cycle)",
+        "correctAnswer": "fietsen",
+        "explanation": "The answer is 'fietsen' (cycle). 'Wij fietsen naar school' means 'We cycle to school'."
+      },
+      {
+        "id": "dutch-a2-062-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Het weer is _____ vandaag' (nice)",
+        "correctAnswer": "mooi",
+        "explanation": "The answer is 'mooi' (nice). 'Het weer is mooi vandaag' means 'The weather is nice today'."
+      },
+      {
+        "id": "dutch-a2-062-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Ik heb twee _____' (cats)",
+        "correctAnswer": "katten",
+        "explanation": "The answer is 'katten' (cats). 'Ik heb twee katten' means 'I have two cats'."
+      },
+      {
+        "id": "dutch-a2-062-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De trein _____ om drie uur' (departs)",
+        "correctAnswer": "vertrekt",
+        "explanation": "The answer is 'vertrekt' (departs). 'De trein vertrekt om drie uur' means 'The train departs at three o'clock'."
+      },
+      {
+        "id": "dutch-a2-062-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Mijn broer _____ in Leiden' (studies)",
+        "correctAnswer": "studeert",
+        "explanation": "The answer is 'studeert' (studies). 'Mijn broer studeert in Leiden' means 'My brother studies in Leiden'."
+      },
+      {
+        "id": "dutch-a2-062-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The cat sleeps on the couch'",
+        "correctAnswer": "De kat slaapt op de bank",
+        "explanation": "'The cat sleeps on the couch' in Dutch is 'De kat slaapt op de bank'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-062-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'We have a big garden'",
+        "correctAnswer": "Wij hebben een grote tuin",
+        "explanation": "'We have a big garden' in Dutch is 'Wij hebben een grote tuin'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-062-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She buys new shoes'",
+        "correctAnswer": "Zij koopt nieuwe schoenen",
+        "explanation": "'She buys new shoes' in Dutch is 'Zij koopt nieuwe schoenen'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-062-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The museum is open today'",
+        "correctAnswer": "Het museum is open vandaag",
+        "explanation": "'The museum is open today' in Dutch is 'Het museum is open vandaag'. Practice this conversational phrase."
+      },
+      {
+        "id": "dutch-a2-062-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'We eat together in a restaurant'",
+        "options": [
+          "eten",
+          "Wij",
+          "in",
+          "samen",
+          "restaurant",
+          "een"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "eten",
+          "samen",
+          "in",
+          "een",
+          "restaurant"
+        ],
+        "explanation": "'Wij eten samen in een restaurant' means 'We eat together in a restaurant'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-062-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'She speaks three languages'",
+        "options": [
+          "Zij",
+          "drie",
+          "spreekt",
+          "talen"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "spreekt",
+          "drie",
+          "talen"
+        ],
+        "explanation": "'Zij spreekt drie talen' means 'She speaks three languages'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-062-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'The flowers are very beautiful'",
+        "options": [
+          "heel",
+          "bloemen",
+          "De",
+          "zijn",
+          "mooi"
+        ],
+        "correctAnswer": [
+          "De",
+          "bloemen",
+          "zijn",
+          "heel",
+          "mooi"
+        ],
+        "explanation": "'De bloemen zijn heel mooi' means 'The flowers are very beautiful'. This is a common conversational pattern in Dutch."
+      },
+      {
+        "id": "dutch-a2-062-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words: 'I go to the market tomorrow'",
+        "options": [
+          "naar",
+          "de",
+          "ga",
+          "markt",
+          "Ik",
+          "morgen"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "ga",
+          "morgen",
+          "naar",
+          "de",
+          "markt"
+        ],
+        "explanation": "'Ik ga morgen naar de markt' means 'I go to the market tomorrow'. This is a common conversational pattern in Dutch."
+      }
+    ]
+  }
+}

@@ -14,7 +14,7 @@
         "prompt": "Which relative pronoun correctly completes: 'De man _____ daar staat, is mijn buurman.'?",
         "options": ["dat", "die", "wat", "welk"],
         "correctAnswer": "die",
-        "explanation": "'De man' is a de-word (common gender), so the relative pronoun is 'die'. 'De man die daar staat, is mijn buurman' = The man who is standing there is my neighbour. 'Die' is used for de-words and all plurals."
+        "explanation": "'De man' is a de-word (common gender), so the relative pronoun is 'die'. 'De man die daar staat, is mijn buurman' = The man who is standing there is my neighbour."
       },
       {
         "id": "dutch-b2-007-ex-02",
@@ -22,14 +22,14 @@
         "prompt": "Which relative pronoun correctly completes: 'Het boek _____ ik lees, is heel interessant.'?",
         "options": ["die", "dat", "wat", "welke"],
         "correctAnswer": "dat",
-        "explanation": "'Het boek' is a het-word (neuter gender), so the relative pronoun is 'dat'. 'Het boek dat ik lees, is heel interessant' = The book that I am reading is very interesting. 'Dat' is used for het-words (singular)."
+        "explanation": "'Het boek' is a het-word (neuter gender), so the relative pronoun is 'dat'. 'Het boek dat ik lees, is heel interessant' = The book that I am reading is very interesting."
       },
       {
         "id": "dutch-b2-007-ex-03",
         "type": "fill_in_blank",
         "prompt": "Fill in the correct relative pronoun: 'De kinderen _____ buiten spelen, zijn mijn neven.' (The children who are playing outside are my cousins.)",
         "correctAnswer": "die",
-        "explanation": "'De kinderen' is plural, so the relative pronoun is always 'die' (regardless of gender). 'De kinderen die buiten spelen, zijn mijn neven' = The children who are playing outside are my cousins."
+        "explanation": "'De kinderen' is plural, so the relative pronoun is always 'die' (regardless of gender). 'De kinderen die buiten spelen, zijn mijn neven.'"
       },
       {
         "id": "dutch-b2-007-ex-04",
@@ -42,21 +42,21 @@
           "de stoel dat ik op zit"
         ],
         "correctAnswer": "de stoel waarop ik zit",
-        "explanation": "When a relative clause involves a preposition + thing (not a person), Dutch uses 'waar' + preposition: 'waarop' = on which. 'De stoel waarop ik zit' = the chair on which I am sitting. For persons, use 'die/dat' + preposition: 'de man met wie ik sprak'."
+        "explanation": "When a relative clause involves a preposition + thing (not a person), Dutch uses 'waar' + preposition: 'waarop' = on which. 'De stoel waarop ik zit' = the chair on which I am sitting."
       },
       {
         "id": "dutch-b2-007-ex-05",
         "type": "translation",
         "prompt": "Translate to Dutch: 'The company for which she works is based in Amsterdam.'",
         "correctAnswer": "Het bedrijf waarvoor zij werkt, is gevestigd in Amsterdam.",
-        "explanation": "'Waarvoor' = for which (waar + voor). 'Het bedrijf' is a het-word, but with a preposition we use 'waar + preposition'. 'Gevestigd zijn in' = to be based in/located in. 'Waarvoor zij werkt' = for which she works."
+        "explanation": "'Waarvoor' = for which (waar + voor). 'Gevestigd zijn in' = to be based in/located in. With prepositions referring to things, use 'waar + preposition'."
       },
       {
         "id": "dutch-b2-007-ex-06",
         "type": "fill_in_blank",
         "prompt": "Fill in the correct form: 'Dit is het probleem _____ ik al weken over nadenk.' (This is the problem that I have been thinking about for weeks.)",
         "correctAnswer": "waarover",
-        "explanation": "'Waarover' = about which (waar + over). 'Nadenken over' = to think about. 'Dit is het probleem waarover ik al weken nadenk' = This is the problem that I have been thinking about for weeks. Note: 'over' separates from 'nadenken' in the relative clause."
+        "explanation": "'Waarover' = about which (waar + over). 'Nadenken over' = to think about. 'Dit is het probleem waarover ik al weken nadenk.'"
       },
       {
         "id": "dutch-b2-007-ex-07",
@@ -64,7 +64,7 @@
         "prompt": "Arrange the words to say: 'The report that was published yesterday contains important information.'",
         "options": ["Het", "rapport", "dat", "gisteren", "werd", "gepubliceerd", "bevat", "belangrijke", "informatie"],
         "correctAnswer": ["Het", "rapport", "dat", "gisteren", "werd", "gepubliceerd", "bevat", "belangrijke", "informatie"],
-        "explanation": "'Het rapport dat gisteren werd gepubliceerd, bevat belangrijke informatie.' 'Dat' = that (het-word). 'Werd gepubliceerd' = was published (imperfect passive). 'Bevat' = contains. 'Belangrijke informatie' = important information."
+        "explanation": "'Het rapport dat gisteren werd gepubliceerd, bevat belangrijke informatie.' 'Dat' = that (het-word). 'Werd gepubliceerd' = was published. 'Bevat' = contains."
       },
       {
         "id": "dutch-b2-007-ex-08",
@@ -77,12 +77,118 @@
           "When the antecedent is a person"
         ],
         "correctAnswer": "When referring to an indefinite antecedent like 'alles', 'iets', 'niets', or a whole clause",
-        "explanation": "'Wat' is used as a relative pronoun after indefinite antecedents: 'alles wat' (everything that), 'iets wat' (something that), 'niets wat' (nothing that), and after a superlative or when referring to an entire preceding clause. E.g., 'Alles wat hij zei, was waar' = Everything he said was true."
+        "explanation": "'Wat' is used after indefinite antecedents: 'alles wat' (everything that), 'iets wat' (something that), 'niets wat' (nothing that), and after a whole preceding clause."
+      },
+      {
+        "id": "dutch-b2-007-ex-09",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Everything that he promised, he fulfilled.'",
+        "correctAnswer": "Alles wat hij beloofde, heeft hij waargemaakt.",
+        "explanation": "'Alles wat' = everything that (indefinite antecedent requires 'wat'). 'Beloven' = to promise. 'Waarmaken' = to fulfil (separable: 'waargemaakt'). Perfect tense: 'heeft waargemaakt'."
+      },
+      {
+        "id": "dutch-b2-007-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct relative pronoun: 'De vrouw met _____ ik sprak, is de directeur.' (The woman with whom I spoke is the director.)",
+        "correctAnswer": "wie",
+        "explanation": "'Wie' is used for persons with prepositions: 'met wie' = with whom. 'De vrouw met wie ik sprak' = the woman with whom I spoke. For things, use 'waar + preposition' instead."
+      },
+      {
+        "id": "dutch-b2-007-ex-11",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses a relative clause with 'waarvan'?",
+        "options": [
+          "Het huis waarvan de deur open staat, is van mij.",
+          "Het huis die deur waarvan open staat, is van mij.",
+          "Het huis dat de deur waarvan open staat, is van mij.",
+          "Het huis van waar de deur open staat, is van mij."
+        ],
+        "correctAnswer": "Het huis waarvan de deur open staat, is van mij.",
+        "explanation": "'Waarvan' = of which/whose. 'Het huis waarvan de deur open staat' = The house of which the door is open / The house whose door is open. 'Waarvan' replaces 'van het huis'."
+      },
+      {
+        "id": "dutch-b2-007-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The city in which I grew up has changed a lot.'",
+        "options": ["De", "stad", "waarin", "ik", "ben", "opgegroeid", "is", "veel", "veranderd"],
+        "correctAnswer": ["De", "stad", "waarin", "ik", "ben", "opgegroeid", "is", "veel", "veranderd"],
+        "explanation": "'Waarin' = in which (waar + in). 'Opgroeien' = to grow up (past participle: 'opgegroeid', uses 'zijn'). 'Veel veranderd' = changed a lot."
+      },
+      {
+        "id": "dutch-b2-007-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'That is something that I cannot accept.'",
+        "correctAnswer": "Dat is iets wat ik niet kan accepteren.",
+        "explanation": "'Iets wat' = something that (indefinite antecedent 'iets' requires 'wat'). 'Niet kan accepteren' = cannot accept. The verb goes to the end in the relative clause."
+      },
+      {
+        "id": "dutch-b2-007-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct relative pronoun: 'Het restaurant _____ wij gisteren hebben gegeten, was uitstekend.' (The restaurant where we ate yesterday was excellent.)",
+        "correctAnswer": "waar",
+        "explanation": "'Waar' = where (used as a relative pronoun for places). 'Het restaurant waar wij gisteren hebben gegeten' = the restaurant where we ate yesterday. 'Uitstekend' = excellent."
+      },
+      {
+        "id": "dutch-b2-007-ex-15",
+        "type": "multiple_choice",
+        "prompt": "Which is the formal equivalent of 'die' used in official or legal texts?",
+        "options": ["wat", "wie", "welke", "waar"],
+        "correctAnswer": "welke",
+        "explanation": "'Welke' (for de-words/plurals) and 'welk' (for het-words) are the formal equivalents of 'die' and 'dat'. They are used in legal, official, and very formal written Dutch."
+      },
+      {
+        "id": "dutch-b2-007-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'He passed the exam, which surprised everyone.'",
+        "correctAnswer": "Hij slaagde voor het examen, wat iedereen verbaasde.",
+        "explanation": "'Wat' refers to the entire preceding clause (he passed the exam). 'Verbazen' = to surprise. When 'wat' refers to a whole clause, it functions like 'which' in English."
+      },
+      {
+        "id": "dutch-b2-007-ex-17",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct form: 'De reden _____ hij niet kwam, is onbekend.' (The reason why he did not come is unknown.)",
+        "correctAnswer": "waarom",
+        "explanation": "'Waarom' = why (waar + om). 'De reden waarom' = the reason why. 'Onbekend' = unknown. 'Waarom' is used in relative clauses about reasons."
+      },
+      {
+        "id": "dutch-b2-007-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The colleague with whom I collaborate is very experienced.'",
+        "options": ["De", "collega", "met", "wie", "ik", "samenwerk", "is", "zeer", "ervaren"],
+        "correctAnswer": ["De", "collega", "met", "wie", "ik", "samenwerk", "is", "zeer", "ervaren"],
+        "explanation": "'Met wie' = with whom (person + preposition). 'Samenwerken' = to collaborate. 'Zeer ervaren' = very experienced. 'Wie' is used for persons with prepositions."
+      },
+      {
+        "id": "dutch-b2-007-ex-19",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses a non-restrictive relative clause?",
+        "options": [
+          "Mijn broer die in Parijs woont komt morgen.",
+          "Mijn broer, die in Parijs woont, komt morgen.",
+          "Mijn broer dat in Parijs woont, komt morgen.",
+          "Mijn broer welke in Parijs woont komt morgen."
+        ],
+        "correctAnswer": "Mijn broer, die in Parijs woont, komt morgen.",
+        "explanation": "A non-restrictive relative clause adds extra information and is set off by commas: 'Mijn broer, die in Parijs woont, komt morgen' = My brother, who lives in Paris, is coming tomorrow."
+      },
+      {
+        "id": "dutch-b2-007-ex-20",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The tool with which the carpenter works is very old.'",
+        "correctAnswer": "Het gereedschap waarmee de timmerman werkt, is heel oud.",
+        "explanation": "'Waarmee' = with which (waar + mee/met). 'Het gereedschap' = the tool (het-word). 'De timmerman' = the carpenter. For things with prepositions, use 'waar + preposition'."
+      },
+      {
+        "id": "dutch-b2-007-ex-21",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct relative pronoun: 'Niets _____ hij zei, was waar.' (Nothing that he said was true.)",
+        "correctAnswer": "wat",
+        "explanation": "'Niets wat' = nothing that (indefinite antecedent 'niets' requires 'wat'). 'Niets wat hij zei, was waar' = Nothing that he said was true. 'Waar' here means 'true'."
       }
     ]
   },
   "grammarRule": {
-    "explanation": "Dutch relative clauses use 'die' or 'dat' as relative pronouns. Rule: 'die' for de-words (common gender) and ALL plurals; 'dat' for het-words (neuter gender, singular only). When a relative clause involves a preposition + thing (not a person), use 'waar' + preposition (contracted): 'waarop' (on which), 'waarvoor' (for which), 'waarover' (about which), 'waarmee' (with which), 'waarvan' (of which). For persons with prepositions, use 'die/dat' + preposition or 'wie' + preposition: 'de man met wie ik sprak' (the man with whom I spoke). 'Wat' is used after indefinite antecedents (alles, iets, niets) and after a whole clause. In relative clauses, the verb goes to the end of the clause.",
+    "explanation": "Dutch relative clauses use 'die' or 'dat' as relative pronouns. Rule: 'die' for de-words (common gender) and ALL plurals; 'dat' for het-words (neuter gender, singular only). When a relative clause involves a preposition + thing (not a person), use 'waar' + preposition (contracted): 'waarop' (on which), 'waarvoor' (for which), 'waarover' (about which), 'waarmee' (with which), 'waarvan' (of which). For persons with prepositions, use 'wie' + preposition: 'de man met wie ik sprak' (the man with whom I spoke). 'Wat' is used after indefinite antecedents (alles, iets, niets) and after a whole clause. In relative clauses, the verb goes to the end of the clause.",
     "examples": [
       "De vrouw die naast mij woont, is arts. (The woman who lives next to me is a doctor. — de-word: 'die')",
       "Het huis dat wij hebben gekocht, is oud. (The house that we bought is old. — het-word: 'dat')",

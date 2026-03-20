@@ -49,6 +49,146 @@
         "options": ["bag", "dilaw", "Gusto", "ko", "na", "ng"],
         "correctAnswer": ["Gusto", "ko", "ng", "dilaw", "na", "bag"],
         "explanation": "'Gusto ko ng dilaw na bag' means 'I want a yellow bag.' The linker 'na' connects the adjective 'dilaw' to the noun 'bag'."
+      },
+      {
+        "id": "a2-007-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What color is 'berde'?",
+        "options": ["Blue", "Yellow", "Green", "Purple"],
+        "correctAnswer": "Green",
+        "explanation": "'Berde' means green, borrowed from Spanish 'verde'. Other Spanish-derived colors: 'asul' (blue from 'azul'), 'rosas' (pink from 'rosas')."
+      },
+      {
+        "id": "a2-007-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Ang kanyang buhok ay _____.' (Her hair is black.)",
+        "correctAnswer": "itim",
+        "explanation": "'Itim' means black. 'Buhok' means hair. 'Kanyang' means her/his. Black hair is very common among Filipinos."
+      },
+      {
+        "id": "a2-007-ex-08",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'The green shirt is mine.'",
+        "correctAnswer": "Ang berdeng damit ay akin.",
+        "explanation": "'Berdeng' is 'berde' with the linker '-ng', 'damit' means shirt/clothing, 'akin' means mine. The linker '-ng' connects the adjective to the noun."
+      },
+      {
+        "id": "a2-007-ex-09",
+        "type": "multiple_choice",
+        "prompt": "How do you describe something as 'small' in Tagalog?",
+        "options": ["Malaki", "Maliit", "Matangkad", "Mababa"],
+        "correctAnswer": "Maliit",
+        "explanation": "'Maliit' means small. 'Malaki' means big/large. 'Matangkad' means tall, 'mababa' means short/low. The prefix 'ma-' often forms adjectives."
+      },
+      {
+        "id": "a2-007-ex-10",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The red car is fast.'",
+        "options": ["kotse", "Ang", "mabilis", "pulang"],
+        "correctAnswer": ["Ang", "pulang", "kotse", "ay", "mabilis"],
+        "explanation": "'Ang pulang kotse ay mabilis' means 'The red car is fast.' 'Pulang' is 'pula' with the linker '-ng', 'mabilis' means fast."
+      },
+      {
+        "id": "a2-007-ex-11",
+        "type": "multiple_choice",
+        "prompt": "What does 'maganda' mean?",
+        "options": ["Ugly", "Beautiful/Pretty", "Old", "New"],
+        "correctAnswer": "Beautiful/Pretty",
+        "explanation": "'Maganda' means beautiful or pretty. It is also used in greetings like 'Magandang umaga' (Good morning, literally 'beautiful morning')."
+      },
+      {
+        "id": "a2-007-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Ang langit ay _____ ngayon.' (The sky is gray today.)",
+        "correctAnswer": "kulay-abo",
+        "explanation": "'Kulay-abo' means gray (literally 'ash-colored'). 'Kulay' means color, 'abo' means ash. 'Ngayon' means today/now."
+      },
+      {
+        "id": "a2-007-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Gusto ko ang maliwanag na kulay.'",
+        "correctAnswer": "I like bright colors.",
+        "explanation": "'Gusto ko' means I like, 'maliwanag' means bright/light, 'na' is the linker, 'kulay' means color. 'Madilim na kulay' means dark color."
+      },
+      {
+        "id": "a2-007-ex-14",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'new' in Tagalog?",
+        "options": ["Luma", "Bago", "Bata", "Matanda"],
+        "correctAnswer": "Bago",
+        "explanation": "'Bago' means new. 'Luma' means old (for objects), 'bata' means young/child, 'matanda' means old (for people/age)."
+      },
+      {
+        "id": "a2-007-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Her eyes are brown.'",
+        "options": ["mata", "Ang", "kayumanggi", "niya"],
+        "correctAnswer": ["Ang", "mata", "niya", "ay", "kayumanggi"],
+        "explanation": "'Ang mata niya ay kayumanggi' means 'Her eyes are brown.' 'Mata' means eyes, 'kayumanggi' means brown (also used to describe Filipino skin tone)."
+      },
+      {
+        "id": "a2-007-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'What color is your bag?'",
+        "correctAnswer": "Anong kulay ang bag mo?",
+        "explanation": "'Anong' is 'ano' (what) with the linker '-ng', 'kulay' means color, 'ang bag mo' means your bag. This is a common question when describing objects."
+      },
+      {
+        "id": "a2-007-ex-17",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Ang rosas ay _____.' (The rose is pink.)",
+        "correctAnswer": "rosas",
+        "explanation": "'Rosas' means both rose (the flower) and pink (the color) in Tagalog, borrowed from Spanish. Context determines the meaning."
+      },
+      {
+        "id": "a2-007-ex-18",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'tall' in Tagalog?",
+        "options": ["Mababa", "Matangkad", "Malaki", "Malakas"],
+        "correctAnswer": "Matangkad",
+        "explanation": "'Matangkad' means tall. 'Mababa' means short/low, 'malaki' means big, 'malakas' means strong. The prefix 'ma-' forms many adjectives."
+      },
+      {
+        "id": "a2-007-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to describe: 'The old white house is beautiful.'",
+        "options": ["bahay", "Ang", "maganda", "lumang", "puti"],
+        "correctAnswer": ["Ang", "lumang", "puting", "bahay", "ay", "maganda"],
+        "explanation": "'Ang lumang puting bahay ay maganda' means 'The old white house is beautiful.' Multiple adjectives can modify a noun, each with the linker '-ng'."
+      },
+      {
+        "id": "a2-007-ex-20",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang kanyang damit ay pula at puti.'",
+        "correctAnswer": "Her dress is red and white.",
+        "explanation": "'Kanyang' means her/his, 'damit' means dress/clothing, 'pula' means red, 'at' means and, 'puti' means white. Red and white are the colors of the Philippine flag."
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "pula",
+        "note": "Means red. One of the native Tagalog color words. Red and blue are the colors of the Philippine flag along with white and yellow.",
+        "relatedWords": ["asul", "puti", "dilaw"]
+      },
+      {
+        "word": "maganda",
+        "note": "Means beautiful or pretty. Also used in time-of-day greetings: 'Magandang umaga' (Good morning). The root is 'ganda' (beauty).",
+        "relatedWords": ["ganda", "pangit", "marikit"]
+      },
+      {
+        "word": "kulay",
+        "note": "Means color. Used in questions like 'Anong kulay?' (What color?). Many Filipino color words are borrowed from Spanish.",
+        "relatedWords": ["kulay-abo", "kulay-kahel", "kulay-rosas"]
+      },
+      {
+        "word": "malaki",
+        "note": "Means big or large. The opposite is 'maliit' (small). The prefix 'ma-' is very productive in forming Tagalog adjectives.",
+        "relatedWords": ["maliit", "katamtaman", "napakalaki"]
+      },
+      {
+        "word": "kayumanggi",
+        "note": "Means brown, and is also used to describe the natural brown skin tone of Filipinos. It carries a sense of cultural pride and identity.",
+        "relatedWords": ["pula", "dilaw", "itim"]
       }
     ]
   }

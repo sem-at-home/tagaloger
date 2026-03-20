@@ -1,0 +1,263 @@
+{
+  "id": "a2-lesson-031",
+  "tier": "A2",
+  "sequence": 31,
+  "type": "vocabulary",
+  "title": "Emotions and Feelings",
+  "content": {
+    "introduction": "Understanding how to express emotions is essential for meaningful conversations. This lesson covers common Tagalog words for emotions feelings and how to describe your emotional state.",
+    "exercises": [
+      {
+        "id": "a2-031-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'masaya' mean in English?",
+        "explanation": "'masaya' means happy. from ma- plus saya (joy).",
+        "options": [
+          "angry",
+          "afraid",
+          "happy",
+          "sad"
+        ],
+        "correctAnswer": "happy"
+      },
+      {
+        "id": "a2-031-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'sad': 'Ang _____ ay importante.'",
+        "explanation": "'malungkot' means sad in Tagalog. from ma- plus lungkot.",
+        "correctAnswer": "malungkot"
+      },
+      {
+        "id": "a2-031-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'galit'",
+        "explanation": "'galit' translates to 'angry' in English. nagagalit means is angry.",
+        "correctAnswer": "angry"
+      },
+      {
+        "id": "a2-031-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'afraid'.",
+        "explanation": "The correct arrangement means 'afraid' in Tagalog. natatakot means is afraid.",
+        "options": [
+          "takot",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "takot",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-031-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'nahihiya' mean in English?",
+        "explanation": "'nahihiya' means shy/embarrassed. hiya is core Filipino value.",
+        "options": [
+          "shy/embarrassed",
+          "surprised",
+          "bored",
+          "worried"
+        ],
+        "correctAnswer": "shy/embarrassed"
+      },
+      {
+        "id": "a2-031-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'worried': 'Ang _____ ay importante.'",
+        "explanation": "'nag-aalala' means worried in Tagalog. from alala (worry).",
+        "correctAnswer": "nag-aalala"
+      },
+      {
+        "id": "a2-031-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'surprised'",
+        "explanation": "'surprised' translates to 'nagulat' in Tagalog. from gulat (surprise).",
+        "correctAnswer": "nagulat"
+      },
+      {
+        "id": "a2-031-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'bored'.",
+        "explanation": "The correct arrangement means 'bored' in Tagalog. from inip (boredom).",
+        "options": [
+          "naiinip",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "naiinip",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-031-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'umiiyak' mean in English?",
+        "explanation": "'umiiyak' means crying. from iyak (cry).",
+        "options": [
+          "crying",
+          "confused",
+          "nervous",
+          "laughing"
+        ],
+        "correctAnswer": "crying"
+      },
+      {
+        "id": "a2-031-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'laughing': 'Ang _____ ay importante.'",
+        "explanation": "'tumatawa' means laughing in Tagalog. from tawa (laugh).",
+        "correctAnswer": "tumatawa"
+      },
+      {
+        "id": "a2-031-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'kinakabahan'",
+        "explanation": "'kinakabahan' translates to 'nervous' in English. from kaba (nervousness).",
+        "correctAnswer": "nervous"
+      },
+      {
+        "id": "a2-031-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'confused'.",
+        "explanation": "The correct arrangement means 'confused' in Tagalog. from lito (confusion).",
+        "options": [
+          "ito",
+          "ay",
+          "nalilito"
+        ],
+        "correctAnswer": [
+          "nalilito",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-031-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'proud' mean in English?",
+        "explanation": "'proud' means proud. borrowed from English. Also ipinagmamalaki.",
+        "options": [
+          "I love you",
+          "scary",
+          "proud",
+          "jealous"
+        ],
+        "correctAnswer": "proud"
+      },
+      {
+        "id": "a2-031-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'jealous': 'Ang _____ ay importante.'",
+        "explanation": "'seloso' means jealous in Tagalog. from Spanish celoso.",
+        "correctAnswer": "seloso"
+      },
+      {
+        "id": "a2-031-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'I love you'",
+        "explanation": "'I love you' translates to 'mahal kita' in Tagalog. mahal means love kita means you by me.",
+        "correctAnswer": "mahal kita"
+      },
+      {
+        "id": "a2-031-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'scary'.",
+        "explanation": "The correct arrangement means 'scary' in Tagalog. nakaka- prefix means causing that feeling.",
+        "options": [
+          "nakakatakot",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "nakakatakot",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-031-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'nakakatuwa' mean in English?",
+        "explanation": "'nakakatuwa' means amusing. from tuwa (delight).",
+        "options": [
+          "amusing",
+          "excited",
+          "nagpapasalamat",
+          "tired"
+        ],
+        "correctAnswer": "amusing"
+      },
+      {
+        "id": "a2-031-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'tired': 'Ang _____ ay importante.'",
+        "explanation": "'pagod' means tired in Tagalog. pagod na pagod means very tired.",
+        "correctAnswer": "pagod"
+      },
+      {
+        "id": "a2-031-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'excited'",
+        "explanation": "'excited' translates to 'excited' in English. borrowed from English.",
+        "correctAnswer": "excited"
+      },
+      {
+        "id": "a2-031-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'nagpapasalamat'.",
+        "explanation": "The correct arrangement means 'nagpapasalamat' in Tagalog. from salamat (thank you).",
+        "options": [
+          "thankful",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "thankful",
+          "ay",
+          "ito"
+        ]
+      }
+    ],
+    "vocabularyNotes": [
+      {
+        "word": "masaya",
+        "note": "Means happy or joyful from ma- plus saya (joy). Kasayahan means happiness or celebration. Very commonly used.",
+        "relatedWords": [
+          "maligaya",
+          "tuwang-tuwa",
+          "galak"
+        ]
+      },
+      {
+        "word": "malungkot",
+        "note": "Means sad or lonely from ma- plus lungkot (sadness). Kalungkutan means sadness. The opposite of masaya.",
+        "relatedWords": [
+          "lungkot",
+          "kalungkutan"
+        ]
+      },
+      {
+        "word": "galit",
+        "note": "Means angry or anger. Magalit means to get angry. Nagagalit means is angry. Galit na galit means very angry.",
+        "relatedWords": [
+          "nagagalit",
+          "magalit",
+          "inis"
+        ]
+      },
+      {
+        "word": "takot",
+        "note": "Means fear or afraid. Natatakot means is afraid. Nakakatakot means scary. Takot is both a noun and adjective.",
+        "relatedWords": [
+          "natatakot",
+          "nakakatakot"
+        ]
+      }
+    ]
+  }
+}

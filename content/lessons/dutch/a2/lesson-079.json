@@ -1,0 +1,258 @@
+{
+  "id": "dutch-a2-lesson-079",
+  "tier": "A2",
+  "sequence": 79,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Personal Care Items",
+  "content": {
+    "introduction": "This lesson covers Dutch words for bathroom and personal care items. These everyday words are essential for talking about your daily routine and shopping for personal hygiene products in the Netherlands.",
+    "vocabularyNotes": [
+      {
+        "word": "tandenborstel",
+        "note": "The Dutch word for toothbrush. A compound word from tanden (teeth) and borstel (brush). Used twice daily.",
+        "relatedWords": [
+          "tandpasta",
+          "tandenpoetsen"
+        ]
+      },
+      {
+        "word": "douche",
+        "note": "Means shower in Dutch. Most Dutch homes have a douche rather than a bath. Douchen means to shower.",
+        "relatedWords": [
+          "douchen",
+          "douchegel"
+        ]
+      },
+      {
+        "word": "handdoek",
+        "note": "The Dutch word for towel. A compound word from hand and doek (cloth). Used for drying after bathing.",
+        "relatedWords": [
+          "badhanddoek",
+          "theedoek"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "dutch-a2-079-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'tandenborstel' mean in English?",
+        "options": [
+          "soap",
+          "towel",
+          "toothbrush",
+          "shampoo"
+        ],
+        "correctAnswer": "toothbrush",
+        "explanation": "'tandenborstel' means toothbrush in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-079-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'zeep' mean in English?",
+        "options": [
+          "soap",
+          "shampoo",
+          "towel",
+          "toothbrush"
+        ],
+        "correctAnswer": "soap",
+        "explanation": "'zeep' means soap in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-079-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'handdoek' mean in English?",
+        "options": [
+          "towel",
+          "toothbrush",
+          "soap",
+          "shampoo"
+        ],
+        "correctAnswer": "towel",
+        "explanation": "'handdoek' means towel in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-079-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'shampoo' mean in English?",
+        "options": [
+          "soap",
+          "toothbrush",
+          "shampoo",
+          "towel"
+        ],
+        "correctAnswer": "shampoo",
+        "explanation": "'shampoo' means shampoo in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-079-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'spiegel' mean in English?",
+        "options": [
+          "toothbrush",
+          "soap",
+          "towel",
+          "mirror"
+        ],
+        "correctAnswer": "mirror",
+        "explanation": "'spiegel' means mirror in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-079-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'douche' mean in English?",
+        "options": [
+          "toothbrush",
+          "towel",
+          "soap",
+          "shower"
+        ],
+        "correctAnswer": "shower",
+        "explanation": "'douche' means shower in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-079-ex-07",
+        "type": "multiple_choice",
+        "prompt": "What does 'bad' mean in English?",
+        "options": [
+          "soap",
+          "towel",
+          "toothbrush",
+          "bath"
+        ],
+        "correctAnswer": "bath",
+        "explanation": "'bad' means bath in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-079-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'shampoo': 'Ik zie de/het _____ daar.' (I see the shampoo there.)",
+        "correctAnswer": "shampoo",
+        "explanation": "'shampoo' is the Dutch word for shampoo. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-079-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'mirror': 'Ik zie de/het _____ daar.' (I see the mirror there.)",
+        "correctAnswer": "spiegel",
+        "explanation": "'spiegel' is the Dutch word for mirror. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-079-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'shower': 'Ik zie de/het _____ daar.' (I see the shower there.)",
+        "correctAnswer": "douche",
+        "explanation": "'douche' is the Dutch word for shower. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-079-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'bath': 'Ik zie de/het _____ daar.' (I see the bath there.)",
+        "correctAnswer": "bad",
+        "explanation": "'bad' is the Dutch word for bath. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-079-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'comb': 'Ik zie de/het _____ daar.' (I see the comb there.)",
+        "correctAnswer": "kam",
+        "explanation": "'kam' is the Dutch word for comb. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-079-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'shower'",
+        "correctAnswer": "douche",
+        "explanation": "'shower' translates to 'douche' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-079-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'bath'",
+        "correctAnswer": "bad",
+        "explanation": "'bath' translates to 'bad' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-079-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'comb'",
+        "correctAnswer": "kam",
+        "explanation": "'comb' translates to 'kam' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-079-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'razor'",
+        "correctAnswer": "scheermesje",
+        "explanation": "'razor' translates to 'scheermesje' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-079-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'toothpaste'",
+        "correctAnswer": "tandpasta",
+        "explanation": "'toothpaste' translates to 'tandpasta' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-079-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She buys new shoes'",
+        "options": [
+          "schoenen",
+          "nieuwe",
+          "koopt",
+          "Zij"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "koopt",
+          "nieuwe",
+          "schoenen"
+        ],
+        "explanation": "'Zij koopt nieuwe schoenen' means 'She buys new shoes'. Pay attention to Dutch word order in this sentence."
+      },
+      {
+        "id": "dutch-a2-079-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The museum is open today'",
+        "options": [
+          "open",
+          "is",
+          "vandaag",
+          "museum",
+          "Het"
+        ],
+        "correctAnswer": [
+          "Het",
+          "museum",
+          "is",
+          "open",
+          "vandaag"
+        ],
+        "explanation": "'Het museum is open vandaag' means 'The museum is open today'. Pay attention to Dutch word order in this sentence."
+      },
+      {
+        "id": "dutch-a2-079-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I learn Dutch at school'",
+        "options": [
+          "Ik",
+          "op",
+          "school",
+          "Nederlands",
+          "leer"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "leer",
+          "Nederlands",
+          "op",
+          "school"
+        ],
+        "explanation": "'Ik leer Nederlands op school' means 'I learn Dutch at school'. Pay attention to Dutch word order in this sentence."
+      }
+    ]
+  }
+}

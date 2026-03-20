@@ -48,9 +48,16 @@ export interface Exercise {
   explanation: string;
 }
 
+export interface VocabularyNote {
+  word: string;
+  note: string; // >= 30 characters
+  relatedWords?: string[];
+}
+
 export interface LessonContent {
-  introduction?: string;
+  introduction: string; // required, >= 50 chars
   exercises: Exercise[];
+  vocabularyNotes?: VocabularyNote[];
 }
 
 export interface Lesson {

@@ -1,0 +1,228 @@
+{
+  "id": "a2-lesson-024",
+  "tier": "A2",
+  "sequence": 24,
+  "type": "grammar",
+  "title": "Plural Marker Mga and Collective Nouns",
+  "content": {
+    "introduction": "Unlike English which adds -s to make nouns plural Tagalog uses the word mga (pronounced manga) before a noun to indicate plurality. This lesson covers how to use mga correctly.",
+    "exercises": [
+      {
+        "id": "a2-024-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'mga bata' mean in English?",
+        "explanation": "'mga bata' means children. mga makes bata plural.",
+        "options": [
+          "books",
+          "houses",
+          "children",
+          "teachers"
+        ],
+        "correctAnswer": "children"
+      },
+      {
+        "id": "a2-024-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'teachers': 'Ang _____ ay importante.'",
+        "explanation": "'mga guro' means teachers in Tagalog. mga before guro.",
+        "correctAnswer": "mga guro"
+      },
+      {
+        "id": "a2-024-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'mga libro'",
+        "explanation": "'mga libro' translates to 'books' in English. mga before libro.",
+        "correctAnswer": "books"
+      },
+      {
+        "id": "a2-024-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'houses'.",
+        "explanation": "The correct arrangement means 'houses' in Tagalog. mga before bahay.",
+        "options": [
+          "mga",
+          "bahay"
+        ],
+        "correctAnswer": [
+          "mga",
+          "bahay"
+        ]
+      },
+      {
+        "id": "a2-024-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'mga aso' mean in English?",
+        "explanation": "'mga aso' means dogs. mga before aso.",
+        "options": [
+          "dogs",
+          "people",
+          "flowers",
+          "fruits"
+        ],
+        "correctAnswer": "dogs"
+      },
+      {
+        "id": "a2-024-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'fruits': 'Ang _____ ay importante.'",
+        "explanation": "'mga prutas' means fruits in Tagalog. mga before prutas.",
+        "correctAnswer": "mga prutas"
+      },
+      {
+        "id": "a2-024-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'people'",
+        "explanation": "'people' translates to 'mga tao' in Tagalog. mga before tao.",
+        "correctAnswer": "mga tao"
+      },
+      {
+        "id": "a2-024-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'flowers'.",
+        "explanation": "The correct arrangement means 'flowers' in Tagalog. mga before bulaklak.",
+        "options": [
+          "mga",
+          "bulaklak"
+        ],
+        "correctAnswer": [
+          "mga",
+          "bulaklak"
+        ]
+      },
+      {
+        "id": "a2-024-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'mga kotse' mean in English?",
+        "explanation": "'mga kotse' means cars. mga before kotse.",
+        "options": [
+          "cars",
+          "kind (plural)",
+          "beautiful (plural)",
+          "trees"
+        ],
+        "correctAnswer": "cars"
+      },
+      {
+        "id": "a2-024-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'trees': 'Ang _____ ay importante.'",
+        "explanation": "'mga puno' means trees in Tagalog. mga before puno.",
+        "correctAnswer": "mga puno"
+      },
+      {
+        "id": "a2-024-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'magaganda'",
+        "explanation": "'magaganda' translates to 'beautiful (plural)' in English. plural of maganda by reduplication.",
+        "correctAnswer": "beautiful (plural)"
+      },
+      {
+        "id": "a2-024-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'kind (plural)'.",
+        "explanation": "The correct arrangement means 'kind (plural)' in Tagalog. plural of mabait by reduplication.",
+        "options": [
+          "ito",
+          "ay",
+          "mababait"
+        ],
+        "correctAnswer": [
+          "mababait",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-024-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'malalaki' mean in English?",
+        "explanation": "'malalaki' means big (plural). plural of malaki by reduplication.",
+        "options": [
+          "group of friends",
+          "family/parent-child",
+          "big (plural)",
+          "happy (plural)"
+        ],
+        "correctAnswer": "big (plural)"
+      },
+      {
+        "id": "a2-024-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'happy (plural)': 'Ang _____ ay importante.'",
+        "explanation": "'masasaya' means happy (plural) in Tagalog. plural of masaya by reduplication.",
+        "correctAnswer": "masasaya"
+      },
+      {
+        "id": "a2-024-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'group of friends'",
+        "explanation": "'group of friends' translates to 'magkakaibigan' in Tagalog. magkaka- prefix for group.",
+        "correctAnswer": "magkakaibigan"
+      },
+      {
+        "id": "a2-024-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'family/parent-child'.",
+        "explanation": "The correct arrangement means 'family/parent-child' in Tagalog. mag- prefix for pair or group.",
+        "options": [
+          "mag",
+          "anak"
+        ],
+        "correctAnswer": [
+          "mag",
+          "anak"
+        ]
+      },
+      {
+        "id": "a2-024-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'magkapatid' mean in English?",
+        "explanation": "'magkapatid' means siblings. magka- prefix for mutual relationship.",
+        "options": [
+          "siblings",
+          "neighbors",
+          "students",
+          "married couple"
+        ],
+        "correctAnswer": "siblings"
+      },
+      {
+        "id": "a2-024-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'married couple': 'Ang _____ ay importante.'",
+        "explanation": "'mag-asawa' means married couple in Tagalog. mag- prefix for pair.",
+        "correctAnswer": "mag-asawa"
+      },
+      {
+        "id": "a2-024-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'mga kapitbahay'",
+        "explanation": "'mga kapitbahay' translates to 'neighbors' in English. mga before kapitbahay.",
+        "correctAnswer": "neighbors"
+      },
+      {
+        "id": "a2-024-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'students'.",
+        "explanation": "The correct arrangement means 'students' in Tagalog. mga before estudyante.",
+        "options": [
+          "mga",
+          "estudyante"
+        ],
+        "correctAnswer": [
+          "mga",
+          "estudyante"
+        ]
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Mga (pronounced manga) is placed before a noun to make it plural. Unlike English the noun itself does not change form. Some nouns have inherent plural meanings through prefixes like mag- (pair/group) and magka- (mutual relationship).",
+    "examples": [
+      "Ang mga bata ay naglalaro. (The children are playing.)",
+      "Bumili ako ng mga prutas. (I bought fruits.)",
+      "Ang mag-asawa ay masaya. (The married couple is happy.)",
+      "Magkapatid sila. (They are siblings.)"
+    ]
+  }
+}

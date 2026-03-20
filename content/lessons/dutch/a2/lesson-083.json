@@ -1,0 +1,260 @@
+{
+  "id": "dutch-a2-lesson-083",
+  "tier": "A2",
+  "sequence": 83,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Tools and Materials",
+  "content": {
+    "introduction": "In this lesson you will learn Dutch words for common tools and materials. These words are useful for home improvement projects, hardware store visits, and discussing repairs with Dutch tradespeople.",
+    "vocabularyNotes": [
+      {
+        "word": "hamer",
+        "note": "The Dutch word for hammer. A basic tool found in most Dutch households for hanging pictures and small repairs.",
+        "relatedWords": [
+          "hameren",
+          "moker"
+        ]
+      },
+      {
+        "word": "verf",
+        "note": "Means paint in Dutch. The Dutch are known for their love of home improvement and painting projects.",
+        "relatedWords": [
+          "verven",
+          "schilder"
+        ]
+      },
+      {
+        "word": "schroef",
+        "note": "The Dutch word for screw. Schroeven is the plural. A schroevendraaier is a screwdriver.",
+        "relatedWords": [
+          "schroevendraaier",
+          "bout"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "dutch-a2-083-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'hamer' mean in English?",
+        "options": [
+          "saw",
+          "screw",
+          "hammer",
+          "nail"
+        ],
+        "correctAnswer": "hammer",
+        "explanation": "'hamer' means hammer in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-083-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'schroef' mean in English?",
+        "options": [
+          "hammer",
+          "nail",
+          "screw",
+          "saw"
+        ],
+        "correctAnswer": "screw",
+        "explanation": "'schroef' means screw in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-083-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'spijker' mean in English?",
+        "options": [
+          "saw",
+          "screw",
+          "nail",
+          "hammer"
+        ],
+        "correctAnswer": "nail",
+        "explanation": "'spijker' means nail in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-083-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'zaag' mean in English?",
+        "options": [
+          "saw",
+          "hammer",
+          "nail",
+          "screw"
+        ],
+        "correctAnswer": "saw",
+        "explanation": "'zaag' means saw in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-083-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'tang' mean in English?",
+        "options": [
+          "screw",
+          "hammer",
+          "pliers",
+          "nail"
+        ],
+        "correctAnswer": "pliers",
+        "explanation": "'tang' means pliers in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-083-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'boor' mean in English?",
+        "options": [
+          "nail",
+          "screw",
+          "drill",
+          "hammer"
+        ],
+        "correctAnswer": "drill",
+        "explanation": "'boor' means drill in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-083-ex-07",
+        "type": "multiple_choice",
+        "prompt": "What does 'tape' mean in English?",
+        "options": [
+          "hammer",
+          "nail",
+          "screw",
+          "tape"
+        ],
+        "correctAnswer": "tape",
+        "explanation": "'tape' means tape in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-083-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'saw': 'Ik zie de/het _____ daar.' (I see the saw there.)",
+        "correctAnswer": "zaag",
+        "explanation": "'zaag' is the Dutch word for saw. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-083-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'pliers': 'Ik zie de/het _____ daar.' (I see the pliers there.)",
+        "correctAnswer": "tang",
+        "explanation": "'tang' is the Dutch word for pliers. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-083-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'drill': 'Ik zie de/het _____ daar.' (I see the drill there.)",
+        "correctAnswer": "boor",
+        "explanation": "'boor' is the Dutch word for drill. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-083-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'tape': 'Ik zie de/het _____ daar.' (I see the tape there.)",
+        "correctAnswer": "tape",
+        "explanation": "'tape' is the Dutch word for tape. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-083-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'paint': 'Ik zie de/het _____ daar.' (I see the paint there.)",
+        "correctAnswer": "verf",
+        "explanation": "'verf' is the Dutch word for paint. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-083-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'drill'",
+        "correctAnswer": "boor",
+        "explanation": "'drill' translates to 'boor' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-083-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'tape'",
+        "correctAnswer": "tape",
+        "explanation": "'tape' translates to 'tape' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-083-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'paint'",
+        "correctAnswer": "verf",
+        "explanation": "'paint' translates to 'verf' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-083-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'brush'",
+        "correctAnswer": "kwast",
+        "explanation": "'brush' translates to 'kwast' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-083-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'ladder'",
+        "correctAnswer": "ladder",
+        "explanation": "'ladder' translates to 'ladder' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-083-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'He plays guitar in a band'",
+        "options": [
+          "band",
+          "in",
+          "speelt",
+          "een",
+          "Hij",
+          "gitaar"
+        ],
+        "correctAnswer": [
+          "Hij",
+          "speelt",
+          "gitaar",
+          "in",
+          "een",
+          "band"
+        ],
+        "explanation": "'Hij speelt gitaar in een band' means 'He plays guitar in a band'. Pay attention to Dutch word order in this sentence."
+      },
+      {
+        "id": "dutch-a2-083-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'We go to the beach'",
+        "options": [
+          "het",
+          "naar",
+          "Wij",
+          "gaan",
+          "strand"
+        ],
+        "correctAnswer": [
+          "Wij",
+          "gaan",
+          "naar",
+          "het",
+          "strand"
+        ],
+        "explanation": "'Wij gaan naar het strand' means 'We go to the beach'. Pay attention to Dutch word order in this sentence."
+      },
+      {
+        "id": "dutch-a2-083-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She works as a nurse'",
+        "options": [
+          "verpleegkundige",
+          "als",
+          "Zij",
+          "werkt"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "werkt",
+          "als",
+          "verpleegkundige"
+        ],
+        "explanation": "'Zij werkt als verpleegkundige' means 'She works as a nurse'. Pay attention to Dutch word order in this sentence."
+      }
+    ]
+  }
+}

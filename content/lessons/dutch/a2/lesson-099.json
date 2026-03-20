@@ -1,0 +1,260 @@
+{
+  "id": "dutch-a2-lesson-099",
+  "tier": "A2",
+  "sequence": 99,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Office Supplies",
+  "content": {
+    "introduction": "This lesson covers Dutch words for office supplies and workplace vocabulary. These words are essential for anyone working in a Dutch office environment or discussing professional topics.",
+    "vocabularyNotes": [
+      {
+        "word": "kantoor",
+        "note": "The Dutch word for office. Many Dutch companies offer flexible working arrangements including working from home.",
+        "relatedWords": [
+          "thuiswerken",
+          "werkplek"
+        ]
+      },
+      {
+        "word": "vergadering",
+        "note": "Means meeting. Dutch business culture values direct communication and meetings often start and end on time.",
+        "relatedWords": [
+          "vergaderen",
+          "bespreking"
+        ]
+      },
+      {
+        "word": "collega",
+        "note": "The Dutch word for colleague. Dutch workplaces tend to be informal with colleagues often using first names.",
+        "relatedWords": [
+          "medewerker",
+          "teamgenoot"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "dutch-a2-099-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'bureau' mean in English?",
+        "options": [
+          "computer",
+          "desk",
+          "telephone",
+          "printer"
+        ],
+        "correctAnswer": "desk",
+        "explanation": "'bureau' means desk in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-099-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'computer' mean in English?",
+        "options": [
+          "telephone",
+          "computer",
+          "desk",
+          "printer"
+        ],
+        "correctAnswer": "computer",
+        "explanation": "'computer' means computer in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-099-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'printer' mean in English?",
+        "options": [
+          "desk",
+          "printer",
+          "computer",
+          "telephone"
+        ],
+        "correctAnswer": "printer",
+        "explanation": "'printer' means printer in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-099-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'telefoon' mean in English?",
+        "options": [
+          "computer",
+          "printer",
+          "telephone",
+          "desk"
+        ],
+        "correctAnswer": "telephone",
+        "explanation": "'telefoon' means telephone in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-099-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'vergadering' mean in English?",
+        "options": [
+          "meeting",
+          "desk",
+          "computer",
+          "printer"
+        ],
+        "correctAnswer": "meeting",
+        "explanation": "'vergadering' means meeting in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-099-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'kantoor' mean in English?",
+        "options": [
+          "computer",
+          "office",
+          "printer",
+          "desk"
+        ],
+        "correctAnswer": "office",
+        "explanation": "'kantoor' means office in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-099-ex-07",
+        "type": "multiple_choice",
+        "prompt": "What does 'collega' mean in English?",
+        "options": [
+          "colleague",
+          "desk",
+          "computer",
+          "printer"
+        ],
+        "correctAnswer": "colleague",
+        "explanation": "'collega' means colleague in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
+      },
+      {
+        "id": "dutch-a2-099-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'telephone': 'Ik zie de/het _____ daar.' (I see the telephone there.)",
+        "correctAnswer": "telefoon",
+        "explanation": "'telefoon' is the Dutch word for telephone. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-099-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'meeting': 'Ik zie de/het _____ daar.' (I see the meeting there.)",
+        "correctAnswer": "vergadering",
+        "explanation": "'vergadering' is the Dutch word for meeting. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-099-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'office': 'Ik zie de/het _____ daar.' (I see the office there.)",
+        "correctAnswer": "kantoor",
+        "explanation": "'kantoor' is the Dutch word for office. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-099-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'colleague': 'Ik zie de/het _____ daar.' (I see the colleague there.)",
+        "correctAnswer": "collega",
+        "explanation": "'collega' is the Dutch word for colleague. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-099-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the Dutch word for 'boss': 'Ik zie de/het _____ daar.' (I see the boss there.)",
+        "correctAnswer": "baas",
+        "explanation": "'baas' is the Dutch word for boss. It is an important vocabulary word at the A2 level."
+      },
+      {
+        "id": "dutch-a2-099-ex-13",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'office'",
+        "correctAnswer": "kantoor",
+        "explanation": "'office' translates to 'kantoor' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-099-ex-14",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'colleague'",
+        "correctAnswer": "collega",
+        "explanation": "'colleague' translates to 'collega' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-099-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'boss'",
+        "correctAnswer": "baas",
+        "explanation": "'boss' translates to 'baas' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-099-ex-16",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'email'",
+        "correctAnswer": "e-mail",
+        "explanation": "'email' translates to 'e-mail' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-099-ex-17",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'diary/planner'",
+        "correctAnswer": "agenda",
+        "explanation": "'diary/planner' translates to 'agenda' in Dutch. Remember this word for everyday use."
+      },
+      {
+        "id": "dutch-a2-099-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I have two cats'",
+        "options": [
+          "Ik",
+          "katten",
+          "heb",
+          "twee"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "heb",
+          "twee",
+          "katten"
+        ],
+        "explanation": "'Ik heb twee katten' means 'I have two cats'. Pay attention to Dutch word order in this sentence."
+      },
+      {
+        "id": "dutch-a2-099-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The train departs at three o'clock'",
+        "options": [
+          "trein",
+          "De",
+          "drie",
+          "vertrekt",
+          "om",
+          "uur"
+        ],
+        "correctAnswer": [
+          "De",
+          "trein",
+          "vertrekt",
+          "om",
+          "drie",
+          "uur"
+        ],
+        "explanation": "'De trein vertrekt om drie uur' means 'The train departs at three o'clock'. Pay attention to Dutch word order in this sentence."
+      },
+      {
+        "id": "dutch-a2-099-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'My brother studies in Leiden'",
+        "options": [
+          "Mijn",
+          "broer",
+          "in",
+          "Leiden",
+          "studeert"
+        ],
+        "correctAnswer": [
+          "Mijn",
+          "broer",
+          "studeert",
+          "in",
+          "Leiden"
+        ],
+        "explanation": "'Mijn broer studeert in Leiden' means 'My brother studies in Leiden'. Pay attention to Dutch word order in this sentence."
+      }
+    ]
+  }
+}

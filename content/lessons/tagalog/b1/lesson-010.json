@@ -5,7 +5,7 @@
   "type": "conversation",
   "title": "Making Plans and Arrangements",
   "content": {
-    "introduction": "In this lesson, you will practice making plans, suggesting activities, and arranging meetings in Tagalog. You will use aspect markers and conjunctions from previous lessons.",
+    "introduction": "In this lesson, you will practice making plans, suggesting activities, and arranging meetings in Tagalog. You will use aspect markers and conjunctions from previous lessons to communicate naturally in everyday social situations.",
     "exercises": [
       {
         "id": "b1-010-ex-01",
@@ -54,6 +54,128 @@
         "options": ["darating", "Anong", "ka", "bukas", "oras"],
         "correctAnswer": ["Anong", "oras", "ka", "darating", "bukas"],
         "explanation": "'Anong oras ka darating bukas?' means 'What time will you arrive tomorrow?' 'Anong oras' means what time, 'darating' is contemplated aspect of 'dumating' (to arrive)."
+      },
+      {
+        "id": "b1-010-ex-06",
+        "type": "multiple_choice",
+        "prompt": "How do you say 'I'll be there at 3 PM' in Tagalog?",
+        "options": [
+          "Nandoon ako ng alas-tres ng hapon.",
+          "Nandito ako ng alas-tres ng hapon.",
+          "Naroroon ako ng alas-tres ng hapon.",
+          "Nandoon na ako ng alas-tres ng hapon."
+        ],
+        "correctAnswer": "Nandoon na ako ng alas-tres ng hapon.",
+        "explanation": "'Nandoon na ako' means 'I will already be there'. 'Alas-tres ng hapon' means 3 PM (from Spanish 'a las tres de la tarde'). 'Na' here indicates a future state that will be completed."
+      },
+      {
+        "id": "b1-010-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Pwede ba tayong _____ ang ating plano?' (Can we change our plan?)",
+        "correctAnswer": "baguhin",
+        "explanation": "'Baguhin' means to change (object-focus form of 'bago'). 'Pwede ba' means can/may. 'Tayong' is 'we' (inclusive) in genitive form. 'Plano' means plan (from Spanish 'plan')."
+      },
+      {
+        "id": "b1-010-ex-08",
+        "type": "translation",
+        "prompt": "Translate to English: 'Saan tayo magkikita bukas?'",
+        "correctAnswer": "Where will we meet tomorrow?",
+        "explanation": "'Saan' means where. 'Tayo' is inclusive we. 'Magkikita' is contemplated aspect of 'magkita' (to meet each other). 'Bukas' means tomorrow."
+      },
+      {
+        "id": "b1-010-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'sige' mean in conversation?",
+        "options": ["No", "Maybe", "Okay/Alright", "Wait"],
+        "correctAnswer": "Okay/Alright",
+        "explanation": "'Sige' means okay, alright, or go ahead. It is one of the most common conversational words in Filipino. It can also mean 'keep going' or 'continue' depending on context."
+      },
+      {
+        "id": "b1-010-ex-10",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'Let's eat dinner together this weekend.'",
+        "options": ["tayo", "Kumain", "ng", "hapunan", "ngayong", "sabay", "weekend"],
+        "correctAnswer": ["Kumain", "tayo", "ng", "hapunan", "sabay", "ngayong", "weekend"],
+        "explanation": "'Kumain tayo ng hapunan sabay ngayong weekend' means 'Let's eat dinner together this weekend.' 'Sabay' means together/at the same time. 'Hapunan' means dinner. 'Weekend' is used as a loanword."
+      },
+      {
+        "id": "b1-010-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Paumanhin, hindi ako _____ pumunta.' (Sorry, I cannot go.)",
+        "correctAnswer": "makakapunta",
+        "explanation": "'Makakapunta' is the contemplated ability form of 'pumunta' (to go). 'Paumanhin' means sorry/excuse me. 'Hindi ako makakapunta' means 'I cannot go.'"
+      },
+      {
+        "id": "b1-010-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Gusto mo bang sumama sa amin sa beach bukas?'",
+        "correctAnswer": "Do you want to come with us to the beach tomorrow?",
+        "explanation": "'Gusto mo bang' means do you want to. 'Sumama' means to join/come along. 'Sa amin' means with us. 'Sa beach' means to the beach. 'Bukas' means tomorrow."
+      },
+      {
+        "id": "b1-010-ex-13",
+        "type": "multiple_choice",
+        "prompt": "How do you politely decline an invitation in Tagalog?",
+        "options": [
+          "Ayaw ko.",
+          "Hindi ko gusto.",
+          "Pasensya na, hindi ako makakapunta.",
+          "Wag na."
+        ],
+        "correctAnswer": "Pasensya na, hindi ako makakapunta.",
+        "explanation": "'Pasensya na' means sorry/please forgive me (from Spanish 'paciencia'). 'Hindi ako makakapunta' means I cannot go. This is the most polite way to decline. 'Ayaw ko' and 'wag na' are too blunt."
+      },
+      {
+        "id": "b1-010-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Tara na, _____ na tayo!' (Come on, let's go already!)",
+        "correctAnswer": "alis",
+        "explanation": "'Alis na tayo' means 'let's leave already'. 'Tara na' is a casual way to say 'come on/let's go'. 'Alis' means to leave/depart. 'Na' adds urgency meaning 'already'."
+      },
+      {
+        "id": "b1-010-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'I will call you when I arrive.'",
+        "options": ["tawagan", "Tatawagan", "kita", "dumating", "nang", "ako"],
+        "correctAnswer": ["Tatawagan", "kita", "nang", "dumating", "na", "ako"],
+        "explanation": "'Tatawagan kita nang dumating na ako' means 'I will call you when I arrive.' 'Tatawagan' is contemplated aspect of 'tawagan' (to call someone). 'Nang dumating na ako' means when I arrive."
+      },
+      {
+        "id": "b1-010-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Pwede ba tayong mag-reschedule ng ating pulong?'",
+        "correctAnswer": "Can we reschedule our meeting?",
+        "explanation": "'Pwede ba' means can/may. 'Tayong' is inclusive we (genitive). 'Mag-reschedule' uses English loanword with Tagalog verb prefix. 'Ng ating pulong' means our meeting."
+      },
+      {
+        "id": "b1-010-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'tara na' mean?",
+        "options": ["Wait for me", "Come on, let's go", "See you later", "I'm ready"],
+        "correctAnswer": "Come on, let's go",
+        "explanation": "'Tara na' is a casual, colloquial expression meaning 'come on, let's go' or 'let's get going'. It is very commonly used among friends and family to urge someone to leave or start moving."
+      },
+      {
+        "id": "b1-010-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Hintayin mo ako sa _____ ng mall.' (Wait for me at the entrance of the mall.)",
+        "correctAnswer": "pasukan",
+        "explanation": "'Pasukan' means entrance or entry point (from 'pasok' meaning to enter). 'Hintayin mo ako' means wait for me. 'Ng mall' means of the mall. 'Mall' is used as a loanword."
+      },
+      {
+        "id": "b1-010-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She confirmed that she will attend the party.'",
+        "options": ["na", "Kinumpirma", "darating", "siya", "sa", "niya", "party"],
+        "correctAnswer": ["Kinumpirma", "niya", "na", "darating", "siya", "sa", "party"],
+        "explanation": "'Kinumpirma niya na darating siya sa party' means 'She confirmed that she will attend the party.' 'Kinumpirma' uses English loanword 'confirm' with Tagalog completed object-focus prefix 'ki-'. 'Darating' is contemplated aspect."
+      },
+      {
+        "id": "b1-010-ex-20",
+        "type": "translation",
+        "prompt": "Translate to English: 'Magkita tayo sa susunod na Linggo, sige?'",
+        "correctAnswer": "Let's meet next Sunday, okay?",
+        "explanation": "'Magkita tayo' means let's meet (each other). 'Sa susunod na Linggo' means next Sunday. 'Sige?' at the end is a tag question meaning 'okay?' or 'agreed?' — very common in Filipino conversation."
       }
     ]
   }

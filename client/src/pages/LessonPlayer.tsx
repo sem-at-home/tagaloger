@@ -61,6 +61,10 @@ export default function LessonPlayer() {
   const [finalScore, setFinalScore] = useState<number | null>(null);
   // For reading lessons: collect explanations of answered exercises to highlight sentences
   const [highlightedExplanations, setHighlightedExplanations] = useState<string[]>([]);
+  // For grammar lessons: show/hide the grammar note panel
+  const [showGrammarPanel, setShowGrammarPanel] = useState(true);
+  // For vocabulary lessons: show/hide the vocabulary note panel
+  const [showVocabPanel, setShowVocabPanel] = useState(true);
 
   // Fetch lesson
   useEffect(() => {
@@ -239,10 +243,59 @@ export default function LessonPlayer() {
         <span className="lesson-tier-badge">{lesson.tier}</span>
       </div>
 
-      {lesson.content.introduction && currentIndex === 0 && (
+      {lesson.content.introduction && (
         <div className="lesson-intro">
           <p>{lesson.content.introduction}</p>
         </div>
+      )}
+
+      {/* Grammar note panel — shown for grammar lessons */}
+      {lesson.type === 'grammar' && lesson.grammarRule && (
+        <>
+          <button
+            className="btn-review-grammar"
+            onClick={() => setShowGrammarPanel((v) => !v)}
+          >
+            {showGrammarPanel ? 'Hide Grammar' : 'Review Grammar'}
+          </button>
+          {showGrammarPanel && (
+            <div className="grammar-note-panel">
+              <h3>Grammar Note</h3>
+              <p>{lesson.grammarRule.explanation}</p>
+              <ul className="examples">
+                {lesson.grammarRule.examples.map((ex, i) => (
+                  <li key={i}>{ex}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </>
+      )}
+
+      {/* Vocabulary note panel — shown for vocabulary lessons */}
+      {lesson.type === 'vocabulary' && lesson.content.vocabularyNotes && lesson.content.vocabularyNotes.length > 0 && (
+        <>
+          <button
+            className="btn-review-vocab"
+            onClick={() => setShowVocabPanel((v) => !v)}
+          >
+            {showVocabPanel ? 'Hide Vocabulary' : 'Review Vocabulary'}
+          </button>
+          {showVocabPanel && (
+            <div className="vocab-note-panel">
+              <h3>Vocabulary Notes</h3>
+              {lesson.content.vocabularyNotes.map((entry, i) => (
+                <div key={i} className="vocab-note-entry">
+                  <span className="vocab-note-word">{entry.word}</span>
+                  <p className="vocab-note-text">{entry.note}</p>
+                  {entry.relatedWords && entry.relatedWords.length > 0 && (
+                    <p className="vocab-note-related">Related: {entry.relatedWords.join(', ')}</p>
+                  )}
+                </div>
+              ))}
+            </div>
+          )}
+        </>
       )}
 
       {/* Reading passage — shown for reading lessons, stays visible while answering */}

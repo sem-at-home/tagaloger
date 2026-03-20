@@ -64,6 +64,123 @@
         "prompt": "Fill in the blank: '_____ ang lahat ng salik, ang pinakamahusay na solusyon ay ang makipagtulungan.' (Taking all factors into consideration, the best solution is to cooperate.)",
         "correctAnswer": "Isinasaalang-alang",
         "explanation": "'Isinasaalang-alang ang lahat ng salik' = 'Taking all factors into consideration.' 'Salik' means factor. 'Makipagtulungan' means to cooperate. This is formal academic language."
+      },
+      {
+        "id": "b2-010-ex-08",
+        "type": "translation",
+        "prompt": "Translate to English: 'Gayunpaman, may mga pagkakataon pa rin para sa pagbabago.'",
+        "correctAnswer": "Nevertheless, there are still opportunities for change.",
+        "explanation": "'Gayunpaman' means nevertheless/however. 'May mga pagkakataon pa rin' means there are still opportunities. 'Pagbabago' means change. 'Gayunpaman' is a formal discourse marker used to introduce a contrasting point."
+      },
+      {
+        "id": "b2-010-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'sa halip' mean?",
+        "options": ["Despite", "Furthermore", "Instead", "Because of"],
+        "correctAnswer": "Instead",
+        "explanation": "'Sa halip' means 'instead'. Example: 'Sa halip na sumuko, nagpatuloy siya.' (Instead of giving up, she continued.) It introduces an alternative action or choice."
+      },
+      {
+        "id": "b2-010-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: '_____ na sumuko, nagpatuloy siya sa kanyang pangarap.' (Instead of giving up, she continued pursuing her dream.)",
+        "correctAnswer": "Sa halip",
+        "explanation": "'Sa halip na' means 'instead of'. 'Sumuko' means to give up/surrender. 'Nagpatuloy' means continued. 'Pangarap' means dream. 'Sa halip na sumuko' = 'Instead of giving up.'"
+      },
+      {
+        "id": "b2-010-ex-11",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a formal sentence: 'Furthermore, we must consider the impact on the environment.'",
+        "options": ["dito", "Bukod", "isaalang-alang", "kailangan", "epekto", "kalikasan", "sa", "ang", "din", "nating"],
+        "correctAnswer": ["Bukod", "dito", "kailangan", "din", "nating", "isaalang-alang", "ang", "epekto", "sa", "kalikasan"],
+        "explanation": "'Bukod dito, kailangan din nating isaalang-alang ang epekto sa kalikasan' — 'bukod dito' (furthermore), 'kailangan nating' (we need to), 'isaalang-alang' (consider), 'epekto sa kalikasan' (impact on nature)."
+      },
+      {
+        "id": "b2-010-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kaugnay nito, ang pananaliksik ay nagpapakita ng positibong resulta.'",
+        "correctAnswer": "In relation to this, the research shows positive results.",
+        "explanation": "'Kaugnay nito' means 'in relation to this' or 'related to this'. It is a formal discourse marker used to connect ideas. 'Pananaliksik' means research. 'Nagpapakita ng positibong resulta' means shows positive results."
+      },
+      {
+        "id": "b2-010-ex-13",
+        "type": "multiple_choice",
+        "prompt": "Which discourse marker would you use to introduce a contrasting point in formal writing?",
+        "options": ["Bukod dito", "Gayunpaman", "Kaugnay nito", "Isinasaalang-alang"],
+        "correctAnswer": "Gayunpaman",
+        "explanation": "'Gayunpaman' means 'nevertheless' or 'however' — used to introduce a contrasting point. 'Bukod dito' adds information. 'Kaugnay nito' connects related ideas. 'Isinasaalang-alang' introduces considerations."
+      },
+      {
+        "id": "b2-010-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: '_____ ng lahat ng ebidensya, ang konklusyon ay malinaw.' (In light of all the evidence, the conclusion is clear.)",
+        "correctAnswer": "Sa harap",
+        "explanation": "'Sa harap ng' means 'in light of' or 'in the face of'. 'Sa harap ng lahat ng ebidensya' = 'In light of all the evidence.' 'Ebidensya' means evidence. 'Konklusyon' means conclusion. 'Malinaw' means clear."
+      },
+      {
+        "id": "b2-010-ex-15",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a formal sentence: 'Taking all factors into consideration, the decision is correct.'",
+        "options": ["salik", "Isinasaalang-alang", "lahat", "ang", "ng", "desisyon", "tama", "ay"],
+        "correctAnswer": ["Isinasaalang-alang", "ang", "lahat", "ng", "salik", "ang", "desisyon", "ay", "tama"],
+        "explanation": "'Isinasaalang-alang ang lahat ng salik, ang desisyon ay tama' — 'isinasaalang-alang' (taking into consideration), 'lahat ng salik' (all factors), 'desisyon' (decision), 'tama' (correct)."
+      },
+      {
+        "id": "b2-010-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Sa kabila ng mga pagkakamali, nagpatuloy ang proyekto.'",
+        "correctAnswer": "Despite the mistakes, the project continued.",
+        "explanation": "'Sa kabila ng' means despite. 'Mga pagkakamali' means mistakes. 'Nagpatuloy' means continued (completed aspect). 'Proyekto' means project. This is a concessive construction."
+      },
+      {
+        "id": "b2-010-ex-17",
+        "type": "multiple_choice",
+        "prompt": "Which sentence correctly uses 'bukod sa'?",
+        "options": [
+          "Bukod sa kahirapan, nagtagumpay siya.",
+          "Bukod sa pagiging matalino, siya ay masipag din.",
+          "Bukod sa sumuko, nagpatuloy siya.",
+          "Bukod sa lahat ng salik, ang desisyon ay tama."
+        ],
+        "correctAnswer": "Bukod sa pagiging matalino, siya ay masipag din.",
+        "explanation": "'Bukod sa' means 'besides/in addition to'. 'Bukod sa pagiging matalino, siya ay masipag din' = 'Besides being intelligent, she is also hardworking.' This correctly uses 'bukod sa' to add a quality."
+      },
+      {
+        "id": "b2-010-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: '_____, ang mga resulta ng pananaliksik ay nagpapakita ng pag-unlad.' (Nevertheless, the research results show progress.)",
+        "correctAnswer": "Gayunpaman",
+        "explanation": "'Gayunpaman' means nevertheless/however. It introduces a contrasting or qualifying statement. 'Mga resulta ng pananaliksik' means research results. 'Nagpapakita ng pag-unlad' means shows progress."
+      },
+      {
+        "id": "b2-010-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a formal sentence: 'Instead of criticizing, we should offer solutions.'",
+        "options": ["pumuna", "Sa", "halip", "na", "mag-alok", "dapat", "tayo", "ng", "solusyon"],
+        "correctAnswer": ["Sa", "halip", "na", "pumuna", "dapat", "tayong", "mag-alok", "ng", "solusyon"],
+        "explanation": "'Sa halip na pumuna, dapat tayong mag-alok ng solusyon' — 'sa halip na' (instead of), 'pumuna' (to criticize), 'dapat tayong' (we should), 'mag-alok ng solusyon' (offer solutions)."
+      },
+      {
+        "id": "b2-010-ex-20",
+        "type": "translation",
+        "prompt": "Translate to English: 'Bukod dito, kailangan din nating isaalang-alang ang epekto sa mga susunod na henerasyon.'",
+        "correctAnswer": "Furthermore, we also need to consider the impact on future generations.",
+        "explanation": "'Bukod dito' means furthermore. 'Kailangan din nating' means we also need to. 'Isaalang-alang' means to consider. 'Epekto sa mga susunod na henerasyon' means impact on future generations."
+      },
+      {
+        "id": "b2-010-ex-21",
+        "type": "multiple_choice",
+        "prompt": "Which formal discourse marker introduces a related point or connection?",
+        "options": ["Sa kabila ng", "Gayunpaman", "Kaugnay nito", "Sa halip"],
+        "correctAnswer": "Kaugnay nito",
+        "explanation": "'Kaugnay nito' means 'in relation to this' or 'connected to this'. It introduces a related point. 'Sa kabila ng' = despite. 'Gayunpaman' = nevertheless. 'Sa halip' = instead."
+      },
+      {
+        "id": "b2-010-ex-22",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: '_____, ang pananaliksik ay nagpapakita na ang edukasyon ay susi sa pag-unlad.' (In relation to this, research shows that education is the key to development.)",
+        "correctAnswer": "Kaugnay nito",
+        "explanation": "'Kaugnay nito' means 'in relation to this'. It connects the current point to the previous discussion. 'Pananaliksik' means research. 'Susi sa pag-unlad' means key to development."
       }
     ]
   },

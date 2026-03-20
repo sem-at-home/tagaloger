@@ -1,0 +1,232 @@
+{
+  "id": "dutch-a2-lesson-069",
+  "tier": "A2",
+  "sequence": 69,
+  "type": "reading",
+  "languageCode": "dutch",
+  "title": "Reading: My Neighborhood",
+  "content": {
+    "introduction": "Read the following passage about life in a Dutch neighborhood. Pay attention to housing vocabulary, describing your surroundings, and how Dutch people talk about their local community and amenities.",
+    "exercises": [
+      {
+        "id": "dutch-a2-069-ex-01",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'big' in Dutch?",
+        "options": [
+          "klein",
+          "groot",
+          "lang",
+          "kort"
+        ],
+        "correctAnswer": "groot",
+        "explanation": "'Groot' means big or large. The opposite is klein (small)."
+      },
+      {
+        "id": "dutch-a2-069-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'mooi' mean?",
+        "options": [
+          "Ugly",
+          "Small",
+          "Beautiful",
+          "Fast"
+        ],
+        "correctAnswer": "Beautiful",
+        "explanation": "'Mooi' means beautiful or nice. It is commonly used to describe weather, people, and objects."
+      },
+      {
+        "id": "dutch-a2-069-ex-03",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'water' in Dutch?",
+        "options": [
+          "melk",
+          "sap",
+          "water",
+          "bier"
+        ],
+        "correctAnswer": "water",
+        "explanation": "'Water' is the same word in Dutch and English though the pronunciation differs slightly."
+      },
+      {
+        "id": "dutch-a2-069-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What is 'fiets' in English?",
+        "options": [
+          "Car",
+          "Bicycle",
+          "Train",
+          "Bus"
+        ],
+        "correctAnswer": "Bicycle",
+        "explanation": "'Fiets' means bicycle. The Netherlands has more bicycles than people."
+      },
+      {
+        "id": "dutch-a2-069-ex-05",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'good' in Dutch?",
+        "options": [
+          "slecht",
+          "goed",
+          "mooi",
+          "groot"
+        ],
+        "correctAnswer": "goed",
+        "explanation": "'Goed' means good. It is used in many expressions like goedemorgen (good morning)."
+      },
+      {
+        "id": "dutch-a2-069-ex-06",
+        "type": "multiple_choice",
+        "prompt": "What does 'duur' mean?",
+        "options": [
+          "Cheap",
+          "Free",
+          "Expensive",
+          "New"
+        ],
+        "correctAnswer": "Expensive",
+        "explanation": "'Duur' means expensive. The opposite is goedkoop (cheap)."
+      },
+      {
+        "id": "dutch-a2-069-ex-07",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'friend' in Dutch?",
+        "options": [
+          "vriend",
+          "broer",
+          "buur",
+          "leraar"
+        ],
+        "correctAnswer": "vriend",
+        "explanation": "'Vriend' means friend (male). The female form is vriendin."
+      },
+      {
+        "id": "dutch-a2-069-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Wij eten samen in een _____' (restaurant)",
+        "correctAnswer": "restaurant",
+        "explanation": "'restaurant' means restaurant. The full sentence 'Wij eten samen in een restaurant' means 'We eat together in a restaurant'."
+      },
+      {
+        "id": "dutch-a2-069-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Zij spreekt drie _____' (languages)",
+        "correctAnswer": "talen",
+        "explanation": "'talen' means languages. The full sentence 'Zij spreekt drie talen' means 'She speaks three languages'."
+      },
+      {
+        "id": "dutch-a2-069-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'De _____ zijn heel mooi' (flowers)",
+        "correctAnswer": "bloemen",
+        "explanation": "'bloemen' means flowers. The full sentence 'De bloemen zijn heel mooi' means 'The flowers are very beautiful'."
+      },
+      {
+        "id": "dutch-a2-069-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Ik ga morgen naar de _____' (market)",
+        "correctAnswer": "markt",
+        "explanation": "'markt' means market. The full sentence 'Ik ga morgen naar de markt' means 'I go to the market tomorrow'."
+      },
+      {
+        "id": "dutch-a2-069-ex-12",
+        "type": "fill_in_blank",
+        "prompt": "Complete: 'Hij _____ elke zaterdag' (swims)",
+        "correctAnswer": "zwemt",
+        "explanation": "'zwemt' means swims. The full sentence 'Hij zwemt elke zaterdag' means 'He swims every Saturday'."
+      },
+      {
+        "id": "dutch-a2-069-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Zij werkt als verpleegkundige'",
+        "correctAnswer": "She works as a nurse",
+        "explanation": "'Zij werkt als verpleegkundige' means 'She works as a nurse'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-069-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'De winter is koud in Nederland'",
+        "correctAnswer": "Winter is cold in the Netherlands",
+        "explanation": "'De winter is koud in Nederland' means 'Winter is cold in the Netherlands'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-069-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ik betaal met mijn pinpas'",
+        "correctAnswer": "I pay with my debit card",
+        "explanation": "'Ik betaal met mijn pinpas' means 'I pay with my debit card'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-069-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Het kind speelt in het park'",
+        "correctAnswer": "The child plays in the park",
+        "explanation": "'Het kind speelt in het park' means 'The child plays in the park'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-069-ex-17",
+        "type": "translation",
+        "prompt": "Translate to English: 'Wij drinken thee na het eten'",
+        "correctAnswer": "We drink tea after eating",
+        "explanation": "'Wij drinken thee na het eten' means 'We drink tea after eating'. This is a useful sentence pattern for A2 learners."
+      },
+      {
+        "id": "dutch-a2-069-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'She buys new shoes'",
+        "options": [
+          "nieuwe",
+          "Zij",
+          "koopt",
+          "schoenen"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "koopt",
+          "nieuwe",
+          "schoenen"
+        ],
+        "explanation": "'Zij koopt nieuwe schoenen' means 'She buys new shoes'. Remember the Dutch V2 word order rule."
+      },
+      {
+        "id": "dutch-a2-069-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'The museum is open today'",
+        "options": [
+          "is",
+          "Het",
+          "open",
+          "vandaag",
+          "museum"
+        ],
+        "correctAnswer": [
+          "Het",
+          "museum",
+          "is",
+          "open",
+          "vandaag"
+        ],
+        "explanation": "'Het museum is open vandaag' means 'The museum is open today'. Remember the Dutch V2 word order rule."
+      },
+      {
+        "id": "dutch-a2-069-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange: 'I learn Dutch at school'",
+        "options": [
+          "op",
+          "leer",
+          "Ik",
+          "school",
+          "Nederlands"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "leer",
+          "Nederlands",
+          "op",
+          "school"
+        ],
+        "explanation": "'Ik leer Nederlands op school' means 'I learn Dutch at school'. Remember the Dutch V2 word order rule."
+      }
+    ]
+  }
+}

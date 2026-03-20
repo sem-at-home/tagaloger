@@ -1,0 +1,249 @@
+{
+  "id": "dutch-b2-lesson-023",
+  "tier": "B2",
+  "sequence": 23,
+  "type": "vocabulary",
+  "languageCode": "dutch",
+  "title": "Healthcare and Medical Terms",
+  "content": {
+    "introduction": "The Dutch healthcare system is renowned worldwide. This lesson introduces medical and healthcare vocabulary essential for discussing health policy, patient care, and medical ethics in Dutch.",
+    "vocabularyNotes": [
+      {
+        "word": "de innovatie",
+        "note": "'De innovatie' = innovation — the introduction of new ideas or methods.",
+        "relatedWords": [
+          "synoniem",
+          "verwant woord",
+          "alternatief"
+        ]
+      },
+      {
+        "word": "de diplomatie",
+        "note": "'De diplomatie' = diplomacy — the art of conducting international relations.",
+        "relatedWords": [
+          "synoniem",
+          "verwant woord",
+          "alternatief"
+        ]
+      },
+      {
+        "word": "het gedrag",
+        "note": "'Het gedrag' = behaviour. 'Beïnvloeden' = to influence.",
+        "relatedWords": [
+          "synoniem",
+          "verwant woord",
+          "alternatief"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de huisarts' mean?",
+        "options": [
+          "the house artist",
+          "the general practitioner",
+          "the hospital doctor",
+          "the nurse"
+        ],
+        "correctAnswer": "the general practitioner",
+        "explanation": "'De huisarts' = the GP / general practitioner. 'Huis' = house, 'arts' = doctor. The first point of contact in Dutch healthcare.",
+        "id": "dutch-b2-023-ex-01"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De _____ stelde een nauwkeurige diagnose.' (The _____ made an accurate diagnosis.)",
+        "correctAnswer": "arts",
+        "explanation": "'De arts' = the doctor/physician. 'Nauwkeurig' = accurate/precise. 'Diagnose stellen' = to make a diagnosis.",
+        "id": "dutch-b2-023-ex-02"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de begroting' mean?",
+        "options": [
+          "the budget",
+          "the calculation",
+          "the profit",
+          "the investment"
+        ],
+        "correctAnswer": "the budget",
+        "explanation": "'De begroting' = the budget (especially government budget). 'Begroten' = to budget/estimate costs.",
+        "id": "dutch-b2-023-ex-03"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Inflation has risen sharply this year.'",
+        "correctAnswer": "De inflatie is dit jaar sterk gestegen.",
+        "explanation": "'De inflatie' = inflation. 'Sterk gestegen' = risen sharply. 'Stijgen' = to rise (past participle: 'gestegen').",
+        "id": "dutch-b2-023-ex-04"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De _____ op de beurs daalde met tien procent.' (The _____ on the stock exchange fell by ten percent.)",
+        "correctAnswer": "koers",
+        "explanation": "'De koers' = the exchange rate / stock price. 'De beurs' = the stock exchange. 'Dalen' = to fall/decline.",
+        "id": "dutch-b2-023-ex-05"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'het meesterwerk' mean?",
+        "options": [
+          "the master's degree",
+          "the masterpiece",
+          "the master plan",
+          "the workshop"
+        ],
+        "correctAnswer": "the masterpiece",
+        "explanation": "'Het meesterwerk' = the masterpiece. 'Meester' = master, 'werk' = work. Used for exceptional works of art.",
+        "id": "dutch-b2-023-ex-06"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The exhibition showcases contemporary Dutch art.'",
+        "correctAnswer": "De tentoonstelling toont hedendaagse Nederlandse kunst.",
+        "explanation": "'De tentoonstelling' = the exhibition. 'Hedendaags' = contemporary. 'Tonen' = to show/showcase.",
+        "id": "dutch-b2-023-ex-07"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De _____ publiceerde een kritisch artikel over de regering.' (The _____ published a critical article about the government.)",
+        "correctAnswer": "redactie",
+        "explanation": "'De redactie' = the editorial board. 'Kritisch' = critical. 'Publiceren' = to publish.",
+        "id": "dutch-b2-023-ex-08"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de berichtgeving' mean?",
+        "options": [
+          "the messaging app",
+          "the news coverage/reporting",
+          "the announcement",
+          "the notification"
+        ],
+        "correctAnswer": "the news coverage/reporting",
+        "explanation": "'De berichtgeving' = news coverage/reporting. 'Bericht' = report/message, 'geving' = giving.",
+        "id": "dutch-b2-023-ex-09"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Ethics examines what is morally right and wrong.'",
+        "correctAnswer": "De ethiek onderzoekt wat moreel juist en onjuist is.",
+        "explanation": "'De ethiek' = ethics. 'Moreel' = morally. 'Juist' = right/correct. 'Onjuist' = wrong/incorrect.",
+        "id": "dutch-b2-023-ex-10"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'het geweten' mean?",
+        "options": [
+          "the knowledge",
+          "the conscience",
+          "the witness",
+          "the awareness"
+        ],
+        "correctAnswer": "the conscience",
+        "explanation": "'Het geweten' = the conscience — the inner sense of right and wrong. Related to 'weten' (to know).",
+        "id": "dutch-b2-023-ex-11"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Kunstmatige _____ verandert de manier waarop wij werken.' (Artificial _____ is changing the way we work.)",
+        "correctAnswer": "intelligentie",
+        "explanation": "'Kunstmatige intelligentie' = artificial intelligence (AI). 'Kunstmatig' = artificial. A major topic in Dutch tech discourse.",
+        "id": "dutch-b2-023-ex-12"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de digitalisering' mean?",
+        "options": [
+          "the digital divide",
+          "digitalisation",
+          "the digital age",
+          "digital marketing"
+        ],
+        "correctAnswer": "digitalisation",
+        "explanation": "'De digitalisering' = digitalisation — the process of converting to digital technology. A key policy area.",
+        "id": "dutch-b2-023-ex-13"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The ambassador presented her credentials to the king.'",
+        "correctAnswer": "De ambassadeur overhandigde haar geloofsbrieven aan de koning.",
+        "explanation": "'De ambassadeur' = the ambassador. 'Geloofsbrieven' = credentials. 'Overhandigen' = to present/hand over.",
+        "id": "dutch-b2-023-ex-14"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'het verdrag' mean?",
+        "options": [
+          "the betrayal",
+          "the treaty",
+          "the verdict",
+          "the contract"
+        ],
+        "correctAnswer": "the treaty",
+        "explanation": "'Het verdrag' = the treaty — a formal agreement between nations. 'Verdragen' also means 'to tolerate'.",
+        "id": "dutch-b2-023-ex-15"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'Het _____ van de patiënt verbeterde na de therapie.' (The _____ of the patient improved after therapy.)",
+        "correctAnswer": "welzijn",
+        "explanation": "'Het welzijn' = wellbeing. 'Verbeteren' = to improve. 'Therapie' = therapy. A key psychological outcome measure.",
+        "id": "dutch-b2-023-ex-16"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de veerkracht' mean in psychology?",
+        "options": [
+          "spring force",
+          "resilience",
+          "flexibility",
+          "elasticity"
+        ],
+        "correctAnswer": "resilience",
+        "explanation": "'De veerkracht' = resilience — the ability to recover from adversity. Literally 'spring-force'. A key concept in positive psychology.",
+        "id": "dutch-b2-023-ex-17"
+      },
+      {
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'The architect designed a sustainable building.'",
+        "correctAnswer": "De architect ontwierp een duurzaam gebouw.",
+        "explanation": "'Ontwerpen' = to design. 'Duurzaam' = sustainable. 'Het gebouw' = the building. Past tense: 'ontwierp'.",
+        "id": "dutch-b2-023-ex-18"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'de verhaallijn' mean?",
+        "options": [
+          "the story line / plot",
+          "the narrative voice",
+          "the moral of the story",
+          "the chapter"
+        ],
+        "correctAnswer": "the story line / plot",
+        "explanation": "'De verhaallijn' = the storyline/plot. 'Verhaal' = story, 'lijn' = line. Used in literary analysis.",
+        "id": "dutch-b2-023-ex-19"
+      },
+      {
+        "type": "fill_in_blank",
+        "prompt": "Fill in: 'De _____ tussen arm en rijk wordt steeds groter.' (The _____ between rich and poor is growing.)",
+        "correctAnswer": "kloof",
+        "explanation": "'De kloof' = the gap/divide. 'Steeds groter' = ever larger. A key sociological concept.",
+        "id": "dutch-b2-023-ex-20"
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What does 'het leerplan' mean?",
+        "options": [
+          "the learning plan",
+          "the curriculum",
+          "the study guide",
+          "the lesson plan"
+        ],
+        "correctAnswer": "the curriculum",
+        "explanation": "'Het leerplan' = the curriculum — the subjects and content taught in a school. 'Leren' = to learn, 'plan' = plan.",
+        "id": "dutch-b2-023-ex-21"
+      }
+    ]
+  }
+}

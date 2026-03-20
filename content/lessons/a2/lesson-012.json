@@ -1,0 +1,236 @@
+{
+  "id": "a2-lesson-012",
+  "tier": "A2",
+  "sequence": 12,
+  "type": "grammar",
+  "title": "Adjectives and Descriptions with Ma-",
+  "content": {
+    "introduction": "In Tagalog many adjectives are formed by adding the prefix ma- to a root word. This lesson teaches you how to describe people places and things using ma- adjectives and basic sentence patterns.",
+    "exercises": [
+      {
+        "id": "a2-012-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'maganda' mean in English?",
+        "explanation": "'maganda' means beautiful. from ma- plus ganda (beauty). Describes people places things.",
+        "options": [
+          "small",
+          "tall/high",
+          "beautiful",
+          "big"
+        ],
+        "correctAnswer": "beautiful"
+      },
+      {
+        "id": "a2-012-ex-02",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'big': 'Ang _____ ay importante.'",
+        "explanation": "'malaki' means big in Tagalog. from ma- plus laki (size). Opposite is maliit (small).",
+        "correctAnswer": "malaki"
+      },
+      {
+        "id": "a2-012-ex-03",
+        "type": "translation",
+        "prompt": "Translate to English: 'maliit'",
+        "explanation": "'maliit' translates to 'small' in English. from ma- plus liit. Opposite of malaki.",
+        "correctAnswer": "small"
+      },
+      {
+        "id": "a2-012-ex-04",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'tall/high'.",
+        "explanation": "The correct arrangement means 'tall/high' in Tagalog. from ma- plus taas (height). Opposite is mababa (low).",
+        "options": [
+          "mataas",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "mataas",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-012-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'mabait' mean in English?",
+        "explanation": "'mabait' means kind. from ma- plus bait (goodness). Describes good-natured people.",
+        "options": [
+          "kind",
+          "fast",
+          "cold",
+          "delicious"
+        ],
+        "correctAnswer": "kind"
+      },
+      {
+        "id": "a2-012-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'delicious': 'Ang _____ ay importante.'",
+        "explanation": "'masarap' means delicious in Tagalog. from ma- plus sarap (deliciousness). For food.",
+        "correctAnswer": "masarap"
+      },
+      {
+        "id": "a2-012-ex-07",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'fast'",
+        "explanation": "'fast' translates to 'mabilis' in Tagalog. from ma- plus bilis (speed). Opposite is mabagal (slow).",
+        "correctAnswer": "mabilis"
+      },
+      {
+        "id": "a2-012-ex-08",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'cold'.",
+        "explanation": "The correct arrangement means 'cold' in Tagalog. from ma- plus lamig. For weather water temperature.",
+        "options": [
+          "malamig",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "malamig",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-012-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'mainit' mean in English?",
+        "explanation": "'mainit' means hot. from ma- plus init (heat). For weather and temperature.",
+        "options": [
+          "hot",
+          "noisy",
+          "smart",
+          "clean"
+        ],
+        "correctAnswer": "hot"
+      },
+      {
+        "id": "a2-012-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'clean': 'Ang _____ ay importante.'",
+        "explanation": "'malinis' means clean in Tagalog. from ma- plus linis (cleanliness). Opposite is marumi (dirty).",
+        "correctAnswer": "malinis"
+      },
+      {
+        "id": "a2-012-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'matalino'",
+        "explanation": "'matalino' translates to 'smart' in English. from ma- plus talino (intelligence). For describing people.",
+        "correctAnswer": "smart"
+      },
+      {
+        "id": "a2-012-ex-12",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'noisy'.",
+        "explanation": "The correct arrangement means 'noisy' in Tagalog. from ma- plus ingay (noise). Opposite is tahimik (quiet).",
+        "options": [
+          "ito",
+          "ay",
+          "maingay"
+        ],
+        "correctAnswer": [
+          "maingay",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-012-ex-13",
+        "type": "multiple_choice",
+        "prompt": "What does 'matamis' mean in English?",
+        "explanation": "'matamis' means sweet. from ma- plus tamis (sweetness). For taste.",
+        "options": [
+          "hardworking",
+          "long",
+          "sweet",
+          "spicy"
+        ],
+        "correctAnswer": "sweet"
+      },
+      {
+        "id": "a2-012-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'spicy': 'Ang _____ ay importante.'",
+        "explanation": "'maanghang' means spicy in Tagalog. from ma- plus anghang (spiciness). Filipino food uses sili.",
+        "correctAnswer": "maanghang"
+      },
+      {
+        "id": "a2-012-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Tagalog: 'hardworking'",
+        "explanation": "'hardworking' translates to 'masipag' in Tagalog. from ma- plus sipag (diligence). Positive trait.",
+        "correctAnswer": "masipag"
+      },
+      {
+        "id": "a2-012-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'long'.",
+        "explanation": "The correct arrangement means 'long' in Tagalog. from ma- plus haba (length). Opposite is maikli (short).",
+        "options": [
+          "mahaba",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "mahaba",
+          "ay",
+          "ito"
+        ]
+      },
+      {
+        "id": "a2-012-ex-17",
+        "type": "multiple_choice",
+        "prompt": "What does 'malapad' mean in English?",
+        "explanation": "'malapad' means wide. from ma- plus lapad (width). For roads surfaces.",
+        "options": [
+          "wide",
+          "cheap",
+          "dirty",
+          "expensive/love"
+        ],
+        "correctAnswer": "wide"
+      },
+      {
+        "id": "a2-012-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence with the correct Tagalog word for 'expensive/love': 'Ang _____ ay importante.'",
+        "explanation": "'mahal' means expensive/love in Tagalog. means both expensive and love depending on context.",
+        "correctAnswer": "mahal"
+      },
+      {
+        "id": "a2-012-ex-19",
+        "type": "translation",
+        "prompt": "Translate to English: 'mura'",
+        "explanation": "'mura' translates to 'cheap' in English. opposite of mahal (expensive). Affordable.",
+        "correctAnswer": "cheap"
+      },
+      {
+        "id": "a2-012-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form a phrase related to 'dirty'.",
+        "explanation": "The correct arrangement means 'dirty' in Tagalog. from ma- plus dumi (dirt). Opposite of malinis (clean).",
+        "options": [
+          "marumi",
+          "ay",
+          "ito"
+        ],
+        "correctAnswer": [
+          "marumi",
+          "ay",
+          "ito"
+        ]
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "The prefix ma- is added to root words to form adjectives in Tagalog. For example ganda becomes maganda (beautiful) and laki becomes malaki (big). When linking an adjective to a noun use the linker na after consonants or -ng after vowels.",
+    "examples": [
+      "Maganda ang bulaklak. (The flower is beautiful.)",
+      "Malaki ang bahay nila. (Their house is big.)",
+      "Mabait na bata ang anak niya. (Her child is a kind child.)",
+      "Masarap na pagkain ang adobo. (Adobo is delicious food.)"
+    ]
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "id": "b2-lesson-056",
+  "tier": "B2",
+  "sequence": 56,
+  "type": "grammar",
+  "title": "Emphatic and Focus Particles",
+  "content": {
+    "introduction": "This lesson covers emphatic and focus particles in formal Tagalog. Understanding this grammar pattern is essential for constructing complex sentences in academic, professional, and literary contexts at the B2 level.",
+    "exercises": [
+      {
+        "id": "b2-056-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Tunay nga na ang edukasyon ay susi sa tagumpay.'?",
+        "options": [
+          "It is truly indeed that education is the key to success.",
+          "It is truly indeed that education is the key to success incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "It is truly indeed that education is the key to success.",
+        "explanation": "'Tunay nga na ang edukasyon ay susi sa tagumpay.' correctly translates to 'It is truly indeed that education is the key to success.'. This demonstrates the emphatic and focus particles pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-056-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Hindi naman lahat ng pagbabago ay negatibo.'?",
+        "options": [
+          "Not all changes are negative, though.",
+          "Not all changes are negative, though incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "Not all changes are negative, though.",
+        "explanation": "'Hindi naman lahat ng pagbabago ay negatibo.' correctly translates to 'Not all changes are negative, though.'. This demonstrates the emphatic and focus particles pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-056-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Kailangan pa nating palakasin ang ating ekonomiya.'?",
+        "options": [
+          "We still need to strengthen our economy.",
+          "We still need to strengthen our economy incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "We still need to strengthen our economy.",
+        "explanation": "'Kailangan pa nating palakasin ang ating ekonomiya.' correctly translates to 'We still need to strengthen our economy.'. This demonstrates the emphatic and focus particles pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-056-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Naipatupad na ang bagong batas sa buong bansa.'?",
+        "options": [
+          "The new law has already been implemented nationwide.",
+          "The new law has already been implemented nationwide incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "The new law has already been implemented nationwide.",
+        "explanation": "'Naipatupad na ang bagong batas sa buong bansa.' correctly translates to 'The new law has already been implemented nationwide.'. This demonstrates the emphatic and focus particles pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-056-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What is the correct translation of: 'Isa lamang ang tanong: handa ba tayo?'?",
+        "options": [
+          "There is only one question: are we ready?",
+          "There is only one question: are we ready? incorrectly.",
+          "This sentence has no meaning.",
+          "The translation cannot be determined."
+        ],
+        "correctAnswer": "There is only one question: are we ready?",
+        "explanation": "'Isa lamang ang tanong: handa ba tayo?' correctly translates to 'There is only one question: are we ready?'. This demonstrates the emphatic and focus particles pattern in formal Tagalog."
+      },
+      {
+        "id": "b2-056-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: '_____ nga na ang edukasyon ay susi sa tagumpay.' (It is truly indeed that education is the key to success.)",
+        "correctAnswer": "Tunay",
+        "explanation": "The missing word is 'Tunay'. The complete sentence 'Tunay nga na ang edukasyon ay susi sa tagumpay.' means 'It is truly indeed that education is the key to success.'. This illustrates emphatic and focus particles."
+      },
+      {
+        "id": "b2-056-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Hindi _____ lahat ng pagbabago ay negatibo.' (Not all changes are negative, though.)",
+        "correctAnswer": "naman",
+        "explanation": "The missing word is 'naman'. The complete sentence 'Hindi naman lahat ng pagbabago ay negatibo.' means 'Not all changes are negative, though.'. This illustrates emphatic and focus particles."
+      },
+      {
+        "id": "b2-056-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Kailangan pa _____ palakasin ang ating ekonomiya.' (We still need to strengthen our economy.)",
+        "correctAnswer": "nating",
+        "explanation": "The missing word is 'nating'. The complete sentence 'Kailangan pa nating palakasin ang ating ekonomiya.' means 'We still need to strengthen our economy.'. This illustrates emphatic and focus particles."
+      },
+      {
+        "id": "b2-056-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Naipatupad na ang _____ batas sa buong bansa.' (The new law has already been implemented nationwide.)",
+        "correctAnswer": "bagong",
+        "explanation": "The missing word is 'bagong'. The complete sentence 'Naipatupad na ang bagong batas sa buong bansa.' means 'The new law has already been implemented nationwide.'. This illustrates emphatic and focus particles."
+      },
+      {
+        "id": "b2-056-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Isa lamang ang tanong: _____ ba tayo?' (There is only one question: are we ready?)",
+        "correctAnswer": "handa",
+        "explanation": "The missing word is 'handa'. The complete sentence 'Isa lamang ang tanong: handa ba tayo?' means 'There is only one question: are we ready?'. This illustrates emphatic and focus particles."
+      },
+      {
+        "id": "b2-056-ex-11",
+        "type": "fill_in_blank",
+        "prompt": "Complete the sentence: 'Tun_____ nga na ang edukasyon ay susi sa tagumpay.' (It is truly indeed that education is the key to success.)",
+        "correctAnswer": "ay",
+        "explanation": "The missing word is 'ay'. The complete sentence 'Tunay nga na ang edukasyon ay susi sa tagumpay.' means 'It is truly indeed that education is the key to success.'. This illustrates emphatic and focus particles."
+      },
+      {
+        "id": "b2-056-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Tunay nga na ang edukasyon ay susi sa tagumpay.'",
+        "correctAnswer": "It is truly indeed that education is the key to success.",
+        "explanation": "'Tunay nga na ang edukasyon ay susi sa tagumpay.' means 'It is truly indeed that education is the key to success.'. This sentence demonstrates emphatic and focus particles in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-056-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Hindi naman lahat ng pagbabago ay negatibo.'",
+        "correctAnswer": "Not all changes are negative, though.",
+        "explanation": "'Hindi naman lahat ng pagbabago ay negatibo.' means 'Not all changes are negative, though.'. This sentence demonstrates emphatic and focus particles in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-056-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Kailangan pa nating palakasin ang ating ekonomiya.'",
+        "correctAnswer": "We still need to strengthen our economy.",
+        "explanation": "'Kailangan pa nating palakasin ang ating ekonomiya.' means 'We still need to strengthen our economy.'. This sentence demonstrates emphatic and focus particles in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-056-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Naipatupad na ang bagong batas sa buong bansa.'",
+        "correctAnswer": "The new law has already been implemented nationwide.",
+        "explanation": "'Naipatupad na ang bagong batas sa buong bansa.' means 'The new law has already been implemented nationwide.'. This sentence demonstrates emphatic and focus particles in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-056-ex-16",
+        "type": "translation",
+        "prompt": "Translate to English: 'Isa lamang ang tanong: handa ba tayo?'",
+        "correctAnswer": "There is only one question: are we ready?",
+        "explanation": "'Isa lamang ang tanong: handa ba tayo?' means 'There is only one question: are we ready?'. This sentence demonstrates emphatic and focus particles in formal Tagalog discourse."
+      },
+      {
+        "id": "b2-056-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'It is truly indeed that education is the key to success.'",
+        "options": [
+          "ang",
+          "Tunay",
+          "ay",
+          "susi",
+          "nga",
+          "tagumpay",
+          "na",
+          "sa",
+          "edukasyon"
+        ],
+        "correctAnswer": [
+          "Tunay",
+          "nga",
+          "na",
+          "ang",
+          "edukasyon",
+          "ay",
+          "susi",
+          "sa",
+          "tagumpay"
+        ],
+        "explanation": "The correct sentence is: 'Tunay nga na ang edukasyon ay susi sa tagumpay.' — 'It is truly indeed that education is the key to success.'. This demonstrates emphatic and focus particles in Tagalog."
+      },
+      {
+        "id": "b2-056-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Not all changes are negative, though.'",
+        "options": [
+          "pagbabago",
+          "negatibo",
+          "lahat",
+          "naman",
+          "ng",
+          "Hindi",
+          "ay"
+        ],
+        "correctAnswer": [
+          "Hindi",
+          "naman",
+          "lahat",
+          "ng",
+          "pagbabago",
+          "ay",
+          "negatibo"
+        ],
+        "explanation": "The correct sentence is: 'Hindi naman lahat ng pagbabago ay negatibo.' — 'Not all changes are negative, though.'. This demonstrates emphatic and focus particles in Tagalog."
+      },
+      {
+        "id": "b2-056-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'We still need to strengthen our economy.'",
+        "options": [
+          "palakasin",
+          "ating",
+          "ang",
+          "pa",
+          "nating",
+          "Kailangan",
+          "ekonomiya"
+        ],
+        "correctAnswer": [
+          "Kailangan",
+          "pa",
+          "nating",
+          "palakasin",
+          "ang",
+          "ating",
+          "ekonomiya"
+        ],
+        "explanation": "The correct sentence is: 'Kailangan pa nating palakasin ang ating ekonomiya.' — 'We still need to strengthen our economy.'. This demonstrates emphatic and focus particles in Tagalog."
+      },
+      {
+        "id": "b2-056-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The new law has already been implemented nationwide.'",
+        "options": [
+          "bansa",
+          "ang",
+          "Naipatupad",
+          "sa",
+          "na",
+          "batas",
+          "bagong",
+          "buong"
+        ],
+        "correctAnswer": [
+          "Naipatupad",
+          "na",
+          "ang",
+          "bagong",
+          "batas",
+          "sa",
+          "buong",
+          "bansa"
+        ],
+        "explanation": "The correct sentence is: 'Naipatupad na ang bagong batas sa buong bansa.' — 'The new law has already been implemented nationwide.'. This demonstrates emphatic and focus particles in Tagalog."
+      },
+      {
+        "id": "b2-056-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'There is only one question: are we ready?'",
+        "options": [
+          "Isa",
+          "tayo",
+          "lamang",
+          "ang",
+          "tanong",
+          "ba",
+          "handa"
+        ],
+        "correctAnswer": [
+          "Isa",
+          "lamang",
+          "ang",
+          "tanong",
+          "handa",
+          "ba",
+          "tayo"
+        ],
+        "explanation": "The correct sentence is: 'Isa lamang ang tanong: handa ba tayo?' — 'There is only one question: are we ready?'. This demonstrates emphatic and focus particles in Tagalog."
+      },
+      {
+        "id": "b2-056-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following best describes emphatic and focus particles?",
+        "options": [
+          "Tagalog uses focus particles to emphasize specific elements ...",
+          "A type of Filipino food",
+          "A traditional dance form",
+          "A geographical feature"
+        ],
+        "correctAnswer": "Tagalog uses focus particles to emphasize specific elements ...",
+        "explanation": "Emphatic and Focus Particles — Tagalog uses focus particles to emphasize specific elements in a sentence. 'Nga' adds emphasis or co. This is a key grammar concept at the B2 level."
+      }
+    ]
+  },
+  "grammarRule": {
+    "explanation": "Tagalog uses focus particles to emphasize specific elements in a sentence. 'Nga' adds emphasis or confirmation, 'naman' softens or contrasts, 'pa' adds 'still/more', 'na' indicates 'already', and 'lang/lamang' means 'only/just'. In formal writing, 'lamang' is preferred over 'lang', and 'tunay nga' (truly indeed) adds formal emphasis. These particles are crucial for nuanced expression.",
+    "examples": [
+      "Tunay nga na mahirap ang sitwasyon. (It is truly indeed a difficult situation.)",
+      "Hindi naman ito ang unang pagkakataon. (This is not the first time, though.)",
+      "Kailangan pa nating mag-aral nang higit. (We still need to study more.)",
+      "Natapos na ang proyekto. (The project is already finished.)",
+      "Isa lamang ang solusyon sa problema. (There is only one solution to the problem.)"
+    ]
+  }
+}

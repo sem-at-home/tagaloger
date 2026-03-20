@@ -1,0 +1,377 @@
+{
+  "id": "b2-lesson-063",
+  "tier": "B2",
+  "sequence": 63,
+  "type": "vocabulary",
+  "title": "Art and Aesthetics Vocabulary",
+  "content": {
+    "introduction": "This lesson covers B2-level art and aesthetics vocabulary in Tagalog. You will learn formal vocabulary used in professional, academic, and official contexts. Understanding these terms is essential for advanced communication in Filipino.",
+    "vocabularyNotes": [
+      {
+        "word": "sining",
+        "note": "Art or the expression of human creative skill and imagination producing works to be appreciated for beauty",
+        "relatedWords": [
+          "arte",
+          "likhang-sining",
+          "obra"
+        ]
+      },
+      {
+        "word": "estetika",
+        "note": "Aesthetics or the branch of philosophy dealing with the nature of beauty and artistic taste and judgment",
+        "relatedWords": [
+          "kagandahan",
+          "ganda",
+          "panlasa"
+        ]
+      },
+      {
+        "word": "pintor",
+        "note": "Painter or visual artist who creates artworks using paint and other media on canvas or other surfaces",
+        "relatedWords": [
+          "artista",
+          "manlilikha",
+          "iskultor"
+        ]
+      },
+      {
+        "word": "eksibisyon",
+        "note": "Exhibition or a public display of artworks, artifacts, or other items of interest in a gallery or museum",
+        "relatedWords": [
+          "palabas",
+          "tanghalan",
+          "galeria"
+        ]
+      },
+      {
+        "word": "obra maestra",
+        "note": "Masterpiece or an outstanding work of art that represents the highest achievement of an artist",
+        "relatedWords": [
+          "kahanga-hangang likha",
+          "pinakamahusay"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "b2-063-ex-01",
+        "type": "multiple_choice",
+        "prompt": "What does 'sining' mean in formal Tagalog?",
+        "options": [
+          "Aesthetics",
+          "Painter",
+          "Art",
+          "Exhibition"
+        ],
+        "correctAnswer": "Art",
+        "explanation": "'sining' — Art or the expression of human creative skill and imagination producing works to be appreciated for beauty"
+      },
+      {
+        "id": "b2-063-ex-02",
+        "type": "multiple_choice",
+        "prompt": "What does 'estetika' mean in formal Tagalog?",
+        "options": [
+          "Painter",
+          "Exhibition",
+          "Art",
+          "Aesthetics"
+        ],
+        "correctAnswer": "Aesthetics",
+        "explanation": "'estetika' — Aesthetics or the branch of philosophy dealing with the nature of beauty and artistic taste and judgment"
+      },
+      {
+        "id": "b2-063-ex-03",
+        "type": "multiple_choice",
+        "prompt": "What does 'pintor' mean in formal Tagalog?",
+        "options": [
+          "Aesthetics",
+          "Exhibition",
+          "Art",
+          "Painter"
+        ],
+        "correctAnswer": "Painter",
+        "explanation": "'pintor' — Painter or visual artist who creates artworks using paint and other media on canvas or other surfaces"
+      },
+      {
+        "id": "b2-063-ex-04",
+        "type": "multiple_choice",
+        "prompt": "What does 'eksibisyon' mean in formal Tagalog?",
+        "options": [
+          "Aesthetics",
+          "Exhibition",
+          "Painter",
+          "Art"
+        ],
+        "correctAnswer": "Exhibition",
+        "explanation": "'eksibisyon' — Exhibition or a public display of artworks, artifacts, or other items of interest in a gallery or museum"
+      },
+      {
+        "id": "b2-063-ex-05",
+        "type": "multiple_choice",
+        "prompt": "What does 'obra maestra' mean in formal Tagalog?",
+        "options": [
+          "Aesthetics",
+          "Art",
+          "Masterpiece",
+          "Painter"
+        ],
+        "correctAnswer": "Masterpiece",
+        "explanation": "'obra maestra' — Masterpiece or an outstanding work of art that represents the highest achievement of an artist"
+      },
+      {
+        "id": "b2-063-ex-06",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay nagpapahayag ng damdamin at kaisipan ng tao.' (Art expresses human emotions and thoughts.)",
+        "correctAnswer": "sining",
+        "explanation": "'sining' — Art or the expression of human creative skill and imagination producing works to. The complete sentence is: 'Ang sining ay nagpapahayag ng damdamin at kaisipan ng tao.'"
+      },
+      {
+        "id": "b2-063-ex-07",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ng gusali ay sumasalamin sa kultura ng panahon.' (The aesthetics of the building reflects the culture of the era.)",
+        "correctAnswer": "estetika",
+        "explanation": "'estetika' — Aesthetics or the branch of philosophy dealing with the nature of beauty and art. The complete sentence is: 'Ang estetika ng gusali ay sumasalamin sa kultura ng panahon.'"
+      },
+      {
+        "id": "b2-063-ex-08",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ ay lumikha ng obra maestra na kinilala sa buong mundo.' (The painter created a masterpiece recognized worldwide.)",
+        "correctAnswer": "pintor",
+        "explanation": "'pintor' — Painter or visual artist who creates artworks using paint and other media on can. The complete sentence is: 'Ang pintor ay lumikha ng obra maestra na kinilala sa buong mundo.'"
+      },
+      {
+        "id": "b2-063-ex-09",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang _____ sa museo ay nagtatampok ng mga sinaunang artifact.' (The museum exhibition features ancient artifacts.)",
+        "correctAnswer": "eksibisyon",
+        "explanation": "'eksibisyon' — Exhibition or a public display of artworks, artifacts, or other items of interes. The complete sentence is: 'Ang eksibisyon sa museo ay nagtatampok ng mga sinaunang artifact.'"
+      },
+      {
+        "id": "b2-063-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the blank: 'Ang sining ay isang mahalagang bahagi ng kultura at identidad ng bansa.' (Art is an important part of the culture and identity of a nation.)",
+        "correctAnswer": "obra maestra",
+        "explanation": "'obra maestra' — Masterpiece or an outstanding work of art that represents the highest achievemen. The complete sentence is: 'Ang sining ay isang mahalagang bahagi ng kultura at identidad ng bansa.'"
+      },
+      {
+        "id": "b2-063-ex-11",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang sining ay nagpapahayag ng damdamin at kaisipan ng tao.'",
+        "correctAnswer": "Art expresses human emotions and thoughts.",
+        "explanation": "Translation: 'Ang sining ay nagpapahayag ng damdamin at kaisipan ng tao.' means 'Art expresses human emotions and thoughts.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-063-ex-12",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang estetika ng gusali ay sumasalamin sa kultura ng panahon.'",
+        "correctAnswer": "The aesthetics of the building reflects the culture of the era.",
+        "explanation": "Translation: 'Ang estetika ng gusali ay sumasalamin sa kultura ng panahon.' means 'The aesthetics of the building reflects the culture of the era.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-063-ex-13",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang pintor ay lumikha ng obra maestra na kinilala sa buong mundo.'",
+        "correctAnswer": "The painter created a masterpiece recognized worldwide.",
+        "explanation": "Translation: 'Ang pintor ay lumikha ng obra maestra na kinilala sa buong mundo.' means 'The painter created a masterpiece recognized worldwide.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-063-ex-14",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang eksibisyon sa museo ay nagtatampok ng mga sinaunang artifact.'",
+        "correctAnswer": "The museum exhibition features ancient artifacts.",
+        "explanation": "Translation: 'Ang eksibisyon sa museo ay nagtatampok ng mga sinaunang artifact.' means 'The museum exhibition features ancient artifacts.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-063-ex-15",
+        "type": "translation",
+        "prompt": "Translate to English: 'Ang sining ay isang mahalagang bahagi ng kultura at identidad ng bansa.'",
+        "correctAnswer": "Art is an important part of the culture and identity of a nation.",
+        "explanation": "Translation: 'Ang sining ay isang mahalagang bahagi ng kultura at identidad ng bansa.' means 'Art is an important part of the culture and identity of a nation.'. This sentence uses formal B2-level Tagalog vocabulary and structure."
+      },
+      {
+        "id": "b2-063-ex-16",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Art expresses human emotions and thoughts.'",
+        "options": [
+          "nagpapahayag",
+          "sining",
+          "ng",
+          "tao",
+          "ng",
+          "at",
+          "ay",
+          "kaisipan",
+          "Ang",
+          "damdamin"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "sining",
+          "ay",
+          "nagpapahayag",
+          "ng",
+          "damdamin",
+          "at",
+          "kaisipan",
+          "ng",
+          "tao"
+        ],
+        "explanation": "The correct sentence is: 'Ang sining ay nagpapahayag ng damdamin at kaisipan ng tao.' — Art expresses human emotions and thoughts.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-063-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The aesthetics of the building reflects the culture of the era.'",
+        "options": [
+          "panahon",
+          "Ang",
+          "ng",
+          "gusali",
+          "ng",
+          "sumasalamin",
+          "sa",
+          "estetika",
+          "kultura",
+          "ay"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "estetika",
+          "ng",
+          "gusali",
+          "ay",
+          "sumasalamin",
+          "sa",
+          "kultura",
+          "ng",
+          "panahon"
+        ],
+        "explanation": "The correct sentence is: 'Ang estetika ng gusali ay sumasalamin sa kultura ng panahon.' — The aesthetics of the building reflects the culture of the era.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-063-ex-18",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The painter created a masterpiece recognized worldwide.'",
+        "options": [
+          "sa",
+          "pintor",
+          "obra",
+          "ay",
+          "Ang",
+          "buong",
+          "lumikha",
+          "kinilala",
+          "ng",
+          "mundo",
+          "maestra",
+          "na"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "pintor",
+          "ay",
+          "lumikha",
+          "ng",
+          "obra",
+          "maestra",
+          "na",
+          "kinilala",
+          "sa",
+          "buong",
+          "mundo"
+        ],
+        "explanation": "The correct sentence is: 'Ang pintor ay lumikha ng obra maestra na kinilala sa buong mundo.' — The painter created a masterpiece recognized worldwide.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-063-ex-19",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'The museum exhibition features ancient artifacts.'",
+        "options": [
+          "nagtatampok",
+          "sinaunang",
+          "ng",
+          "mga",
+          "eksibisyon",
+          "artifact",
+          "museo",
+          "sa",
+          "ay",
+          "Ang"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "eksibisyon",
+          "sa",
+          "museo",
+          "ay",
+          "nagtatampok",
+          "ng",
+          "mga",
+          "sinaunang",
+          "artifact"
+        ],
+        "explanation": "The correct sentence is: 'Ang eksibisyon sa museo ay nagtatampok ng mga sinaunang artifact.' — The museum exhibition features ancient artifacts.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-063-ex-20",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to form: 'Art is an important part of the culture and identity of a nation.'",
+        "options": [
+          "at",
+          "ng",
+          "isang",
+          "ay",
+          "ng",
+          "Ang",
+          "sining",
+          "mahalagang",
+          "identidad",
+          "bansa",
+          "bahagi",
+          "kultura"
+        ],
+        "correctAnswer": [
+          "Ang",
+          "sining",
+          "ay",
+          "isang",
+          "mahalagang",
+          "bahagi",
+          "ng",
+          "kultura",
+          "at",
+          "identidad",
+          "ng",
+          "bansa"
+        ],
+        "explanation": "The correct sentence is: 'Ang sining ay isang mahalagang bahagi ng kultura at identidad ng bansa.' — Art is an important part of the culture and identity of a nation.. This uses formal B2-level Tagalog sentence structure."
+      },
+      {
+        "id": "b2-063-ex-21",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'pintor'?",
+        "options": [
+          "estetika",
+          "sining",
+          "artista",
+          "eksibisyon"
+        ],
+        "correctAnswer": "artista",
+        "explanation": "'artista' is related to 'pintor'. Painter or visual artist who creates artworks using paint an. Related words include: artista, manlilikha, iskultor."
+      },
+      {
+        "id": "b2-063-ex-22",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is related to 'eksibisyon'?",
+        "options": [
+          "pintor",
+          "sining",
+          "palabas",
+          "estetika"
+        ],
+        "correctAnswer": "palabas",
+        "explanation": "'palabas' is related to 'eksibisyon'. Exhibition or a public display of artworks, artifacts, or ot. Related words include: palabas, tanghalan, galeria."
+      }
+    ]
+  }
+}

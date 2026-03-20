@@ -4,69 +4,340 @@
   "sequence": 3,
   "type": "vocabulary",
   "languageCode": "dutch",
-  "title": "Health and the Body",
+  "title": "Health and Well-being",
   "content": {
-    "introduction": "Being able to describe health problems and body parts is essential at B1 level. This lesson covers medical and health vocabulary so you can communicate with doctors, pharmacists, and others about your wellbeing.",
+    "introduction": "At B1 level, you need to be able to discuss health topics, describe symptoms, and talk about well-being in Dutch. This lesson covers essential vocabulary for visiting a doctor, describing how you feel, and discussing healthy habits.",
+    "vocabularyNotes": [
+      {
+        "word": "de huisarts",
+        "note": "The general practitioner (GP) — the first point of contact for medical care in the Netherlands. You must register with a huisarts when you move to a new area.",
+        "relatedWords": [
+          "de dokter",
+          "de specialist",
+          "de apotheek"
+        ]
+      },
+      {
+        "word": "het recept",
+        "note": "A prescription from a doctor for medication. 'Een recept uitschrijven' means to write a prescription. You take it to 'de apotheek' (the pharmacy).",
+        "relatedWords": [
+          "de apotheek",
+          "het medicijn",
+          "de bijwerking"
+        ]
+      },
+      {
+        "word": "de klacht",
+        "note": "A complaint or symptom in a medical context. 'Klachten hebben' means to have symptoms. 'Wat zijn uw klachten?' is what a doctor asks.",
+        "relatedWords": [
+          "het symptoom",
+          "de pijn",
+          "de koorts"
+        ]
+      },
+      {
+        "word": "gezond",
+        "note": "Healthy — used for both people and habits. 'Gezond eten' means to eat healthily. 'Op uw gezondheid!' is a common Dutch toast meaning 'To your health!'",
+        "relatedWords": [
+          "de gezondheid",
+          "ongezond",
+          "fit"
+        ]
+      },
+      {
+        "word": "de verzekering",
+        "note": "Insurance — specifically health insurance (de zorgverzekering). In the Netherlands, health insurance is mandatory for all residents. 'Verzekerd zijn' = to be insured.",
+        "relatedWords": [
+          "de zorgverzekering",
+          "het eigen risico",
+          "de premie"
+        ]
+      }
+    ],
     "exercises": [
       {
         "id": "dutch-b1-003-ex-01",
         "type": "multiple_choice",
-        "prompt": "What does 'hoofdpijn' mean?",
-        "options": ["stomachache", "headache", "backache", "toothache"],
-        "correctAnswer": "headache",
-        "explanation": "'Hoofdpijn' = headache. 'Hoofd' = head, 'pijn' = pain. Similarly: 'buikpijn' = stomachache, 'rugpijn' = backache, 'tandpijn' = toothache."
+        "prompt": "What does 'de huisarts' mean?",
+        "options": [
+          "the hospital",
+          "the general practitioner",
+          "the pharmacist",
+          "the specialist"
+        ],
+        "correctAnswer": "the general practitioner",
+        "explanation": "'De huisarts' means the general practitioner (GP). 'Huis' = house, 'arts' = doctor. In the Netherlands, you always visit your huisarts first before seeing a specialist."
       },
       {
         "id": "dutch-b1-003-ex-02",
         "type": "multiple_choice",
-        "prompt": "Which word means 'to make an appointment' (at the doctor)?",
-        "options": ["een afspraak maken", "een recept halen", "een operatie ondergaan", "een diagnose stellen"],
-        "correctAnswer": "een afspraak maken",
-        "explanation": "'Een afspraak maken' = to make an appointment. 'Ik wil een afspraak maken bij de dokter' = I would like to make an appointment with the doctor."
+        "prompt": "Which word means 'headache'?",
+        "options": [
+          "buikpijn",
+          "hoofdpijn",
+          "rugpijn",
+          "keelpijn"
+        ],
+        "correctAnswer": "hoofdpijn",
+        "explanation": "'Hoofdpijn' = headache. 'Hoofd' = head, 'pijn' = pain. Other common pains: 'buikpijn' = stomach ache, 'rugpijn' = back pain, 'keelpijn' = sore throat."
       },
       {
         "id": "dutch-b1-003-ex-03",
         "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'De dokter heeft mij een _____ gegeven voor de apotheek.' (The doctor gave me a prescription for the pharmacy.)",
-        "correctAnswer": "recept",
-        "explanation": "'Het recept' = prescription (also means recipe in cooking context). 'De apotheek' = the pharmacy. 'Een recept krijgen' = to receive a prescription."
+        "prompt": "Fill in the correct word: 'Ik heb een _____ bij de huisarts gemaakt.' (I have made an appointment with the GP.)",
+        "correctAnswer": "afspraak",
+        "explanation": "'Een afspraak maken' = to make an appointment. 'Bij de huisarts' = with the GP. Making an appointment is required before visiting a Dutch GP — walk-ins are not common."
       },
       {
         "id": "dutch-b1-003-ex-04",
         "type": "translation",
-        "prompt": "Translate to Dutch: 'I have had a fever since yesterday.'",
-        "correctAnswer": "Ik heb sinds gisteren koorts.",
-        "explanation": "'Koorts' = fever. 'Sinds' = since. 'Ik heb koorts' = I have a fever. Note: Dutch uses 'hebben' with 'koorts', not 'zijn'."
+        "prompt": "Translate to Dutch: 'I have had a fever for three days.'",
+        "correctAnswer": "Ik heb al drie dagen koorts.",
+        "explanation": "'Koorts' = fever. 'Al drie dagen' = for three days already. 'Koorts hebben' = to have a fever. This is a typical sentence you would say when visiting a Dutch doctor."
       },
       {
         "id": "dutch-b1-003-ex-05",
         "type": "multiple_choice",
-        "prompt": "What does 'zich beter voelen' mean?",
-        "options": ["to feel worse", "to feel better", "to feel sick", "to feel tired"],
-        "correctAnswer": "to feel better",
-        "explanation": "'Zich beter voelen' = to feel better. 'Ik voel me beter' = I feel better. 'Zich voelen' is a reflexive verb meaning to feel (in terms of health/mood)."
+        "prompt": "What does 'het recept' mean in a medical context?",
+        "options": [
+          "the recipe",
+          "the prescription",
+          "the receipt",
+          "the diagnosis"
+        ],
+        "correctAnswer": "the prescription",
+        "explanation": "'Het recept' means prescription in a medical context. Note: 'recept' can also mean recipe (for cooking). Context determines the meaning. 'De dokter schrijft een recept uit' = The doctor writes a prescription."
       },
       {
         "id": "dutch-b1-003-ex-06",
         "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She has been coughing for three days.'",
-        "options": ["Zij", "hoest", "al", "drie", "dagen"],
-        "correctAnswer": ["Zij", "hoest", "al", "drie", "dagen"],
-        "explanation": "'Zij hoest al drie dagen.' — 'hoesten' = to cough, 'al' = already/for (with duration), 'drie dagen' = three days. 'Al' + duration expresses how long something has been going on."
+        "prompt": "Arrange the words to say: 'I feel sick and have a sore throat.'",
+        "options": [
+          "Ik",
+          "voel",
+          "me",
+          "ziek",
+          "en",
+          "heb",
+          "keelpijn"
+        ],
+        "correctAnswer": [
+          "Ik",
+          "voel",
+          "me",
+          "ziek",
+          "en",
+          "heb",
+          "keelpijn"
+        ],
+        "explanation": "'Ik voel me ziek en heb keelpijn.' — 'zich ziek voelen' = to feel sick (reflexive verb). 'Keelpijn' = sore throat. 'Keel' = throat, 'pijn' = pain."
       },
       {
         "id": "dutch-b1-003-ex-07",
         "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Hij heeft zijn _____ gebroken bij het voetballen.' (He broke his leg playing football.)",
-        "correctAnswer": "been",
-        "explanation": "'Het been' = leg. 'Zijn been breken' = to break one's leg. 'Bij het voetballen' = while playing football. Note: 'been' also means 'bone' in some contexts."
+        "prompt": "Fill in the correct word: 'De dokter heeft mij een _____ voorgeschreven.' (The doctor has prescribed me medication.)",
+        "correctAnswer": "medicijn",
+        "explanation": "'Het medicijn' = the medication/medicine. 'Voorschrijven' = to prescribe. 'De dokter heeft een medicijn voorgeschreven' = The doctor has prescribed medication. Plural: 'medicijnen'."
       },
       {
         "id": "dutch-b1-003-ex-08",
         "type": "translation",
-        "prompt": "Translate to Dutch: 'The nurse gave him an injection.'",
-        "correctAnswer": "De verpleegkundige heeft hem een injectie gegeven.",
-        "explanation": "'De verpleegkundige' = the nurse (gender-neutral term). 'Een injectie geven' = to give an injection. Perfect tense used here: 'heeft gegeven'."
+        "prompt": "Translate to Dutch: 'You should rest and drink a lot of water.'",
+        "correctAnswer": "Je moet rusten en veel water drinken.",
+        "explanation": "'Rusten' = to rest. 'Veel water drinken' = to drink a lot of water. 'Je moet' = you should/must. This is typical advice a Dutch doctor might give for a cold or flu."
+      },
+      {
+        "id": "dutch-b1-003-ex-09",
+        "type": "multiple_choice",
+        "prompt": "What does 'de zorgverzekering' mean?",
+        "options": [
+          "life insurance",
+          "health insurance",
+          "car insurance",
+          "travel insurance"
+        ],
+        "correctAnswer": "health insurance",
+        "explanation": "'De zorgverzekering' = health insurance. 'Zorg' = care, 'verzekering' = insurance. Health insurance is mandatory in the Netherlands — everyone must have a basic package (basispakket)."
+      },
+      {
+        "id": "dutch-b1-003-ex-10",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Ik ben _____ tegen griep.' (I have been vaccinated against the flu.)",
+        "correctAnswer": "gevaccineerd",
+        "explanation": "'Gevaccineerd' = vaccinated. 'Vaccineren' = to vaccinate. 'Tegen griep' = against the flu. 'De griepprik' = the flu shot. Vaccination is a common health topic in the Netherlands."
+      },
+      {
+        "id": "dutch-b1-003-ex-11",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'She exercises three times a week to stay healthy.'",
+        "correctAnswer": "Zij sport drie keer per week om gezond te blijven.",
+        "explanation": "'Sporten' = to exercise/do sports. 'Drie keer per week' = three times a week. 'Om gezond te blijven' = in order to stay healthy. 'Om...te' + infinitive expresses purpose."
+      },
+      {
+        "id": "dutch-b1-003-ex-12",
+        "type": "multiple_choice",
+        "prompt": "Which word means 'pharmacy'?",
+        "options": [
+          "het ziekenhuis",
+          "de apotheek",
+          "de huisarts",
+          "de kliniek"
+        ],
+        "correctAnswer": "de apotheek",
+        "explanation": "'De apotheek' = the pharmacy. 'De apotheker' = the pharmacist. In the Netherlands, you pick up prescribed medication at the apotheek. 'Het ziekenhuis' = the hospital."
+      },
+      {
+        "id": "dutch-b1-003-ex-13",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'The doctor says I need to take these pills twice a day.'",
+        "options": [
+          "De",
+          "dokter",
+          "zegt",
+          "dat",
+          "ik",
+          "deze",
+          "pillen",
+          "twee",
+          "keer",
+          "per",
+          "dag",
+          "moet",
+          "nemen"
+        ],
+        "correctAnswer": [
+          "De",
+          "dokter",
+          "zegt",
+          "dat",
+          "ik",
+          "deze",
+          "pillen",
+          "twee",
+          "keer",
+          "per",
+          "dag",
+          "moet",
+          "nemen"
+        ],
+        "explanation": "'De dokter zegt dat ik deze pillen twee keer per dag moet nemen.' — Subordinate clause after 'dat': modal 'moet' and infinitive 'nemen' go to the end. 'Pillen nemen' = to take pills."
+      },
+      {
+        "id": "dutch-b1-003-ex-14",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'Hij heeft last van _____.' (He suffers from allergies.)",
+        "correctAnswer": "allergieën",
+        "explanation": "'Allergieën' = allergies. 'Last hebben van' = to suffer from / to be bothered by. 'Hij heeft last van allergieën' = He suffers from allergies. 'De allergie' (singular) = allergy."
+      },
+      {
+        "id": "dutch-b1-003-ex-15",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'I need to go to the hospital for an examination.'",
+        "correctAnswer": "Ik moet naar het ziekenhuis voor een onderzoek.",
+        "explanation": "'Het ziekenhuis' = the hospital. 'Het onderzoek' = the examination/test. 'Naar het ziekenhuis gaan' = to go to the hospital. 'Voor een onderzoek' = for an examination."
+      },
+      {
+        "id": "dutch-b1-003-ex-16",
+        "type": "multiple_choice",
+        "prompt": "What does 'de bijwerking' mean?",
+        "options": [
+          "the dosage",
+          "the side effect",
+          "the treatment",
+          "the diagnosis"
+        ],
+        "correctAnswer": "the side effect",
+        "explanation": "'De bijwerking' = the side effect (of medication). 'Bij' = additional, 'werking' = effect/action. 'Dit medicijn kan bijwerkingen hebben' = This medication can have side effects."
+      },
+      {
+        "id": "dutch-b1-003-ex-17",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'It is important to eat healthily and exercise regularly.'",
+        "options": [
+          "Het",
+          "is",
+          "belangrijk",
+          "om",
+          "gezond",
+          "te",
+          "eten",
+          "en",
+          "regelmatig",
+          "te",
+          "sporten"
+        ],
+        "correctAnswer": [
+          "Het",
+          "is",
+          "belangrijk",
+          "om",
+          "gezond",
+          "te",
+          "eten",
+          "en",
+          "regelmatig",
+          "te",
+          "sporten"
+        ],
+        "explanation": "'Het is belangrijk om gezond te eten en regelmatig te sporten.' — 'om...te' + infinitive = in order to. 'Gezond eten' = to eat healthily. 'Regelmatig sporten' = to exercise regularly."
+      },
+      {
+        "id": "dutch-b1-003-ex-18",
+        "type": "fill_in_blank",
+        "prompt": "Fill in the correct word: 'De _____ heeft mij doorverwezen naar een specialist.' (The GP has referred me to a specialist.)",
+        "correctAnswer": "huisarts",
+        "explanation": "'Doorverwijzen' = to refer (to a specialist). 'De huisarts heeft mij doorverwezen' = The GP has referred me. In the Dutch healthcare system, you need a referral from your huisarts to see a specialist."
+      },
+      {
+        "id": "dutch-b1-003-ex-19",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'What are your symptoms?'",
+        "correctAnswer": "Wat zijn uw klachten?",
+        "explanation": "'Wat zijn uw klachten?' = What are your symptoms? 'Klachten' = complaints/symptoms. 'Uw' = your (formal). This is the standard question a Dutch doctor asks at the start of a consultation."
+      },
+      {
+        "id": "dutch-b1-003-ex-20",
+        "type": "multiple_choice",
+        "prompt": "What does 'het eigen risico' mean in Dutch healthcare?",
+        "options": [
+          "the premium",
+          "the deductible/excess",
+          "the co-payment",
+          "the waiting list"
+        ],
+        "correctAnswer": "the deductible/excess",
+        "explanation": "'Het eigen risico' = the deductible or excess — the amount you pay yourself before insurance covers costs. 'Eigen' = own, 'risico' = risk. In the Netherlands, the mandatory deductible is set annually by the government."
+      },
+      {
+        "id": "dutch-b1-003-ex-21",
+        "type": "sentence_reorder",
+        "prompt": "Arrange the words to say: 'She has been on sick leave for two weeks.'",
+        "options": [
+          "Zij",
+          "is",
+          "al",
+          "twee",
+          "weken",
+          "ziek",
+          "thuis"
+        ],
+        "correctAnswer": [
+          "Zij",
+          "is",
+          "al",
+          "twee",
+          "weken",
+          "ziek",
+          "thuis"
+        ],
+        "explanation": "'Zij is al twee weken ziek thuis.' — 'Ziek thuis zijn' = to be home sick / on sick leave. 'Al twee weken' = for two weeks already. 'Ziek' = sick/ill."
+      },
+      {
+        "id": "dutch-b1-003-ex-22",
+        "type": "translation",
+        "prompt": "Translate to Dutch: 'Smoking is bad for your health.'",
+        "correctAnswer": "Roken is slecht voor je gezondheid.",
+        "explanation": "'Roken' = smoking/to smoke. 'Slecht voor' = bad for. 'De gezondheid' = health. 'Je gezondheid' = your health. This is a common health warning in Dutch public health campaigns."
       }
     ]
   }
