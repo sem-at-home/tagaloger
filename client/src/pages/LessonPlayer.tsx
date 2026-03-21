@@ -370,6 +370,7 @@ export default function LessonPlayer() {
           </div>
 
           <Translation
+            key={currentExercise.id}
             exercise={currentExercise}
             onSubmit={(ans) => handleAnswer(currentExercise, ans)}
             result={currentResult ?? null}
