@@ -171,7 +171,7 @@ export default function LessonPlayer() {
     }
   }
 
-  function handleNext() {
+  const handleNext = useCallback(() => {
     if (!lesson || !session) return;
     const nextIndex = currentIndex + 1;
     if (nextIndex >= lesson.content.exercises.length) {
@@ -215,7 +215,7 @@ export default function LessonPlayer() {
       setCurrentIndex(nextIndex);
       saveLessonState(lesson.id, nextIndex);
     }
-  }
+  }, [lesson, session, currentIndex, results, activeLanguage]);
 
   function handleRetry() {
     if (!lesson) return;
@@ -248,6 +248,19 @@ export default function LessonPlayer() {
   const currentExercise: Exercise | undefined = exercises[currentIndex];
   const currentResult = currentExercise ? results[currentExercise.id] : undefined;
   const hasAnswered = currentExercise ? !!results[currentExercise.id] : false;
+
+  // Allow Enter key to advance to next question after answering
+  useEffect(() => {
+    if (!hasAnswered || quizDone) return;
+    function onKeyDown(e: KeyboardEvent) {
+      if (e.key === 'Enter' && !e.shiftKey) {
+        e.preventDefault();
+        handleNext();
+      }
+    }
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [hasAnswered, quizDone, handleNext]);
 
   // Quiz complete screen
   if (quizDone && finalScore !== null) {
