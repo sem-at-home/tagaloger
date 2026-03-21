@@ -180,3 +180,11 @@
     font-size: 0.9rem;
   }
 }
+
+.lesson-restart {
+  background: #6b7280;
+}
+
+.lesson-restart:hover {
+  background: #4b5563;
+}

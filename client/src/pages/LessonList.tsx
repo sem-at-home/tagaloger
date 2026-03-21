@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { getLessonsForTier } from '../services/lessonManager';
-import { loadProgress } from '../services/progressTracker';
+import { loadProgress, persistProgress } from '../services/progressTracker';
 import { useLanguage } from '../context/LanguageContext';
 import type { Lesson, LessonStatus, ProgressState } from '../types';
 import './LessonList.css';
@@ -50,6 +50,20 @@ export default function LessonList() {
 
   function getStatus(lessonId: string): LessonStatus {
     return progress?.lessonStatuses[lessonId] ?? 'not_started';
+  }
+
+  function handleRestart(lessonId: string) {
+    // Clear saved lesson position
+    localStorage.removeItem('tla_lesson_state');
+    // Reset lesson status to not_started so LessonPlayer treats it fresh
+    if (progress) {
+      const updated: ProgressState = {
+        ...progress,
+        lessonStatuses: { ...progress.lessonStatuses, [lessonId]: 'not_started' },
+      };
+      setProgress(updated);
+      persistProgress(updated, activeLanguage.code);
+    }
   }
 
   return (
@@ -102,6 +116,16 @@ export default function LessonList() {
                   >
                     {status === 'complete' ? 'Review' : status === 'in_progress' ? 'Continue' : 'Start'}
                   </Link>
+                  {(status === 'in_progress' || status === 'complete') && (
+                    <Link
+                      to={`/lessons/${activeTier}/${lesson.id}?restart=1`}
+                      className="lesson-link lesson-restart"
+                      aria-label={`Restart lesson: ${lesson.title}`}
+                      onClick={() => handleRestart(lesson.id)}
+                    >
+                      Restart
+                    </Link>
+                  )}
                 </div>
               </li>
             );

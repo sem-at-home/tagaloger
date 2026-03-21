@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useParams, Link, useSearchParams } from 'react-router-dom';
 import {
   loadProgress,
   persistProgress,
@@ -47,6 +47,7 @@ function loadLessonState(): LessonState | null {
 
 export default function LessonPlayer() {
   const { tier, id } = useParams<{ tier: string; id: string }>();
+  const [searchParams, setSearchParams] = useSearchParams();
   const { activeLanguage } = useLanguage();
 
   const [lesson, setLesson] = useState<Lesson | null>(null);
@@ -106,13 +107,22 @@ export default function LessonPlayer() {
             const newSession = createQuizSession(lessonToUse);
             setSession(newSession);
 
-            // Resume from saved position
-            const saved = loadLessonState();
-            if (saved && saved.lessonId === lessonToUse.id) {
-              const pos = Math.min(saved.position, lessonToUse.content.exercises.length - 1);
-              setCurrentIndex(pos >= 0 ? pos : 0);
-            } else {
+            // Resume from saved position (skip if restarting)
+            const isRestart = searchParams.get('restart') === '1';
+            if (isRestart) {
               setCurrentIndex(0);
+              localStorage.removeItem(LESSON_STATE_KEY);
+              // Clear the restart param from the URL
+              searchParams.delete('restart');
+              setSearchParams(searchParams, { replace: true });
+            } else {
+              const saved = loadLessonState();
+              if (saved && saved.lessonId === lessonToUse.id) {
+                const pos = Math.min(saved.position, lessonToUse.content.exercises.length - 1);
+                setCurrentIndex(pos >= 0 ? pos : 0);
+              } else {
+                setCurrentIndex(0);
+              }
             }
 
             // Mark as in_progress
@@ -229,6 +239,21 @@ export default function LessonPlayer() {
     saveLessonState(lesson.id, 0);
   }
 
+  // Allow Enter key to advance to next question after answering
+  const currentExId = lesson?.content.exercises[currentIndex]?.id;
+  const hasAnsweredCurrent = currentExId ? !!results[currentExId] : false;
+  useEffect(() => {
+    if (!hasAnsweredCurrent || quizDone) return;
+    function onKeyDown(e: KeyboardEvent) {
+      if (e.key === 'Enter' && !e.shiftKey) {
+        e.preventDefault();
+        handleNext();
+      }
+    }
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [hasAnsweredCurrent, quizDone, handleNext]);
+
   if (loading) {
     return <div className="lesson-player"><p className="loading-msg">Loading lesson…</p></div>;
   }
@@ -249,19 +274,6 @@ export default function LessonPlayer() {
   const currentResult = currentExercise ? results[currentExercise.id] : undefined;
   const hasAnswered = currentExercise ? !!results[currentExercise.id] : false;
 
-  // Allow Enter key to advance to next question after answering
-  useEffect(() => {
-    if (!hasAnswered || quizDone) return;
-    function onKeyDown(e: KeyboardEvent) {
-      if (e.key === 'Enter' && !e.shiftKey) {
-        e.preventDefault();
-        handleNext();
-      }
-    }
-    window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
-  }, [hasAnswered, quizDone, handleNext]);
-
   // Quiz complete screen
   if (quizDone && finalScore !== null) {
     const passed = finalScore >= 70;
@@ -274,6 +286,7 @@ export default function LessonPlayer() {
             <div className="complete-actions">
               <p>Great work! You passed this lesson.</p>
               <NextLessonButton lesson={lesson} tier={tier!} languageCode={activeLanguage.code} />
+              <button className="btn-submit btn-retry" onClick={handleRetry}>Retry Lesson</button>
               <Link to="/lessons" className="btn-secondary">Back to Lessons</Link>
             </div>
           ) : (
