@@ -24,6 +24,12 @@ export default function Translation({ exercise, onSubmit, result, disabled }: Pr
           className="translation-input"
           value={value}
           onChange={(e) => setValue(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' && !e.shiftKey) {
+              e.preventDefault();
+              if (value.trim()) onSubmit(value.trim());
+            }
+          }}
           disabled={disabled}
           placeholder="Type your translation…"
           rows={3}
