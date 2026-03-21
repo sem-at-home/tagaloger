@@ -172,7 +172,7 @@ export default function LessonPlayer() {
   }
 
   const handleNext = useCallback(() => {
-    if (!lesson || !session) return;
+    if (!lesson || !session || quizDone) return;
     const nextIndex = currentIndex + 1;
     if (nextIndex >= lesson.content.exercises.length) {
       // Compute score from results
@@ -215,7 +215,7 @@ export default function LessonPlayer() {
       setCurrentIndex(nextIndex);
       saveLessonState(lesson.id, nextIndex);
     }
-  }, [lesson, session, currentIndex, results, activeLanguage]);
+  }, [lesson, session, currentIndex, results, activeLanguage, quizDone]);
 
   function handleRetry() {
     if (!lesson) return;
