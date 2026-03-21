@@ -8,6 +8,7 @@ import './LessonList.css';
 
 type Tier = 'A2' | 'B1' | 'B2';
 const ALL_TIERS: Tier[] = ['A2', 'B1', 'B2'];
+const TIER_KEY = 'tla_last_tier';
 
 const STATUS_LABELS: Record<LessonStatus, string> = {
   not_started: 'Not Started',
@@ -18,18 +19,21 @@ const STATUS_LABELS: Record<LessonStatus, string> = {
 export default function LessonList() {
   const { activeLanguage } = useLanguage();
   const [progress, setProgress] = useState<ProgressState | null>(null);
-  const [activeTier, setActiveTier] = useState<Tier>('A2');
+  const [activeTier, setActiveTier] = useState<Tier>(() => {
+    const saved = localStorage.getItem(TIER_KEY);
+    if (saved && ALL_TIERS.includes(saved as Tier)) return saved as Tier;
+    return 'A2';
+  });
   const [lessons, setLessons] = useState<Lesson[]>([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [_unlockedTiers] = useState<Tier[]>(['A2', 'B1', 'B2']);
 
-  // Load progress and determine current tier
+  // Load progress (don't override saved tier)
   useEffect(() => {
     const saved = loadProgress(activeLanguage.code);
     if (saved) {
       setProgress(saved);
-      setActiveTier(saved.learnerProfile.startingLevel);
     }
   }, [activeLanguage]);
 
@@ -79,7 +83,10 @@ export default function LessonList() {
               role="tab"
               aria-selected={activeTier === tier}
               className={`tier-tab${activeTier === tier ? ' active' : ''}`}
-              onClick={() => setActiveTier(tier)}
+              onClick={() => {
+                setActiveTier(tier);
+                localStorage.setItem(TIER_KEY, tier);
+              }}
               aria-label={tier}
             >
               {tier}
