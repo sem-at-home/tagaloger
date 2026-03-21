@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-035-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bahay' mean in English?",
         "explanation": "'bahay' means house. one of the most basic Tagalog words.",
-        "options": [
-          "living room",
-          "kitchen",
-          "house",
-          "bedroom"
-        ],
         "correctAnswer": "house"
       },
       {
         "id": "a2-035-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'bedroom': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'bedroom': 'Ang _____ ay importante.'",
         "explanation": "'silid-tulugan' means bedroom in Tagalog. silid means room tulugan from tulog (sleep).",
         "correctAnswer": "silid-tulugan"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-035-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'kitchen'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'kitchen'.' — Answer: kusina ay ito",
         "explanation": "The correct arrangement means 'kitchen' in Tagalog. from Spanish cocina.",
-        "options": [
-          "kusina",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "kusina",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "kusina ay ito"
       },
       {
         "id": "a2-035-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'banyo' mean in English?",
         "explanation": "'banyo' means bathroom. from Spanish bano.",
-        "options": [
-          "bathroom",
-          "stairs",
-          "door",
-          "dining room"
-        ],
         "correctAnswer": "bathroom"
       },
       {
         "id": "a2-035-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'dining room': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'dining room': 'Ang _____ ay importante.'",
         "explanation": "'kumedor' means dining room in Tagalog. from Spanish comedor.",
         "correctAnswer": "kumedor"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-035-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'door'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'door'.' — Answer: pinto ay ito",
         "explanation": "The correct arrangement means 'door' in Tagalog. isara ang pinto means close the door.",
-        "options": [
-          "pinto",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "pinto",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "pinto ay ito"
       },
       {
         "id": "a2-035-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bintana' mean in English?",
         "explanation": "'bintana' means window. from Spanish ventana.",
-        "options": [
-          "window",
-          "wall",
-          "floor",
-          "roof"
-        ],
         "correctAnswer": "window"
       },
       {
         "id": "a2-035-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'roof': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'roof': 'Ang _____ ay importante.'",
         "explanation": "'bubong' means roof in Tagalog. top of the house.",
         "correctAnswer": "bubong"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-035-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'wall'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'wall'.' — Answer: dingding ay ito",
         "explanation": "The correct arrangement means 'wall' in Tagalog. vertical surface of room.",
-        "options": [
-          "ito",
-          "ay",
-          "dingding"
-        ],
-        "correctAnswer": [
-          "dingding",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "dingding ay ito"
       },
       {
         "id": "a2-035-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'hardin' mean in English?",
         "explanation": "'hardin' means garden. from Spanish jardin.",
-        "options": [
-          "sofa",
-          "bed",
-          "garden",
-          "garage"
-        ],
         "correctAnswer": "garden"
       },
       {
         "id": "a2-035-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'garage': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'garage': 'Ang _____ ay importante.'",
         "explanation": "'garahe' means garage in Tagalog. from Spanish garaje.",
         "correctAnswer": "garahe"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-035-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'bed'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'bed'.' — Answer: kama ay ito",
         "explanation": "The correct arrangement means 'bed' in Tagalog. from Spanish cama.",
-        "options": [
-          "kama",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "kama",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "kama ay ito"
       },
       {
         "id": "a2-035-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mesa' mean in English?",
         "explanation": "'mesa' means table. from Spanish mesa.",
-        "options": [
-          "table",
-          "cabinet/wardrobe",
-          "faucet",
-          "chair"
-        ],
         "correctAnswer": "table"
       },
       {
         "id": "a2-035-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'chair': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'chair': 'Ang _____ ay importante.'",
         "explanation": "'silya' means chair in Tagalog. from Spanish silla.",
         "correctAnswer": "silya"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-035-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'faucet'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'faucet'.' — Answer: gripo ay ito",
         "explanation": "The correct arrangement means 'faucet' in Tagalog. from Spanish grifo.",
-        "options": [
-          "gripo",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "gripo",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "gripo ay ito"
       }
     ],
     "vocabularyNotes": [

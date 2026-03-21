@@ -36,127 +36,85 @@
     "exercises": [
       {
         "id": "dutch-a2-027-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'rood' mean in English?",
-        "options": [
-          "green",
-          "blue",
-          "red",
-          "yellow"
-        ],
         "correctAnswer": "red",
         "explanation": "'rood' means red in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-027-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'blauw' mean in English?",
-        "options": [
-          "red",
-          "green",
-          "blue",
-          "yellow"
-        ],
         "correctAnswer": "blue",
         "explanation": "'blauw' means blue in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-027-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'groen' mean in English?",
-        "options": [
-          "yellow",
-          "green",
-          "red",
-          "blue"
-        ],
         "correctAnswer": "green",
         "explanation": "'groen' means green in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-027-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'geel' mean in English?",
-        "options": [
-          "blue",
-          "green",
-          "red",
-          "yellow"
-        ],
         "correctAnswer": "yellow",
         "explanation": "'geel' means yellow in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-027-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'zwart' mean in English?",
-        "options": [
-          "red",
-          "green",
-          "black",
-          "blue"
-        ],
         "correctAnswer": "black",
         "explanation": "'zwart' means black in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-027-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'wit' mean in English?",
-        "options": [
-          "green",
-          "blue",
-          "white",
-          "red"
-        ],
         "correctAnswer": "white",
         "explanation": "'wit' means white in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-027-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'oranje' mean in English?",
-        "options": [
-          "red",
-          "blue",
-          "green",
-          "orange"
-        ],
         "correctAnswer": "orange",
         "explanation": "'oranje' means orange in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-027-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'yellow': 'Ik zie de/het _____ daar.' (I see the yellow there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'yellow': 'Ik zie de/het _____ daar.' (I see the yellow there.)",
         "correctAnswer": "geel",
         "explanation": "'geel' is the Dutch word for yellow. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-027-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'black': 'Ik zie de/het _____ daar.' (I see the black there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'black': 'Ik zie de/het _____ daar.' (I see the black there.)",
         "correctAnswer": "zwart",
         "explanation": "'zwart' is the Dutch word for black. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-027-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'white': 'Ik zie de/het _____ daar.' (I see the white there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'white': 'Ik zie de/het _____ daar.' (I see the white there.)",
         "correctAnswer": "wit",
         "explanation": "'wit' is the Dutch word for white. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-027-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'orange': 'Ik zie de/het _____ daar.' (I see the orange there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'orange': 'Ik zie de/het _____ daar.' (I see the orange there.)",
         "correctAnswer": "oranje",
         "explanation": "'oranje' is the Dutch word for orange. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-027-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'purple': 'Ik zie de/het _____ daar.' (I see the purple there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'purple': 'Ik zie de/het _____ daar.' (I see the purple there.)",
         "correctAnswer": "paars",
         "explanation": "'paars' is the Dutch word for purple. It is an important vocabulary word at the A2 level."
       },
@@ -197,66 +155,23 @@
       },
       {
         "id": "dutch-a2-027-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I pay with my debit card'",
-        "options": [
-          "betaal",
-          "pinpas",
-          "mijn",
-          "Ik",
-          "met"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "betaal",
-          "met",
-          "mijn",
-          "pinpas"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I pay with my debit card' — Answer: Ik betaal met mijn pinpas",
+        "correctAnswer": "Ik betaal met mijn pinpas",
         "explanation": "'Ik betaal met mijn pinpas' means 'I pay with my debit card'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-027-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The child plays in the park'",
-        "options": [
-          "speelt",
-          "kind",
-          "Het",
-          "het",
-          "in",
-          "park"
-        ],
-        "correctAnswer": [
-          "Het",
-          "kind",
-          "speelt",
-          "in",
-          "het",
-          "park"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The child plays in the park' — Answer: Het kind speelt in het park",
+        "correctAnswer": "Het kind speelt in het park",
         "explanation": "'Het kind speelt in het park' means 'The child plays in the park'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-027-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'We drink tea after eating'",
-        "options": [
-          "Wij",
-          "thee",
-          "het",
-          "na",
-          "drinken",
-          "eten"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "drinken",
-          "thee",
-          "na",
-          "het",
-          "eten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'We drink tea after eating' — Answer: Wij drinken thee na het eten",
+        "correctAnswer": "Wij drinken thee na het eten",
         "explanation": "'Wij drinken thee na het eten' means 'We drink tea after eating'. Pay attention to Dutch word order in this sentence."
       }
     ]

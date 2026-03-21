@@ -1,0 +1,123 @@
+.question-editor-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.question-editor-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.question-editor-form label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.question-editor-form input[type="text"],
+.question-editor-form textarea {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.question-editor-form textarea {
+  min-height: 60px;
+  resize: vertical;
+}
+
+.question-editor-form .field-error {
+  color: #d32f2f;
+  font-size: 0.8rem;
+  margin-top: 0.15rem;
+}
+
+.question-editor-form .options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.question-editor-form .option-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.question-editor-form .option-row input {
+  flex: 1;
+  padding: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.question-editor-form .option-row button {
+  padding: 0.25rem 0.5rem;
+  background: #e0e0e0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.question-editor-form .option-row button:hover {
+  background: #d0d0d0;
+}
+
+.question-editor-form .form-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.question-editor-form .form-actions button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.question-editor-form .btn-save {
+  background: #1976d2;
+  color: #fff;
+}
+
+.question-editor-form .btn-save:hover {
+  background: #1565c0;
+}
+
+.question-editor-form .btn-cancel {
+  background: #e0e0e0;
+}
+
+.question-editor-form .btn-cancel:hover {
+  background: #d0d0d0;
+}
+
+.question-editor-form .btn-reset {
+  background: #ff9800;
+  color: #fff;
+  margin-left: auto;
+}
+
+.question-editor-form .btn-reset:hover {
+  background: #f57c00;
+}
+
+.question-editor-form .add-option-btn {
+  align-self: flex-start;
+  padding: 0.3rem 0.75rem;
+  background: #e0e0e0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.question-editor-form .add-option-btn:hover {
+  background: #d0d0d0;
+}

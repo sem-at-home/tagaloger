@@ -36,127 +36,85 @@
     "exercises": [
       {
         "id": "dutch-a2-051-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pen' mean in English?",
-        "options": [
-          "pencil",
-          "book",
-          "notebook",
-          "pen"
-        ],
         "correctAnswer": "pen",
         "explanation": "'pen' means pen in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-051-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'potlood' mean in English?",
-        "options": [
-          "notebook",
-          "book",
-          "pencil",
-          "pen"
-        ],
         "correctAnswer": "pencil",
         "explanation": "'potlood' means pencil in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-051-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'boek' mean in English?",
-        "options": [
-          "notebook",
-          "book",
-          "pen",
-          "pencil"
-        ],
         "correctAnswer": "book",
         "explanation": "'boek' means book in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-051-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'schrift' mean in English?",
-        "options": [
-          "pencil",
-          "notebook",
-          "pen",
-          "book"
-        ],
         "correctAnswer": "notebook",
         "explanation": "'schrift' means notebook in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-051-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'tas' mean in English?",
-        "options": [
-          "pencil",
-          "pen",
-          "bag",
-          "book"
-        ],
         "correctAnswer": "bag",
         "explanation": "'tas' means bag in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-051-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'gum' mean in English?",
-        "options": [
-          "book",
-          "eraser",
-          "pen",
-          "pencil"
-        ],
         "correctAnswer": "eraser",
         "explanation": "'gum' means eraser in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-051-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'liniaal' mean in English?",
-        "options": [
-          "pencil",
-          "pen",
-          "ruler",
-          "book"
-        ],
         "correctAnswer": "ruler",
         "explanation": "'liniaal' means ruler in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-051-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'notebook': 'Ik zie de/het _____ daar.' (I see the notebook there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'notebook': 'Ik zie de/het _____ daar.' (I see the notebook there.)",
         "correctAnswer": "schrift",
         "explanation": "'schrift' is the Dutch word for notebook. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-051-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'bag': 'Ik zie de/het _____ daar.' (I see the bag there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'bag': 'Ik zie de/het _____ daar.' (I see the bag there.)",
         "correctAnswer": "tas",
         "explanation": "'tas' is the Dutch word for bag. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-051-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'eraser': 'Ik zie de/het _____ daar.' (I see the eraser there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'eraser': 'Ik zie de/het _____ daar.' (I see the eraser there.)",
         "correctAnswer": "gum",
         "explanation": "'gum' is the Dutch word for eraser. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-051-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'ruler': 'Ik zie de/het _____ daar.' (I see the ruler there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'ruler': 'Ik zie de/het _____ daar.' (I see the ruler there.)",
         "correctAnswer": "liniaal",
         "explanation": "'liniaal' is the Dutch word for ruler. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-051-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'scissors': 'Ik zie de/het _____ daar.' (I see the scissors there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'scissors': 'Ik zie de/het _____ daar.' (I see the scissors there.)",
         "correctAnswer": "schaar",
         "explanation": "'schaar' is the Dutch word for scissors. It is an important vocabulary word at the A2 level."
       },
@@ -197,66 +155,23 @@
       },
       {
         "id": "dutch-a2-051-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I learn Dutch at school'",
-        "options": [
-          "Nederlands",
-          "Ik",
-          "leer",
-          "op",
-          "school"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "leer",
-          "Nederlands",
-          "op",
-          "school"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I learn Dutch at school' — Answer: Ik leer Nederlands op school",
+        "correctAnswer": "Ik leer Nederlands op school",
         "explanation": "'Ik leer Nederlands op school' means 'I learn Dutch at school'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-051-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The bus comes in five minutes'",
-        "options": [
-          "komt",
-          "over",
-          "minuten",
-          "De",
-          "bus",
-          "vijf"
-        ],
-        "correctAnswer": [
-          "De",
-          "bus",
-          "komt",
-          "over",
-          "vijf",
-          "minuten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The bus comes in five minutes' — Answer: De bus komt over vijf minuten",
+        "correctAnswer": "De bus komt over vijf minuten",
         "explanation": "'De bus komt over vijf minuten' means 'The bus comes in five minutes'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-051-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'He plays guitar in a band'",
-        "options": [
-          "Hij",
-          "band",
-          "speelt",
-          "in",
-          "gitaar",
-          "een"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "speelt",
-          "gitaar",
-          "in",
-          "een",
-          "band"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'He plays guitar in a band' — Answer: Hij speelt gitaar in een band",
+        "correctAnswer": "Hij speelt gitaar in een band",
         "explanation": "'Hij speelt gitaar in een band' means 'He plays guitar in a band'. Pay attention to Dutch word order in this sentence."
       }
     ]

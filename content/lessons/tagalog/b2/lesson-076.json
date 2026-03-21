@@ -9,108 +9,78 @@
     "exercises": [
       {
         "id": "b2-076-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Ano ang mga hakbang na ginawa ng pamahalaan laban sa korapsyon?'?",
-        "options": [
-          "What steps has the government taken against corruption?",
-          "What steps has the government taken against corruption? incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "What steps has the government taken against corruption?",
         "explanation": "'Ano ang mga hakbang na ginawa ng pamahalaan laban sa korapsyon?' correctly translates to 'What steps has the government taken against corruption?'. This demonstrates the formal question formation pattern in formal Tagalog."
       },
       {
         "id": "b2-076-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Sino ang mananagot sa mga pinsalang dulot ng proyekto?'?",
-        "options": [
-          "Who will be accountable for the damages caused by the project?",
-          "Who will be accountable for the damages caused by the project? incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "Who will be accountable for the damages caused by the project?",
         "explanation": "'Sino ang mananagot sa mga pinsalang dulot ng proyekto?' correctly translates to 'Who will be accountable for the damages caused by the project?'. This demonstrates the formal question formation pattern in formal Tagalog."
       },
       {
         "id": "b2-076-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Saan matatagpuan ang mga pinagkukunan ng datos?'?",
-        "options": [
-          "Where can the data sources be found?",
-          "Where can the data sources be found? incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "Where can the data sources be found?",
         "explanation": "'Saan matatagpuan ang mga pinagkukunan ng datos?' correctly translates to 'Where can the data sources be found?'. This demonstrates the formal question formation pattern in formal Tagalog."
       },
       {
         "id": "b2-076-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Nais nating malaman kung sapat ba ang badyet para sa programa.'?",
-        "options": [
-          "We want to know whether the budget is sufficient for the program.",
-          "We want to know whether the budget is sufficient for the program incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "We want to know whether the budget is sufficient for the program.",
         "explanation": "'Nais nating malaman kung sapat ba ang badyet para sa programa.' correctly translates to 'We want to know whether the budget is sufficient for the program.'. This demonstrates the formal question formation pattern in formal Tagalog."
       },
       {
         "id": "b2-076-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Paano mapapabuti ang kalidad ng edukasyon sa bansa?'?",
-        "options": [
-          "How can the quality of education in the country be improved?",
-          "How can the quality of education in the country be improved? incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "How can the quality of education in the country be improved?",
         "explanation": "'Paano mapapabuti ang kalidad ng edukasyon sa bansa?' correctly translates to 'How can the quality of education in the country be improved?'. This demonstrates the formal question formation pattern in formal Tagalog."
       },
       {
         "id": "b2-076-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: '_____ ang mga hakbang na ginawa ng pamahalaan laban sa korapsyon?' (What steps has the government taken against corruption?)",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ ang mga hakbang na ginawa ng pamahalaan laban sa korapsyon?' (What steps has the government taken against corruption?)",
         "correctAnswer": "Ano",
         "explanation": "The missing word is 'Ano'. The complete sentence 'Ano ang mga hakbang na ginawa ng pamahalaan laban sa korapsyon?' means 'What steps has the government taken against corruption?'. This illustrates formal question formation."
       },
       {
         "id": "b2-076-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Sino _____ mananagot sa mga pinsalang dulot ng proyekto?' (Who will be accountable for the damages caused by the project?)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Sino _____ mananagot sa mga pinsalang dulot ng proyekto?' (Who will be accountable for the damages caused by the project?)",
         "correctAnswer": "ang",
         "explanation": "The missing word is 'ang'. The complete sentence 'Sino ang mananagot sa mga pinsalang dulot ng proyekto?' means 'Who will be accountable for the damages caused by the project?'. This illustrates formal question formation."
       },
       {
         "id": "b2-076-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Saan matatagpuan _____ mga pinagkukunan ng datos?' (Where can the data sources be found?)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Saan matatagpuan _____ mga pinagkukunan ng datos?' (Where can the data sources be found?)",
         "correctAnswer": "ang",
         "explanation": "The missing word is 'ang'. The complete sentence 'Saan matatagpuan ang mga pinagkukunan ng datos?' means 'Where can the data sources be found?'. This illustrates formal question formation."
       },
       {
         "id": "b2-076-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Nais nating malaman _____ sapat ba ang badyet para sa programa.' (We want to know whether the budget is sufficient for the program.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Nais nating malaman _____ sapat ba ang badyet para sa programa.' (We want to know whether the budget is sufficient for the program.)",
         "correctAnswer": "kung",
         "explanation": "The missing word is 'kung'. The complete sentence 'Nais nating malaman kung sapat ba ang badyet para sa programa.' means 'We want to know whether the budget is sufficient for the program.'. This illustrates formal question formation."
       },
       {
         "id": "b2-076-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Paano mapapabuti a_____ kalidad ng edukasyon sa bansa?' (How can the quality of education in the country be improved?)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Paano mapapabuti a_____ kalidad ng edukasyon sa bansa?' (How can the quality of education in the country be improved?)",
         "correctAnswer": "ng",
         "explanation": "The missing word is 'ng'. The complete sentence 'Paano mapapabuti ang kalidad ng edukasyon sa bansa?' means 'How can the quality of education in the country be improved?'. This illustrates formal question formation."
       },
       {
         "id": "b2-076-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ano ang mga hakbang na _____ ng pamahalaan laban sa korapsyon?' (What steps has the government taken against corruption?)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ano ang mga hakbang na _____ ng pamahalaan laban sa korapsyon?' (What steps has the government taken against corruption?)",
         "correctAnswer": "ginawa",
         "explanation": "The missing word is 'ginawa'. The complete sentence 'Ano ang mga hakbang na ginawa ng pamahalaan laban sa korapsyon?' means 'What steps has the government taken against corruption?'. This illustrates formal question formation."
       },
@@ -151,156 +121,43 @@
       },
       {
         "id": "b2-076-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'What steps has the government taken against corruption?'",
-        "options": [
-          "ginawa",
-          "mga",
-          "na",
-          "laban",
-          "pamahalaan",
-          "hakbang",
-          "sa",
-          "korapsyon",
-          "ng",
-          "Ano",
-          "ang"
-        ],
-        "correctAnswer": [
-          "Ano",
-          "ang",
-          "mga",
-          "hakbang",
-          "na",
-          "ginawa",
-          "ng",
-          "pamahalaan",
-          "laban",
-          "sa",
-          "korapsyon"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'What steps has the government taken against corruption?' — Answer: Ano ang mga hakbang na ginawa ng pamahalaan laban sa korapsyon",
+        "correctAnswer": "Ano ang mga hakbang na ginawa ng pamahalaan laban sa korapsyon",
         "explanation": "The correct sentence is: 'Ano ang mga hakbang na ginawa ng pamahalaan laban sa korapsyon?' — 'What steps has the government taken against corruption?'. This demonstrates formal question formation in Tagalog."
       },
       {
         "id": "b2-076-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Who will be accountable for the damages caused by the project?'",
-        "options": [
-          "pinsalang",
-          "ng",
-          "dulot",
-          "sa",
-          "ang",
-          "mananagot",
-          "Sino",
-          "proyekto",
-          "mga"
-        ],
-        "correctAnswer": [
-          "Sino",
-          "ang",
-          "mananagot",
-          "sa",
-          "mga",
-          "pinsalang",
-          "dulot",
-          "ng",
-          "proyekto"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Who will be accountable for the damages caused by the project?' — Answer: Sino ang mananagot sa mga pinsalang dulot ng proyekto",
+        "correctAnswer": "Sino ang mananagot sa mga pinsalang dulot ng proyekto",
         "explanation": "The correct sentence is: 'Sino ang mananagot sa mga pinsalang dulot ng proyekto?' — 'Who will be accountable for the damages caused by the project?'. This demonstrates formal question formation in Tagalog."
       },
       {
         "id": "b2-076-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Where can the data sources be found?'",
-        "options": [
-          "ang",
-          "datos",
-          "ng",
-          "pinagkukunan",
-          "matatagpuan",
-          "mga",
-          "Saan"
-        ],
-        "correctAnswer": [
-          "Saan",
-          "matatagpuan",
-          "ang",
-          "mga",
-          "pinagkukunan",
-          "ng",
-          "datos"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Where can the data sources be found?' — Answer: Saan matatagpuan ang mga pinagkukunan ng datos",
+        "correctAnswer": "Saan matatagpuan ang mga pinagkukunan ng datos",
         "explanation": "The correct sentence is: 'Saan matatagpuan ang mga pinagkukunan ng datos?' — 'Where can the data sources be found?'. This demonstrates formal question formation in Tagalog."
       },
       {
         "id": "b2-076-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'We want to know whether the budget is sufficient for the program.'",
-        "options": [
-          "sa",
-          "ba",
-          "ang",
-          "Nais",
-          "para",
-          "malaman",
-          "programa",
-          "kung",
-          "badyet",
-          "sapat",
-          "nating"
-        ],
-        "correctAnswer": [
-          "Nais",
-          "nating",
-          "malaman",
-          "kung",
-          "sapat",
-          "ba",
-          "ang",
-          "badyet",
-          "para",
-          "sa",
-          "programa"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'We want to know whether the budget is sufficient for the program.' — Answer: Nais nating malaman kung sapat ba ang badyet para sa programa",
+        "correctAnswer": "Nais nating malaman kung sapat ba ang badyet para sa programa",
         "explanation": "The correct sentence is: 'Nais nating malaman kung sapat ba ang badyet para sa programa.' — 'We want to know whether the budget is sufficient for the program.'. This demonstrates formal question formation in Tagalog."
       },
       {
         "id": "b2-076-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'How can the quality of education in the country be improved?'",
-        "options": [
-          "Paano",
-          "kalidad",
-          "ang",
-          "ng",
-          "bansa",
-          "edukasyon",
-          "sa",
-          "mapapabuti"
-        ],
-        "correctAnswer": [
-          "Paano",
-          "mapapabuti",
-          "ang",
-          "kalidad",
-          "ng",
-          "edukasyon",
-          "sa",
-          "bansa"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'How can the quality of education in the country be improved?' — Answer: Paano mapapabuti ang kalidad ng edukasyon sa bansa",
+        "correctAnswer": "Paano mapapabuti ang kalidad ng edukasyon sa bansa",
         "explanation": "The correct sentence is: 'Paano mapapabuti ang kalidad ng edukasyon sa bansa?' — 'How can the quality of education in the country be improved?'. This demonstrates formal question formation in Tagalog."
       },
       {
         "id": "b2-076-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following best describes formal question formation?",
-        "options": [
-          "Formal question formation in Tagalog uses interrogative word...",
-          "A type of Filipino food",
-          "A traditional dance form",
-          "A geographical feature"
-        ],
+        "type": "translation",
+        "prompt": "What of the following best describes formal question formation?",
         "correctAnswer": "Formal question formation in Tagalog uses interrogative word...",
         "explanation": "Formal Question Formation — Formal question formation in Tagalog uses interrogative words like 'ano' (what), 'sino' (who), 'saan. This is a key grammar concept at the B2 level."
       }

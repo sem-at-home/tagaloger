@@ -10,127 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-061-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'school' in Dutch?",
-        "options": [
-          "School",
-          "Werk",
-          "Huis",
-          "Winkel"
-        ],
         "correctAnswer": "School",
         "explanation": "'School' is the same in Dutch and English. De school uses the common article de."
       },
       {
         "id": "dutch-a2-061-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'big' in Dutch?",
-        "options": [
-          "klein",
-          "groot",
-          "lang",
-          "kort"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'big'?",
         "correctAnswer": "groot",
         "explanation": "'Groot' means big or large. The opposite is klein (small)."
       },
       {
         "id": "dutch-a2-061-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mooi' mean?",
-        "options": [
-          "Ugly",
-          "Small",
-          "Beautiful",
-          "Fast"
-        ],
         "correctAnswer": "Beautiful",
         "explanation": "'Mooi' means beautiful or nice. It is commonly used to describe weather, people, and objects."
       },
       {
         "id": "dutch-a2-061-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'water' in Dutch?",
-        "options": [
-          "melk",
-          "sap",
-          "water",
-          "bier"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'water'?",
         "correctAnswer": "water",
         "explanation": "'Water' is the same word in Dutch and English though the pronunciation differs slightly."
       },
       {
         "id": "dutch-a2-061-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'fiets' in English?",
-        "options": [
-          "Car",
-          "Bicycle",
-          "Train",
-          "Bus"
-        ],
         "correctAnswer": "Bicycle",
         "explanation": "'Fiets' means bicycle. The Netherlands has more bicycles than people."
       },
       {
         "id": "dutch-a2-061-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'good' in Dutch?",
-        "options": [
-          "slecht",
-          "goed",
-          "mooi",
-          "groot"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'good'?",
         "correctAnswer": "goed",
         "explanation": "'Goed' means good. It is used in many expressions like goedemorgen (good morning)."
       },
       {
         "id": "dutch-a2-061-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'duur' mean?",
-        "options": [
-          "Cheap",
-          "Free",
-          "Expensive",
-          "New"
-        ],
         "correctAnswer": "Expensive",
         "explanation": "'Duur' means expensive. The opposite is goedkoop (cheap)."
       },
       {
         "id": "dutch-a2-061-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'De kinderen spelen _____' (outside)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De kinderen spelen _____' (outside)",
         "correctAnswer": "buiten",
         "explanation": "'buiten' means outside. The full sentence 'De kinderen spelen buiten' means 'The children play outside'."
       },
       {
         "id": "dutch-a2-061-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Ik drink _____ in de ochtend' (coffee)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik drink _____ in de ochtend' (coffee)",
         "correctAnswer": "koffie",
         "explanation": "'koffie' means coffee. The full sentence 'Ik drink koffie in de ochtend' means 'I drink coffee in the morning'."
       },
       {
         "id": "dutch-a2-061-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Zij kookt het _____' (dinner)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij kookt het _____' (dinner)",
         "correctAnswer": "avondeten",
         "explanation": "'avondeten' means dinner. The full sentence 'Zij kookt het avondeten' means 'She cooks dinner'."
       },
       {
         "id": "dutch-a2-061-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Wij _____ naar school' (cycle)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij _____ naar school' (cycle)",
         "correctAnswer": "fietsen",
         "explanation": "'fietsen' means cycle. The full sentence 'Wij fietsen naar school' means 'We cycle to school'."
       },
       {
         "id": "dutch-a2-061-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Het weer is _____ vandaag' (nice)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Het weer is _____ vandaag' (nice)",
         "correctAnswer": "mooi",
         "explanation": "'mooi' means nice. The full sentence 'Het weer is mooi vandaag' means 'The weather is nice today'."
       },
@@ -171,62 +129,23 @@
       },
       {
         "id": "dutch-a2-061-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'My brother studies in Leiden'",
-        "options": [
-          "in",
-          "broer",
-          "studeert",
-          "Leiden",
-          "Mijn"
-        ],
-        "correctAnswer": [
-          "Mijn",
-          "broer",
-          "studeert",
-          "in",
-          "Leiden"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'My brother studies in Leiden' — Answer: Mijn broer studeert in Leiden",
+        "correctAnswer": "Mijn broer studeert in Leiden",
         "explanation": "'Mijn broer studeert in Leiden' means 'My brother studies in Leiden'. Remember the Dutch V2 word order rule."
       },
       {
         "id": "dutch-a2-061-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We eat together in a restaurant'",
-        "options": [
-          "in",
-          "eten",
-          "samen",
-          "een",
-          "Wij",
-          "restaurant"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "eten",
-          "samen",
-          "in",
-          "een",
-          "restaurant"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We eat together in a restaurant' — Answer: Wij eten samen in een restaurant",
+        "correctAnswer": "Wij eten samen in een restaurant",
         "explanation": "'Wij eten samen in een restaurant' means 'We eat together in a restaurant'. Remember the Dutch V2 word order rule."
       },
       {
         "id": "dutch-a2-061-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'She speaks three languages'",
-        "options": [
-          "spreekt",
-          "talen",
-          "Zij",
-          "drie"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "spreekt",
-          "drie",
-          "talen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'She speaks three languages' — Answer: Zij spreekt drie talen",
+        "correctAnswer": "Zij spreekt drie talen",
         "explanation": "'Zij spreekt drie talen' means 'She speaks three languages'. Remember the Dutch V2 word order rule."
       }
     ]

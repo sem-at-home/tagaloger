@@ -1,6 +1,11 @@
 import express from 'express';
 import path from 'path';
 import contentRouter from './routes/content';
+import verifyRouter from './routes/verify';
+import generateRouter from './routes/generate';
+import { createRateLimiter } from './middleware/rateLimiter';
+
+const rateLimiter = createRateLimiter();
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -20,6 +25,12 @@ app.use('/api/content', contentRouter);
 app.get('/api/health', (_req, res) => {
   res.json({ status: 'ok' });
 });
+
+// Mount verify route with rate limiter
+app.use('/api/verify-answer', rateLimiter, verifyRouter);
+
+// Mount generate route with rate limiter
+app.use('/api/generate-exercise', rateLimiter, generateRouter);
 
 // SPA fallback — serve index.html for unknown routes
 app.get('*', (_req, res) => {

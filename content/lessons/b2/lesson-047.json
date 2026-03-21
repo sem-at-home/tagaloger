@@ -56,101 +56,71 @@
     "exercises": [
       {
         "id": "b2-047-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'diplomasya' mean in formal Tagalog?",
-        "options": [
-          "Embassy",
-          "Treaty",
-          "Diplomacy",
-          "Sovereignty"
-        ],
         "correctAnswer": "Diplomacy",
         "explanation": "'diplomasya' — Diplomacy or the practice of conducting negotiations between nations to maintain peaceful international relations"
       },
       {
         "id": "b2-047-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kasunduan' mean in formal Tagalog?",
-        "options": [
-          "Diplomacy",
-          "Sovereignty",
-          "Embassy",
-          "Treaty"
-        ],
         "correctAnswer": "Treaty",
         "explanation": "'kasunduan' — Treaty or agreement between nations that establishes terms of cooperation and mutual obligations"
       },
       {
         "id": "b2-047-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'embahada' mean in formal Tagalog?",
-        "options": [
-          "Treaty",
-          "Diplomacy",
-          "Embassy",
-          "Sovereignty"
-        ],
         "correctAnswer": "Embassy",
         "explanation": "'embahada' — Embassy or the official residence and offices of an ambassador representing their country abroad"
       },
       {
         "id": "b2-047-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'soberanya' mean in formal Tagalog?",
-        "options": [
-          "Embassy",
-          "Sovereignty",
-          "Treaty",
-          "Diplomacy"
-        ],
         "correctAnswer": "Sovereignty",
         "explanation": "'soberanya' — Sovereignty or the supreme authority of a nation to govern itself without external interference"
       },
       {
         "id": "b2-047-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pandaigdig' mean in formal Tagalog?",
-        "options": [
-          "Global",
-          "Diplomacy",
-          "Embassy",
-          "Treaty"
-        ],
         "correctAnswer": "Global",
         "explanation": "'pandaigdig' — Global or worldwide; pertaining to international affairs and relations between all nations of the world"
       },
       {
         "id": "b2-047-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay mahalaga sa pagpapanatili ng kapayapaan sa pagitan ng mga bansa.' (Diplomacy is important in maintaining peace between nations.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay mahalaga sa pagpapanatili ng kapayapaan sa pagitan ng mga bansa.' (Diplomacy is important in maintaining peace between nations.)",
         "correctAnswer": "diplomasya",
         "explanation": "'diplomasya' — Diplomacy or the practice of conducting negotiations between nations to maintain. The complete sentence is: 'Ang diplomasya ay mahalaga sa pagpapanatili ng kapayapaan sa pagitan ng mga bansa.'"
       },
       {
         "id": "b2-047-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ sa pagitan ng dalawang bansa ay nilagdaan sa Maynila.' (The agreement between the two countries was signed in Manila.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ sa pagitan ng dalawang bansa ay nilagdaan sa Maynila.' (The agreement between the two countries was signed in Manila.)",
         "correctAnswer": "kasunduan",
         "explanation": "'kasunduan' — Treaty or agreement between nations that establishes terms of cooperation and mu. The complete sentence is: 'Ang kasunduan sa pagitan ng dalawang bansa ay nilagdaan sa Maynila.'"
       },
       {
         "id": "b2-047-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng Pilipinas ay nagbibigay ng tulong sa mga OFW.' (The Philippine embassy provides assistance to OFWs.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng Pilipinas ay nagbibigay ng tulong sa mga OFW.' (The Philippine embassy provides assistance to OFWs.)",
         "correctAnswer": "embahada",
         "explanation": "'embahada' — Embassy or the official residence and offices of an ambassador representing thei. The complete sentence is: 'Ang embahada ng Pilipinas ay nagbibigay ng tulong sa mga OFW.'"
       },
       {
         "id": "b2-047-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng bansa ay dapat igalang ng lahat ng bansa.' (The sovereignty of the country must be respected by all nations.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng bansa ay dapat igalang ng lahat ng bansa.' (The sovereignty of the country must be respected by all nations.)",
         "correctAnswer": "soberanya",
         "explanation": "'soberanya' — Sovereignty or the supreme authority of a nation to govern itself without extern. The complete sentence is: 'Ang soberanya ng bansa ay dapat igalang ng lahat ng bansa.'"
       },
       {
         "id": "b2-047-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang mga _____ang isyu ay nangangailangan ng kooperasyon ng lahat.' (Global issues require the cooperation of everyone.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang mga _____ang isyu ay nangangailangan ng kooperasyon ng lahat.' (Global issues require the cooperation of everyone.)",
         "correctAnswer": "pandaigdig",
         "explanation": "'pandaigdig' — Global or worldwide; pertaining to international affairs and relations between a. The complete sentence is: 'Ang mga pandaigdigang isyu ay nangangailangan ng kooperasyon ng lahat.'"
       },
@@ -191,189 +161,50 @@
       },
       {
         "id": "b2-047-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Diplomacy is important in maintaining peace between nations.'",
-        "options": [
-          "ay",
-          "pagitan",
-          "Ang",
-          "mahalaga",
-          "pagpapanatili",
-          "kapayapaan",
-          "ng",
-          "sa",
-          "diplomasya",
-          "mga",
-          "sa",
-          "ng",
-          "bansa"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "diplomasya",
-          "ay",
-          "mahalaga",
-          "sa",
-          "pagpapanatili",
-          "ng",
-          "kapayapaan",
-          "sa",
-          "pagitan",
-          "ng",
-          "mga",
-          "bansa"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Diplomacy is important in maintaining peace between nations.' — Answer: Ang diplomasya ay mahalaga sa pagpapanatili ng kapayapaan sa pagitan ng mga bansa",
+        "correctAnswer": "Ang diplomasya ay mahalaga sa pagpapanatili ng kapayapaan sa pagitan ng mga bansa",
         "explanation": "The correct sentence is: 'Ang diplomasya ay mahalaga sa pagpapanatili ng kapayapaan sa pagitan ng mga bansa.' — Diplomacy is important in maintaining peace between nations.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-047-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The agreement between the two countries was signed in Manila.'",
-        "options": [
-          "ay",
-          "bansa",
-          "dalawang",
-          "nilagdaan",
-          "Maynila",
-          "pagitan",
-          "Ang",
-          "sa",
-          "sa",
-          "kasunduan",
-          "ng"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "kasunduan",
-          "sa",
-          "pagitan",
-          "ng",
-          "dalawang",
-          "bansa",
-          "ay",
-          "nilagdaan",
-          "sa",
-          "Maynila"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The agreement between the two countries was signed in Manila.' — Answer: Ang kasunduan sa pagitan ng dalawang bansa ay nilagdaan sa Maynila",
+        "correctAnswer": "Ang kasunduan sa pagitan ng dalawang bansa ay nilagdaan sa Maynila",
         "explanation": "The correct sentence is: 'Ang kasunduan sa pagitan ng dalawang bansa ay nilagdaan sa Maynila.' — The agreement between the two countries was signed in Manila.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-047-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The Philippine embassy provides assistance to OFWs.'",
-        "options": [
-          "embahada",
-          "mga",
-          "OFW",
-          "sa",
-          "ng",
-          "Ang",
-          "Pilipinas",
-          "ay",
-          "ng",
-          "nagbibigay",
-          "tulong"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "embahada",
-          "ng",
-          "Pilipinas",
-          "ay",
-          "nagbibigay",
-          "ng",
-          "tulong",
-          "sa",
-          "mga",
-          "OFW"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The Philippine embassy provides assistance to OFWs.' — Answer: Ang embahada ng Pilipinas ay nagbibigay ng tulong sa mga OFW",
+        "correctAnswer": "Ang embahada ng Pilipinas ay nagbibigay ng tulong sa mga OFW",
         "explanation": "The correct sentence is: 'Ang embahada ng Pilipinas ay nagbibigay ng tulong sa mga OFW.' — The Philippine embassy provides assistance to OFWs.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-047-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The sovereignty of the country must be respected by all nations.'",
-        "options": [
-          "ng",
-          "lahat",
-          "soberanya",
-          "bansa",
-          "ay",
-          "Ang",
-          "dapat",
-          "ng",
-          "igalang",
-          "ng",
-          "bansa"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "soberanya",
-          "ng",
-          "bansa",
-          "ay",
-          "dapat",
-          "igalang",
-          "ng",
-          "lahat",
-          "ng",
-          "bansa"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The sovereignty of the country must be respected by all nations.' — Answer: Ang soberanya ng bansa ay dapat igalang ng lahat ng bansa",
+        "correctAnswer": "Ang soberanya ng bansa ay dapat igalang ng lahat ng bansa",
         "explanation": "The correct sentence is: 'Ang soberanya ng bansa ay dapat igalang ng lahat ng bansa.' — The sovereignty of the country must be respected by all nations.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-047-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Global issues require the cooperation of everyone.'",
-        "options": [
-          "ng",
-          "kooperasyon",
-          "nangangailangan",
-          "mga",
-          "Ang",
-          "pandaigdigang",
-          "ng",
-          "isyu",
-          "lahat",
-          "ay"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "mga",
-          "pandaigdigang",
-          "isyu",
-          "ay",
-          "nangangailangan",
-          "ng",
-          "kooperasyon",
-          "ng",
-          "lahat"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Global issues require the cooperation of everyone.' — Answer: Ang mga pandaigdigang isyu ay nangangailangan ng kooperasyon ng lahat",
+        "correctAnswer": "Ang mga pandaigdigang isyu ay nangangailangan ng kooperasyon ng lahat",
         "explanation": "The correct sentence is: 'Ang mga pandaigdigang isyu ay nangangailangan ng kooperasyon ng lahat.' — Global issues require the cooperation of everyone.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-047-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'embahada'?",
-        "options": [
-          "soberanya",
-          "diplomasya",
-          "konsulado",
-          "kasunduan"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'embahada'?",
         "correctAnswer": "konsulado",
         "explanation": "'konsulado' is related to 'embahada'. Embassy or the official residence and offices of an ambassad. Related words include: konsulado, misyon, kinatawan."
       },
       {
         "id": "b2-047-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'soberanya'?",
-        "options": [
-          "kasunduan",
-          "diplomasya",
-          "embahada",
-          "kasarinlan"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'soberanya'?",
         "correctAnswer": "kasarinlan",
         "explanation": "'kasarinlan' is related to 'soberanya'. Sovereignty or the supreme authority of a nation to govern i. Related words include: kasarinlan, kalayaan, kapangyarihan."
       }

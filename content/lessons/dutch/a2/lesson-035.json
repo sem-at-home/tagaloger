@@ -36,127 +36,85 @@
     "exercises": [
       {
         "id": "dutch-a2-035-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'stoel' mean in English?",
-        "options": [
-          "chair",
-          "table",
-          "cupboard",
-          "bed"
-        ],
         "correctAnswer": "chair",
         "explanation": "'stoel' means chair in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-035-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'tafel' mean in English?",
-        "options": [
-          "table",
-          "chair",
-          "bed",
-          "cupboard"
-        ],
         "correctAnswer": "table",
         "explanation": "'tafel' means table in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-035-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bed' mean in English?",
-        "options": [
-          "table",
-          "chair",
-          "cupboard",
-          "bed"
-        ],
         "correctAnswer": "bed",
         "explanation": "'bed' means bed in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-035-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kast' mean in English?",
-        "options": [
-          "table",
-          "cupboard",
-          "bed",
-          "chair"
-        ],
         "correctAnswer": "cupboard",
         "explanation": "'kast' means cupboard in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-035-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bank' mean in English?",
-        "options": [
-          "table",
-          "couch",
-          "chair",
-          "bed"
-        ],
         "correctAnswer": "couch",
         "explanation": "'bank' means couch in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-035-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'lamp' mean in English?",
-        "options": [
-          "chair",
-          "lamp",
-          "table",
-          "bed"
-        ],
         "correctAnswer": "lamp",
         "explanation": "'lamp' means lamp in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-035-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'spiegel' mean in English?",
-        "options": [
-          "mirror",
-          "bed",
-          "table",
-          "chair"
-        ],
         "correctAnswer": "mirror",
         "explanation": "'spiegel' means mirror in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-035-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'cupboard': 'Ik zie de/het _____ daar.' (I see the cupboard there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'cupboard': 'Ik zie de/het _____ daar.' (I see the cupboard there.)",
         "correctAnswer": "kast",
         "explanation": "'kast' is the Dutch word for cupboard. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-035-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'couch': 'Ik zie de/het _____ daar.' (I see the couch there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'couch': 'Ik zie de/het _____ daar.' (I see the couch there.)",
         "correctAnswer": "bank",
         "explanation": "'bank' is the Dutch word for couch. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-035-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'lamp': 'Ik zie de/het _____ daar.' (I see the lamp there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'lamp': 'Ik zie de/het _____ daar.' (I see the lamp there.)",
         "correctAnswer": "lamp",
         "explanation": "'lamp' is the Dutch word for lamp. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-035-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'mirror': 'Ik zie de/het _____ daar.' (I see the mirror there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'mirror': 'Ik zie de/het _____ daar.' (I see the mirror there.)",
         "correctAnswer": "spiegel",
         "explanation": "'spiegel' is the Dutch word for mirror. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-035-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'rug/carpet': 'Ik zie de/het _____ daar.' (I see the rug/carpet there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'rug/carpet': 'Ik zie de/het _____ daar.' (I see the rug/carpet there.)",
         "correctAnswer": "kleed",
         "explanation": "'kleed' is the Dutch word for rug/carpet. It is an important vocabulary word at the A2 level."
       },
@@ -197,60 +155,23 @@
       },
       {
         "id": "dutch-a2-035-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I drink coffee in the morning'",
-        "options": [
-          "drink",
-          "in",
-          "Ik",
-          "de",
-          "koffie",
-          "ochtend"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "drink",
-          "koffie",
-          "in",
-          "de",
-          "ochtend"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I drink coffee in the morning' — Answer: Ik drink koffie in de ochtend",
+        "correctAnswer": "Ik drink koffie in de ochtend",
         "explanation": "'Ik drink koffie in de ochtend' means 'I drink coffee in the morning'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-035-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She cooks dinner'",
-        "options": [
-          "avondeten",
-          "Zij",
-          "kookt",
-          "het"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "kookt",
-          "het",
-          "avondeten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She cooks dinner' — Answer: Zij kookt het avondeten",
+        "correctAnswer": "Zij kookt het avondeten",
         "explanation": "'Zij kookt het avondeten' means 'She cooks dinner'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-035-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'We cycle to school'",
-        "options": [
-          "Wij",
-          "fietsen",
-          "school",
-          "naar"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "fietsen",
-          "naar",
-          "school"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'We cycle to school' — Answer: Wij fietsen naar school",
+        "correctAnswer": "Wij fietsen naar school",
         "explanation": "'Wij fietsen naar school' means 'We cycle to school'. Pay attention to Dutch word order in this sentence."
       }
     ]

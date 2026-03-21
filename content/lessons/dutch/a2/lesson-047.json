@@ -36,127 +36,85 @@
     "exercises": [
       {
         "id": "dutch-a2-047-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'trein' mean in English?",
-        "options": [
-          "car",
-          "bicycle",
-          "train",
-          "bus"
-        ],
         "correctAnswer": "train",
         "explanation": "'trein' means train in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-047-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bus' mean in English?",
-        "options": [
-          "bus",
-          "car",
-          "train",
-          "bicycle"
-        ],
         "correctAnswer": "bus",
         "explanation": "'bus' means bus in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-047-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'fiets' mean in English?",
-        "options": [
-          "bicycle",
-          "car",
-          "train",
-          "bus"
-        ],
         "correctAnswer": "bicycle",
         "explanation": "'fiets' means bicycle in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-047-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'auto' mean in English?",
-        "options": [
-          "train",
-          "bus",
-          "car",
-          "bicycle"
-        ],
         "correctAnswer": "car",
         "explanation": "'auto' means car in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-047-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'tram' mean in English?",
-        "options": [
-          "train",
-          "tram",
-          "bicycle",
-          "bus"
-        ],
         "correctAnswer": "tram",
         "explanation": "'tram' means tram in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-047-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'metro' mean in English?",
-        "options": [
-          "metro",
-          "bus",
-          "train",
-          "bicycle"
-        ],
         "correctAnswer": "metro",
         "explanation": "'metro' means metro in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-047-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'vliegtuig' mean in English?",
-        "options": [
-          "airplane",
-          "bus",
-          "train",
-          "bicycle"
-        ],
         "correctAnswer": "airplane",
         "explanation": "'vliegtuig' means airplane in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-047-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'car': 'Ik zie de/het _____ daar.' (I see the car there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'car': 'Ik zie de/het _____ daar.' (I see the car there.)",
         "correctAnswer": "auto",
         "explanation": "'auto' is the Dutch word for car. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-047-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'tram': 'Ik zie de/het _____ daar.' (I see the tram there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'tram': 'Ik zie de/het _____ daar.' (I see the tram there.)",
         "correctAnswer": "tram",
         "explanation": "'tram' is the Dutch word for tram. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-047-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'metro': 'Ik zie de/het _____ daar.' (I see the metro there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'metro': 'Ik zie de/het _____ daar.' (I see the metro there.)",
         "correctAnswer": "metro",
         "explanation": "'metro' is the Dutch word for metro. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-047-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'airplane': 'Ik zie de/het _____ daar.' (I see the airplane there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'airplane': 'Ik zie de/het _____ daar.' (I see the airplane there.)",
         "correctAnswer": "vliegtuig",
         "explanation": "'vliegtuig' is the Dutch word for airplane. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-047-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'boat': 'Ik zie de/het _____ daar.' (I see the boat there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'boat': 'Ik zie de/het _____ daar.' (I see the boat there.)",
         "correctAnswer": "boot",
         "explanation": "'boot' is the Dutch word for boat. It is an important vocabulary word at the A2 level."
       },
@@ -197,62 +155,23 @@
       },
       {
         "id": "dutch-a2-047-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The cat sleeps on the couch'",
-        "options": [
-          "op",
-          "kat",
-          "de",
-          "bank",
-          "De",
-          "slaapt"
-        ],
-        "correctAnswer": [
-          "De",
-          "kat",
-          "slaapt",
-          "op",
-          "de",
-          "bank"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The cat sleeps on the couch' — Answer: De kat slaapt op de bank",
+        "correctAnswer": "De kat slaapt op de bank",
         "explanation": "'De kat slaapt op de bank' means 'The cat sleeps on the couch'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-047-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'We have a big garden'",
-        "options": [
-          "hebben",
-          "grote",
-          "een",
-          "Wij",
-          "tuin"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "hebben",
-          "een",
-          "grote",
-          "tuin"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'We have a big garden' — Answer: Wij hebben een grote tuin",
+        "correctAnswer": "Wij hebben een grote tuin",
         "explanation": "'Wij hebben een grote tuin' means 'We have a big garden'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-047-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She buys new shoes'",
-        "options": [
-          "koopt",
-          "schoenen",
-          "Zij",
-          "nieuwe"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "koopt",
-          "nieuwe",
-          "schoenen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She buys new shoes' — Answer: Zij koopt nieuwe schoenen",
+        "correctAnswer": "Zij koopt nieuwe schoenen",
         "explanation": "'Zij koopt nieuwe schoenen' means 'She buys new shoes'. Pay attention to Dutch word order in this sentence."
       }
     ]

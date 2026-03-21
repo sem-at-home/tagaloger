@@ -16,21 +16,15 @@
         "id": "dutch-b2-052-ex-01"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Dit boek is _____ dan dat boek.' (This book is _____ than that book.) — hint: more interesting",
+        "type": "translation",
+        "prompt": "What word completes this: 'Dit boek is _____ dan dat boek.' (This book is _____ than that book.) — hint: more interesting",
         "correctAnswer": "interessanter",
         "explanation": "Comparative: 'interessant' → 'interessanter'. Dutch adds '-er' for comparatives. 'Dan' = than (comparison).",
         "id": "dutch-b2-052-ex-02"
       },
       {
-        "type": "multiple_choice",
-        "prompt": "Which sentence uses an impersonal passive?",
-        "options": [
-          "Het boek werd gelezen.",
-          "Er werd veel gedanst.",
-          "Zij werd uitgenodigd.",
-          "Het huis werd gebouwd."
-        ],
+        "type": "translation",
+        "prompt": "Type the Dutch sentence that uses an impersonal passive.",
         "correctAnswer": "Er werd veel gedanst.",
         "explanation": "'Er werd veel gedanst' = There was a lot of dancing (impersonal passive). No specific subject — 'er' is a dummy subject. Common in Dutch.",
         "id": "dutch-b2-052-ex-03"
@@ -43,45 +37,22 @@
         "id": "dutch-b2-052-ex-04"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De _____ van het onderwijs is noodzakelijk.' (The _____ of education is necessary.) — hint: improvement",
+        "type": "translation",
+        "prompt": "What word completes this: 'De _____ van het onderwijs is noodzakelijk.' (The _____ of education is necessary.) — hint: improvement",
         "correctAnswer": "verbetering",
         "explanation": "'De verbetering' = the improvement (nominalisation of 'verbeteren'). Nominal style is typical of formal Dutch.",
         "id": "dutch-b2-052-ex-05"
       },
       {
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'He had already eaten before she arrived.'",
-        "options": [
-          "Hij",
-          "had",
-          "al",
-          "gegeten",
-          "voordat",
-          "zij",
-          "aankwam"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "had",
-          "al",
-          "gegeten",
-          "voordat",
-          "zij",
-          "aankwam"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'He had already eaten before she arrived.' — Answer: Hij had al gegeten voordat zij aankwam",
+        "correctAnswer": "Hij had al gegeten voordat zij aankwam",
         "explanation": "Past perfect 'had gegeten' for the earlier event. 'Voordat' = before (subordinating). 'Aankwam' = arrived (verb at end).",
         "id": "dutch-b2-052-ex-06"
       },
       {
-        "type": "multiple_choice",
-        "prompt": "Which sentence uses a cleft construction?",
-        "options": [
-          "Jan heeft het gedaan.",
-          "Het is Jan die het heeft gedaan.",
-          "Jan deed het gisteren.",
-          "Dat heeft Jan gedaan."
-        ],
+        "type": "translation",
+        "prompt": "Type the Dutch sentence that uses a cleft construction.",
         "correctAnswer": "Het is Jan die het heeft gedaan.",
         "explanation": "'Het is Jan die het heeft gedaan' = It is Jan who did it. Cleft construction emphasises 'Jan' using 'het is...die'.",
         "id": "dutch-b2-052-ex-07"
@@ -94,21 +65,15 @@
         "id": "dutch-b2-052-ex-08"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Ik denk _____ na.' (I am thinking about it.) — hint: pronominal adverb for 'over het'",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik denk _____ na.' (I am thinking about it.) — hint: pronominal adverb for 'over het'",
         "correctAnswer": "erover",
         "explanation": "'Erover' = about it (pronominal adverb: 'er' + 'over'). Split in main clause: 'Ik denk erover na'. 'Nadenken over' = to think about.",
         "id": "dutch-b2-052-ex-09"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "Where does 'niet' go in: 'Zij is _____ tevreden over het resultaat.'?",
-        "options": [
-          "before 'tevreden'",
-          "after 'resultaat'",
-          "before 'over'",
-          "after 'is'"
-        ],
         "correctAnswer": "before 'tevreden'",
         "explanation": "'Niet' comes before adjectives: 'Zij is niet tevreden over het resultaat.' = She is not satisfied with the result.",
         "id": "dutch-b2-052-ex-10"
@@ -121,53 +86,22 @@
         "id": "dutch-b2-052-ex-11"
       },
       {
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The law that was adopted in 2020 is now in effect.'",
-        "options": [
-          "De",
-          "wet",
-          "die",
-          "in",
-          "2020",
-          "werd",
-          "aangenomen",
-          "is",
-          "nu",
-          "van",
-          "kracht"
-        ],
-        "correctAnswer": [
-          "De",
-          "wet",
-          "die",
-          "in",
-          "2020",
-          "werd",
-          "aangenomen",
-          "is",
-          "nu",
-          "van",
-          "kracht"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The law that was adopted in 2020 is now in effect.' — Answer: De wet die in 2020 werd aangenomen is nu van kracht",
+        "correctAnswer": "De wet die in 2020 werd aangenomen is nu van kracht",
         "explanation": "Relative clause: 'die in 2020 werd aangenomen'. 'Van kracht zijn' = to be in effect. Passive in relative clause.",
         "id": "dutch-b2-052-ex-12"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Hoewel het _____, gingen wij toch wandelen.' (Although it _____, we still went for a walk.) — hint: was raining",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hoewel het _____, gingen wij toch wandelen.' (Although it _____, we still went for a walk.) — hint: was raining",
         "correctAnswer": "regende",
         "explanation": "'Hoewel' = although (subordinating). 'Regende' = was raining (simple past). Verb goes to end of hoewel-clause.",
         "id": "dutch-b2-052-ex-13"
       },
       {
-        "type": "multiple_choice",
-        "prompt": "Which modal verb expresses formal obligation?",
-        "options": [
-          "kunnen",
-          "willen",
-          "dienen",
-          "mogen"
-        ],
+        "type": "translation",
+        "prompt": "What modal verb expresses formal obligation?",
         "correctAnswer": "dienen",
         "explanation": "'Dienen te' = ought to / must (formal obligation). 'Wij dienen de regels na te leven' = We ought to comply with the rules. More formal than 'moeten'.",
         "id": "dutch-b2-052-ex-14"
@@ -180,50 +114,23 @@
         "id": "dutch-b2-052-ex-15"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Er _____ veel studenten in de bibliotheek.' (There _____ many students in the library.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Er _____ veel studenten in de bibliotheek.' (There _____ many students in the library.)",
         "correctAnswer": "zijn",
         "explanation": "Existential 'er' + 'zijn' (plural): 'Er zijn veel studenten'. 'Er' introduces new information about existence.",
         "id": "dutch-b2-052-ex-16"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the past participle of 'schrijven'?",
-        "options": [
-          "geschreven",
-          "geschrijfd",
-          "schrijvend",
-          "geschrijven"
-        ],
         "correctAnswer": "geschreven",
         "explanation": "'Schrijven' → 'geschreven' (strong verb). Past participle with 'ge-' prefix and vowel change. 'Het boek is geschreven' = The book is written.",
         "id": "dutch-b2-052-ex-17"
       },
       {
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I wonder whether he will understand it.'",
-        "options": [
-          "Ik",
-          "vraag",
-          "me",
-          "af",
-          "of",
-          "hij",
-          "het",
-          "zal",
-          "begrijpen"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "vraag",
-          "me",
-          "af",
-          "of",
-          "hij",
-          "het",
-          "zal",
-          "begrijpen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I wonder whether he will understand it.' — Answer: Ik vraag me af of hij het zal begrijpen",
+        "correctAnswer": "Ik vraag me af of hij het zal begrijpen",
         "explanation": "'Zich afvragen' = to wonder (reflexive, separable). 'Of' = whether. Verb cluster 'zal begrijpen' at end of subordinate clause.",
         "id": "dutch-b2-052-ex-18"
       },
@@ -235,21 +142,15 @@
         "id": "dutch-b2-052-ex-19"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De door de regering _____ wet is controversieel.' (The law _____ by the government is controversial.) — hint: proposed",
+        "type": "translation",
+        "prompt": "What word completes this: 'De door de regering _____ wet is controversieel.' (The law _____ by the government is controversial.) — hint: proposed",
         "correctAnswer": "voorgestelde",
         "explanation": "Extended participial phrase: 'de door de regering voorgestelde wet'. 'Voorgesteld' = proposed (past participle of 'voorstellen'). Pre-nominal modification.",
         "id": "dutch-b2-052-ex-20"
       },
       {
-        "type": "multiple_choice",
-        "prompt": "Which sentence uses the subjunctive mood?",
-        "options": [
-          "Hij is ziek.",
-          "Leve de koning!",
-          "Ik ga naar huis.",
-          "Zij werkt hard."
-        ],
+        "type": "translation",
+        "prompt": "Type the Dutch sentence that uses the subjunctive mood.",
         "correctAnswer": "Leve de koning!",
         "explanation": "'Leve de koning!' (Long live the king!) uses the subjunctive of 'leven'. The subjunctive survives in fixed expressions in modern Dutch.",
         "id": "dutch-b2-052-ex-21"

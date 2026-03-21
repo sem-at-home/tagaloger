@@ -10,121 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-030-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'water' in Dutch?",
-        "options": [
-          "melk",
-          "sap",
-          "water",
-          "bier"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'water'?",
         "correctAnswer": "water",
         "explanation": "'Water' is the same word in Dutch and English though the pronunciation differs slightly."
       },
       {
         "id": "dutch-a2-030-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'fiets' in English?",
-        "options": [
-          "Car",
-          "Bicycle",
-          "Train",
-          "Bus"
-        ],
         "correctAnswer": "Bicycle",
         "explanation": "'Fiets' means bicycle. The Netherlands has more bicycles than people."
       },
       {
         "id": "dutch-a2-030-ex-03",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'good' in Dutch?",
-        "options": [
-          "slecht",
-          "goed",
-          "mooi",
-          "groot"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'good'?",
         "correctAnswer": "goed",
         "explanation": "'Goed' means good. It is used in many expressions like goedemorgen (good morning)."
       },
       {
         "id": "dutch-a2-030-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'duur' mean?",
-        "options": [
-          "Cheap",
-          "Free",
-          "Expensive",
-          "New"
-        ],
         "correctAnswer": "Expensive",
         "explanation": "'Duur' means expensive. The opposite is goedkoop (cheap)."
       },
       {
         "id": "dutch-a2-030-ex-05",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'friend' in Dutch?",
-        "options": [
-          "vriend",
-          "broer",
-          "buur",
-          "leraar"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'friend'?",
         "correctAnswer": "vriend",
         "explanation": "'Vriend' means friend (male). The female form is vriendin."
       },
       {
         "id": "dutch-a2-030-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'stad' in English?",
-        "options": [
-          "Village",
-          "Country",
-          "City",
-          "Street"
-        ],
         "correctAnswer": "City",
         "explanation": "'Stad' means city. De stad uses the common article de. Amsterdam is the largest stad."
       },
       {
         "id": "dutch-a2-030-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Ik ga naar de _____' (shop)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik ga naar de _____' (shop)",
         "correctAnswer": "winkel",
         "explanation": "The answer is 'winkel' (shop). 'Ik ga naar de winkel' means 'I go to the shop'."
       },
       {
         "id": "dutch-a2-030-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Zij leest een _____' (book)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij leest een _____' (book)",
         "correctAnswer": "boek",
         "explanation": "The answer is 'boek' (book). 'Zij leest een boek' means 'She reads a book'."
       },
       {
         "id": "dutch-a2-030-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Wij _____ in Amsterdam' (live)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij _____ in Amsterdam' (live)",
         "correctAnswer": "wonen",
         "explanation": "The answer is 'wonen' (live). 'Wij wonen in Amsterdam' means 'We live in Amsterdam'."
       },
       {
         "id": "dutch-a2-030-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Hij werkt op _____' (office)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hij werkt op _____' (office)",
         "correctAnswer": "kantoor",
         "explanation": "The answer is 'kantoor' (office). 'Hij werkt op kantoor' means 'He works at the office'."
       },
       {
         "id": "dutch-a2-030-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De kinderen spelen _____' (outside)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De kinderen spelen _____' (outside)",
         "correctAnswer": "buiten",
         "explanation": "The answer is 'buiten' (outside). 'De kinderen spelen buiten' means 'The children play outside'."
       },
       {
         "id": "dutch-a2-030-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Ik drink _____ in de ochtend' (coffee)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik drink _____ in de ochtend' (coffee)",
         "correctAnswer": "koffie",
         "explanation": "The answer is 'koffie' (coffee). 'Ik drink koffie in de ochtend' means 'I drink coffee in the morning'."
       },
@@ -158,82 +122,30 @@
       },
       {
         "id": "dutch-a2-030-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'The weather is nice today'",
-        "options": [
-          "is",
-          "Het",
-          "mooi",
-          "weer",
-          "vandaag"
-        ],
-        "correctAnswer": [
-          "Het",
-          "weer",
-          "is",
-          "mooi",
-          "vandaag"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'The weather is nice today' — Answer: Het weer is mooi vandaag",
+        "correctAnswer": "Het weer is mooi vandaag",
         "explanation": "'Het weer is mooi vandaag' means 'The weather is nice today'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-030-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'I have two cats'",
-        "options": [
-          "katten",
-          "heb",
-          "twee",
-          "Ik"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "heb",
-          "twee",
-          "katten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'I have two cats' — Answer: Ik heb twee katten",
+        "correctAnswer": "Ik heb twee katten",
         "explanation": "'Ik heb twee katten' means 'I have two cats'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-030-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'The train departs at three o'clock'",
-        "options": [
-          "vertrekt",
-          "uur",
-          "De",
-          "drie",
-          "om",
-          "trein"
-        ],
-        "correctAnswer": [
-          "De",
-          "trein",
-          "vertrekt",
-          "om",
-          "drie",
-          "uur"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'The train departs at three o'clock' — Answer: De trein vertrekt om drie uur",
+        "correctAnswer": "De trein vertrekt om drie uur",
         "explanation": "'De trein vertrekt om drie uur' means 'The train departs at three o'clock'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-030-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'My brother studies in Leiden'",
-        "options": [
-          "broer",
-          "Mijn",
-          "in",
-          "studeert",
-          "Leiden"
-        ],
-        "correctAnswer": [
-          "Mijn",
-          "broer",
-          "studeert",
-          "in",
-          "Leiden"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'My brother studies in Leiden' — Answer: Mijn broer studeert in Leiden",
+        "correctAnswer": "Mijn broer studeert in Leiden",
         "explanation": "'Mijn broer studeert in Leiden' means 'My brother studies in Leiden'. This is a common conversational pattern in Dutch."
       }
     ]

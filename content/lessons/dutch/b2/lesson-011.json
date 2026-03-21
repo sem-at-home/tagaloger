@@ -38,14 +38,8 @@
     ],
     "exercises": [
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de hypothese' mean?",
-        "options": [
-          "the theory",
-          "the hypothesis",
-          "the conclusion",
-          "the experiment"
-        ],
         "correctAnswer": "the hypothesis",
         "explanation": "'De hypothese' = hypothesis — a proposed explanation to be tested through research and experimentation.",
         "id": "dutch-b2-011-ex-01"
@@ -58,43 +52,22 @@
         "id": "dutch-b2-011-ex-02"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De _____ van het onderzoek bevestigde de hypothese.' (The _____ of the research confirmed the hypothesis.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De _____ van het onderzoek bevestigde de hypothese.' (The _____ of the research confirmed the hypothesis.)",
         "correctAnswer": "uitkomst",
         "explanation": "'De uitkomst' = the outcome/result. 'Bevestigen' = to confirm. A standard academic reporting phrase.",
         "id": "dutch-b2-011-ex-03"
       },
       {
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The methodology must be clearly described.'",
-        "options": [
-          "De",
-          "methodologie",
-          "moet",
-          "duidelijk",
-          "worden",
-          "beschreven"
-        ],
-        "correctAnswer": [
-          "De",
-          "methodologie",
-          "moet",
-          "duidelijk",
-          "worden",
-          "beschreven"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The methodology must be clearly described.' — Answer: De methodologie moet duidelijk worden beschreven",
+        "correctAnswer": "De methodologie moet duidelijk worden beschreven",
         "explanation": "'Duidelijk beschreven worden' = to be clearly described. Passive construction with modal verb 'moet'.",
         "id": "dutch-b2-011-ex-04"
       },
       {
-        "type": "multiple_choice",
-        "prompt": "Which word means 'peer review' in Dutch?",
-        "options": [
-          "collegiale toetsing",
-          "persoonlijke mening",
-          "openbaar debat",
-          "zelfonderzoek"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'peer review'?",
         "correctAnswer": "collegiale toetsing",
         "explanation": "'Collegiale toetsing' = peer review. 'Collegiaal' = collegial, 'toetsing' = assessment/review.",
         "id": "dutch-b2-011-ex-05"
@@ -107,46 +80,23 @@
         "id": "dutch-b2-011-ex-06"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Het _____ werd gepubliceerd in een wetenschappelijk tijdschrift.' (The _____ was published in a scientific journal.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Het _____ werd gepubliceerd in een wetenschappelijk tijdschrift.' (The _____ was published in a scientific journal.)",
         "correctAnswer": "artikel",
         "explanation": "'Het artikel' = the article. 'Wetenschappelijk tijdschrift' = scientific journal. 'Publiceren' = to publish.",
         "id": "dutch-b2-011-ex-07"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de steekproef' mean in research?",
-        "options": [
-          "the test run",
-          "the sample",
-          "the questionnaire",
-          "the hypothesis"
-        ],
         "correctAnswer": "the sample",
         "explanation": "'De steekproef' = the sample — a subset of a population selected for study in research methodology.",
         "id": "dutch-b2-011-ex-08"
       },
       {
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'Further research is needed on this topic.'",
-        "options": [
-          "Verder",
-          "onderzoek",
-          "naar",
-          "dit",
-          "onderwerp",
-          "is",
-          "noodzakelijk"
-        ],
-        "correctAnswer": [
-          "Verder",
-          "onderzoek",
-          "naar",
-          "dit",
-          "onderwerp",
-          "is",
-          "noodzakelijk"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'Further research is needed on this topic.' — Answer: Verder onderzoek naar dit onderwerp is noodzakelijk",
+        "correctAnswer": "Verder onderzoek naar dit onderwerp is noodzakelijk",
         "explanation": "'Verder onderzoek' = further research. 'Noodzakelijk' = necessary. A standard academic conclusion phrase.",
         "id": "dutch-b2-011-ex-09"
       },
@@ -158,14 +108,8 @@
         "id": "dutch-b2-011-ex-10"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de rechtspraak' mean?",
-        "options": [
-          "the right to speak",
-          "the administration of justice",
-          "the legal advice",
-          "the court building"
-        ],
         "correctAnswer": "the administration of justice",
         "explanation": "'De rechtspraak' = the administration of justice / jurisprudence. 'Recht' = law, 'spraak' = speech.",
         "id": "dutch-b2-011-ex-11"
@@ -178,60 +122,29 @@
         "id": "dutch-b2-011-ex-12"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De _____ heeft het vonnis uitgesproken.' (The _____ pronounced the verdict.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De _____ heeft het vonnis uitgesproken.' (The _____ pronounced the verdict.)",
         "correctAnswer": "rechter",
         "explanation": "'De rechter' = the judge. 'Het vonnis' = the verdict. 'Uitspreken' = to pronounce (separable verb).",
         "id": "dutch-b2-011-ex-13"
       },
       {
-        "type": "multiple_choice",
-        "prompt": "Which word means 'legislation' in Dutch?",
-        "options": [
-          "de wetgeving",
-          "de rechtbank",
-          "het vonnis",
-          "de advocaat"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'legislation'?",
         "correctAnswer": "de wetgeving",
         "explanation": "'De wetgeving' = legislation. 'Wet' = law, 'geving' = giving. It refers to the body of laws enacted by parliament.",
         "id": "dutch-b2-011-ex-14"
       },
       {
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'Every citizen has the right to a fair trial.'",
-        "options": [
-          "Iedere",
-          "burger",
-          "heeft",
-          "recht",
-          "op",
-          "een",
-          "eerlijk",
-          "proces"
-        ],
-        "correctAnswer": [
-          "Iedere",
-          "burger",
-          "heeft",
-          "recht",
-          "op",
-          "een",
-          "eerlijk",
-          "proces"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'Every citizen has the right to a fair trial.' — Answer: Iedere burger heeft recht op een eerlijk proces",
+        "correctAnswer": "Iedere burger heeft recht op een eerlijk proces",
         "explanation": "'Recht op' = right to. 'Een eerlijk proces' = a fair trial. A fundamental legal principle.",
         "id": "dutch-b2-011-ex-15"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de duurzaamheid' mean?",
-        "options": [
-          "durability",
-          "sustainability",
-          "endurance",
-          "permanence"
-        ],
         "correctAnswer": "sustainability",
         "explanation": "'De duurzaamheid' = sustainability. 'Duurzaam' = sustainable/lasting. Central to Dutch environmental policy.",
         "id": "dutch-b2-011-ex-16"
@@ -244,46 +157,23 @@
         "id": "dutch-b2-011-ex-17"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De _____ van broeikasgassen moet drastisch worden verminderd.' (The _____ of greenhouse gases must be drastically reduced.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De _____ van broeikasgassen moet drastisch worden verminderd.' (The _____ of greenhouse gases must be drastically reduced.)",
         "correctAnswer": "uitstoot",
         "explanation": "'De uitstoot' = the emission. 'Broeikasgassen' = greenhouse gases. 'Verminderen' = to reduce.",
         "id": "dutch-b2-011-ex-18"
       },
       {
-        "type": "multiple_choice",
-        "prompt": "Which word means 'renewable energy'?",
-        "options": [
-          "hernieuwbare energie",
-          "kernenergie",
-          "fossiele brandstof",
-          "windkracht"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'renewable energy'?",
         "correctAnswer": "hernieuwbare energie",
         "explanation": "'Hernieuwbare energie' = renewable energy. 'Hernieuwbaar' = renewable. Includes solar, wind, and hydropower.",
         "id": "dutch-b2-011-ex-19"
       },
       {
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The Netherlands must transition to a circular economy.'",
-        "options": [
-          "Nederland",
-          "moet",
-          "overgaan",
-          "naar",
-          "een",
-          "circulaire",
-          "economie"
-        ],
-        "correctAnswer": [
-          "Nederland",
-          "moet",
-          "overgaan",
-          "naar",
-          "een",
-          "circulaire",
-          "economie"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The Netherlands must transition to a circular economy.' — Answer: Nederland moet overgaan naar een circulaire economie",
+        "correctAnswer": "Nederland moet overgaan naar een circulaire economie",
         "explanation": "'Overgaan naar' = to transition to. 'Circulaire economie' = circular economy. A key Dutch policy goal.",
         "id": "dutch-b2-011-ex-20"
       },

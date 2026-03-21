@@ -10,121 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-074-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mooi' mean?",
-        "options": [
-          "Ugly",
-          "Small",
-          "Beautiful",
-          "Fast"
-        ],
         "correctAnswer": "Beautiful",
         "explanation": "'Mooi' means beautiful or nice. It is commonly used to describe weather, people, and objects."
       },
       {
         "id": "dutch-a2-074-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'water' in Dutch?",
-        "options": [
-          "melk",
-          "sap",
-          "water",
-          "bier"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'water'?",
         "correctAnswer": "water",
         "explanation": "'Water' is the same word in Dutch and English though the pronunciation differs slightly."
       },
       {
         "id": "dutch-a2-074-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'fiets' in English?",
-        "options": [
-          "Car",
-          "Bicycle",
-          "Train",
-          "Bus"
-        ],
         "correctAnswer": "Bicycle",
         "explanation": "'Fiets' means bicycle. The Netherlands has more bicycles than people."
       },
       {
         "id": "dutch-a2-074-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'good' in Dutch?",
-        "options": [
-          "slecht",
-          "goed",
-          "mooi",
-          "groot"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'good'?",
         "correctAnswer": "goed",
         "explanation": "'Goed' means good. It is used in many expressions like goedemorgen (good morning)."
       },
       {
         "id": "dutch-a2-074-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'duur' mean?",
-        "options": [
-          "Cheap",
-          "Free",
-          "Expensive",
-          "New"
-        ],
         "correctAnswer": "Expensive",
         "explanation": "'Duur' means expensive. The opposite is goedkoop (cheap)."
       },
       {
         "id": "dutch-a2-074-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'friend' in Dutch?",
-        "options": [
-          "vriend",
-          "broer",
-          "buur",
-          "leraar"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'friend'?",
         "correctAnswer": "vriend",
         "explanation": "'Vriend' means friend (male). The female form is vriendin."
       },
       {
         "id": "dutch-a2-074-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Wij eten samen in een _____' (restaurant)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij eten samen in een _____' (restaurant)",
         "correctAnswer": "restaurant",
         "explanation": "The answer is 'restaurant' (restaurant). 'Wij eten samen in een restaurant' means 'We eat together in a restaurant'."
       },
       {
         "id": "dutch-a2-074-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Zij spreekt drie _____' (languages)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij spreekt drie _____' (languages)",
         "correctAnswer": "talen",
         "explanation": "The answer is 'talen' (languages). 'Zij spreekt drie talen' means 'She speaks three languages'."
       },
       {
         "id": "dutch-a2-074-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De _____ zijn heel mooi' (flowers)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De _____ zijn heel mooi' (flowers)",
         "correctAnswer": "bloemen",
         "explanation": "The answer is 'bloemen' (flowers). 'De bloemen zijn heel mooi' means 'The flowers are very beautiful'."
       },
       {
         "id": "dutch-a2-074-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Ik ga morgen naar de _____' (market)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik ga morgen naar de _____' (market)",
         "correctAnswer": "markt",
         "explanation": "The answer is 'markt' (market). 'Ik ga morgen naar de markt' means 'I go to the market tomorrow'."
       },
       {
         "id": "dutch-a2-074-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Hij _____ elke zaterdag' (swims)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hij _____ elke zaterdag' (swims)",
         "correctAnswer": "zwemt",
         "explanation": "The answer is 'zwemt' (swims). 'Hij zwemt elke zaterdag' means 'He swims every Saturday'."
       },
       {
         "id": "dutch-a2-074-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De kat _____ op de bank' (sleeps)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De kat _____ op de bank' (sleeps)",
         "correctAnswer": "slaapt",
         "explanation": "The answer is 'slaapt' (sleeps). 'De kat slaapt op de bank' means 'The cat sleeps on the couch'."
       },
@@ -158,76 +122,30 @@
       },
       {
         "id": "dutch-a2-074-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'She cooks dinner'",
-        "options": [
-          "Zij",
-          "avondeten",
-          "het",
-          "kookt"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "kookt",
-          "het",
-          "avondeten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'She cooks dinner' — Answer: Zij kookt het avondeten",
+        "correctAnswer": "Zij kookt het avondeten",
         "explanation": "'Zij kookt het avondeten' means 'She cooks dinner'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-074-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'We cycle to school'",
-        "options": [
-          "fietsen",
-          "Wij",
-          "naar",
-          "school"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "fietsen",
-          "naar",
-          "school"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'We cycle to school' — Answer: Wij fietsen naar school",
+        "correctAnswer": "Wij fietsen naar school",
         "explanation": "'Wij fietsen naar school' means 'We cycle to school'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-074-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'The weather is nice today'",
-        "options": [
-          "Het",
-          "vandaag",
-          "weer",
-          "is",
-          "mooi"
-        ],
-        "correctAnswer": [
-          "Het",
-          "weer",
-          "is",
-          "mooi",
-          "vandaag"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'The weather is nice today' — Answer: Het weer is mooi vandaag",
+        "correctAnswer": "Het weer is mooi vandaag",
         "explanation": "'Het weer is mooi vandaag' means 'The weather is nice today'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-074-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'I have two cats'",
-        "options": [
-          "heb",
-          "katten",
-          "Ik",
-          "twee"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "heb",
-          "twee",
-          "katten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'I have two cats' — Answer: Ik heb twee katten",
+        "correctAnswer": "Ik heb twee katten",
         "explanation": "'Ik heb twee katten' means 'I have two cats'. This is a common conversational pattern in Dutch."
       }
     ]

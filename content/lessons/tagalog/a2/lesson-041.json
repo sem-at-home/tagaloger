@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-041-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Sabado' mean in English?",
         "explanation": "'Sabado' means Saturday. from Spanish sabado.",
-        "options": [
-          "mall",
-          "to rest",
-          "Saturday",
-          "Sunday"
-        ],
         "correctAnswer": "Saturday"
       },
       {
         "id": "a2-041-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'Sunday': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'Sunday': 'Ang _____ ay importante.'",
         "explanation": "'Linggo' means Sunday in Tagalog. also means week.",
         "correctAnswer": "Linggo"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-041-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'to rest'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'to rest'.' — Answer: magpahinga ay ito",
         "explanation": "The correct arrangement means 'to rest' in Tagalog. weekend is for resting.",
-        "options": [
-          "magpahinga",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "magpahinga",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "magpahinga ay ito"
       },
       {
         "id": "a2-041-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bakasyon' mean in English?",
         "explanation": "'bakasyon' means vacation. from Spanish vacacion.",
-        "options": [
-          "vacation",
-          "movie",
-          "cinema",
-          "gym"
-        ],
         "correctAnswer": "vacation"
       },
       {
         "id": "a2-041-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'gym': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'gym': 'Ang _____ ay importante.'",
         "explanation": "'gym' means gym in Tagalog. exercise on weekends.",
         "correctAnswer": "gym"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-041-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'cinema'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'cinema'.' — Answer: sinehan ay ito",
         "explanation": "The correct arrangement means 'cinema' in Tagalog. movie theater.",
-        "options": [
-          "sinehan",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "sinehan",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "sinehan ay ito"
       },
       {
         "id": "a2-041-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'plano' mean in English?",
         "explanation": "'plano' means plan. from Spanish plan.",
-        "options": [
-          "plan",
-          "jogging",
-          "going out",
-          "plans (casual)"
-        ],
         "correctAnswer": "plan"
       },
       {
         "id": "a2-041-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'plans (casual)': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'plans (casual)': 'Ang _____ ay importante.'",
         "explanation": "'lakad' means plans (casual) in Tagalog. may lakad ako means I have plans.",
         "correctAnswer": "lakad"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-041-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'jogging'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'jogging'.' — Answer: jogging ay ito",
         "explanation": "The correct arrangement means 'jogging' in Tagalog. exercise in the park.",
-        "options": [
-          "ito",
-          "ay",
-          "jogging"
-        ],
-        "correctAnswer": [
-          "jogging",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "jogging ay ito"
       },
       {
         "id": "a2-041-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'luto' mean in English?",
         "explanation": "'luto' means cook. magluto para sa pamilya.",
-        "options": [
-          "work/class",
-          "to sleep",
-          "cook",
-          "beach"
-        ],
         "correctAnswer": "cook"
       },
       {
         "id": "a2-041-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'beach': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'beach': 'Ang _____ ay importante.'",
         "explanation": "'beach' means beach in Tagalog. weekend beach trip.",
         "correctAnswer": "beach"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-041-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'to sleep'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'to sleep'.' — Answer: matulog ay ito",
         "explanation": "The correct arrangement means 'to sleep' in Tagalog. sleep in on weekends.",
-        "options": [
-          "matulog",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "matulog",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "matulog ay ito"
       },
       {
         "id": "a2-041-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bibisita' mean in English?",
         "explanation": "'bibisita' means will visit. visit family on weekends.",
-        "options": [
-          "will visit",
-          "swimming",
-          "relax",
-          "eat out"
-        ],
         "correctAnswer": "will visit"
       },
       {
         "id": "a2-041-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'eat out': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'eat out': 'Ang _____ ay importante.'",
         "explanation": "'kumain sa labas' means eat out in Tagalog. dining out on weekends.",
         "correctAnswer": "kumain sa labas"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-041-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'relax'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'relax'.' — Answer: relax ay ito",
         "explanation": "The correct arrangement means 'relax' in Tagalog. weekend relaxation.",
-        "options": [
-          "relax",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "relax",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "relax ay ito"
       }
     ]
   }

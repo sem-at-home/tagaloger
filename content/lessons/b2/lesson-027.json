@@ -55,101 +55,71 @@
     "exercises": [
       {
         "id": "b2-027-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'teknolohiya' mean in formal Tagalog?",
-        "options": [
-          "Innovation",
-          "Technology",
-          "Communication",
-          "Information"
-        ],
         "correctAnswer": "Technology",
         "explanation": "'teknolohiya' — Technology or the application of scientific knowledge for practical purposes in industry and daily life"
       },
       {
         "id": "b2-027-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'impormasyon' mean in formal Tagalog?",
-        "options": [
-          "Communication",
-          "Technology",
-          "Information",
-          "Innovation"
-        ],
         "correctAnswer": "Information",
         "explanation": "'impormasyon' — Information or data that is processed and organized to provide meaning and context for decision-making"
       },
       {
         "id": "b2-027-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'komunikasyon' mean in formal Tagalog?",
-        "options": [
-          "Technology",
-          "Innovation",
-          "Information",
-          "Communication"
-        ],
         "correctAnswer": "Communication",
         "explanation": "'komunikasyon' — Communication or the exchange of information between individuals through various channels and media"
       },
       {
         "id": "b2-027-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'inobasyon' mean in formal Tagalog?",
-        "options": [
-          "Innovation",
-          "Technology",
-          "Communication",
-          "Information"
-        ],
         "correctAnswer": "Innovation",
         "explanation": "'inobasyon' — Innovation or the introduction of new ideas, methods, or products that improve existing systems"
       },
       {
         "id": "b2-027-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'artificial intelligence' mean in formal Tagalog?",
-        "options": [
-          "Artipisyal na katalinuhan",
-          "Technology",
-          "Information",
-          "Communication"
-        ],
         "correctAnswer": "Artipisyal na katalinuhan",
         "explanation": "'artificial intelligence' — Artipisyal na katalinuhan; the simulation of human intelligence by computer systems and machines"
       },
       {
         "id": "b2-027-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay nagbabago ng paraan ng ating pamumuhay at pagtatrabaho.' (Technology is changing the way we live and work.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay nagbabago ng paraan ng ating pamumuhay at pagtatrabaho.' (Technology is changing the way we live and work.)",
         "correctAnswer": "teknolohiya",
         "explanation": "'teknolohiya' — Technology or the application of scientific knowledge for practical purposes in . The complete sentence is: 'Ang teknolohiya ay nagbabago ng paraan ng ating pamumuhay at pagtatrabaho.'"
       },
       {
         "id": "b2-027-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay madaling makuha sa pamamagitan ng internet.' (Information is easily accessible through the internet.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay madaling makuha sa pamamagitan ng internet.' (Information is easily accessible through the internet.)",
         "correctAnswer": "impormasyon",
         "explanation": "'impormasyon' — Information or data that is processed and organized to provide meaning and conte. The complete sentence is: 'Ang impormasyon ay madaling makuha sa pamamagitan ng internet.'"
       },
       {
         "id": "b2-027-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang inobasyon sa agrikultura ay nakatutulong sa mga magsasaka.' (Innovation in agriculture helps farmers.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang inobasyon sa agrikultura ay nakatutulong sa mga magsasaka.' (Innovation in agriculture helps farmers.)",
         "correctAnswer": "komunikasyon",
         "explanation": "'komunikasyon' — Communication or the exchange of information between individuals through various. The complete sentence is: 'Ang inobasyon sa agrikultura ay nakatutulong sa mga magsasaka.'"
       },
       {
         "id": "b2-027-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang komunikasyon sa pagitan ng mga bansa ay naging mas mabilis.' (Communication between countries has become faster.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang komunikasyon sa pagitan ng mga bansa ay naging mas mabilis.' (Communication between countries has become faster.)",
         "correctAnswer": "inobasyon",
         "explanation": "'inobasyon' — Innovation or the introduction of new ideas, methods, or products that improve e. The complete sentence is: 'Ang komunikasyon sa pagitan ng mga bansa ay naging mas mabilis.'"
       },
       {
         "id": "b2-027-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang artipisyal na katalinuhan ay ginagamit sa iba't ibang larangan.' (Artificial intelligence is used in various fields.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang artipisyal na katalinuhan ay ginagamit sa iba't ibang larangan.' (Artificial intelligence is used in various fields.)",
         "correctAnswer": "artificial intelligence",
         "explanation": "'artificial intelligence' — Artipisyal na katalinuhan; the simulation of human intelligence by computer syst. The complete sentence is: 'Ang artipisyal na katalinuhan ay ginagamit sa iba't ibang larangan.'"
       },
@@ -190,177 +160,50 @@
       },
       {
         "id": "b2-027-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Technology is changing the way we live and work.'",
-        "options": [
-          "pagtatrabaho",
-          "ating",
-          "at",
-          "paraan",
-          "nagbabago",
-          "ay",
-          "teknolohiya",
-          "pamumuhay",
-          "ng",
-          "Ang",
-          "ng"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "teknolohiya",
-          "ay",
-          "nagbabago",
-          "ng",
-          "paraan",
-          "ng",
-          "ating",
-          "pamumuhay",
-          "at",
-          "pagtatrabaho"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Technology is changing the way we live and work.' — Answer: Ang teknolohiya ay nagbabago ng paraan ng ating pamumuhay at pagtatrabaho",
+        "correctAnswer": "Ang teknolohiya ay nagbabago ng paraan ng ating pamumuhay at pagtatrabaho",
         "explanation": "The correct sentence is: 'Ang teknolohiya ay nagbabago ng paraan ng ating pamumuhay at pagtatrabaho.' — Technology is changing the way we live and work.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-027-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Information is easily accessible through the internet.'",
-        "options": [
-          "sa",
-          "ay",
-          "internet",
-          "Ang",
-          "madaling",
-          "makuha",
-          "impormasyon",
-          "ng",
-          "pamamagitan"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "impormasyon",
-          "ay",
-          "madaling",
-          "makuha",
-          "sa",
-          "pamamagitan",
-          "ng",
-          "internet"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Information is easily accessible through the internet.' — Answer: Ang impormasyon ay madaling makuha sa pamamagitan ng internet",
+        "correctAnswer": "Ang impormasyon ay madaling makuha sa pamamagitan ng internet",
         "explanation": "The correct sentence is: 'Ang impormasyon ay madaling makuha sa pamamagitan ng internet.' — Information is easily accessible through the internet.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-027-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Innovation in agriculture helps farmers.'",
-        "options": [
-          "magsasaka",
-          "sa",
-          "sa",
-          "Ang",
-          "agrikultura",
-          "inobasyon",
-          "mga",
-          "ay",
-          "nakatutulong"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "inobasyon",
-          "sa",
-          "agrikultura",
-          "ay",
-          "nakatutulong",
-          "sa",
-          "mga",
-          "magsasaka"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Innovation in agriculture helps farmers.' — Answer: Ang inobasyon sa agrikultura ay nakatutulong sa mga magsasaka",
+        "correctAnswer": "Ang inobasyon sa agrikultura ay nakatutulong sa mga magsasaka",
         "explanation": "The correct sentence is: 'Ang inobasyon sa agrikultura ay nakatutulong sa mga magsasaka.' — Innovation in agriculture helps farmers.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-027-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Communication between countries has become faster.'",
-        "options": [
-          "Ang",
-          "ng",
-          "mabilis",
-          "ay",
-          "sa",
-          "naging",
-          "bansa",
-          "komunikasyon",
-          "pagitan",
-          "mga",
-          "mas"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "komunikasyon",
-          "sa",
-          "pagitan",
-          "ng",
-          "mga",
-          "bansa",
-          "ay",
-          "naging",
-          "mas",
-          "mabilis"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Communication between countries has become faster.' — Answer: Ang komunikasyon sa pagitan ng mga bansa ay naging mas mabilis",
+        "correctAnswer": "Ang komunikasyon sa pagitan ng mga bansa ay naging mas mabilis",
         "explanation": "The correct sentence is: 'Ang komunikasyon sa pagitan ng mga bansa ay naging mas mabilis.' — Communication between countries has become faster.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-027-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Artificial intelligence is used in various fields.'",
-        "options": [
-          "sa",
-          "larangan",
-          "iba't",
-          "artipisyal",
-          "ay",
-          "katalinuhan",
-          "Ang",
-          "ginagamit",
-          "ibang",
-          "na"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "artipisyal",
-          "na",
-          "katalinuhan",
-          "ay",
-          "ginagamit",
-          "sa",
-          "iba't",
-          "ibang",
-          "larangan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Artificial intelligence is used in various fields.' — Answer: Ang artipisyal na katalinuhan ay ginagamit sa iba't ibang larangan",
+        "correctAnswer": "Ang artipisyal na katalinuhan ay ginagamit sa iba't ibang larangan",
         "explanation": "The correct sentence is: 'Ang artipisyal na katalinuhan ay ginagamit sa iba't ibang larangan.' — Artificial intelligence is used in various fields.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-027-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'komunikasyon'?",
-        "options": [
-          "pakikipag-usap",
-          "inobasyon",
-          "impormasyon",
-          "teknolohiya"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'komunikasyon'?",
         "correctAnswer": "pakikipag-usap",
         "explanation": "'pakikipag-usap' is related to 'komunikasyon'. Communication or the exchange of information between individ. Related words include: pakikipag-usap, talastasan."
       },
       {
         "id": "b2-027-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'inobasyon'?",
-        "options": [
-          "impormasyon",
-          "teknolohiya",
-          "komunikasyon",
-          "pagbabago"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'inobasyon'?",
         "correctAnswer": "pagbabago",
         "explanation": "'pagbabago' is related to 'inobasyon'. Innovation or the introduction of new ideas, methods, or pro. Related words include: pagbabago, pag-unlad, imbensyon."
       }

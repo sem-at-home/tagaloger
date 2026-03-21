@@ -10,127 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-017-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mooi' mean?",
-        "options": [
-          "Ugly",
-          "Small",
-          "Beautiful",
-          "Fast"
-        ],
         "correctAnswer": "Beautiful",
         "explanation": "'Mooi' means beautiful or nice. It is commonly used to describe weather, people, and objects."
       },
       {
         "id": "dutch-a2-017-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'water' in Dutch?",
-        "options": [
-          "melk",
-          "sap",
-          "water",
-          "bier"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'water'?",
         "correctAnswer": "water",
         "explanation": "'Water' is the same word in Dutch and English though the pronunciation differs slightly."
       },
       {
         "id": "dutch-a2-017-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'fiets' in English?",
-        "options": [
-          "Car",
-          "Bicycle",
-          "Train",
-          "Bus"
-        ],
         "correctAnswer": "Bicycle",
         "explanation": "'Fiets' means bicycle. The Netherlands has more bicycles than people."
       },
       {
         "id": "dutch-a2-017-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'good' in Dutch?",
-        "options": [
-          "slecht",
-          "goed",
-          "mooi",
-          "groot"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'good'?",
         "correctAnswer": "goed",
         "explanation": "'Goed' means good. It is used in many expressions like goedemorgen (good morning)."
       },
       {
         "id": "dutch-a2-017-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'duur' mean?",
-        "options": [
-          "Cheap",
-          "Free",
-          "Expensive",
-          "New"
-        ],
         "correctAnswer": "Expensive",
         "explanation": "'Duur' means expensive. The opposite is goedkoop (cheap)."
       },
       {
         "id": "dutch-a2-017-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'friend' in Dutch?",
-        "options": [
-          "vriend",
-          "broer",
-          "buur",
-          "leraar"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'friend'?",
         "correctAnswer": "vriend",
         "explanation": "'Vriend' means friend (male). The female form is vriendin."
       },
       {
         "id": "dutch-a2-017-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'stad' in English?",
-        "options": [
-          "Village",
-          "Country",
-          "City",
-          "Street"
-        ],
         "correctAnswer": "City",
         "explanation": "'Stad' means city. De stad uses the common article de. Amsterdam is the largest stad."
       },
       {
         "id": "dutch-a2-017-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Het _____ is open vandaag' (museum)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Het _____ is open vandaag' (museum)",
         "correctAnswer": "museum",
         "explanation": "'museum' means museum. The full sentence 'Het museum is open vandaag' means 'The museum is open today'."
       },
       {
         "id": "dutch-a2-017-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Ik leer _____ op school' (Dutch)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik leer _____ op school' (Dutch)",
         "correctAnswer": "Nederlands",
         "explanation": "'Nederlands' means Dutch. The full sentence 'Ik leer Nederlands op school' means 'I learn Dutch at school'."
       },
       {
         "id": "dutch-a2-017-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'De bus komt over vijf _____' (minutes)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De bus komt over vijf _____' (minutes)",
         "correctAnswer": "minuten",
         "explanation": "'minuten' means minutes. The full sentence 'De bus komt over vijf minuten' means 'The bus comes in five minutes'."
       },
       {
         "id": "dutch-a2-017-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Hij speelt _____ in een band' (guitar)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hij speelt _____ in een band' (guitar)",
         "correctAnswer": "gitaar",
         "explanation": "'gitaar' means guitar. The full sentence 'Hij speelt gitaar in een band' means 'He plays guitar in a band'."
       },
       {
         "id": "dutch-a2-017-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Wij gaan naar het _____' (beach)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij gaan naar het _____' (beach)",
         "correctAnswer": "strand",
         "explanation": "'strand' means beach. The full sentence 'Wij gaan naar het strand' means 'We go to the beach'."
       },
@@ -171,66 +129,23 @@
       },
       {
         "id": "dutch-a2-017-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I pay with my debit card'",
-        "options": [
-          "Ik",
-          "mijn",
-          "pinpas",
-          "met",
-          "betaal"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "betaal",
-          "met",
-          "mijn",
-          "pinpas"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I pay with my debit card' — Answer: Ik betaal met mijn pinpas",
+        "correctAnswer": "Ik betaal met mijn pinpas",
         "explanation": "'Ik betaal met mijn pinpas' means 'I pay with my debit card'. Remember the Dutch V2 word order rule."
       },
       {
         "id": "dutch-a2-017-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The child plays in the park'",
-        "options": [
-          "het",
-          "in",
-          "kind",
-          "speelt",
-          "Het",
-          "park"
-        ],
-        "correctAnswer": [
-          "Het",
-          "kind",
-          "speelt",
-          "in",
-          "het",
-          "park"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The child plays in the park' — Answer: Het kind speelt in het park",
+        "correctAnswer": "Het kind speelt in het park",
         "explanation": "'Het kind speelt in het park' means 'The child plays in the park'. Remember the Dutch V2 word order rule."
       },
       {
         "id": "dutch-a2-017-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We drink tea after eating'",
-        "options": [
-          "drinken",
-          "Wij",
-          "eten",
-          "na",
-          "het",
-          "thee"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "drinken",
-          "thee",
-          "na",
-          "het",
-          "eten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We drink tea after eating' — Answer: Wij drinken thee na het eten",
+        "correctAnswer": "Wij drinken thee na het eten",
         "explanation": "'Wij drinken thee na het eten' means 'We drink tea after eating'. Remember the Dutch V2 word order rule."
       }
     ]

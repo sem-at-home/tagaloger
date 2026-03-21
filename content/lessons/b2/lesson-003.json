@@ -10,51 +10,197 @@
       {
         "word": "salawikain",
         "note": "A Filipino proverb or saying that conveys wisdom or moral lessons, often passed down through generations. Equivalent to 'proverb' in English.",
-        "relatedWords": ["kasabihan", "idyoma", "sawikain"]
+        "relatedWords": [
+          "kasabihan",
+          "idyoma",
+          "sawikain"
+        ]
       },
       {
         "word": "idyoma",
         "note": "An idiomatic expression whose meaning differs from the literal meaning of its words. Filipino idioms often use body parts or nature imagery.",
-        "relatedWords": ["salawikain", "parirala", "ekspresyon"]
+        "relatedWords": [
+          "salawikain",
+          "parirala",
+          "ekspresyon"
+        ]
       },
       {
         "word": "pagsisisi",
         "note": "Regret or remorse; the act of regretting. From the root 'sisisi' (to blame oneself). Used in the proverb 'Nasa huli ang pagsisisi' meaning regret comes too late.",
-        "relatedWords": ["huli", "pagkakamali", "kamalian"]
+        "relatedWords": [
+          "huli",
+          "pagkakamali",
+          "kamalian"
+        ]
       },
       {
         "word": "pinanggalingan",
         "note": "Where one came from; one's origins or roots. From 'galing' (to come from). Used in the famous proverb about remembering one's origins and heritage.",
-        "relatedWords": ["pinagmulan", "ugat", "simula"]
+        "relatedWords": [
+          "pinagmulan",
+          "ugat",
+          "simula"
+        ]
       },
       {
         "word": "kamay",
         "note": "Hand. Used in many Filipino idioms such as 'magbigay ng kamay' meaning to lend a hand or help someone, and 'mahaba ang kamay' meaning light-fingered.",
-        "relatedWords": ["tulong", "bigay", "hawak"]
+        "relatedWords": [
+          "tulong",
+          "bigay",
+          "hawak"
+        ]
       }
     ],
     "exercises": [
-      {"id":"b2-003-ex-01","type":"multiple_choice","prompt":"What does the expression 'Nasa huli ang pagsisisi' mean?","options":["Regret comes at the end (it's too late to regret)","The last person always regrets","Regret is a good teacher","Never regret your decisions"],"correctAnswer":"Regret comes at the end (it's too late to regret)","explanation":"'Nasa huli ang pagsisisi' literally means 'Regret is at the end.' It is equivalent to 'It's too late to cry over spilled milk.' 'Huli' means last/end, 'pagsisisi' means regret."},
-      {"id":"b2-003-ex-02","type":"multiple_choice","prompt":"What does 'Ang hindi marunong lumingon sa pinanggalingan ay hindi makararating sa paroroonan' mean?","options":["One who does not look back at where they came from will not reach their destination","Always look forward, never backward","The road behind is always longer than the road ahead","Forget the past and focus on the future"],"correctAnswer":"One who does not look back at where they came from will not reach their destination","explanation":"This famous Filipino proverb emphasizes the importance of remembering one's roots and history. 'Lumingon' means to look back, 'pinanggalingan' means where one came from, 'paroroonan' means destination."},
-      {"id":"b2-003-ex-03","type":"fill_in_blank","prompt":"Complete the idiom: 'Ang _____ ay hindi nagkakamali.' (The wise person does not make mistakes.) Hint: 'matalino'","correctAnswer":"matalino","explanation":"'Matalino' means wise/intelligent. The full proverb is often used ironically: 'Ang matalino ay hindi nagkakamali, ang nagkakamali ay natututo.' (The wise don't make mistakes; those who make mistakes learn.)"},
-      {"id":"b2-003-ex-04","type":"translation","prompt":"Translate the idiom: 'Magbigay ng kamay' (literally: to give a hand)","correctAnswer":"To help / to lend a hand","explanation":"'Magbigay ng kamay' literally means 'to give a hand' but idiomatically means 'to help'. This is similar to the English idiom 'to lend a hand'. 'Kamay' means hand."},
-      {"id":"b2-003-ex-05","type":"sentence_reorder","prompt":"Arrange the words to form the proverb: 'A person who does not know how to look back at their origins will not reach their destination.'","options":["lumingon","hindi","Ang","marunong","sa","pinanggalingan","makararating","paroroonan","sa","hindi","ay"],"correctAnswer":["Ang","hindi","marunong","lumingon","sa","pinanggalingan","ay","hindi","makararating","sa","paroroonan"],"explanation":"This is one of the most famous Filipino proverbs, often attributed to Jose Rizal. It emphasizes the importance of knowing and honoring one's history and origins."},
-      {"id":"b2-003-ex-06","type":"multiple_choice","prompt":"What does the idiom 'Mahaba ang pasensya' mean?","options":["Very patient / has a lot of patience","Very tall","Very slow","Very forgiving"],"correctAnswer":"Very patient / has a lot of patience","explanation":"'Mahaba ang pasensya' literally means 'long patience' but idiomatically means 'very patient'. 'Mahaba' means long. 'Pasensya' means patience. Compare: 'Maikli ang pasensya' (short-tempered)."},
-      {"id":"b2-003-ex-07","type":"fill_in_blank","prompt":"Fill in the blank: 'Ang taong _____ ay laging may solusyon sa bawat problema.' (A resourceful person always has a solution to every problem.) Hint: 'madiskarte'","correctAnswer":"madiskarte","explanation":"'Madiskarte' is a Filipino colloquial term meaning resourceful or street-smart. It comes from 'diskarte' (strategy/resourcefulness). This is a commonly used expression in everyday Filipino speech."},
-      {"id":"b2-003-ex-08","type":"translation","prompt":"Translate the idiom: 'Mabigat ang loob' (literally: heavy inside/heart)","correctAnswer":"Feeling reluctant / having a heavy heart / feeling uneasy","explanation":"'Mabigat ang loob' literally means 'heavy inside' but idiomatically means feeling reluctant, uneasy, or having a heavy heart. 'Loob' refers to the inner self or feelings. Opposite: 'Magaan ang loob' (feeling light/at ease)."},
-      {"id":"b2-003-ex-09","type":"multiple_choice","prompt":"What does 'Ang pag-ibig ay bulag' mean?","options":["Love is patient","Love is blind","Love is strong","Love is eternal"],"correctAnswer":"Love is blind","explanation":"'Ang pag-ibig ay bulag' literally means 'Love is blind' — the same as the English idiom. 'Pag-ibig' means love, 'bulag' means blind. This is a direct equivalent of the English expression."},
-      {"id":"b2-003-ex-10","type":"sentence_reorder","prompt":"Arrange the words to form the proverb: 'Regret always comes at the end.'","options":["huli","Nasa","pagsisisi","ang","lagi"],"correctAnswer":["Nasa","huli","ang","pagsisisi"],"explanation":"'Nasa huli ang pagsisisi' — 'nasa' indicates location (at/in), 'huli' means end/last, 'pagsisisi' means regret. This proverb warns against procrastination and carelessness."},
-      {"id":"b2-003-ex-11","type":"fill_in_blank","prompt":"Fill in the blank: 'Ang _____ ng buhay ay hindi palaging madali.' (The journey of life is not always easy.) Hint: 'paglalakbay'","correctAnswer":"paglalakbay","explanation":"'Paglalakbay' means journey/travel (nominalized form of 'maglakbay'). This expression is often used metaphorically to refer to life's journey. 'Hindi palaging madali' means not always easy."},
-      {"id":"b2-003-ex-12","type":"translation","prompt":"Translate the idiom: 'Walang matigas na tinapay sa taong gutom.' (literally: There is no hard bread for a hungry person.)","correctAnswer":"Beggars can't be choosers. / A hungry person will eat anything.","explanation":"'Walang matigas na tinapay sa taong gutom' means that a person in need will accept anything. 'Matigas' means hard/tough. 'Tinapay' means bread. 'Gutom' means hungry. Equivalent to 'Beggars can't be choosers.'"},
-      {"id":"b2-003-ex-13","type":"multiple_choice","prompt":"What does 'Ang taong nagigipit, kahit sa patalim ay kakapit' mean?","options":["A desperate person will hold on to anything, even a blade","Sharp tools are dangerous for desperate people","A person in need should ask for help","Desperation leads to violence"],"correctAnswer":"A desperate person will hold on to anything, even a blade","explanation":"This proverb means a desperate person will resort to any means. 'Nagigipit' means desperate/in a tight spot. 'Patalim' means blade/sharp object. 'Kakapit' means will hold on to. Equivalent to 'Desperate times call for desperate measures.'"},
-      {"id":"b2-003-ex-14","type":"fill_in_blank","prompt":"Fill in the blank: 'Ang _____ ay nagbubunga ng mabuti.' (Hard work bears good fruit.) Hint: 'pagsusumikap'","correctAnswer":"pagsusumikap","explanation":"'Pagsusumikap' means hard work/diligence (nominalized form of 'magsumikap'). 'Nagbubunga' means bears fruit (ongoing). This is a common Filipino saying about the value of hard work."},
-      {"id":"b2-003-ex-15","type":"sentence_reorder","prompt":"Arrange the words to form the idiom: 'Love is blind.'","options":["pag-ibig","Ang","bulag","ay"],"correctAnswer":["Ang","pag-ibig","ay","bulag"],"explanation":"'Ang pag-ibig ay bulag' — 'pag-ibig' (love), 'bulag' (blind). This is a direct Filipino equivalent of the English idiom 'Love is blind.'"},
-      {"id":"b2-003-ex-16","type":"translation","prompt":"Translate the idiom: 'Magaan ang loob' (literally: light inside/heart)","correctAnswer":"Feeling at ease / feeling relieved / lighthearted","explanation":"'Magaan ang loob' literally means 'light inside' but idiomatically means feeling at ease, relieved, or lighthearted. 'Loob' refers to the inner self. Opposite: 'Mabigat ang loob' (heavy-hearted/reluctant)."},
-      {"id":"b2-003-ex-17","type":"multiple_choice","prompt":"What does 'Ang matiyagang tao ay palaging nagtatagumpay' mean?","options":["A patient person always succeeds","A hardworking person always wins","A smart person always succeeds","A lucky person always wins"],"correctAnswer":"A patient person always succeeds","explanation":"'Matiyaga' means patient/persevering. 'Palaging nagtatagumpay' means always succeeds. This proverb emphasizes the Filipino value of 'tiyaga' (patience and perseverance) as a key to success."},
-      {"id":"b2-003-ex-18","type":"fill_in_blank","prompt":"Fill in the blank: 'Huwag kang _____ ng loob.' (Don't be discouraged / Don't lose heart.) Hint: 'mahina'","correctAnswer":"mahina","explanation":"'Huwag kang mahina ng loob' means 'Don't be weak-hearted / Don't lose heart.' 'Mahina' means weak. 'Loob' means inner self/heart. This is an encouragement expression used to motivate someone."},
-      {"id":"b2-003-ex-19","type":"sentence_reorder","prompt":"Arrange the words to form the proverb: 'Life is like a wheel, sometimes at the bottom, sometimes at the top.'","options":["buhay","Ang","parang","gulong","minsan","ibaba","nasa","itaas","nasa","minsan","ay"],"correctAnswer":["Ang","buhay","ay","parang","gulong","minsan","nasa","ibaba","minsan","nasa","itaas"],"explanation":"'Ang buhay ay parang gulong, minsan nasa ibaba, minsan nasa itaas' — 'gulong' (wheel), 'minsan' (sometimes), 'nasa ibaba' (at the bottom), 'nasa itaas' (at the top). This proverb means life has ups and downs."},
-      {"id":"b2-003-ex-20","type":"translation","prompt":"Translate the proverb: 'Ang buhay ay parang gulong, minsan nasa ibaba, minsan nasa itaas.'","correctAnswer":"Life is like a wheel, sometimes at the bottom, sometimes at the top.","explanation":"'Ang buhay ay parang gulong' means 'Life is like a wheel.' 'Minsan' means sometimes. 'Nasa ibaba' means at the bottom. 'Nasa itaas' means at the top. This proverb means life has ups and downs."},
-      {"id":"b2-003-ex-21","type":"multiple_choice","prompt":"What does 'Mahirap ang buhay' idiomatically suggest in Filipino culture?","options":["Life is physically difficult","Life is financially difficult / times are hard","Life is emotionally painful","Life is short"],"correctAnswer":"Life is financially difficult / times are hard","explanation":"'Mahirap ang buhay' literally means 'life is difficult' but is commonly used to express financial hardship. 'Mahirap' can mean both 'difficult' and 'poor'. This expression is very common in everyday Filipino speech."}
+      {
+        "id": "b2-003-ex-01",
+        "type": "translation",
+        "prompt": "What does the expression 'Nasa huli ang pagsisisi' mean?",
+        "correctAnswer": "Regret comes at the end (it's too late to regret)",
+        "explanation": "'Nasa huli ang pagsisisi' literally means 'Regret is at the end.' It is equivalent to 'It's too late to cry over spilled milk.' 'Huli' means last/end, 'pagsisisi' means regret."
+      },
+      {
+        "id": "b2-003-ex-02",
+        "type": "translation",
+        "prompt": "What does 'Ang hindi marunong lumingon sa pinanggalingan ay hindi makararating sa paroroonan' mean?",
+        "correctAnswer": "One who does not look back at where they came from will not reach their destination",
+        "explanation": "This famous Filipino proverb emphasizes the importance of remembering one's roots and history. 'Lumingon' means to look back, 'pinanggalingan' means where one came from, 'paroroonan' means destination."
+      },
+      {
+        "id": "b2-003-ex-03",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the idiom: 'Ang _____ ay hindi nagkakamali.' (The wise person does not make mistakes.) Hint: 'matalino'",
+        "correctAnswer": "matalino",
+        "explanation": "'Matalino' means wise/intelligent. The full proverb is often used ironically: 'Ang matalino ay hindi nagkakamali, ang nagkakamali ay natututo.' (The wise don't make mistakes; those who make mistakes learn.)"
+      },
+      {
+        "id": "b2-003-ex-04",
+        "type": "translation",
+        "prompt": "Translate the idiom: 'Magbigay ng kamay' (literally: to give a hand)",
+        "correctAnswer": "To help / to lend a hand",
+        "explanation": "'Magbigay ng kamay' literally means 'to give a hand' but idiomatically means 'to help'. This is similar to the English idiom 'to lend a hand'. 'Kamay' means hand."
+      },
+      {
+        "id": "b2-003-ex-05",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'the proverb: 'A person who does not know how to look back at their origins will not reach their destination.' — Answer: Ang hindi marunong lumingon sa pinanggalingan ay hindi makararating sa paroroonan",
+        "correctAnswer": "Ang hindi marunong lumingon sa pinanggalingan ay hindi makararating sa paroroonan",
+        "explanation": "This is one of the most famous Filipino proverbs, often attributed to Jose Rizal. It emphasizes the importance of knowing and honoring one's history and origins."
+      },
+      {
+        "id": "b2-003-ex-06",
+        "type": "translation",
+        "prompt": "What does the idiom 'Mahaba ang pasensya' mean?",
+        "correctAnswer": "Very patient / has a lot of patience",
+        "explanation": "'Mahaba ang pasensya' literally means 'long patience' but idiomatically means 'very patient'. 'Mahaba' means long. 'Pasensya' means patience. Compare: 'Maikli ang pasensya' (short-tempered)."
+      },
+      {
+        "id": "b2-003-ex-07",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang taong _____ ay laging may solusyon sa bawat problema.' (A resourceful person always has a solution to every problem.) Hint: 'madiskarte'",
+        "correctAnswer": "madiskarte",
+        "explanation": "'Madiskarte' is a Filipino colloquial term meaning resourceful or street-smart. It comes from 'diskarte' (strategy/resourcefulness). This is a commonly used expression in everyday Filipino speech."
+      },
+      {
+        "id": "b2-003-ex-08",
+        "type": "translation",
+        "prompt": "Translate the idiom: 'Mabigat ang loob' (literally: heavy inside/heart)",
+        "correctAnswer": "Feeling reluctant / having a heavy heart / feeling uneasy",
+        "explanation": "'Mabigat ang loob' literally means 'heavy inside' but idiomatically means feeling reluctant, uneasy, or having a heavy heart. 'Loob' refers to the inner self or feelings. Opposite: 'Magaan ang loob' (feeling light/at ease)."
+      },
+      {
+        "id": "b2-003-ex-09",
+        "type": "translation",
+        "prompt": "What does 'Ang pag-ibig ay bulag' mean?",
+        "correctAnswer": "Love is blind",
+        "explanation": "'Ang pag-ibig ay bulag' literally means 'Love is blind' — the same as the English idiom. 'Pag-ibig' means love, 'bulag' means blind. This is a direct equivalent of the English expression."
+      },
+      {
+        "id": "b2-003-ex-10",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'the proverb: 'Regret always comes at the end.' — Answer: Nasa huli ang pagsisisi",
+        "correctAnswer": "Nasa huli ang pagsisisi",
+        "explanation": "'Nasa huli ang pagsisisi' — 'nasa' indicates location (at/in), 'huli' means end/last, 'pagsisisi' means regret. This proverb warns against procrastination and carelessness."
+      },
+      {
+        "id": "b2-003-ex-11",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng buhay ay hindi palaging madali.' (The journey of life is not always easy.) Hint: 'paglalakbay'",
+        "correctAnswer": "paglalakbay",
+        "explanation": "'Paglalakbay' means journey/travel (nominalized form of 'maglakbay'). This expression is often used metaphorically to refer to life's journey. 'Hindi palaging madali' means not always easy."
+      },
+      {
+        "id": "b2-003-ex-12",
+        "type": "translation",
+        "prompt": "Translate the idiom: 'Walang matigas na tinapay sa taong gutom.' (literally: There is no hard bread for a hungry person.)",
+        "correctAnswer": "Beggars can't be choosers. / A hungry person will eat anything.",
+        "explanation": "'Walang matigas na tinapay sa taong gutom' means that a person in need will accept anything. 'Matigas' means hard/tough. 'Tinapay' means bread. 'Gutom' means hungry. Equivalent to 'Beggars can't be choosers.'"
+      },
+      {
+        "id": "b2-003-ex-13",
+        "type": "translation",
+        "prompt": "What does 'Ang taong nagigipit, kahit sa patalim ay kakapit' mean?",
+        "correctAnswer": "A desperate person will hold on to anything, even a blade",
+        "explanation": "This proverb means a desperate person will resort to any means. 'Nagigipit' means desperate/in a tight spot. 'Patalim' means blade/sharp object. 'Kakapit' means will hold on to. Equivalent to 'Desperate times call for desperate measures.'"
+      },
+      {
+        "id": "b2-003-ex-14",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay nagbubunga ng mabuti.' (Hard work bears good fruit.) Hint: 'pagsusumikap'",
+        "correctAnswer": "pagsusumikap",
+        "explanation": "'Pagsusumikap' means hard work/diligence (nominalized form of 'magsumikap'). 'Nagbubunga' means bears fruit (ongoing). This is a common Filipino saying about the value of hard work."
+      },
+      {
+        "id": "b2-003-ex-15",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'the idiom: 'Love is blind.' — Answer: Ang pag-ibig ay bulag",
+        "correctAnswer": "Ang pag-ibig ay bulag",
+        "explanation": "'Ang pag-ibig ay bulag' — 'pag-ibig' (love), 'bulag' (blind). This is a direct Filipino equivalent of the English idiom 'Love is blind.'"
+      },
+      {
+        "id": "b2-003-ex-16",
+        "type": "translation",
+        "prompt": "Translate the idiom: 'Magaan ang loob' (literally: light inside/heart)",
+        "correctAnswer": "Feeling at ease / feeling relieved / lighthearted",
+        "explanation": "'Magaan ang loob' literally means 'light inside' but idiomatically means feeling at ease, relieved, or lighthearted. 'Loob' refers to the inner self. Opposite: 'Mabigat ang loob' (heavy-hearted/reluctant)."
+      },
+      {
+        "id": "b2-003-ex-17",
+        "type": "translation",
+        "prompt": "What does 'Ang matiyagang tao ay palaging nagtatagumpay' mean?",
+        "correctAnswer": "A patient person always succeeds",
+        "explanation": "'Matiyaga' means patient/persevering. 'Palaging nagtatagumpay' means always succeeds. This proverb emphasizes the Filipino value of 'tiyaga' (patience and perseverance) as a key to success."
+      },
+      {
+        "id": "b2-003-ex-18",
+        "type": "translation",
+        "prompt": "What word completes this: 'Huwag kang _____ ng loob.' (Don't be discouraged / Don't lose heart.) Hint: 'mahina'",
+        "correctAnswer": "mahina",
+        "explanation": "'Huwag kang mahina ng loob' means 'Don't be weak-hearted / Don't lose heart.' 'Mahina' means weak. 'Loob' means inner self/heart. This is an encouragement expression used to motivate someone."
+      },
+      {
+        "id": "b2-003-ex-19",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'the proverb: 'Life is like a wheel, sometimes at the bottom, sometimes at the top.' — Answer: Ang buhay ay parang gulong minsan nasa ibaba minsan nasa itaas",
+        "correctAnswer": "Ang buhay ay parang gulong minsan nasa ibaba minsan nasa itaas",
+        "explanation": "'Ang buhay ay parang gulong, minsan nasa ibaba, minsan nasa itaas' — 'gulong' (wheel), 'minsan' (sometimes), 'nasa ibaba' (at the bottom), 'nasa itaas' (at the top). This proverb means life has ups and downs."
+      },
+      {
+        "id": "b2-003-ex-20",
+        "type": "translation",
+        "prompt": "Translate the proverb: 'Ang buhay ay parang gulong, minsan nasa ibaba, minsan nasa itaas.'",
+        "correctAnswer": "Life is like a wheel, sometimes at the bottom, sometimes at the top.",
+        "explanation": "'Ang buhay ay parang gulong' means 'Life is like a wheel.' 'Minsan' means sometimes. 'Nasa ibaba' means at the bottom. 'Nasa itaas' means at the top. This proverb means life has ups and downs."
+      },
+      {
+        "id": "b2-003-ex-21",
+        "type": "translation",
+        "prompt": "What does 'Mahirap ang buhay' idiomatically suggest in Filipino culture?",
+        "correctAnswer": "Life is financially difficult / times are hard",
+        "explanation": "'Mahirap ang buhay' literally means 'life is difficult' but is commonly used to express financial hardship. 'Mahirap' can mean both 'difficult' and 'poor'. This expression is very common in everyday Filipino speech."
+      }
     ]
   }
 }

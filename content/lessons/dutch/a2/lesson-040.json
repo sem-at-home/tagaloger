@@ -10,121 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-040-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'huis' mean?",
-        "options": [
-          "House",
-          "Car",
-          "Tree",
-          "Dog"
-        ],
         "correctAnswer": "House",
         "explanation": "'Huis' means house in Dutch. Het huis uses the neuter article het."
       },
       {
         "id": "dutch-a2-040-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to eat' in Dutch?",
-        "options": [
-          "drinken",
-          "eten",
-          "slapen",
-          "lopen"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'to eat'?",
         "correctAnswer": "eten",
         "explanation": "'Eten' means to eat. It is a regular verb: ik eet, jij eet, hij eet."
       },
       {
         "id": "dutch-a2-040-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'school' in Dutch?",
-        "options": [
-          "School",
-          "Werk",
-          "Huis",
-          "Winkel"
-        ],
         "correctAnswer": "School",
         "explanation": "'School' is the same in Dutch and English. De school uses the common article de."
       },
       {
         "id": "dutch-a2-040-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'big' in Dutch?",
-        "options": [
-          "klein",
-          "groot",
-          "lang",
-          "kort"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'big'?",
         "correctAnswer": "groot",
         "explanation": "'Groot' means big or large. The opposite is klein (small)."
       },
       {
         "id": "dutch-a2-040-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mooi' mean?",
-        "options": [
-          "Ugly",
-          "Small",
-          "Beautiful",
-          "Fast"
-        ],
         "correctAnswer": "Beautiful",
         "explanation": "'Mooi' means beautiful or nice. It is commonly used to describe weather, people, and objects."
       },
       {
         "id": "dutch-a2-040-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'water' in Dutch?",
-        "options": [
-          "melk",
-          "sap",
-          "water",
-          "bier"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'water'?",
         "correctAnswer": "water",
         "explanation": "'Water' is the same word in Dutch and English though the pronunciation differs slightly."
       },
       {
         "id": "dutch-a2-040-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Het _____ is open vandaag' (museum)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Het _____ is open vandaag' (museum)",
         "correctAnswer": "museum",
         "explanation": "The correct answer is 'museum' which means museum. Het museum is open vandaag means 'The museum is open today'."
       },
       {
         "id": "dutch-a2-040-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ik leer _____ op school' (Dutch)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik leer _____ op school' (Dutch)",
         "correctAnswer": "Nederlands",
         "explanation": "The correct answer is 'Nederlands' which means Dutch. Ik leer Nederlands op school means 'I learn Dutch at school'."
       },
       {
         "id": "dutch-a2-040-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'De bus komt over vijf _____' (minutes)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De bus komt over vijf _____' (minutes)",
         "correctAnswer": "minuten",
         "explanation": "The correct answer is 'minuten' which means minutes. De bus komt over vijf minuten means 'The bus comes in five minutes'."
       },
       {
         "id": "dutch-a2-040-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Hij speelt _____ in een band' (guitar)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hij speelt _____ in een band' (guitar)",
         "correctAnswer": "gitaar",
         "explanation": "The correct answer is 'gitaar' which means guitar. Hij speelt gitaar in een band means 'He plays guitar in a band'."
       },
       {
         "id": "dutch-a2-040-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Wij gaan naar het _____' (beach)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij gaan naar het _____' (beach)",
         "correctAnswer": "strand",
         "explanation": "The correct answer is 'strand' which means beach. Wij gaan naar het strand means 'We go to the beach'."
       },
       {
         "id": "dutch-a2-040-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Zij werkt als _____' (nurse)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij werkt als _____' (nurse)",
         "correctAnswer": "verpleegkundige",
         "explanation": "The correct answer is 'verpleegkundige' which means nurse. Zij werkt als verpleegkundige means 'She works as a nurse'."
       },
@@ -158,84 +122,30 @@
       },
       {
         "id": "dutch-a2-040-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'I go to the market tomorrow'",
-        "options": [
-          "markt",
-          "Ik",
-          "de",
-          "naar",
-          "morgen",
-          "ga"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ga",
-          "morgen",
-          "naar",
-          "de",
-          "markt"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'I go to the market tomorrow' — Answer: Ik ga morgen naar de markt",
+        "correctAnswer": "Ik ga morgen naar de markt",
         "explanation": "'Ik ga morgen naar de markt' means 'I go to the market tomorrow'. The verb takes the second position in Dutch main clauses."
       },
       {
         "id": "dutch-a2-040-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'He swims every Saturday'",
-        "options": [
-          "elke",
-          "zaterdag",
-          "zwemt",
-          "Hij"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "zwemt",
-          "elke",
-          "zaterdag"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'He swims every Saturday' — Answer: Hij zwemt elke zaterdag",
+        "correctAnswer": "Hij zwemt elke zaterdag",
         "explanation": "'Hij zwemt elke zaterdag' means 'He swims every Saturday'. The verb takes the second position in Dutch main clauses."
       },
       {
         "id": "dutch-a2-040-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'The cat sleeps on the couch'",
-        "options": [
-          "slaapt",
-          "bank",
-          "De",
-          "op",
-          "de",
-          "kat"
-        ],
-        "correctAnswer": [
-          "De",
-          "kat",
-          "slaapt",
-          "op",
-          "de",
-          "bank"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'The cat sleeps on the couch' — Answer: De kat slaapt op de bank",
+        "correctAnswer": "De kat slaapt op de bank",
         "explanation": "'De kat slaapt op de bank' means 'The cat sleeps on the couch'. The verb takes the second position in Dutch main clauses."
       },
       {
         "id": "dutch-a2-040-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'We have a big garden'",
-        "options": [
-          "hebben",
-          "Wij",
-          "grote",
-          "tuin",
-          "een"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "hebben",
-          "een",
-          "grote",
-          "tuin"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'We have a big garden' — Answer: Wij hebben een grote tuin",
+        "correctAnswer": "Wij hebben een grote tuin",
         "explanation": "'Wij hebben een grote tuin' means 'We have a big garden'. The verb takes the second position in Dutch main clauses."
       }
     ]

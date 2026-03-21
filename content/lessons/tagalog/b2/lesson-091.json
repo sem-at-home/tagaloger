@@ -56,101 +56,71 @@
     "exercises": [
       {
         "id": "b2-091-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'agrikultura' mean in formal Tagalog?",
-        "options": [
-          "Farmer",
-          "Agriculture",
-          "Irrigation",
-          "Harvest"
-        ],
         "correctAnswer": "Agriculture",
         "explanation": "'agrikultura' — Agriculture or the science and practice of farming including cultivation of crops and raising of livestock"
       },
       {
         "id": "b2-091-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'magsasaka' mean in formal Tagalog?",
-        "options": [
-          "Farmer",
-          "Agriculture",
-          "Irrigation",
-          "Harvest"
-        ],
         "correctAnswer": "Farmer",
         "explanation": "'magsasaka' — Farmer or a person who cultivates land and grows crops as their primary livelihood and occupation"
       },
       {
         "id": "b2-091-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'ani' mean in formal Tagalog?",
-        "options": [
-          "Farmer",
-          "Irrigation",
-          "Harvest",
-          "Agriculture"
-        ],
         "correctAnswer": "Harvest",
         "explanation": "'ani' — Harvest or the process of gathering mature crops from the fields at the end of the growing season"
       },
       {
         "id": "b2-091-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'patubig' mean in formal Tagalog?",
-        "options": [
-          "Irrigation",
-          "Harvest",
-          "Farmer",
-          "Agriculture"
-        ],
         "correctAnswer": "Irrigation",
         "explanation": "'patubig' — Irrigation or the artificial application of water to land for agricultural purposes and crop cultivation"
       },
       {
         "id": "b2-091-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'seguridad sa pagkain' mean in formal Tagalog?",
-        "options": [
-          "Harvest",
-          "Farmer",
-          "Food security",
-          "Agriculture"
-        ],
         "correctAnswer": "Food security",
         "explanation": "'seguridad sa pagkain' — Food security or the state of having reliable access to sufficient, safe, and nutritious food for all people"
       },
       {
         "id": "b2-091-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay pundasyon ng ekonomiya ng Pilipinas.' (Agriculture is the foundation of the Philippine economy.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay pundasyon ng ekonomiya ng Pilipinas.' (Agriculture is the foundation of the Philippine economy.)",
         "correctAnswer": "agrikultura",
         "explanation": "'agrikultura' — Agriculture or the science and practice of farming including cultivation of crop. The complete sentence is: 'Ang agrikultura ay pundasyon ng ekonomiya ng Pilipinas.'"
       },
       {
         "id": "b2-091-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang mga _____ ay nangangailangan ng suporta mula sa pamahalaan.' (Farmers need support from the government.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang mga _____ ay nangangailangan ng suporta mula sa pamahalaan.' (Farmers need support from the government.)",
         "correctAnswer": "magsasaka",
         "explanation": "'magsasaka' — Farmer or a person who cultivates land and grows crops as their primary liveliho. The complete sentence is: 'Ang mga magsasaka ay nangangailangan ng suporta mula sa pamahalaan.'"
       },
       {
         "id": "b2-091-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ngayong taon ay mas malaki kaysa sa nakaraang taon.' (This year's harvest is bigger than last year's.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ngayong taon ay mas malaki kaysa sa nakaraang taon.' (This year's harvest is bigger than last year's.)",
         "correctAnswer": "ani",
         "explanation": "'ani' — Harvest or the process of gathering mature crops from the fields at the end of t. The complete sentence is: 'Ang ani ngayong taon ay mas malaki kaysa sa nakaraang taon.'"
       },
       {
         "id": "b2-091-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang sistema ng _____ ay mahalaga para sa produktibidad ng bukirin.' (The irrigation system is important for farm productivity.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang sistema ng _____ ay mahalaga para sa produktibidad ng bukirin.' (The irrigation system is important for farm productivity.)",
         "correctAnswer": "patubig",
         "explanation": "'patubig' — Irrigation or the artificial application of water to land for agricultural purpo. The complete sentence is: 'Ang sistema ng patubig ay mahalaga para sa produktibidad ng bukirin.'"
       },
       {
         "id": "b2-091-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay isang pangunahing layunin ng pamahalaan.' (Food security is a primary goal of the government.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay isang pangunahing layunin ng pamahalaan.' (Food security is a primary goal of the government.)",
         "correctAnswer": "seguridad sa pagkain",
         "explanation": "'seguridad sa pagkain' — Food security or the state of having reliable access to sufficient, safe, and nu. The complete sentence is: 'Ang seguridad sa pagkain ay isang pangunahing layunin ng pamahalaan.'"
       },
@@ -191,177 +161,50 @@
       },
       {
         "id": "b2-091-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Agriculture is the foundation of the Philippine economy.'",
-        "options": [
-          "pundasyon",
-          "Pilipinas",
-          "ng",
-          "ng",
-          "agrikultura",
-          "Ang",
-          "ay",
-          "ekonomiya"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "agrikultura",
-          "ay",
-          "pundasyon",
-          "ng",
-          "ekonomiya",
-          "ng",
-          "Pilipinas"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Agriculture is the foundation of the Philippine economy.' — Answer: Ang agrikultura ay pundasyon ng ekonomiya ng Pilipinas",
+        "correctAnswer": "Ang agrikultura ay pundasyon ng ekonomiya ng Pilipinas",
         "explanation": "The correct sentence is: 'Ang agrikultura ay pundasyon ng ekonomiya ng Pilipinas.' — Agriculture is the foundation of the Philippine economy.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-091-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Farmers need support from the government.'",
-        "options": [
-          "sa",
-          "magsasaka",
-          "ay",
-          "mga",
-          "ng",
-          "Ang",
-          "mula",
-          "suporta",
-          "nangangailangan",
-          "pamahalaan"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "mga",
-          "magsasaka",
-          "ay",
-          "nangangailangan",
-          "ng",
-          "suporta",
-          "mula",
-          "sa",
-          "pamahalaan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Farmers need support from the government.' — Answer: Ang mga magsasaka ay nangangailangan ng suporta mula sa pamahalaan",
+        "correctAnswer": "Ang mga magsasaka ay nangangailangan ng suporta mula sa pamahalaan",
         "explanation": "The correct sentence is: 'Ang mga magsasaka ay nangangailangan ng suporta mula sa pamahalaan.' — Farmers need support from the government.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-091-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'This year's harvest is bigger than last year's.'",
-        "options": [
-          "nakaraang",
-          "sa",
-          "taon",
-          "ay",
-          "ani",
-          "Ang",
-          "mas",
-          "malaki",
-          "kaysa",
-          "ngayong",
-          "taon"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "ani",
-          "ngayong",
-          "taon",
-          "ay",
-          "mas",
-          "malaki",
-          "kaysa",
-          "sa",
-          "nakaraang",
-          "taon"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'This year's harvest is bigger than last year's.' — Answer: Ang ani ngayong taon ay mas malaki kaysa sa nakaraang taon",
+        "correctAnswer": "Ang ani ngayong taon ay mas malaki kaysa sa nakaraang taon",
         "explanation": "The correct sentence is: 'Ang ani ngayong taon ay mas malaki kaysa sa nakaraang taon.' — This year's harvest is bigger than last year's.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-091-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The irrigation system is important for farm productivity.'",
-        "options": [
-          "mahalaga",
-          "para",
-          "sa",
-          "produktibidad",
-          "sistema",
-          "patubig",
-          "Ang",
-          "bukirin",
-          "ng",
-          "ay",
-          "ng"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "sistema",
-          "ng",
-          "patubig",
-          "ay",
-          "mahalaga",
-          "para",
-          "sa",
-          "produktibidad",
-          "ng",
-          "bukirin"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The irrigation system is important for farm productivity.' — Answer: Ang sistema ng patubig ay mahalaga para sa produktibidad ng bukirin",
+        "correctAnswer": "Ang sistema ng patubig ay mahalaga para sa produktibidad ng bukirin",
         "explanation": "The correct sentence is: 'Ang sistema ng patubig ay mahalaga para sa produktibidad ng bukirin.' — The irrigation system is important for farm productivity.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-091-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Food security is a primary goal of the government.'",
-        "options": [
-          "layunin",
-          "seguridad",
-          "ng",
-          "ay",
-          "pamahalaan",
-          "pagkain",
-          "Ang",
-          "isang",
-          "sa",
-          "pangunahing"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "seguridad",
-          "sa",
-          "pagkain",
-          "ay",
-          "isang",
-          "pangunahing",
-          "layunin",
-          "ng",
-          "pamahalaan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Food security is a primary goal of the government.' — Answer: Ang seguridad sa pagkain ay isang pangunahing layunin ng pamahalaan",
+        "correctAnswer": "Ang seguridad sa pagkain ay isang pangunahing layunin ng pamahalaan",
         "explanation": "The correct sentence is: 'Ang seguridad sa pagkain ay isang pangunahing layunin ng pamahalaan.' — Food security is a primary goal of the government.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-091-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'ani'?",
-        "options": [
-          "agrikultura",
-          "patubig",
-          "pag-aani",
-          "magsasaka"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'ani'?",
         "correctAnswer": "pag-aani",
         "explanation": "'pag-aani' is related to 'ani'. Harvest or the process of gathering mature crops from the fi. Related words include: pag-aani, produkto, bunga."
       },
       {
         "id": "b2-091-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'patubig'?",
-        "options": [
-          "magsasaka",
-          "irigasyon",
-          "agrikultura",
-          "ani"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'patubig'?",
         "correctAnswer": "irigasyon",
         "explanation": "'irigasyon' is related to 'patubig'. Irrigation or the artificial application of water to land fo. Related words include: irigasyon, tubig, sistema."
       }

@@ -10,50 +10,68 @@
       {
         "word": "demokrasya",
         "note": "Democracy; a system of government where citizens vote for their leaders. From Greek/Spanish 'democracia'. Used in formal and academic discussions of government.",
-        "relatedWords": ["republika", "monarkiya", "diktadura"]
+        "relatedWords": [
+          "republika",
+          "monarkiya",
+          "diktadura"
+        ]
       },
       {
         "word": "halalan",
         "note": "Election; the process by which citizens vote for their representatives. From 'halal' (to elect/choose). Related: 'bumoto' (to vote), 'boto' (vote).",
-        "relatedWords": ["boto", "bumoto", "kandidato"]
+        "relatedWords": [
+          "boto",
+          "bumoto",
+          "kandidato"
+        ]
       },
       {
         "word": "karapatan",
         "note": "Right(s); entitlements that citizens have under law or morality. 'Karapatang pantao' means human rights. Used in legal, political, and social contexts.",
-        "relatedWords": ["kalayaan", "katarungan", "batas"]
+        "relatedWords": [
+          "kalayaan",
+          "katarungan",
+          "batas"
+        ]
       },
       {
         "word": "mamamayan",
         "note": "Citizen(s); a member of a nation or community. From 'bayan' (nation/community). Used in formal and political contexts. Plural: 'mga mamamayan'.",
-        "relatedWords": ["bayan", "bansa", "lipunan"]
+        "relatedWords": [
+          "bayan",
+          "bansa",
+          "lipunan"
+        ]
       },
       {
         "word": "pamamahayag",
         "note": "Press/media; the act of publishing or broadcasting news. 'Kalayaan ng pamamahayag' means freedom of the press. From 'pahayag' (statement/announcement).",
-        "relatedWords": ["midya", "balita", "pahayagan"]
+        "relatedWords": [
+          "midya",
+          "balita",
+          "pahayagan"
+        ]
       }
     ],
     "exercises": [
       {
         "id": "b2-006-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'demokrasya' mean?",
-        "options": ["Dictatorship", "Democracy", "Monarchy", "Republic"],
         "correctAnswer": "Democracy",
         "explanation": "'Demokrasya' comes from the Greek/Spanish 'democracia' and means democracy. 'Republika' means republic, 'monarkiya' means monarchy."
       },
       {
         "id": "b2-006-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the Tagalog word for 'election'?",
-        "options": ["Halalan", "Batas", "Gobyerno", "Boto"],
         "correctAnswer": "Halalan",
         "explanation": "'Halalan' means election. 'Batas' means law, 'gobyerno' means government, 'boto' means vote. 'Bumoto' means to vote."
       },
       {
         "id": "b2-006-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ang _____ ay nagtataguyod ng karapatan ng mga mamamayan.' (The organization advocates for the rights of citizens.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay nagtataguyod ng karapatan ng mga mamamayan.' (The organization advocates for the rights of citizens.)",
         "correctAnswer": "organisasyon",
         "explanation": "'Organisasyon' means organization. 'Nagtataguyod' means advocates/promotes (ongoing aspect). 'Karapatan' means rights. 'Mamamayan' means citizens."
       },
@@ -66,24 +84,22 @@
       },
       {
         "id": "b2-006-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Citizens have the right to vote in elections.'",
-        "options": ["sa", "bumoto", "Ang", "karapatang", "mga", "mamamayan", "halalan", "ay", "may"],
-        "correctAnswer": ["Ang", "mga", "mamamayan", "ay", "may", "karapatang", "bumoto", "sa", "halalan"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Citizens have the right to vote in elections.' — Answer: Ang mga mamamayan ay may karapatang bumoto sa halalan",
+        "correctAnswer": "Ang mga mamamayan ay may karapatang bumoto sa halalan",
         "explanation": "'Ang mga mamamayan ay may karapatang bumoto sa halalan' — 'karapatang' is 'karapatan' (right) + '-ng' ligature connecting to 'bumoto' (to vote)."
       },
       {
         "id": "b2-006-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'batas' mean?",
-        "options": ["Policy", "Law", "Government", "Rights"],
         "correctAnswer": "Law",
         "explanation": "'Batas' means law. 'Patakaran' means policy. 'Pamahalaan' means government. 'Karapatan' means rights. 'Ipatupad ang batas' means to implement the law."
       },
       {
         "id": "b2-006-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng bansa ay responsibilidad ng lahat ng mamamayan.' (The development of the country is the responsibility of all citizens.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng bansa ay responsibilidad ng lahat ng mamamayan.' (The development of the country is the responsibility of all citizens.)",
         "correctAnswer": "pag-unlad",
         "explanation": "'Pag-unlad' means development/progress. 'Responsibilidad' means responsibility. 'Lahat ng mamamayan' means all citizens. This is formal political vocabulary."
       },
@@ -96,24 +112,22 @@
       },
       {
         "id": "b2-006-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kalayaan' mean?",
-        "options": ["Justice", "Equality", "Freedom / Liberty", "Peace"],
         "correctAnswer": "Freedom / Liberty",
         "explanation": "'Kalayaan' means freedom or liberty. 'Katarungan' means justice. 'Pagkakapantay-pantay' means equality. 'Kapayapaan' means peace. 'Kalayaan ng pamamahayag' means freedom of the press."
       },
       {
         "id": "b2-006-ex-10",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The law must protect the rights of all citizens.'",
-        "options": ["batas", "Ang", "pangalagaan", "dapat", "karapatan", "ng", "lahat", "mamamayan", "ang"],
-        "correctAnswer": ["Ang", "batas", "ay", "dapat", "pangalagaan", "ang", "karapatan", "ng", "lahat", "ng", "mamamayan"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The law must protect the rights of all citizens.' — Answer: Ang batas ay dapat pangalagaan ang karapatan ng lahat ng mamamayan",
+        "correctAnswer": "Ang batas ay dapat pangalagaan ang karapatan ng lahat ng mamamayan",
         "explanation": "'Ang batas ay dapat pangalagaan ang karapatan ng lahat ng mamamayan' — 'batas' (law), 'dapat' (must/should), 'pangalagaan' (protect), 'karapatan' (rights), 'lahat ng mamamayan' (all citizens)."
       },
       {
         "id": "b2-006-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay nagtatayo ng mga paaralan at ospital para sa mga mamamayan.' (The government builds schools and hospitals for citizens.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay nagtatayo ng mga paaralan at ospital para sa mga mamamayan.' (The government builds schools and hospitals for citizens.)",
         "correctAnswer": "pamahalaan",
         "explanation": "'Pamahalaan' means government (formal Tagalog). 'Nagtatayo' means builds (ongoing). 'Paaralan' means school. 'Ospital' means hospital. This is formal political vocabulary."
       },
@@ -126,25 +140,23 @@
       },
       {
         "id": "b2-006-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kapayapaan' mean?",
-        "options": ["War", "Peace", "Conflict", "Unity"],
         "correctAnswer": "Peace",
         "explanation": "'Kapayapaan' means peace. 'Digmaan' means war. 'Salungatan' means conflict. 'Pagkakaisa' means unity. 'Ang kapayapaan ay layunin ng lahat' means 'Peace is the goal of everyone.'"
       },
       {
         "id": "b2-006-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng tao ay dapat igalang ng lahat.' (Human rights must be respected by everyone.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng tao ay dapat igalang ng lahat.' (Human rights must be respected by everyone.)",
         "correctAnswer": "karapatang pantao",
         "explanation": "'Karapatang pantao' means human rights. 'Dapat igalang' means must be respected. 'Ng lahat' means by everyone. This is an important phrase in political and legal discourse."
       },
       {
         "id": "b2-006-ex-15",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Freedom of speech is a fundamental right in a democracy.'",
-        "options": ["pagsasalita", "Ang", "pangunahing", "kalayaan", "ng", "karapatan", "demokrasya", "sa", "ay"],
-        "correctAnswer": ["Ang", "kalayaan", "ng", "pagsasalita", "ay", "isang", "pangunahing", "karapatan", "sa", "demokrasya"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Freedom of speech is a fundamental right in a democracy.' — Answer: Ang kalayaan ng pagsasalita ay isang pangunahing karapatan sa demokrasya",
+        "correctAnswer": "Ang kalayaan ng pagsasalita ay isang pangunahing karapatan sa demokrasya",
         "explanation": "'Ang kalayaan ng pagsasalita ay isang pangunahing karapatan sa demokrasya' — 'kalayaan ng pagsasalita' (freedom of speech), 'pangunahing karapatan' (fundamental right), 'demokrasya' (democracy)."
       },
       {
@@ -156,25 +168,23 @@
       },
       {
         "id": "b2-006-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pagkakaisa' mean in a political context?",
-        "options": ["Division", "Unity / Solidarity", "Competition", "Independence"],
         "correctAnswer": "Unity / Solidarity",
         "explanation": "'Pagkakaisa' means unity or solidarity. It is an important concept in Filipino political discourse. 'Ang pagkakaisa ng bansa ay mahalaga' means 'The unity of the nation is important.'"
       },
       {
         "id": "b2-006-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay nagbibigay ng impormasyon sa mga mamamayan.' (The media provides information to citizens.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay nagbibigay ng impormasyon sa mga mamamayan.' (The media provides information to citizens.)",
         "correctAnswer": "midya",
         "explanation": "'Midya' means media (from English 'media'). 'Nagbibigay ng impormasyon' means provides information. 'Mamamayan' means citizens. 'Midya' is used alongside the formal 'pamamahayag'."
       },
       {
         "id": "b2-006-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The unity of the nation is important for development.'",
-        "options": ["bansa", "Ang", "mahalaga", "pagkakaisa", "ng", "pag-unlad", "para", "sa", "ay"],
-        "correctAnswer": ["Ang", "pagkakaisa", "ng", "bansa", "ay", "mahalaga", "para", "sa", "pag-unlad"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The unity of the nation is important for development.' — Answer: Ang pagkakaisa ng bansa ay mahalaga para sa pag-unlad",
+        "correctAnswer": "Ang pagkakaisa ng bansa ay mahalaga para sa pag-unlad",
         "explanation": "'Ang pagkakaisa ng bansa ay mahalaga para sa pag-unlad' — 'pagkakaisa' (unity), 'bansa' (nation), 'mahalaga' (important), 'pag-unlad' (development)."
       },
       {
@@ -186,16 +196,15 @@
       },
       {
         "id": "b2-006-ex-21",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'saligang batas' mean?",
-        "options": ["Criminal law", "Constitution", "Civil law", "Tax law"],
         "correctAnswer": "Constitution",
         "explanation": "'Saligang batas' means constitution — the fundamental law of the land. 'Saligan' means foundation/basis. 'Batas' means law. The Philippine Constitution is called 'Saligang Batas ng Pilipinas'."
       },
       {
         "id": "b2-006-ex-22",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng batas ay responsibilidad ng lahat ng mamamayan.' (Following the law is the responsibility of all citizens.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng batas ay responsibilidad ng lahat ng mamamayan.' (Following the law is the responsibility of all citizens.)",
         "correctAnswer": "pagsunod",
         "explanation": "'Pagsunod' means following/obeying (nominalized form of 'sumunod'). 'Responsibilidad ng lahat ng mamamayan' means responsibility of all citizens. This is formal civic vocabulary."
       }

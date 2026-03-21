@@ -11,50 +11,68 @@
       {
         "word": "solliciteren",
         "note": "Dutch verb meaning to apply for a job. Used in professional contexts when seeking employment. Related noun: de sollicitatie (the job application).",
-        "relatedWords": ["de sollicitatie", "het sollicitatiegesprek", "de functie"]
+        "relatedWords": [
+          "de sollicitatie",
+          "het sollicitatiegesprek",
+          "de functie"
+        ]
       },
       {
         "word": "het salaris",
         "note": "The salary or monthly wage paid to an employee. Often discussed during job interviews. Related: het loon (wage, often hourly), de vergoeding (allowance/compensation).",
-        "relatedWords": ["het loon", "de vergoeding", "de arbeidsvoorwaarden"]
+        "relatedWords": [
+          "het loon",
+          "de vergoeding",
+          "de arbeidsvoorwaarden"
+        ]
       },
       {
         "word": "de werkervaring",
         "note": "Work experience — the practical knowledge gained through employment. Essential vocabulary for CVs and job interviews in Dutch-speaking workplaces.",
-        "relatedWords": ["het cv", "de stage", "de referentie"]
+        "relatedWords": [
+          "het cv",
+          "de stage",
+          "de referentie"
+        ]
       },
       {
         "word": "de vergadering",
         "note": "A formal meeting, typically in a professional or organisational context. 'Een vergadering bijwonen' means to attend a meeting. Related: het overleg (consultation/discussion).",
-        "relatedWords": ["het overleg", "de agenda", "de notulen"]
+        "relatedWords": [
+          "het overleg",
+          "de agenda",
+          "de notulen"
+        ]
       },
       {
         "word": "de collega",
         "note": "A colleague or co-worker. Used for both male and female colleagues. 'Mijn collega's zijn aardig' = My colleagues are nice. Related: de teamgenoot (team member).",
-        "relatedWords": ["de teamgenoot", "de leidinggevende", "de medewerker"]
+        "relatedWords": [
+          "de teamgenoot",
+          "de leidinggevende",
+          "de medewerker"
+        ]
       }
     ],
     "exercises": [
       {
         "id": "dutch-b1-001-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'solliciteren' mean?",
-        "options": ["to resign", "to apply for a job", "to get promoted", "to retire"],
         "correctAnswer": "to apply for a job",
         "explanation": "'Solliciteren' means to apply for a job. 'Ik ga solliciteren naar een nieuwe baan' = I am going to apply for a new job."
       },
       {
         "id": "dutch-b1-001-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'salary'?",
-        "options": ["de vergadering", "het salaris", "de functie", "het contract"],
+        "type": "translation",
+        "prompt": "What word means 'salary'?",
         "correctAnswer": "het salaris",
         "explanation": "'Het salaris' means salary. 'Mijn salaris is goed' = My salary is good. 'De vergadering' = meeting, 'de functie' = position/role, 'het contract' = contract."
       },
       {
         "id": "dutch-b1-001-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Na tien jaar bij het bedrijf werd hij _____.' (After ten years at the company he was promoted.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'Na tien jaar bij het bedrijf werd hij _____.' (After ten years at the company he was promoted.)",
         "correctAnswer": "gepromoveerd",
         "explanation": "'Gepromoveerd' means promoted (in a job context). 'Promoveren' = to get promoted. Note: in academic contexts 'promoveren' means to obtain a PhD."
       },
@@ -67,24 +85,22 @@
       },
       {
         "id": "dutch-b1-001-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de vergadering' mean?",
-        "options": ["the office", "the meeting", "the deadline", "the colleague"],
         "correctAnswer": "the meeting",
         "explanation": "'De vergadering' means the meeting. 'De vergadering begint om negen uur' = The meeting starts at nine o'clock."
       },
       {
         "id": "dutch-b1-001-ex-06",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'He is looking for a new job.'",
-        "options": ["Hij", "zoekt", "naar", "een", "nieuwe", "baan"],
-        "correctAnswer": ["Hij", "zoekt", "naar", "een", "nieuwe", "baan"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'He is looking for a new job.' — Answer: Hij zoekt naar een nieuwe baan",
+        "correctAnswer": "Hij zoekt naar een nieuwe baan",
         "explanation": "'Hij zoekt naar een nieuwe baan.' — 'zoeken naar' = to look for, 'baan' = job. This is a common phrase when discussing career changes."
       },
       {
         "id": "dutch-b1-001-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Mijn _____ is manager bij een groot bedrijf.' (My colleague is a manager at a large company.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'Mijn _____ is manager bij een groot bedrijf.' (My colleague is a manager at a large company.)",
         "correctAnswer": "collega",
         "explanation": "'De collega' means colleague. 'Mijn collega is manager' = My colleague is a manager. 'Collega' is used for both male and female colleagues."
       },
@@ -97,16 +113,15 @@
       },
       {
         "id": "dutch-b1-001-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'ontslaan' mean?",
-        "options": ["to hire", "to promote", "to dismiss/fire", "to transfer"],
         "correctAnswer": "to dismiss/fire",
         "explanation": "'Ontslaan' = to dismiss or fire an employee. 'Hij werd ontslagen' = He was fired. The noun is 'het ontslag' (dismissal). Opposite: 'aannemen' = to hire."
       },
       {
         "id": "dutch-b1-001-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Zij werkt _____ bij een bank.' (She works part-time at a bank.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'Zij werkt _____ bij een bank.' (She works part-time at a bank.)",
         "correctAnswer": "parttime",
         "explanation": "'Parttime' = part-time. 'Fulltime' = full-time. Both are used in Dutch as borrowed English terms. 'Zij werkt parttime' = She works part-time."
       },
@@ -119,32 +134,29 @@
       },
       {
         "id": "dutch-b1-001-ex-12",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to resign' (from a job)?",
-        "options": ["solliciteren", "ontslaan", "opstappen", "promoveren"],
+        "type": "translation",
+        "prompt": "What word means 'to resign' (from a job)?",
         "correctAnswer": "opstappen",
         "explanation": "'Opstappen' = to resign / step down. 'Ik stap op' = I resign. Also: 'ontslag nemen' = to hand in one's resignation. 'Ontslaan' = to fire (someone else)."
       },
       {
         "id": "dutch-b1-001-ex-13",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The company offers good working conditions.'",
-        "options": ["Het", "bedrijf", "biedt", "goede", "arbeidsvoorwaarden"],
-        "correctAnswer": ["Het", "bedrijf", "biedt", "goede", "arbeidsvoorwaarden"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The company offers good working conditions.' — Answer: Het bedrijf biedt goede arbeidsvoorwaarden",
+        "correctAnswer": "Het bedrijf biedt goede arbeidsvoorwaarden",
         "explanation": "'Het bedrijf biedt goede arbeidsvoorwaarden.' — 'arbeidsvoorwaarden' = working conditions/terms of employment. 'Bieden' = to offer. This is a key term in job negotiations."
       },
       {
         "id": "dutch-b1-001-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Hij heeft een vast _____ bij de overheid.' (He has a permanent contract with the government.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'Hij heeft een vast _____ bij de overheid.' (He has a permanent contract with the government.)",
         "correctAnswer": "contract",
         "explanation": "'Een vast contract' = a permanent contract. 'Een tijdelijk contract' = a temporary contract. 'De overheid' = the government. Job security is an important topic in Dutch work culture."
       },
       {
         "id": "dutch-b1-001-ex-15",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'overwerken' mean?",
-        "options": ["to work from home", "to work overtime", "to take a break", "to change jobs"],
         "correctAnswer": "to work overtime",
         "explanation": "'Overwerken' = to work overtime. 'Ik moet vanavond overwerken' = I have to work overtime tonight. 'Over-' here means 'extra/beyond'. Related: 'overuren' = overtime hours."
       },
@@ -157,24 +169,22 @@
       },
       {
         "id": "dutch-b1-001-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She sent her CV to three companies.'",
-        "options": ["Zij", "heeft", "haar", "cv", "naar", "drie", "bedrijven", "gestuurd"],
-        "correctAnswer": ["Zij", "heeft", "haar", "cv", "naar", "drie", "bedrijven", "gestuurd"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She sent her CV to three companies.' — Answer: Zij heeft haar cv naar drie bedrijven gestuurd",
+        "correctAnswer": "Zij heeft haar cv naar drie bedrijven gestuurd",
         "explanation": "'Zij heeft haar cv naar drie bedrijven gestuurd.' — 'het cv' = the CV/résumé, 'sturen' = to send, 'bedrijven' = companies. Perfect tense: 'heeft gestuurd'."
       },
       {
         "id": "dutch-b1-001-ex-18",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'thuiswerken' mean?",
-        "options": ["to commute", "to work from home", "to retire", "to take sick leave"],
         "correctAnswer": "to work from home",
         "explanation": "'Thuiswerken' = to work from home. 'Thuis' = at home, 'werken' = to work. 'Ik werk twee dagen per week thuis' = I work from home two days a week. Very common in modern Dutch workplaces."
       },
       {
         "id": "dutch-b1-001-ex-19",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'De _____ van het project is volgende maand.' (The deadline of the project is next month.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'De _____ van het project is volgende maand.' (The deadline of the project is next month.)",
         "correctAnswer": "deadline",
         "explanation": "'De deadline' is used in Dutch professional contexts. 'De deadline halen' = to meet the deadline. 'De deadline missen' = to miss the deadline."
       },
@@ -187,18 +197,16 @@
       },
       {
         "id": "dutch-b1-001-ex-21",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de leidinggevende' mean?",
-        "options": ["the employee", "the manager/supervisor", "the intern", "the client"],
         "correctAnswer": "the manager/supervisor",
         "explanation": "'De leidinggevende' = the manager or supervisor — the person in charge. From 'leiden' (to lead) + '-gevende' (giving). More formal than 'de baas'. Used in HR and official contexts."
       },
       {
         "id": "dutch-b1-001-ex-22",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I would like to discuss my salary.'",
-        "options": ["Ik", "wil", "graag", "mijn", "salaris", "bespreken"],
-        "correctAnswer": ["Ik", "wil", "graag", "mijn", "salaris", "bespreken"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I would like to discuss my salary.' — Answer: Ik wil graag mijn salaris bespreken",
+        "correctAnswer": "Ik wil graag mijn salaris bespreken",
         "explanation": "'Ik wil graag mijn salaris bespreken.' — 'willen' = to want, 'graag' softens the request, 'bespreken' = to discuss. The infinitive goes to the end after a modal verb."
       }
     ]

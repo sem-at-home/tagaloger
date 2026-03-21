@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-023-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'aso' mean in English?",
         "explanation": "'aso' means dog. most popular pet. Tuta means puppy.",
-        "options": [
-          "bird",
-          "fish",
-          "dog",
-          "cat"
-        ],
         "correctAnswer": "dog"
       },
       {
         "id": "a2-023-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'cat': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'cat': 'Ang _____ ay importante.'",
         "explanation": "'pusa' means cat in Tagalog. kuting means kitten.",
         "correctAnswer": "pusa"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-023-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'fish'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'fish'.' — Answer: isda ay ito",
         "explanation": "The correct arrangement means 'fish' in Tagalog. lives in water. Also means fish as food.",
-        "options": [
-          "isda",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "isda",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "isda ay ito"
       },
       {
         "id": "a2-023-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'manok' mean in English?",
         "explanation": "'manok' means chicken. both animal and meat.",
-        "options": [
-          "chicken",
-          "water buffalo",
-          "horse",
-          "pig"
-        ],
         "correctAnswer": "chicken"
       },
       {
         "id": "a2-023-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'pig': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'pig': 'Ang _____ ay importante.'",
         "explanation": "'baboy' means pig in Tagalog. lechon baboy means roasted pig.",
         "correctAnswer": "baboy"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-023-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'horse'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'horse'.' — Answer: kabayo ay ito",
         "explanation": "The correct arrangement means 'horse' in Tagalog. from Spanish caballo.",
-        "options": [
-          "kabayo",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "kabayo",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "kabayo ay ito"
       },
       {
         "id": "a2-023-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kambing' mean in English?",
         "explanation": "'kambing' means goat. common farm animal.",
-        "options": [
-          "goat",
-          "frog",
-          "turtle",
-          "cow"
-        ],
         "correctAnswer": "goat"
       },
       {
         "id": "a2-023-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'cow': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'cow': 'Ang _____ ay importante.'",
         "explanation": "'baka' means cow in Tagalog. raised for milk and meat.",
         "correctAnswer": "baka"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-023-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'frog'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'frog'.' — Answer: palaka ay ito",
         "explanation": "The correct arrangement means 'frog' in Tagalog. common in rice paddies.",
-        "options": [
-          "ito",
-          "ay",
-          "palaka"
-        ],
-        "correctAnswer": [
-          "palaka",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "palaka ay ito"
       },
       {
         "id": "a2-023-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'ahas' mean in English?",
         "explanation": "'ahas' means snake. natatakot sa ahas means afraid of snakes.",
-        "options": [
-          "bee",
-          "ant",
-          "snake",
-          "rat/mouse"
-        ],
         "correctAnswer": "snake"
       },
       {
         "id": "a2-023-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'rat/mouse': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'rat/mouse': 'Ang _____ ay importante.'",
         "explanation": "'daga' means rat/mouse in Tagalog. common household pest.",
         "correctAnswer": "daga"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-023-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'ant'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'ant'.' — Answer: langgam ay ito",
         "explanation": "The correct arrangement means 'ant' in Tagalog. very common small insect.",
-        "options": [
-          "langgam",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "langgam",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "langgam ay ito"
       },
       {
         "id": "a2-023-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'lamok' mean in English?",
         "explanation": "'lamok' means mosquito. can carry dengue fever.",
-        "options": [
-          "mosquito",
-          "eagle",
-          "gecko/lizard",
-          "parrot"
-        ],
         "correctAnswer": "mosquito"
       },
       {
         "id": "a2-023-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'parrot': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'parrot': 'Ang _____ ay importante.'",
         "explanation": "'loro' means parrot in Tagalog. from Spanish loro. Colorful bird.",
         "correctAnswer": "loro"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-023-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'gecko/lizard'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'gecko/lizard'.' — Answer: butiki ay ito",
         "explanation": "The correct arrangement means 'gecko/lizard' in Tagalog. common in Filipino homes.",
-        "options": [
-          "butiki",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "butiki",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "butiki ay ito"
       }
     ],
     "vocabularyNotes": [

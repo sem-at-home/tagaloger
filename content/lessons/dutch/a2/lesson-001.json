@@ -11,45 +11,60 @@
       {
         "word": "Goedemorgen",
         "note": "Formal Dutch greeting used in the morning until around noon. More formal than 'hoi' or 'hallo'. Often shortened to 'morgen' in casual speech.",
-        "relatedWords": ["Goedemiddag", "Goedenavond", "Hoi", "Hallo"]
+        "relatedWords": [
+          "Goedemiddag",
+          "Goedenavond",
+          "Hoi",
+          "Hallo"
+        ]
       },
       {
         "word": "Hoe heet je?",
         "note": "Means 'What is your name?' — literally 'How are you called?'. The formal version is 'Hoe heet u?' used with strangers or in professional settings.",
-        "relatedWords": ["Ik heet ...", "Mijn naam is ...", "Hoe heet u?"]
+        "relatedWords": [
+          "Ik heet ...",
+          "Mijn naam is ...",
+          "Hoe heet u?"
+        ]
       },
       {
         "word": "Tot ziens",
         "note": "Standard Dutch farewell meaning 'Goodbye' — literally 'Until seeing (each other)'. More formal than 'doei' or 'dag'. Used in both formal and informal contexts.",
-        "relatedWords": ["Doei", "Dag", "Tot later", "Tot morgen"]
+        "relatedWords": [
+          "Doei",
+          "Dag",
+          "Tot later",
+          "Tot morgen"
+        ]
       },
       {
         "word": "Aangenaam",
         "note": "Means 'Pleased to meet you' — used when being introduced to someone for the first time. Short for 'Aangenaam kennis te maken'. Very common in formal introductions.",
-        "relatedWords": ["Leuk je te ontmoeten", "Hoe maakt u het?"]
+        "relatedWords": [
+          "Leuk je te ontmoeten",
+          "Hoe maakt u het?"
+        ]
       }
     ],
     "exercises": [
       {
         "id": "dutch-a2-001-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Goedemorgen' mean?",
-        "options": ["Good evening", "Good morning", "Good afternoon", "Goodbye"],
         "correctAnswer": "Good morning",
         "explanation": "'Goedemorgen' means 'Good morning'. It is used until around noon. 'Goede' means 'good' and 'morgen' means 'morning'."
       },
       {
         "id": "dutch-a2-001-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'What is your name?' in Dutch?",
-        "options": ["Hoe gaat het?", "Waar woon je?", "Hoe heet je?", "Hoe oud ben je?"],
         "correctAnswer": "Hoe heet je?",
         "explanation": "'Hoe heet je?' means 'What is your name?' — 'hoe' means 'how/what', 'heet' means 'are called', 'je' means 'you'. The formal version is 'Hoe heet u?'"
       },
       {
         "id": "dutch-a2-001-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Complete the greeting: 'Goede_____, ik heet Anna.' (Good afternoon, my name is Anna.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Goede_____, ik heet Anna.' (Good afternoon, my name is Anna.)",
         "correctAnswer": "middag",
         "explanation": "'Goedemiddag' means 'Good afternoon'. 'Middag' means afternoon. It is used from noon until about 6 pm."
       },
@@ -62,24 +77,22 @@
       },
       {
         "id": "dutch-a2-001-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'My name is Thomas and I am from Amsterdam.'",
-        "options": ["heet", "Ik", "Thomas", "en", "ik", "kom", "uit", "Amsterdam"],
-        "correctAnswer": ["Ik", "heet", "Thomas", "en", "ik", "kom", "uit", "Amsterdam"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'My name is Thomas and I am from Amsterdam.' — Answer: Ik heet Thomas en ik kom uit Amsterdam",
+        "correctAnswer": "Ik heet Thomas en ik kom uit Amsterdam",
         "explanation": "'Ik heet Thomas en ik kom uit Amsterdam.' — 'Ik heet' means 'My name is', 'ik kom uit' means 'I come from'."
       },
       {
         "id": "dutch-a2-001-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which phrase means 'Good evening' in Dutch?",
-        "options": ["Goedemorgen", "Goedemiddag", "Goedenavond", "Goedenacht"],
+        "type": "translation",
+        "prompt": "What is the Dutch phrase for 'Good evening'?",
         "correctAnswer": "Goedenavond",
         "explanation": "'Goedenavond' means 'Good evening'. It is used from around 6 pm onwards. 'Avond' means evening. 'Goedenacht' means 'Good night' and is used when going to sleep."
       },
       {
         "id": "dutch-a2-001-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ik kom _____ Nederland.' (I come from the Netherlands.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik kom _____ Nederland.' (I come from the Netherlands.)",
         "correctAnswer": "uit",
         "explanation": "'Ik kom uit Nederland' means 'I come from the Netherlands'. 'Uit' means 'from' when talking about origin. 'Nederland' is the Dutch name for the Netherlands."
       },
@@ -92,34 +105,22 @@
       },
       {
         "id": "dutch-a2-001-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'I am 25 years old' in Dutch?",
-        "options": [
-          "Ik heb 25 jaar.",
-          "Ik ben 25 jaar oud.",
-          "Ik heb 25 jaar oud.",
-          "Ik ben 25 jaren."
-        ],
         "correctAnswer": "Ik ben 25 jaar oud.",
         "explanation": "In Dutch, age is expressed with 'zijn' (to be): 'Ik ben 25 jaar oud.' — I am 25 years old. Note: Dutch uses 'zijn' (to be) not 'hebben' (to have) for age."
       },
       {
         "id": "dutch-a2-001-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the farewell: 'Tot _____, we spreken morgen.' (Goodbye, we'll talk tomorrow.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the farewell: 'Tot _____, we spreken morgen.' (Goodbye, we'll talk tomorrow.)",
         "correctAnswer": "ziens",
         "explanation": "'Tot ziens' means 'Goodbye' — literally 'Until seeing (each other)'. Other farewells: 'Doei' (Bye, informal), 'Dag' (Bye), 'Tot later' (See you later)."
       },
       {
         "id": "dutch-a2-001-ex-11",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "A colleague says 'Hoe maakt u het?' What is the most appropriate reply?",
-        "options": [
-          "Goed, dank u. En u?",
-          "Ik heet Jan.",
-          "Tot ziens.",
-          "Ik kom uit Utrecht."
-        ],
         "correctAnswer": "Goed, dank u. En u?",
         "explanation": "'Hoe maakt u het?' is a formal way to ask 'How are you?'. The polite reply is 'Goed, dank u. En u?' — Fine, thank you. And you? 'Dank u' is the formal form of 'thank you'."
       },
@@ -132,24 +133,22 @@
       },
       {
         "id": "dutch-a2-001-ex-13",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Good morning, my name is Sara and I am a teacher.'",
-        "options": ["Goedemorgen", "mijn", "naam", "is", "Sara", "en", "ik", "ben", "lerares"],
-        "correctAnswer": ["Goedemorgen", "mijn", "naam", "is", "Sara", "en", "ik", "ben", "lerares"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Good morning, my name is Sara and I am a teacher.' — Answer: Goedemorgen mijn naam is Sara en ik ben lerares",
+        "correctAnswer": "Goedemorgen mijn naam is Sara en ik ben lerares",
         "explanation": "'Goedemorgen, mijn naam is Sara en ik ben lerares.' — 'Mijn naam is' means 'my name is'. 'Lerares' is the female form of teacher. Male form: 'leraar'."
       },
       {
         "id": "dutch-a2-001-ex-14",
-        "type": "multiple_choice",
-        "prompt": "Which phrase is the most informal way to say 'Hi' in Dutch?",
-        "options": ["Goedemorgen", "Goedemiddag", "Hoi", "Aangenaam"],
+        "type": "translation",
+        "prompt": "What phrase is the most informal way to say 'Hi' in Dutch?",
         "correctAnswer": "Hoi",
         "explanation": "'Hoi' is the most informal Dutch greeting, equivalent to 'Hi'. 'Hallo' is also informal. Both are used among friends and family. Formal greetings include 'Goedemorgen', 'Goedemiddag', 'Goedenavond'."
       },
       {
         "id": "dutch-a2-001-ex-15",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ik ben _____ (married).' (I am married.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik ben _____ (married).' (I am married.)",
         "correctAnswer": "getrouwd",
         "explanation": "'Ik ben getrouwd' means 'I am married'. Other useful personal status words: 'vrijgezel' (single), 'gescheiden' (divorced). These are useful when introducing yourself."
       },
@@ -162,37 +161,29 @@
       },
       {
         "id": "dutch-a2-001-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you ask 'How old are you?' in Dutch?",
-        "options": ["Hoe heet je?", "Hoe oud ben je?", "Waar kom je vandaan?", "Wat doe je?"],
         "correctAnswer": "Hoe oud ben je?",
         "explanation": "'Hoe oud ben je?' means 'How old are you?' — 'hoe oud' (how old), 'ben je' (are you). Formal: 'Hoe oud bent u?'"
       },
       {
         "id": "dutch-a2-001-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I am pleased to meet you.'",
-        "options": ["Aangenaam", "kennis", "te", "maken"],
-        "correctAnswer": ["Aangenaam", "kennis", "te", "maken"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I am pleased to meet you.' — Answer: Aangenaam kennis te maken",
+        "correctAnswer": "Aangenaam kennis te maken",
         "explanation": "'Aangenaam kennis te maken.' — This is the formal Dutch phrase for 'Pleased to meet you'. 'Aangenaam' alone is also acceptable and very common."
       },
       {
         "id": "dutch-a2-001-ex-19",
-        "type": "fill_in_blank",
-        "prompt": "Complete the question: '_____ kom je vandaan?' (Where do you come from?)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the question: '_____ kom je vandaan?' (Where do you come from?)",
         "correctAnswer": "Waar",
         "explanation": "'Waar kom je vandaan?' means 'Where do you come from?' — 'waar' (where), 'kom je' (do you come), 'vandaan' (from). This is a common question when meeting someone new."
       },
       {
         "id": "dutch-a2-001-ex-20",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "Someone says 'Goed, dank je. En jij?' What did they most likely respond to?",
-        "options": [
-          "Hoe heet je?",
-          "Hoe gaat het?",
-          "Waar woon je?",
-          "Hoe oud ben je?"
-        ],
         "correctAnswer": "Hoe gaat het?",
         "explanation": "'Goed, dank je. En jij?' (Fine, thank you. And you?) is the standard reply to 'Hoe gaat het?' (How are you?). 'Dank je' = thank you (informal), 'En jij?' = And you?"
       },
@@ -205,8 +196,8 @@
       },
       {
         "id": "dutch-a2-001-ex-22",
-        "type": "fill_in_blank",
-        "prompt": "Complete the introduction: 'Ik ben student aan de _____.' (I am a student at the university.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the introduction: 'Ik ben student aan de _____.' (I am a student at the university.)",
         "correctAnswer": "universiteit",
         "explanation": "'Universiteit' means university. 'Ik ben student aan de universiteit' = I am a student at the university. Other education words: 'school' (school), 'hogeschool' (university of applied sciences)."
       }

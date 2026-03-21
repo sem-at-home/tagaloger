@@ -10,127 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-081-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'nieuw' mean?",
-        "options": [
-          "Old",
-          "New",
-          "Big",
-          "Small"
-        ],
         "correctAnswer": "New",
         "explanation": "'Nieuw' means new. The opposite is oud (old)."
       },
       {
         "id": "dutch-a2-081-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'street' in Dutch?",
-        "options": [
-          "straat",
-          "plein",
-          "brug",
-          "gracht"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'street'?",
         "correctAnswer": "straat",
         "explanation": "'Straat' means street. De straat uses the common article de."
       },
       {
         "id": "dutch-a2-081-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'ziekenhuis' in English?",
-        "options": [
-          "School",
-          "Hospital",
-          "Library",
-          "Museum"
-        ],
         "correctAnswer": "Hospital",
         "explanation": "'Ziekenhuis' means hospital. It is a compound word: ziek (sick) + huis (house)."
       },
       {
         "id": "dutch-a2-081-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'huis' mean?",
-        "options": [
-          "House",
-          "Car",
-          "Tree",
-          "Dog"
-        ],
         "correctAnswer": "House",
         "explanation": "'Huis' means house in Dutch. Het huis uses the neuter article het."
       },
       {
         "id": "dutch-a2-081-ex-05",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to eat' in Dutch?",
-        "options": [
-          "drinken",
-          "eten",
-          "slapen",
-          "lopen"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'to eat'?",
         "correctAnswer": "eten",
         "explanation": "'Eten' means to eat. It is a regular verb: ik eet, jij eet, hij eet."
       },
       {
         "id": "dutch-a2-081-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'school' in Dutch?",
-        "options": [
-          "School",
-          "Werk",
-          "Huis",
-          "Winkel"
-        ],
         "correctAnswer": "School",
         "explanation": "'School' is the same in Dutch and English. De school uses the common article de."
       },
       {
         "id": "dutch-a2-081-ex-07",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'big' in Dutch?",
-        "options": [
-          "klein",
-          "groot",
-          "lang",
-          "kort"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'big'?",
         "correctAnswer": "groot",
         "explanation": "'Groot' means big or large. The opposite is klein (small)."
       },
       {
         "id": "dutch-a2-081-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Wij gaan naar het _____' (beach)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij gaan naar het _____' (beach)",
         "correctAnswer": "strand",
         "explanation": "'strand' means beach. The full sentence 'Wij gaan naar het strand' means 'We go to the beach'."
       },
       {
         "id": "dutch-a2-081-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Zij werkt als _____' (nurse)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij werkt als _____' (nurse)",
         "correctAnswer": "verpleegkundige",
         "explanation": "'verpleegkundige' means nurse. The full sentence 'Zij werkt als verpleegkundige' means 'She works as a nurse'."
       },
       {
         "id": "dutch-a2-081-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'De winter is _____ in Nederland' (cold)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De winter is _____ in Nederland' (cold)",
         "correctAnswer": "koud",
         "explanation": "'koud' means cold. The full sentence 'De winter is koud in Nederland' means 'Winter is cold in the Netherlands'."
       },
       {
         "id": "dutch-a2-081-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Ik betaal met mijn _____' (debit card)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik betaal met mijn _____' (debit card)",
         "correctAnswer": "pinpas",
         "explanation": "'pinpas' means debit card. The full sentence 'Ik betaal met mijn pinpas' means 'I pay with my debit card'."
       },
       {
         "id": "dutch-a2-081-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Het kind speelt in het _____' (park)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Het kind speelt in het _____' (park)",
         "correctAnswer": "park",
         "explanation": "'park' means park. The full sentence 'Het kind speelt in het park' means 'The child plays in the park'."
       },
@@ -171,56 +129,23 @@
       },
       {
         "id": "dutch-a2-081-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'She reads a book'",
-        "options": [
-          "een",
-          "boek",
-          "Zij",
-          "leest"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "leest",
-          "een",
-          "boek"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'She reads a book' — Answer: Zij leest een boek",
+        "correctAnswer": "Zij leest een boek",
         "explanation": "'Zij leest een boek' means 'She reads a book'. Remember the Dutch V2 word order rule."
       },
       {
         "id": "dutch-a2-081-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We live in Amsterdam'",
-        "options": [
-          "wonen",
-          "Amsterdam",
-          "in",
-          "Wij"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "wonen",
-          "in",
-          "Amsterdam"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We live in Amsterdam' — Answer: Wij wonen in Amsterdam",
+        "correctAnswer": "Wij wonen in Amsterdam",
         "explanation": "'Wij wonen in Amsterdam' means 'We live in Amsterdam'. Remember the Dutch V2 word order rule."
       },
       {
         "id": "dutch-a2-081-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'He works at the office'",
-        "options": [
-          "werkt",
-          "op",
-          "kantoor",
-          "Hij"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "werkt",
-          "op",
-          "kantoor"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'He works at the office' — Answer: Hij werkt op kantoor",
+        "correctAnswer": "Hij werkt op kantoor",
         "explanation": "'Hij werkt op kantoor' means 'He works at the office'. Remember the Dutch V2 word order rule."
       }
     ]

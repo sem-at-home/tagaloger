@@ -6,8 +6,8 @@ import LessonList from './pages/LessonList';
 import LessonPlayer from './pages/LessonPlayer';
 import VocabularyPage from './pages/VocabularyPage';
 import ReviewSession from './pages/ReviewSession';
-import ProgressPage from './pages/ProgressPage';
 import ToastNotification from './components/ToastNotification';
+import { initEditDatabase } from './services/exerciseEditStore';
 
 interface ToastState {
   message: string;
@@ -18,6 +18,12 @@ export default function App() {
   const [toast, setToast] = useState<ToastState | null>(null);
 
   const dismissToast = useCallback(() => setToast(null), []);
+
+  useEffect(() => {
+    initEditDatabase().catch(() => {
+      window.dispatchEvent(new CustomEvent('app-toast', { detail: { message: 'Exercise editing is unavailable.', type: 'warning' } }));
+    });
+  }, []);
 
   useEffect(() => {
     function handleToastEvent(e: Event) {
@@ -41,7 +47,6 @@ export default function App() {
             <Route path="/lessons/:tier/:id" element={<LessonPlayer />} />
             <Route path="/vocabulary" element={<VocabularyPage />} />
             <Route path="/vocabulary/review" element={<ReviewSession />} />
-            <Route path="/progress" element={<ProgressPage />} />
           </Routes>
         </main>
         {toast && (

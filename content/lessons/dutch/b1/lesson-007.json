@@ -10,47 +10,29 @@
     "exercises": [
       {
         "id": "dutch-b1-007-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly uses the separable verb 'opstaan' (to get up)?",
-        "options": [
-          "Ik opstaan vroeg.",
-          "Ik sta vroeg op.",
-          "Ik op sta vroeg.",
-          "Ik vroeg opstaan."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly uses the separable verb 'opstaan' (to get up)?",
         "correctAnswer": "Ik sta vroeg op.",
         "explanation": "In a main clause, the prefix 'op' separates and moves to the end. The conjugated verb 'sta' stays in second position. 'Ik sta vroeg op' = I get up early."
       },
       {
         "id": "dutch-b1-007-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly uses 'aanzetten' (to turn on) in a main clause?",
-        "options": [
-          "Hij aanzet de televisie.",
-          "Hij zet de televisie aan.",
-          "Hij de televisie aanzet.",
-          "Hij aan zet de televisie."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly uses 'aanzetten' (to turn on) in a main clause?",
         "correctAnswer": "Hij zet de televisie aan.",
         "explanation": "'Aanzetten' separates into 'zet...aan'. The conjugated verb 'zet' is in second position, the prefix 'aan' goes to the end. 'Hij zet de televisie aan' = He turns on the television."
       },
       {
         "id": "dutch-b1-007-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct form: 'Wij _____ morgen vroeg _____.' (We are leaving early tomorrow.) — verb: vertrekken",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct form: 'Wij _____ morgen vroeg _____.' (We are leaving early tomorrow.) — verb: vertrekken",
         "correctAnswer": "vertrekken / vertrekken morgen vroeg",
         "explanation": "'Vertrekken' (to depart/leave) is NOT separable — 'ver-' is an inseparable prefix. 'Wij vertrekken morgen vroeg' = We are leaving early tomorrow. Inseparable prefixes (ver-, be-, ge-, ont-, her-) never separate."
       },
       {
         "id": "dutch-b1-007-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "In a subordinate clause, where does the separable verb go?",
-        "options": [
-          "The prefix separates and goes to the end",
-          "The verb stays together at the end of the clause",
-          "The prefix goes to the beginning of the clause",
-          "The verb stays in second position"
-        ],
         "correctAnswer": "The verb stays together at the end of the clause",
         "explanation": "In subordinate clauses, separable verbs do NOT separate — they stay together at the end. E.g., '...omdat hij vroeg opstaat' (because he gets up early). Compare main clause: 'Hij staat vroeg op.'"
       },
@@ -63,16 +45,15 @@
       },
       {
         "id": "dutch-b1-007-ex-06",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'He picks up his children from school.' (verb: ophalen)",
-        "options": ["Hij", "haalt", "zijn", "kinderen", "van", "school", "op"],
-        "correctAnswer": ["Hij", "haalt", "zijn", "kinderen", "van", "school", "op"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'He picks up his children from school.' (verb: ophalen)' — Answer: Hij haalt zijn kinderen van school op",
+        "correctAnswer": "Hij haalt zijn kinderen van school op",
         "explanation": "'Ophalen' = to pick up. It separates: 'haalt...op'. 'Hij haalt zijn kinderen van school op' = He picks up his children from school. 'Op' goes to the end."
       },
       {
         "id": "dutch-b1-007-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct form: 'Kun jij het licht _____?' (Can you turn off the light?) — verb: uitdoen",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct form: 'Kun jij het licht _____?' (Can you turn off the light?) — verb: uitdoen",
         "correctAnswer": "uitdoen",
         "explanation": "After a modal verb, the separable verb stays together as an infinitive: 'uitdoen'. 'Kun jij het licht uitdoen?' = Can you turn off the light? With modals, the infinitive is used and does not separate."
       },
@@ -85,21 +66,15 @@
       },
       {
         "id": "dutch-b1-007-ex-09",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly uses 'afwassen' (to do the dishes)?",
-        "options": [
-          "Ik afwas de borden.",
-          "Ik was de borden af.",
-          "Ik de borden afwas.",
-          "Ik af was de borden."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly uses 'afwassen' (to do the dishes)?",
         "correctAnswer": "Ik was de borden af.",
         "explanation": "'Afwassen' separates: 'was...af'. 'Ik was de borden af' = I wash the dishes. The prefix 'af' goes to the end of the main clause. 'De borden' = the plates."
       },
       {
         "id": "dutch-b1-007-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct form: 'Zij _____ haar jas _____.' (She takes off her coat.) — verb: uitdoen",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct form: 'Zij _____ haar jas _____.' (She takes off her coat.) — verb: uitdoen",
         "correctAnswer": "doet / uit",
         "explanation": "'Uitdoen' = to take off (clothing). It separates: 'doet...uit'. 'Zij doet haar jas uit' = She takes off her coat. The prefix 'uit' goes to the end."
       },
@@ -112,24 +87,22 @@
       },
       {
         "id": "dutch-b1-007-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She turns off the computer before she goes home.'",
-        "options": ["Zij", "zet", "de", "computer", "uit", "voordat", "zij", "naar", "huis", "gaat"],
-        "correctAnswer": ["Zij", "zet", "de", "computer", "uit", "voordat", "zij", "naar", "huis", "gaat"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She turns off the computer before she goes home.' — Answer: Zij zet de computer uit voordat zij naar huis gaat",
+        "correctAnswer": "Zij zet de computer uit voordat zij naar huis gaat",
         "explanation": "'Zij zet de computer uit voordat zij naar huis gaat.' — Main clause: 'uitzetten' separates (zet...uit). Subordinate clause after 'voordat': verb 'gaat' goes to end. 'Voordat' = before."
       },
       {
         "id": "dutch-b1-007-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'meenemen' mean?",
-        "options": ["to bring back", "to take along/bring with", "to leave behind", "to pick up"],
         "correctAnswer": "to take along/bring with",
         "explanation": "'Meenemen' = to take along or bring with. 'Neem je paraplu mee!' = Take your umbrella with you! Separates: 'neemt...mee'. 'Mee-' prefix indicates accompaniment."
       },
       {
         "id": "dutch-b1-007-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct form: 'Hij _____ zijn vrienden _____ voor het feest.' (He invites his friends for the party.) — verb: uitnodigen",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct form: 'Hij _____ zijn vrienden _____ voor het feest.' (He invites his friends for the party.) — verb: uitnodigen",
         "correctAnswer": "nodigt / uit",
         "explanation": "'Uitnodigen' = to invite. It separates: 'nodigt...uit'. 'Hij nodigt zijn vrienden uit voor het feest' = He invites his friends for the party. 'Uit' goes to the end."
       },
@@ -142,24 +115,22 @@
       },
       {
         "id": "dutch-b1-007-ex-16",
-        "type": "multiple_choice",
-        "prompt": "Which prefix is INSEPARABLE (never separates from the verb)?",
-        "options": ["op-", "aan-", "ver-", "uit-"],
+        "type": "translation",
+        "prompt": "What prefix is INSEPARABLE (never separates from the verb)?",
         "correctAnswer": "ver-",
         "explanation": "'Ver-' is an inseparable prefix. Verbs like 'vertrekken', 'vergeten', 'verliezen' never separate. Separable prefixes include: op-, aan-, uit-, af-, mee-, terug-, neer-. Inseparable: be-, ge-, ver-, ont-, her-, er-."
       },
       {
         "id": "dutch-b1-007-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I am going to call back later.' (verb: terugbellen)",
-        "options": ["Ik", "bel", "later", "terug"],
-        "correctAnswer": ["Ik", "bel", "later", "terug"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I am going to call back later.' (verb: terugbellen)' — Answer: Ik bel later terug",
+        "correctAnswer": "Ik bel later terug",
         "explanation": "'Terugbellen' = to call back. It separates: 'bel...terug'. 'Ik bel later terug' = I will call back later. 'Later' = later. The prefix 'terug' goes to the end."
       },
       {
         "id": "dutch-b1-007-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct form: 'Wij _____ de vergadering _____.' (We cancel the meeting.) — verb: afzeggen",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct form: 'Wij _____ de vergadering _____.' (We cancel the meeting.) — verb: afzeggen",
         "correctAnswer": "zeggen / af",
         "explanation": "'Afzeggen' = to cancel. It separates: 'zeggen...af'. 'Wij zeggen de vergadering af' = We cancel the meeting. The prefix 'af' goes to the end of the main clause."
       },
@@ -172,18 +143,16 @@
       },
       {
         "id": "dutch-b1-007-ex-20",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the past participle of 'opstaan' (to get up)?",
-        "options": ["opgestaan", "gestaan op", "opgestaan", "gestaanop"],
         "correctAnswer": "opgestaan",
         "explanation": "For separable verbs, the past participle is formed by inserting 'ge-' between the prefix and the stem: op + ge + staan = opgestaan. 'Ik ben vroeg opgestaan' = I got up early. Note: 'zijn' is the auxiliary."
       },
       {
         "id": "dutch-b1-007-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'He has already called back.' (verb: terugbellen)",
-        "options": ["Hij", "heeft", "al", "teruggebeld"],
-        "correctAnswer": ["Hij", "heeft", "al", "teruggebeld"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'He has already called back.' (verb: terugbellen)' — Answer: Hij heeft al teruggebeld",
+        "correctAnswer": "Hij heeft al teruggebeld",
         "explanation": "'Terugbellen' past participle: 'teruggebeld' (terug + ge + beld). 'Hij heeft al teruggebeld' = He has already called back. 'Al' = already. 'Hebben' is the auxiliary for 'bellen'."
       }
     ]

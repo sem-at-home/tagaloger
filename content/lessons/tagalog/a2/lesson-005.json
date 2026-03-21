@@ -9,24 +9,22 @@
     "exercises": [
       {
         "id": "a2-005-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kanin' mean?",
-        "options": ["Bread", "Cooked rice", "Noodles", "Soup"],
         "correctAnswer": "Cooked rice",
         "explanation": "'Kanin' means cooked rice, which is a staple of Filipino meals. 'Bigas' refers to uncooked rice. Rice is central to Filipino culture and most meals."
       },
       {
         "id": "a2-005-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'I am hungry' in Tagalog?",
-        "options": ["Nauuhaw ako.", "Pagod ako.", "Gutom ako.", "Busog ako."],
         "correctAnswer": "Gutom ako.",
         "explanation": "'Gutom' means hungry. 'Nauuhaw' means thirsty, 'pagod' means tired, and 'busog' means full/satiated."
       },
       {
         "id": "a2-005-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Gusto ko ang _____.' (I like adobo.) — a popular Filipino dish",
+        "type": "translation",
+        "prompt": "What word completes this: 'Gusto ko ang _____.' (I like adobo.) — a popular Filipino dish",
         "correctAnswer": "adobo",
         "explanation": "'Adobo' is a popular Filipino dish made with meat marinated in vinegar, soy sauce, garlic, and bay leaves. 'Gusto ko' means 'I like'."
       },
@@ -39,24 +37,22 @@
       },
       {
         "id": "a2-005-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I want to drink water.'",
-        "options": ["tubig", "Gusto", "uminom", "ko", "ng"],
-        "correctAnswer": ["Gusto", "ko", "ng", "uminom", "ng", "tubig"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I want to drink water.' — Answer: Gusto ko ng uminom ng tubig",
+        "correctAnswer": "Gusto ko ng uminom ng tubig",
         "explanation": "'Gusto ko ng uminom ng tubig' means 'I want to drink water.' 'Gusto ko' (I want) + 'ng uminom' (to drink) + 'ng tubig' (water)."
       },
       {
         "id": "a2-005-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'ulam' mean in Filipino food culture?",
-        "options": ["Dessert", "The main dish eaten with rice", "A type of soup", "A breakfast food"],
         "correctAnswer": "The main dish eaten with rice",
         "explanation": "'Ulam' refers to the main dish or viand eaten alongside rice. It can be meat, fish, or vegetables. A typical Filipino meal is 'kanin at ulam' (rice and viand)."
       },
       {
         "id": "a2-005-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Masarap ang _____.' (The sinigang is delicious.) — a sour Filipino soup",
+        "type": "translation",
+        "prompt": "What word completes this: 'Masarap ang _____.' (The sinigang is delicious.) — a sour Filipino soup",
         "correctAnswer": "sinigang",
         "explanation": "'Sinigang' is a sour Filipino soup made with tamarind broth and vegetables. 'Masarap' means delicious/tasty. It is one of the most beloved Filipino dishes."
       },
@@ -69,32 +65,29 @@
       },
       {
         "id": "a2-005-ex-09",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'delicious' in Tagalog?",
-        "options": ["Mahal", "Masarap", "Malaki", "Mabilis"],
+        "type": "translation",
+        "prompt": "What is the Tagalog word for 'delicious'?",
         "correctAnswer": "Masarap",
         "explanation": "'Masarap' means delicious or tasty. 'Mahal' means expensive or dear, 'malaki' means big, 'mabilis' means fast."
       },
       {
         "id": "a2-005-ex-10",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Let's eat together.'",
-        "options": ["tayo", "Kain", "na"],
-        "correctAnswer": ["Kain", "na", "tayo"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Let's eat together.' — Answer: Kain na tayo",
+        "correctAnswer": "Kain na tayo",
         "explanation": "'Kain na tayo' means 'Let's eat' or 'Let's eat now.' 'Kain' is the root of 'kumain' (to eat), 'na' means now/already, 'tayo' means we (inclusive)."
       },
       {
         "id": "a2-005-ex-11",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'tinapay'?",
-        "options": ["Rice", "Bread", "Cake", "Biscuit"],
         "correctAnswer": "Bread",
         "explanation": "'Tinapay' means bread. It comes from the root 'tinapay' which refers to baked goods. Filipino bread is often sweet and soft, like 'pandesal' (a common breakfast roll)."
       },
       {
         "id": "a2-005-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Ang paboritong _____ ko ay lechon.' (My favorite food is lechon.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang paboritong _____ ko ay lechon.' (My favorite food is lechon.)",
         "correctAnswer": "pagkain",
         "explanation": "'Pagkain' means food. 'Lechon' is a whole roasted pig, a popular Filipino celebration dish. 'Paboritong' means favorite (with linker -ng)."
       },
@@ -107,18 +100,16 @@
       },
       {
         "id": "a2-005-ex-14",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Kain tayo!' mean?",
-        "options": ["I am eating.", "Let's eat!", "Did you eat?", "I don't want to eat."],
         "correctAnswer": "Let's eat!",
         "explanation": "'Kain tayo!' is an invitation to eat together. 'Tayo' is the inclusive 'we' (includes the person being spoken to). It is a common and friendly phrase."
       },
       {
         "id": "a2-005-ex-15",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The food is on the table.'",
-        "options": ["mesa", "Nasa", "ang", "pagkain"],
-        "correctAnswer": ["Nasa", "mesa", "ang", "pagkain"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The food is on the table.' — Answer: Nasa mesa ang pagkain",
+        "correctAnswer": "Nasa mesa ang pagkain",
         "explanation": "'Nasa mesa ang pagkain' means 'The food is on the table.' 'Nasa' indicates location, 'mesa' means table, 'pagkain' means food."
       },
       {
@@ -130,25 +121,23 @@
       },
       {
         "id": "a2-005-ex-17",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Nauuhaw ako. Gusto ko ng _____.' (I am thirsty. I want water.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Nauuhaw ako. Gusto ko ng _____.' (I am thirsty. I want water.)",
         "correctAnswer": "tubig",
         "explanation": "'Tubig' means water. 'Nauuhaw' means thirsty. 'Gusto ko ng tubig' means 'I want water.' Other drinks: 'kape' (coffee), 'gatas' (milk), 'juice' (juice)."
       },
       {
         "id": "a2-005-ex-18",
-        "type": "multiple_choice",
-        "prompt": "Which meal is 'tanghalian'?",
-        "options": ["Breakfast", "Lunch", "Dinner", "Snack"],
+        "type": "translation",
+        "prompt": "What meal is 'tanghalian'?",
         "correctAnswer": "Lunch",
         "explanation": "'Tanghalian' means lunch. 'Almusal' is breakfast, 'hapunan' is dinner, and 'meryenda' is the afternoon snack (from Spanish 'merienda')."
       },
       {
         "id": "a2-005-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She cooked rice and fish.'",
-        "options": ["isda", "nagluto", "kanin", "at", "Siya", "ng"],
-        "correctAnswer": ["Nagluto", "siya", "ng", "kanin", "at", "isda"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She cooked rice and fish.' — Answer: Nagluto siya ng kanin at isda",
+        "correctAnswer": "Nagluto siya ng kanin at isda",
         "explanation": "'Nagluto siya ng kanin at isda' means 'She cooked rice and fish.' 'Nagluto' is the completed actor-focus form of 'magluto' (to cook). 'At' means and."
       },
       {
@@ -163,27 +152,47 @@
       {
         "word": "kanin",
         "note": "Cooked rice, the staple of Filipino meals. Different from 'bigas' (uncooked rice). Most Filipino meals are built around kanin.",
-        "relatedWords": ["bigas", "sinangag", "lugaw"]
+        "relatedWords": [
+          "bigas",
+          "sinangag",
+          "lugaw"
+        ]
       },
       {
         "word": "ulam",
         "note": "The main dish or viand eaten with rice. Can be meat, fish, or vegetables. A complete Filipino meal is always 'kanin at ulam'.",
-        "relatedWords": ["pagkain", "lutuin", "pansit"]
+        "relatedWords": [
+          "pagkain",
+          "lutuin",
+          "pansit"
+        ]
       },
       {
         "word": "masarap",
         "note": "Means delicious or tasty. One of the most common compliments for food in Filipino culture. The opposite is 'hindi masarap' (not tasty).",
-        "relatedWords": ["malasa", "matamis", "maanghang"]
+        "relatedWords": [
+          "malasa",
+          "matamis",
+          "maanghang"
+        ]
       },
       {
         "word": "gutom",
         "note": "Means hungry. The opposite is 'busog' (full). Filipinos often greet each other by asking 'Kumain ka na ba?' (Have you eaten yet?)",
-        "relatedWords": ["busog", "nauuhaw", "pagod"]
+        "relatedWords": [
+          "busog",
+          "nauuhaw",
+          "pagod"
+        ]
       },
       {
         "word": "almusal",
         "note": "Means breakfast. From Spanish 'almuerzo'. Filipino breakfast often includes sinangag (fried rice), eggs, and meat or fish.",
-        "relatedWords": ["tanghalian", "hapunan", "meryenda"]
+        "relatedWords": [
+          "tanghalian",
+          "hapunan",
+          "meryenda"
+        ]
       }
     ]
   }

@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-038-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bangko' mean in English?",
         "explanation": "'bangko' means bank. from Spanish banco.",
-        "options": [
-          "deposit",
-          "withdraw",
-          "bank",
-          "money"
-        ],
         "correctAnswer": "bank"
       },
       {
         "id": "a2-038-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'money': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'money': 'Ang _____ ay importante.'",
         "explanation": "'pera' means money in Tagalog. from Spanish perra.",
         "correctAnswer": "pera"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-038-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'withdraw'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'withdraw'.' — Answer: withdraw ay ito",
         "explanation": "The correct arrangement means 'withdraw' in Tagalog. mag-withdraw means to withdraw.",
-        "options": [
-          "withdraw",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "withdraw",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "withdraw ay ito"
       },
       {
         "id": "a2-038-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'balanse' mean in English?",
         "explanation": "'balanse' means balance. from Spanish balance.",
-        "options": [
-          "balance",
-          "account",
-          "transfer",
-          "ATM"
-        ],
         "correctAnswer": "balance"
       },
       {
         "id": "a2-038-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'ATM': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'ATM': 'Ang _____ ay importante.'",
         "explanation": "'ATM' means ATM in Tagalog. automated teller machine.",
         "correctAnswer": "ATM"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-038-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'transfer'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'transfer'.' — Answer: transfer ay ito",
         "explanation": "The correct arrangement means 'transfer' in Tagalog. mag-transfer ng pera.",
-        "options": [
-          "transfer",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "transfer",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "transfer ay ito"
       },
       {
         "id": "a2-038-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'interes' mean in English?",
         "explanation": "'interes' means interest. from Spanish interes.",
-        "options": [
-          "interest",
-          "ID",
-          "line/queue",
-          "check"
-        ],
         "correctAnswer": "interest"
       },
       {
         "id": "a2-038-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'check': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'check': 'Ang _____ ay importante.'",
         "explanation": "'tseke' means check in Tagalog. bank check for payments.",
         "correctAnswer": "tseke"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-038-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'ID'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'ID'.' — Answer: ID ay ito",
         "explanation": "The correct arrangement means 'ID' in Tagalog. valid ID required.",
-        "options": [
-          "ito",
-          "ay",
-          "ID"
-        ],
-        "correctAnswer": [
-          "ID",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "ID ay ito"
       },
       {
         "id": "a2-038-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'loan' mean in English?",
         "explanation": "'loan' means loan. utang is native word.",
-        "options": [
-          "dollar",
-          "savings",
-          "loan",
-          "form"
-        ],
         "correctAnswer": "loan"
       },
       {
         "id": "a2-038-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'form': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'form': 'Ang _____ ay importante.'",
         "explanation": "'form' means form in Tagalog. fill out forms.",
         "correctAnswer": "form"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-038-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'savings'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'savings'.' — Answer: savings ay ito",
         "explanation": "The correct arrangement means 'savings' in Tagalog. ipon is native word.",
-        "options": [
-          "savings",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "savings",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "savings ay ito"
       },
       {
         "id": "a2-038-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bayad' mean in English?",
         "explanation": "'bayad' means payment. magbayad means to pay.",
-        "options": [
-          "payment",
-          "PIN",
-          "online banking",
-          "receipt"
-        ],
         "correctAnswer": "payment"
       },
       {
         "id": "a2-038-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'receipt': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'receipt': 'Ang _____ ay importante.'",
         "explanation": "'resibo' means receipt in Tagalog. proof of transaction.",
         "correctAnswer": "resibo"
       },
@@ -208,17 +142,10 @@
       },
       {
         "id": "a2-038-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'online banking'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'online banking'.' — Answer: online banking",
         "explanation": "The correct arrangement means 'online banking' in Tagalog. digital banking services.",
-        "options": [
-          "online",
-          "banking"
-        ],
-        "correctAnswer": [
-          "online",
-          "banking"
-        ]
+        "correctAnswer": "online banking"
       }
     ]
   }

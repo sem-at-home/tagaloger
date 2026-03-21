@@ -10,121 +10,85 @@
     "exercises": [
       {
         "id": "dutch-b1-053-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to recycle'?",
-        "options": [
-          "weggooien",
-          "recyclen",
-          "scheiden",
-          "vervuilen"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'to recycle'?",
         "correctAnswer": "recyclen",
         "explanation": "'Recyclen' means to recycle. Also: 'afval scheiden' = to separate waste. The Netherlands has extensive recycling."
       },
       {
         "id": "dutch-b1-053-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de rekening' mean?",
-        "options": [
-          "the receipt",
-          "the bill/account",
-          "the salary",
-          "the tax"
-        ],
         "correctAnswer": "the bill/account",
         "explanation": "'De rekening' can mean the bill or a bank account. 'De rekening betalen' = to pay the bill."
       },
       {
         "id": "dutch-b1-053-ex-03",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to save money'?",
-        "options": [
-          "uitgeven",
-          "sparen",
-          "lenen",
-          "betalen"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'to save money'?",
         "correctAnswer": "sparen",
         "explanation": "'Sparen' means to save money. 'Een spaarrekening' = a savings account. 'Ik spaar voor een vakantie.'"
       },
       {
         "id": "dutch-b1-053-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de belasting' mean?",
-        "options": [
-          "the salary",
-          "the tax",
-          "the fine",
-          "the discount"
-        ],
         "correctAnswer": "the tax",
         "explanation": "'De belasting' means tax. 'Belasting betalen' = to pay tax. 'De Belastingdienst' = the Dutch Tax Authority."
       },
       {
         "id": "dutch-b1-053-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het schilderij' mean?",
-        "options": [
-          "the sculpture",
-          "the painting",
-          "the photograph",
-          "the drawing"
-        ],
         "correctAnswer": "the painting",
         "explanation": "'Het schilderij' means the painting. The Netherlands is famous for paintings by Rembrandt and Vermeer."
       },
       {
         "id": "dutch-b1-053-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'exhibition'?",
-        "options": [
-          "de tentoonstelling",
-          "de voorstelling",
-          "de verzameling",
-          "de galerie"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'exhibition'?",
         "correctAnswer": "de tentoonstelling",
         "explanation": "'De tentoonstelling' means exhibition. 'Een tentoonstelling bezoeken' = to visit an exhibition."
       },
       {
         "id": "dutch-b1-053-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
         "correctAnswer": "architectuur",
         "explanation": "'De architectuur' = the architecture. 'Heel modern' = very modern. The Netherlands has innovative architecture."
       },
       {
         "id": "dutch-b1-053-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "De _____ van het concert begint om acht uur. (The show starts at eight o'clock.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ van het concert begint om acht uur. (The show starts at eight o'clock.)",
         "correctAnswer": "voorstelling",
         "explanation": "'De voorstelling' = the performance/show. 'Beginnen om' = to start at. Used for concerts and theatre."
       },
       {
         "id": "dutch-b1-053-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "De _____ is elke dinsdag en vrijdag. (The market is every Tuesday and Friday.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ is elke dinsdag en vrijdag. (The market is every Tuesday and Friday.)",
         "correctAnswer": "markt",
         "explanation": "'De markt' = the market. Many Dutch cities have weekly outdoor markets for fresh produce."
       },
       {
         "id": "dutch-b1-053-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "De _____ van de vergadering is gewijzigd. (The time of the meeting has been changed.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ van de vergadering is gewijzigd. (The time of the meeting has been changed.)",
         "correctAnswer": "tijd",
         "explanation": "'De tijd' = the time. 'Gewijzigd' = changed. 'De vergadering' = the meeting."
       },
       {
         "id": "dutch-b1-053-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Het _____ in Nederland is gematigd. (The climate in the Netherlands is temperate.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Het _____ in Nederland is gematigd. (The climate in the Netherlands is temperate.)",
         "correctAnswer": "klimaat",
         "explanation": "'Het klimaat' = the climate. 'Gematigd' = temperate. Known for mild temperatures and frequent rain."
       },
       {
         "id": "dutch-b1-053-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Ik heb een _____ gemaakt bij de tandarts. (I made an appointment with the dentist.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik heb een _____ gemaakt bij de tandarts. (I made an appointment with the dentist.)",
         "correctAnswer": "afspraak",
         "explanation": "'Een afspraak maken' = to make an appointment. 'Bij de tandarts' = with the dentist. Common scheduling phrase."
       },
@@ -172,172 +136,51 @@
       },
       {
         "id": "dutch-b1-053-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We have been waiting for the bus for half an hour.'",
-        "options": [
-          "Wij",
-          "wachten",
-          "al",
-          "een",
-          "half",
-          "uur",
-          "op",
-          "de",
-          "bus"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "wachten",
-          "al",
-          "een",
-          "half",
-          "uur",
-          "op",
-          "de",
-          "bus"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We have been waiting for the bus for half an hour.' — Answer: Wij wachten al een half uur op de bus",
+        "correctAnswer": "Wij wachten al een half uur op de bus",
         "explanation": "'Wachten op' = to wait for. 'Al een half uur' = for half an hour already."
       },
       {
         "id": "dutch-b1-053-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'He does not know whether he can come.'",
-        "options": [
-          "Hij",
-          "weet",
-          "niet",
-          "of",
-          "hij",
-          "kan",
-          "komen"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "weet",
-          "niet",
-          "of",
-          "hij",
-          "kan",
-          "komen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'He does not know whether he can come.' — Answer: Hij weet niet of hij kan komen",
+        "correctAnswer": "Hij weet niet of hij kan komen",
         "explanation": "'Weten' = to know. 'Of hij kan komen' = whether he can come. Subordinate clause."
       },
       {
         "id": "dutch-b1-053-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The weather will be better next week.'",
-        "options": [
-          "Het",
-          "weer",
-          "wordt",
-          "volgende",
-          "week",
-          "beter"
-        ],
-        "correctAnswer": [
-          "Het",
-          "weer",
-          "wordt",
-          "volgende",
-          "week",
-          "beter"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The weather will be better next week.' — Answer: Het weer wordt volgende week beter",
+        "correctAnswer": "Het weer wordt volgende week beter",
         "explanation": "'Worden' = to become. 'Beter' = better. 'Volgende week' = next week."
       },
       {
         "id": "dutch-b1-053-ex-22",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I have forgotten my keys at home.'",
-        "options": [
-          "Ik",
-          "ben",
-          "mijn",
-          "sleutels",
-          "thuis",
-          "vergeten"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ben",
-          "mijn",
-          "sleutels",
-          "thuis",
-          "vergeten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I have forgotten my keys at home.' — Answer: Ik ben mijn sleutels thuis vergeten",
+        "correctAnswer": "Ik ben mijn sleutels thuis vergeten",
         "explanation": "'Vergeten' = to forget (takes 'zijn'). 'Sleutels' = keys. 'Thuis' = at home."
       },
       {
         "id": "dutch-b1-053-ex-23",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'She reads the newspaper every morning.'",
-        "options": [
-          "Zij",
-          "leest",
-          "elke",
-          "ochtend",
-          "de",
-          "krant"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "leest",
-          "elke",
-          "ochtend",
-          "de",
-          "krant"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'She reads the newspaper every morning.' — Answer: Zij leest elke ochtend de krant",
+        "correctAnswer": "Zij leest elke ochtend de krant",
         "explanation": "'Lezen' = to read. 'Elke ochtend' = every morning. 'De krant' = the newspaper."
       },
       {
         "id": "dutch-b1-053-ex-24",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'They decided to move to a bigger house.'",
-        "options": [
-          "Zij",
-          "hebben",
-          "besloten",
-          "om",
-          "naar",
-          "een",
-          "groter",
-          "huis",
-          "te",
-          "verhuizen"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "hebben",
-          "besloten",
-          "om",
-          "naar",
-          "een",
-          "groter",
-          "huis",
-          "te",
-          "verhuizen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'They decided to move to a bigger house.' — Answer: Zij hebben besloten om naar een groter huis te verhuizen",
+        "correctAnswer": "Zij hebben besloten om naar een groter huis te verhuizen",
         "explanation": "'Besluiten om...te' = to decide to. 'Verhuizen' = to move. 'Om...te' construction."
       },
       {
         "id": "dutch-b1-053-ex-25",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I enjoy cycling along the canals.'",
-        "options": [
-          "Ik",
-          "fiets",
-          "graag",
-          "langs",
-          "de",
-          "grachten"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "fiets",
-          "graag",
-          "langs",
-          "de",
-          "grachten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I enjoy cycling along the canals.' — Answer: Ik fiets graag langs de grachten",
+        "correctAnswer": "Ik fiets graag langs de grachten",
         "explanation": "'Fietsen' = to cycle. 'Graag' = gladly. 'Langs de grachten' = along the canals."
       }
     ]

@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-015-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'ulo' mean in English?",
         "explanation": "'ulo' means head. masakit ang ulo ko means I have a headache.",
-        "options": [
-          "foot",
-          "stomach",
-          "head",
-          "hand"
-        ],
         "correctAnswer": "head"
       },
       {
         "id": "a2-015-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'hand': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'hand': 'Ang _____ ay importante.'",
         "explanation": "'kamay' means hand in Tagalog. dalawang kamay means two hands. Palad means palm.",
         "correctAnswer": "kamay"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-015-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'stomach'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'stomach'.' — Answer: tiyan ay ito",
         "explanation": "The correct arrangement means 'stomach' in Tagalog. masakit ang tiyan means stomachache.",
-        "options": [
-          "tiyan",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "tiyan",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "tiyan ay ito"
       },
       {
         "id": "a2-015-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mata' mean in English?",
         "explanation": "'mata' means eye. dalawang mata means two eyes. Pagod ang mata means tired eyes.",
-        "options": [
-          "eye",
-          "nose",
-          "mouth",
-          "ear"
-        ],
         "correctAnswer": "eye"
       },
       {
         "id": "a2-015-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'ear': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'ear': 'Ang _____ ay importante.'",
         "explanation": "'tenga' means ear in Tagalog. ilong means nose bibig means mouth.",
         "correctAnswer": "tenga"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-015-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'mouth'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'mouth'.' — Answer: bibig ay ito",
         "explanation": "The correct arrangement means 'mouth' in Tagalog. part of the face. Labi means lips.",
-        "options": [
-          "bibig",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "bibig",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "bibig ay ito"
       },
       {
         "id": "a2-015-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'ngipin' mean in English?",
         "explanation": "'ngipin' means tooth/teeth. dentista means dentist. Masakit ang ngipin means toothache.",
-        "options": [
-          "tooth/teeth",
-          "shoulder",
-          "arm",
-          "leg"
-        ],
         "correctAnswer": "tooth/teeth"
       },
       {
         "id": "a2-015-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'leg': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'leg': 'Ang _____ ay importante.'",
         "explanation": "'binti' means leg in Tagalog. dalawang binti means two legs. Tuhod means knee.",
         "correctAnswer": "binti"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-015-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'shoulder'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'shoulder'.' — Answer: balikat ay ito",
         "explanation": "The correct arrangement means 'shoulder' in Tagalog. part of upper body. Masakit ang balikat means shoulder pain.",
-        "options": [
-          "ito",
-          "ay",
-          "balikat"
-        ],
-        "correctAnswer": [
-          "balikat",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "balikat ay ito"
       },
       {
         "id": "a2-015-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'puso' mean in English?",
         "explanation": "'puso' means heart. both literal organ and figurative for emotions.",
-        "options": [
-          "hair",
-          "fever",
-          "heart",
-          "skin"
-        ],
         "correctAnswer": "heart"
       },
       {
         "id": "a2-015-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'skin': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'skin': 'Ang _____ ay importante.'",
         "explanation": "'balat' means skin in Tagalog. largest organ. Namumula means turning red.",
         "correctAnswer": "balat"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-015-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'fever'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'fever'.' — Answer: lagnat ay ito",
         "explanation": "The correct arrangement means 'fever' in Tagalog. may lagnat ako means I have a fever.",
-        "options": [
-          "lagnat",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "lagnat",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "lagnat ay ito"
       },
       {
         "id": "a2-015-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'ubo' mean in English?",
         "explanation": "'ubo' means cough. may ubo ako means I have a cough.",
-        "options": [
-          "cough",
-          "medicine",
-          "doctor",
-          "cold/runny nose"
-        ],
         "correctAnswer": "cough"
       },
       {
         "id": "a2-015-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'cold/runny nose': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'cold/runny nose': 'Ang _____ ay importante.'",
         "explanation": "'sipon' means cold/runny nose in Tagalog. may sipon ako means I have a cold.",
         "correctAnswer": "sipon"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-015-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'doctor'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'doctor'.' — Answer: doktor ay ito",
         "explanation": "The correct arrangement means 'doctor' in Tagalog. from Spanish doctor. Magpatingin sa doktor means see a doctor.",
-        "options": [
-          "doktor",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "doktor",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "doktor ay ito"
       }
     ],
     "vocabularyNotes": [

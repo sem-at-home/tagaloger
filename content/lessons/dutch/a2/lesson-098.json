@@ -10,121 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-098-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'street' in Dutch?",
-        "options": [
-          "straat",
-          "plein",
-          "brug",
-          "gracht"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'street'?",
         "correctAnswer": "straat",
         "explanation": "'Straat' means street. De straat uses the common article de."
       },
       {
         "id": "dutch-a2-098-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'ziekenhuis' in English?",
-        "options": [
-          "School",
-          "Hospital",
-          "Library",
-          "Museum"
-        ],
         "correctAnswer": "Hospital",
         "explanation": "'Ziekenhuis' means hospital. It is a compound word: ziek (sick) + huis (house)."
       },
       {
         "id": "dutch-a2-098-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'huis' mean?",
-        "options": [
-          "House",
-          "Car",
-          "Tree",
-          "Dog"
-        ],
         "correctAnswer": "House",
         "explanation": "'Huis' means house in Dutch. Het huis uses the neuter article het."
       },
       {
         "id": "dutch-a2-098-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to eat' in Dutch?",
-        "options": [
-          "drinken",
-          "eten",
-          "slapen",
-          "lopen"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'to eat'?",
         "correctAnswer": "eten",
         "explanation": "'Eten' means to eat. It is a regular verb: ik eet, jij eet, hij eet."
       },
       {
         "id": "dutch-a2-098-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'school' in Dutch?",
-        "options": [
-          "School",
-          "Werk",
-          "Huis",
-          "Winkel"
-        ],
         "correctAnswer": "School",
         "explanation": "'School' is the same in Dutch and English. De school uses the common article de."
       },
       {
         "id": "dutch-a2-098-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'big' in Dutch?",
-        "options": [
-          "klein",
-          "groot",
-          "lang",
-          "kort"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'big'?",
         "correctAnswer": "groot",
         "explanation": "'Groot' means big or large. The opposite is klein (small)."
       },
       {
         "id": "dutch-a2-098-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Wij gaan naar het _____' (beach)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij gaan naar het _____' (beach)",
         "correctAnswer": "strand",
         "explanation": "The answer is 'strand' (beach). 'Wij gaan naar het strand' means 'We go to the beach'."
       },
       {
         "id": "dutch-a2-098-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Zij werkt als _____' (nurse)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij werkt als _____' (nurse)",
         "correctAnswer": "verpleegkundige",
         "explanation": "The answer is 'verpleegkundige' (nurse). 'Zij werkt als verpleegkundige' means 'She works as a nurse'."
       },
       {
         "id": "dutch-a2-098-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De winter is _____ in Nederland' (cold)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De winter is _____ in Nederland' (cold)",
         "correctAnswer": "koud",
         "explanation": "The answer is 'koud' (cold). 'De winter is koud in Nederland' means 'Winter is cold in the Netherlands'."
       },
       {
         "id": "dutch-a2-098-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Ik betaal met mijn _____' (debit card)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik betaal met mijn _____' (debit card)",
         "correctAnswer": "pinpas",
         "explanation": "The answer is 'pinpas' (debit card). 'Ik betaal met mijn pinpas' means 'I pay with my debit card'."
       },
       {
         "id": "dutch-a2-098-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Het kind speelt in het _____' (park)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Het kind speelt in het _____' (park)",
         "correctAnswer": "park",
         "explanation": "The answer is 'park' (park). 'Het kind speelt in het park' means 'The child plays in the park'."
       },
       {
         "id": "dutch-a2-098-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Wij drinken _____ na het eten' (tea)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij drinken _____ na het eten' (tea)",
         "correctAnswer": "thee",
         "explanation": "The answer is 'thee' (tea). 'Wij drinken thee na het eten' means 'We drink tea after eating'."
       },
@@ -158,82 +122,30 @@
       },
       {
         "id": "dutch-a2-098-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'We go to the beach'",
-        "options": [
-          "naar",
-          "strand",
-          "Wij",
-          "het",
-          "gaan"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "gaan",
-          "naar",
-          "het",
-          "strand"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'We go to the beach' — Answer: Wij gaan naar het strand",
+        "correctAnswer": "Wij gaan naar het strand",
         "explanation": "'Wij gaan naar het strand' means 'We go to the beach'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-098-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'She works as a nurse'",
-        "options": [
-          "werkt",
-          "Zij",
-          "als",
-          "verpleegkundige"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "werkt",
-          "als",
-          "verpleegkundige"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'She works as a nurse' — Answer: Zij werkt als verpleegkundige",
+        "correctAnswer": "Zij werkt als verpleegkundige",
         "explanation": "'Zij werkt als verpleegkundige' means 'She works as a nurse'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-098-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'Winter is cold in the Netherlands'",
-        "options": [
-          "Nederland",
-          "in",
-          "is",
-          "koud",
-          "De",
-          "winter"
-        ],
-        "correctAnswer": [
-          "De",
-          "winter",
-          "is",
-          "koud",
-          "in",
-          "Nederland"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'Winter is cold in the Netherlands' — Answer: De winter is koud in Nederland",
+        "correctAnswer": "De winter is koud in Nederland",
         "explanation": "'De winter is koud in Nederland' means 'Winter is cold in the Netherlands'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-098-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'I pay with my debit card'",
-        "options": [
-          "mijn",
-          "met",
-          "Ik",
-          "betaal",
-          "pinpas"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "betaal",
-          "met",
-          "mijn",
-          "pinpas"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'I pay with my debit card' — Answer: Ik betaal met mijn pinpas",
+        "correctAnswer": "Ik betaal met mijn pinpas",
         "explanation": "'Ik betaal met mijn pinpas' means 'I pay with my debit card'. This is a common conversational pattern in Dutch."
       }
     ]

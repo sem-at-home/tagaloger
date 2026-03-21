@@ -9,29 +9,22 @@
     "exercises": [
       {
         "id": "b2-007-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which sentence uses a nominalized verb (verb turned into a noun)?",
-        "options": [
-          "Nag-aral siya nang husto.",
-          "Ang pag-aaral ay mahalaga.",
-          "Mag-aral ka nang mabuti.",
-          "Nag-aaral pa siya ngayon."
-        ],
+        "type": "translation",
+        "prompt": "Type the Tagalog sentence that uses a nominalized verb (verb turned into a noun).",
         "correctAnswer": "Ang pag-aaral ay mahalaga.",
         "explanation": "'Pag-aaral' is the nominalized form of 'mag-aral' (to study). The prefix 'pag-' nominalizes verbs. 'Ang pag-aaral ay mahalaga' = 'Studying is important.' This is common in formal writing."
       },
       {
         "id": "b2-007-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the nominalized form of 'magtrabaho' (to work)?",
-        "options": ["Trabaho", "Pagtratrabaho", "Nagtatrabaho", "Magtratrabaho"],
         "correctAnswer": "Pagtratrabaho",
         "explanation": "'Pagtratrabaho' is the nominalized ongoing form of 'magtrabaho'. The prefix 'pag-' + reduplication creates the nominalized ongoing form. 'Trabaho' is the root noun (job), while 'pagtratrabaho' means 'the act of working'."
       },
       {
         "id": "b2-007-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the nominalized form: 'Ang _____ ng batas ay responsibilidad ng lahat.' (The following of the law is everyone's responsibility.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the nominalized form: 'Ang _____ ng batas ay responsibilidad ng lahat.' (The following of the law is everyone's responsibility.)",
         "correctAnswer": "pagsunod",
         "explanation": "'Pagsunod' is the nominalized form of 'sumunod' (to follow/obey). 'Ang pagsunod ng batas' = 'The following/obeying of the law.' 'Responsibilidad' means responsibility."
       },
@@ -44,24 +37,22 @@
       },
       {
         "id": "b2-007-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a formal sentence: 'The implementation of the program was successful.'",
-        "options": ["ng", "Ang", "programa", "matagumpay", "pagpapatupad", "ay"],
-        "correctAnswer": ["Ang", "pagpapatupad", "ng", "programa", "ay", "matagumpay"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a formal sentence: 'The implementation of the program was successful.' — Answer: Ang pagpapatupad ng programa ay matagumpay",
+        "correctAnswer": "Ang pagpapatupad ng programa ay matagumpay",
         "explanation": "'Ang pagpapatupad ng programa ay matagumpay' — 'pagpapatupad' is the nominalized form of 'ipatupad' (to implement). 'Matagumpay' means successful."
       },
       {
         "id": "b2-007-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which is the correct nominalized form of 'magsalita' (to speak)?",
-        "options": ["Salita", "Pagsasalita", "Nagsasalita", "Magsasalita"],
+        "type": "translation",
+        "prompt": "What is the correct nominalized form of 'magsalita' (to speak)?",
         "correctAnswer": "Pagsasalita",
         "explanation": "'Pagsasalita' is the nominalized form of 'magsalita' (to speak). 'Salita' is the root noun (word/speech). 'Ang pagsasalita ng katotohanan ay mahalaga' = 'Speaking the truth is important.'"
       },
       {
         "id": "b2-007-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng kalikasan ay responsibilidad ng bawat isa.' (The protection of nature is everyone's responsibility.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng kalikasan ay responsibilidad ng bawat isa.' (The protection of nature is everyone's responsibility.)",
         "correctAnswer": "pangangalaga",
         "explanation": "'Pangangalaga' is the nominalized form of 'mangalaga' (to protect/care for). 'Ang pangangalaga ng kalikasan' = 'The protection of nature.' This is formal register."
       },
@@ -74,25 +65,23 @@
       },
       {
         "id": "b2-007-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the nominalized form of 'lumaban' (to fight/resist)?",
-        "options": ["Laban", "Paglalaban", "Lumalaban", "Maglaban"],
         "correctAnswer": "Paglalaban",
         "explanation": "'Paglalaban' is the nominalized form of 'lumaban' (to fight/resist). 'Laban' is the root noun (fight/against). 'Ang paglalaban para sa kalayaan ay mahalaga' = 'The fight for freedom is important.'"
       },
       {
         "id": "b2-007-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng mga kabataan ay susi sa kinabukasan ng bansa.' (The education of the youth is the key to the future of the country.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng mga kabataan ay susi sa kinabukasan ng bansa.' (The education of the youth is the key to the future of the country.)",
         "correctAnswer": "edukasyon",
         "explanation": "'Edukasyon' means education. 'Kabataan' means youth. 'Susi sa kinabukasan' means key to the future. 'Bansa' means country. This is formal academic vocabulary."
       },
       {
         "id": "b2-007-ex-11",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a formal sentence: 'The study of language is important for communication.'",
-        "options": ["wika", "Ang", "mahalaga", "pag-aaral", "ng", "komunikasyon", "para", "sa", "ay"],
-        "correctAnswer": ["Ang", "pag-aaral", "ng", "wika", "ay", "mahalaga", "para", "sa", "komunikasyon"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a formal sentence: 'The study of language is important for communication.' — Answer: Ang pag-aaral ng wika ay mahalaga para sa komunikasyon",
+        "correctAnswer": "Ang pag-aaral ng wika ay mahalaga para sa komunikasyon",
         "explanation": "'Ang pag-aaral ng wika ay mahalaga para sa komunikasyon' — 'pag-aaral' (nominalized: study/studying), 'wika' (language), 'mahalaga' (important), 'komunikasyon' (communication)."
       },
       {
@@ -104,30 +93,23 @@
       },
       {
         "id": "b2-007-ex-13",
-        "type": "multiple_choice",
-        "prompt": "Which sentence uses nominalization correctly in formal writing?",
-        "options": [
-          "Ang mag-aral ay mahalaga.",
-          "Ang pag-aaral ay mahalaga.",
-          "Ang nag-aaral ay mahalaga.",
-          "Ang pag-aral ay mahalaga."
-        ],
+        "type": "translation",
+        "prompt": "Type the Tagalog sentence that uses nominalization correctly in formal writing.",
         "correctAnswer": "Ang pag-aaral ay mahalaga.",
         "explanation": "'Ang pag-aaral ay mahalaga' is correct. 'Pag-aaral' is the proper nominalized form of 'mag-aral'. The prefix 'pag-' + reduplication of the first syllable creates the nominalized form. 'Pag-aral' (without reduplication) is also acceptable but less common."
       },
       {
         "id": "b2-007-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng mga bata ay responsibilidad ng mga magulang.' (The upbringing of children is the responsibility of parents.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng mga bata ay responsibilidad ng mga magulang.' (The upbringing of children is the responsibility of parents.)",
         "correctAnswer": "pagpapalaki",
         "explanation": "'Pagpapalaki' is the nominalized form of 'magpalaki' (to raise/bring up). 'Ang pagpapalaki ng mga bata' = 'The upbringing of children.' 'Responsibilidad ng mga magulang' = 'responsibility of parents.'"
       },
       {
         "id": "b2-007-ex-15",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a formal sentence: 'The cooperation of everyone is needed for success.'",
-        "options": ["lahat", "Ang", "kailangan", "pagtutulungan", "ng", "tagumpay", "para", "sa", "ay"],
-        "correctAnswer": ["Ang", "pagtutulungan", "ng", "lahat", "ay", "kailangan", "para", "sa", "tagumpay"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a formal sentence: 'The cooperation of everyone is needed for success.' — Answer: Ang pagtutulungan ng lahat ay kailangan para sa tagumpay",
+        "correctAnswer": "Ang pagtutulungan ng lahat ay kailangan para sa tagumpay",
         "explanation": "'Ang pagtutulungan ng lahat ay kailangan para sa tagumpay' — 'pagtutulungan' (nominalized: cooperation), 'lahat' (everyone), 'kailangan' (needed), 'tagumpay' (success)."
       },
       {
@@ -139,25 +121,23 @@
       },
       {
         "id": "b2-007-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the nominalized form of 'magbigay' (to give)?",
-        "options": ["Bigay", "Pagbibigay", "Nagbibigay", "Magbibigay"],
         "correctAnswer": "Pagbibigay",
         "explanation": "'Pagbibigay' is the nominalized form of 'magbigay' (to give). 'Bigay' is the root noun (gift/giving). 'Ang pagbibigay ay mas mapalad kaysa sa pagtanggap' = 'Giving is more blessed than receiving.'"
       },
       {
         "id": "b2-007-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng katotohanan ay mahalaga sa isang demokratikong lipunan.' (The speaking of truth is important in a democratic society.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng katotohanan ay mahalaga sa isang demokratikong lipunan.' (The speaking of truth is important in a democratic society.)",
         "correctAnswer": "pagsasalita",
         "explanation": "'Pagsasalita' is the nominalized form of 'magsalita' (to speak). 'Ang pagsasalita ng katotohanan' = 'The speaking of truth.' 'Demokratikong lipunan' means democratic society."
       },
       {
         "id": "b2-007-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a formal sentence: 'The protection of human rights is the duty of the government.'",
-        "options": ["pantao", "Ang", "tungkulin", "pangangalaga", "ng", "karapatang", "pamahalaan", "ng", "ay"],
-        "correctAnswer": ["Ang", "pangangalaga", "ng", "karapatang", "pantao", "ay", "tungkulin", "ng", "pamahalaan"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a formal sentence: 'The protection of human rights is the duty of the government.' — Answer: Ang pangangalaga ng karapatang pantao ay tungkulin ng pamahalaan",
+        "correctAnswer": "Ang pangangalaga ng karapatang pantao ay tungkulin ng pamahalaan",
         "explanation": "'Ang pangangalaga ng karapatang pantao ay tungkulin ng pamahalaan' — 'pangangalaga' (nominalized: protection), 'karapatang pantao' (human rights), 'tungkulin' (duty), 'pamahalaan' (government)."
       },
       {
@@ -169,14 +149,8 @@
       },
       {
         "id": "b2-007-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly uses passive voice in formal Tagalog?",
-        "options": [
-          "Ang pamahalaan ay nagpatupad ng bagong batas.",
-          "Ang bagong batas ay ipinatupad ng pamahalaan.",
-          "Nagpatupad ang pamahalaan ng bagong batas.",
-          "Ipinatupad ang pamahalaan ng bagong batas."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly uses passive voice in formal Tagalog?",
         "correctAnswer": "Ang bagong batas ay ipinatupad ng pamahalaan.",
         "explanation": "'Ang bagong batas ay ipinatupad ng pamahalaan' = 'The new law was implemented by the government.' This is passive voice: the object (batas/law) is the topic. 'Ipinatupad' is the passive completed form of 'ipatupad'."
       }

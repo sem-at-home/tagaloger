@@ -38,34 +38,22 @@
     ],
     "exercises": [
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het geweten' mean?",
-        "options": [
-          "the knowledge",
-          "the conscience",
-          "the witness",
-          "the awareness"
-        ],
         "correctAnswer": "the conscience",
         "explanation": "'Het geweten' = the conscience — the inner sense of right and wrong. Related to 'weten' (to know).",
         "id": "dutch-b2-087-ex-01"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Kunstmatige _____ verandert de manier waarop wij werken.' (Artificial _____ is changing the way we work.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Kunstmatige _____ verandert de manier waarop wij werken.' (Artificial _____ is changing the way we work.)",
         "correctAnswer": "intelligentie",
         "explanation": "'Kunstmatige intelligentie' = artificial intelligence (AI). 'Kunstmatig' = artificial. A major topic in Dutch tech discourse.",
         "id": "dutch-b2-087-ex-02"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de digitalisering' mean?",
-        "options": [
-          "the digital divide",
-          "digitalisation",
-          "the digital age",
-          "digital marketing"
-        ],
         "correctAnswer": "digitalisation",
         "explanation": "'De digitalisering' = digitalisation — the process of converting to digital technology. A key policy area.",
         "id": "dutch-b2-087-ex-03"
@@ -78,34 +66,22 @@
         "id": "dutch-b2-087-ex-04"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het verdrag' mean?",
-        "options": [
-          "the betrayal",
-          "the treaty",
-          "the verdict",
-          "the contract"
-        ],
         "correctAnswer": "the treaty",
         "explanation": "'Het verdrag' = the treaty — a formal agreement between nations. 'Verdragen' also means 'to tolerate'.",
         "id": "dutch-b2-087-ex-05"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Het _____ van de patiënt verbeterde na de therapie.' (The _____ of the patient improved after therapy.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Het _____ van de patiënt verbeterde na de therapie.' (The _____ of the patient improved after therapy.)",
         "correctAnswer": "welzijn",
         "explanation": "'Het welzijn' = wellbeing. 'Verbeteren' = to improve. 'Therapie' = therapy. A key psychological outcome measure.",
         "id": "dutch-b2-087-ex-06"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de veerkracht' mean in psychology?",
-        "options": [
-          "spring force",
-          "resilience",
-          "flexibility",
-          "elasticity"
-        ],
         "correctAnswer": "resilience",
         "explanation": "'De veerkracht' = resilience — the ability to recover from adversity. Literally 'spring-force'. A key concept in positive psychology.",
         "id": "dutch-b2-087-ex-07"
@@ -118,34 +94,22 @@
         "id": "dutch-b2-087-ex-08"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de verhaallijn' mean?",
-        "options": [
-          "the story line / plot",
-          "the narrative voice",
-          "the moral of the story",
-          "the chapter"
-        ],
         "correctAnswer": "the story line / plot",
         "explanation": "'De verhaallijn' = the storyline/plot. 'Verhaal' = story, 'lijn' = line. Used in literary analysis.",
         "id": "dutch-b2-087-ex-09"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De _____ tussen arm en rijk wordt steeds groter.' (The _____ between rich and poor is growing.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De _____ tussen arm en rijk wordt steeds groter.' (The _____ between rich and poor is growing.)",
         "correctAnswer": "kloof",
         "explanation": "'De kloof' = the gap/divide. 'Steeds groter' = ever larger. A key sociological concept.",
         "id": "dutch-b2-087-ex-10"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het leerplan' mean?",
-        "options": [
-          "the learning plan",
-          "the curriculum",
-          "the study guide",
-          "the lesson plan"
-        ],
         "correctAnswer": "the curriculum",
         "explanation": "'Het leerplan' = the curriculum — the subjects and content taught in a school. 'Leren' = to learn, 'plan' = plan.",
         "id": "dutch-b2-087-ex-11"
@@ -158,34 +122,22 @@
         "id": "dutch-b2-087-ex-12"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de uitvoering' mean in a musical context?",
-        "options": [
-          "the execution",
-          "the performance",
-          "the output",
-          "the export"
-        ],
         "correctAnswer": "the performance",
         "explanation": "'De uitvoering' = the performance (of a musical work). 'Uitvoeren' = to perform/execute.",
         "id": "dutch-b2-087-ex-13"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Het _____ werd uitgevoerd in een gecontroleerde omgeving.' (The _____ was conducted in a controlled environment.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Het _____ werd uitgevoerd in een gecontroleerde omgeving.' (The _____ was conducted in a controlled environment.)",
         "correctAnswer": "experiment",
         "explanation": "'Het experiment' = the experiment. 'Uitvoeren' = to conduct/carry out. 'Gecontroleerde omgeving' = controlled environment.",
         "id": "dutch-b2-087-ex-14"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de inburgering' mean?",
-        "options": [
-          "citizenship",
-          "civic integration",
-          "immigration",
-          "naturalisation"
-        ],
         "correctAnswer": "civic integration",
         "explanation": "'De inburgering' = civic integration — the process by which newcomers learn Dutch language and society. Required by law.",
         "id": "dutch-b2-087-ex-15"
@@ -198,34 +150,22 @@
         "id": "dutch-b2-087-ex-16"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de moedertaal' mean?",
-        "options": [
-          "the mother tongue",
-          "the main language",
-          "the official language",
-          "the spoken language"
-        ],
         "correctAnswer": "the mother tongue",
         "explanation": "'De moedertaal' = the mother tongue / native language. 'Moeder' = mother, 'taal' = language.",
         "id": "dutch-b2-087-ex-17"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De _____ won de marathon met een persoonlijk record.' (The _____ won the marathon with a personal record.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De _____ won de marathon met een persoonlijk record.' (The _____ won the marathon with a personal record.)",
         "correctAnswer": "atleet",
         "explanation": "'De atleet' = the athlete. 'Persoonlijk record' = personal record/best. 'Winnen' = to win (past: 'won').",
         "id": "dutch-b2-087-ex-18"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de streekproducten' mean?",
-        "options": [
-          "street products",
-          "regional/local products",
-          "processed products",
-          "organic products"
-        ],
         "correctAnswer": "regional/local products",
         "explanation": "'De streekproducten' = regional/local products. 'Streek' = region, 'producten' = products. Important in Dutch food culture.",
         "id": "dutch-b2-087-ex-19"
@@ -238,14 +178,8 @@
         "id": "dutch-b2-087-ex-20"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de hypothese' mean?",
-        "options": [
-          "the theory",
-          "the hypothesis",
-          "the conclusion",
-          "the experiment"
-        ],
         "correctAnswer": "the hypothesis",
         "explanation": "'De hypothese' = hypothesis — a proposed explanation to be tested through research and experimentation.",
         "id": "dutch-b2-087-ex-21"

@@ -10,121 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-046-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'fiets' in English?",
-        "options": [
-          "Car",
-          "Bicycle",
-          "Train",
-          "Bus"
-        ],
         "correctAnswer": "Bicycle",
         "explanation": "'Fiets' means bicycle. The Netherlands has more bicycles than people."
       },
       {
         "id": "dutch-a2-046-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'good' in Dutch?",
-        "options": [
-          "slecht",
-          "goed",
-          "mooi",
-          "groot"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'good'?",
         "correctAnswer": "goed",
         "explanation": "'Goed' means good. It is used in many expressions like goedemorgen (good morning)."
       },
       {
         "id": "dutch-a2-046-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'duur' mean?",
-        "options": [
-          "Cheap",
-          "Free",
-          "Expensive",
-          "New"
-        ],
         "correctAnswer": "Expensive",
         "explanation": "'Duur' means expensive. The opposite is goedkoop (cheap)."
       },
       {
         "id": "dutch-a2-046-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'friend' in Dutch?",
-        "options": [
-          "vriend",
-          "broer",
-          "buur",
-          "leraar"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'friend'?",
         "correctAnswer": "vriend",
         "explanation": "'Vriend' means friend (male). The female form is vriendin."
       },
       {
         "id": "dutch-a2-046-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'stad' in English?",
-        "options": [
-          "Village",
-          "Country",
-          "City",
-          "Street"
-        ],
         "correctAnswer": "City",
         "explanation": "'Stad' means city. De stad uses the common article de. Amsterdam is the largest stad."
       },
       {
         "id": "dutch-a2-046-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to sleep' in Dutch?",
-        "options": [
-          "eten",
-          "werken",
-          "slapen",
-          "lopen"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'to sleep'?",
         "correctAnswer": "slapen",
         "explanation": "'Slapen' means to sleep. Ik slaap, jij slaapt, hij slaapt."
       },
       {
         "id": "dutch-a2-046-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Wij hebben een grote _____' (garden)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij hebben een grote _____' (garden)",
         "correctAnswer": "tuin",
         "explanation": "The answer is 'tuin' (garden). 'Wij hebben een grote tuin' means 'We have a big garden'."
       },
       {
         "id": "dutch-a2-046-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Zij koopt nieuwe _____' (shoes)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij koopt nieuwe _____' (shoes)",
         "correctAnswer": "schoenen",
         "explanation": "The answer is 'schoenen' (shoes). 'Zij koopt nieuwe schoenen' means 'She buys new shoes'."
       },
       {
         "id": "dutch-a2-046-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Het _____ is open vandaag' (museum)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Het _____ is open vandaag' (museum)",
         "correctAnswer": "museum",
         "explanation": "The answer is 'museum' (museum). 'Het museum is open vandaag' means 'The museum is open today'."
       },
       {
         "id": "dutch-a2-046-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Ik leer _____ op school' (Dutch)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik leer _____ op school' (Dutch)",
         "correctAnswer": "Nederlands",
         "explanation": "The answer is 'Nederlands' (Dutch). 'Ik leer Nederlands op school' means 'I learn Dutch at school'."
       },
       {
         "id": "dutch-a2-046-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De bus komt over vijf _____' (minutes)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De bus komt over vijf _____' (minutes)",
         "correctAnswer": "minuten",
         "explanation": "The answer is 'minuten' (minutes). 'De bus komt over vijf minuten' means 'The bus comes in five minutes'."
       },
       {
         "id": "dutch-a2-046-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Hij speelt _____ in een band' (guitar)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hij speelt _____ in een band' (guitar)",
         "correctAnswer": "gitaar",
         "explanation": "The answer is 'gitaar' (guitar). 'Hij speelt gitaar in een band' means 'He plays guitar in a band'."
       },
@@ -158,84 +122,30 @@
       },
       {
         "id": "dutch-a2-046-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'The train departs at three o'clock'",
-        "options": [
-          "De",
-          "drie",
-          "vertrekt",
-          "om",
-          "uur",
-          "trein"
-        ],
-        "correctAnswer": [
-          "De",
-          "trein",
-          "vertrekt",
-          "om",
-          "drie",
-          "uur"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'The train departs at three o'clock' — Answer: De trein vertrekt om drie uur",
+        "correctAnswer": "De trein vertrekt om drie uur",
         "explanation": "'De trein vertrekt om drie uur' means 'The train departs at three o'clock'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-046-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'My brother studies in Leiden'",
-        "options": [
-          "broer",
-          "Mijn",
-          "Leiden",
-          "in",
-          "studeert"
-        ],
-        "correctAnswer": [
-          "Mijn",
-          "broer",
-          "studeert",
-          "in",
-          "Leiden"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'My brother studies in Leiden' — Answer: Mijn broer studeert in Leiden",
+        "correctAnswer": "Mijn broer studeert in Leiden",
         "explanation": "'Mijn broer studeert in Leiden' means 'My brother studies in Leiden'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-046-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'We eat together in a restaurant'",
-        "options": [
-          "samen",
-          "in",
-          "restaurant",
-          "Wij",
-          "een",
-          "eten"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "eten",
-          "samen",
-          "in",
-          "een",
-          "restaurant"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'We eat together in a restaurant' — Answer: Wij eten samen in een restaurant",
+        "correctAnswer": "Wij eten samen in een restaurant",
         "explanation": "'Wij eten samen in een restaurant' means 'We eat together in a restaurant'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-046-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'She speaks three languages'",
-        "options": [
-          "talen",
-          "drie",
-          "Zij",
-          "spreekt"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "spreekt",
-          "drie",
-          "talen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'She speaks three languages' — Answer: Zij spreekt drie talen",
+        "correctAnswer": "Zij spreekt drie talen",
         "explanation": "'Zij spreekt drie talen' means 'She speaks three languages'. This is a common conversational pattern in Dutch."
       }
     ]

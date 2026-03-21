@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-051-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Lunes' mean in English?",
         "explanation": "'Lunes' means Monday. from Spanish lunes.",
-        "options": [
-          "Wednesday",
-          "Thursday",
-          "Monday",
-          "Tuesday"
-        ],
         "correctAnswer": "Monday"
       },
       {
         "id": "a2-051-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'Tuesday': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'Tuesday': 'Ang _____ ay importante.'",
         "explanation": "'Martes' means Tuesday in Tagalog. from Spanish martes.",
         "correctAnswer": "Martes"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-051-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'Thursday'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'Thursday'.' — Answer: Huwebes ay ito",
         "explanation": "The correct arrangement means 'Thursday' in Tagalog. from Spanish jueves.",
-        "options": [
-          "Huwebes",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "Huwebes",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "Huwebes ay ito"
       },
       {
         "id": "a2-051-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Biyernes' mean in English?",
         "explanation": "'Biyernes' means Friday. from Spanish viernes.",
-        "options": [
-          "Friday",
-          "Sunday",
-          "January",
-          "Saturday"
-        ],
         "correctAnswer": "Friday"
       },
       {
         "id": "a2-051-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'Saturday': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'Saturday': 'Ang _____ ay importante.'",
         "explanation": "'Sabado' means Saturday in Tagalog. from Spanish sabado.",
         "correctAnswer": "Sabado"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-051-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'January'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'January'.' — Answer: Enero ay ito",
         "explanation": "The correct arrangement means 'January' in Tagalog. from Spanish enero.",
-        "options": [
-          "Enero",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "Enero",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "Enero ay ito"
       },
       {
         "id": "a2-051-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Pebrero' mean in English?",
         "explanation": "'Pebrero' means February. from Spanish febrero.",
-        "options": [
-          "February",
-          "May",
-          "April",
-          "March"
-        ],
         "correctAnswer": "February"
       },
       {
         "id": "a2-051-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'March': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'March': 'Ang _____ ay importante.'",
         "explanation": "'Marso' means March in Tagalog. from Spanish marzo.",
         "correctAnswer": "Marso"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-051-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'May'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'May'.' — Answer: Mayo ay ito",
         "explanation": "The correct arrangement means 'May' in Tagalog. from Spanish mayo.",
-        "options": [
-          "ito",
-          "ay",
-          "Mayo"
-        ],
-        "correctAnswer": [
-          "Mayo",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "Mayo ay ito"
       },
       {
         "id": "a2-051-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Hunyo' mean in English?",
         "explanation": "'Hunyo' means June. from Spanish junio.",
-        "options": [
-          "August",
-          "September",
-          "June",
-          "July"
-        ],
         "correctAnswer": "June"
       },
       {
         "id": "a2-051-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'July': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'July': 'Ang _____ ay importante.'",
         "explanation": "'Hulyo' means July in Tagalog. from Spanish julio.",
         "correctAnswer": "Hulyo"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-051-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'September'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'September'.' — Answer: Setyembre ay ito",
         "explanation": "The correct arrangement means 'September' in Tagalog. from Spanish septiembre.",
-        "options": [
-          "Setyembre",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "Setyembre",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "Setyembre ay ito"
       },
       {
         "id": "a2-051-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Oktubre' mean in English?",
         "explanation": "'Oktubre' means October. from Spanish octubre.",
-        "options": [
-          "October",
-          "December",
-          "date",
-          "November"
-        ],
         "correctAnswer": "October"
       },
       {
         "id": "a2-051-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'November': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'November': 'Ang _____ ay importante.'",
         "explanation": "'Nobyembre' means November in Tagalog. from Spanish noviembre.",
         "correctAnswer": "Nobyembre"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-051-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'date'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'date'.' — Answer: petsa ay ito",
         "explanation": "The correct arrangement means 'date' in Tagalog. from Spanish fecha.",
-        "options": [
-          "petsa",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "petsa",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "petsa ay ito"
       }
     ],
     "vocabularyNotes": [

@@ -9,29 +9,22 @@
     "exercises": [
       {
         "id": "a2-010-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you ask 'Where is the hospital?' in Tagalog?",
-        "options": [
-          "Magkano ang ospital?",
-          "Saan ang ospital?",
-          "Sino ang ospital?",
-          "Kailan ang ospital?"
-        ],
         "correctAnswer": "Saan ang ospital?",
         "explanation": "'Saan' is the question word for 'where'. 'Ospital' means hospital. So 'Saan ang ospital?' means 'Where is the hospital?'"
       },
       {
         "id": "a2-010-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Diretso lang' mean?",
-        "options": ["Turn left", "Turn right", "Go straight", "Go back"],
         "correctAnswer": "Go straight",
         "explanation": "'Diretso' means straight (from Spanish 'directo'). 'Lang' is a softening particle meaning 'just'. So 'Diretso lang' means 'Just go straight.'"
       },
       {
         "id": "a2-010-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Complete the direction: 'Kumanan ka sa _____ na kanto.' (Turn right at the second corner.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the direction: 'Kumanan ka sa _____ na kanto.' (Turn right at the second corner.)",
         "correctAnswer": "ikalawang",
         "explanation": "'Kumanan' means turn right, 'ikalawang' means second (ordinal), 'kanto' means corner. 'Kumaliwa' means turn left."
       },
@@ -44,24 +37,22 @@
       },
       {
         "id": "a2-010-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to ask: 'How do I get to the train station?'",
-        "options": ["makakarating", "sa", "Paano", "estasyon", "ng", "tren", "ako"],
-        "correctAnswer": ["Paano", "ako", "makakarating", "sa", "estasyon", "ng", "tren"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'How do I get to the train station?' — Answer: Paano ako makakarating sa estasyon ng tren",
+        "correctAnswer": "Paano ako makakarating sa estasyon ng tren",
         "explanation": "'Paano ako makakarating sa estasyon ng tren?' means 'How do I get to the train station?' 'Paano' means how, 'makakarating' means will be able to reach/get to."
       },
       {
         "id": "a2-010-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Kumaliwa' mean?",
-        "options": ["Go straight", "Turn right", "Turn left", "Go back"],
         "correctAnswer": "Turn left",
         "explanation": "'Kumaliwa' means turn left. 'Kumanan' means turn right. 'Kaliwa' means left and 'kanan' means right. The -um- infix makes them action verbs."
       },
       {
         "id": "a2-010-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Ang bangko ay _____ sa tabi ng simbahan.' (The bank is right next to the church.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang bangko ay _____ sa tabi ng simbahan.' (The bank is right next to the church.)",
         "correctAnswer": "nasa",
         "explanation": "'Nasa' is the locative predicate meaning 'is at/in/on'. 'Tabi' means beside/next to. 'Nasa tabi ng simbahan' means 'next to the church'."
       },
@@ -74,18 +65,16 @@
       },
       {
         "id": "a2-010-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Malayo' mean?",
-        "options": ["Near", "Far", "Here", "There"],
         "correctAnswer": "Far",
         "explanation": "'Malayo' means far. The opposite is 'malapit' (near/close). 'Dito' means here, 'doon' means there (far), 'diyan' means there (near the listener)."
       },
       {
         "id": "a2-010-ex-10",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to give directions: 'Go straight and then turn left.'",
-        "options": ["Diretso", "lang", "kumaliwa", "tapos"],
-        "correctAnswer": ["Diretso", "lang", "tapos", "kumaliwa"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'give directions: 'Go straight and then turn left.' — Answer: Diretso lang tapos kumaliwa",
+        "correctAnswer": "Diretso lang tapos kumaliwa",
         "explanation": "'Diretso lang, tapos kumaliwa' means 'Go straight, then turn left.' 'Tapos' means then/after that. This is a natural way to give step-by-step directions."
       },
       {
@@ -97,16 +86,15 @@
       },
       {
         "id": "a2-010-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Lumiko ka sa _____ na kanto.' (Turn at the first corner.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Lumiko ka sa _____ na kanto.' (Turn at the first corner.)",
         "correctAnswer": "unang",
         "explanation": "'Unang' is the ordinal 'first' with the linker '-ng'. 'Lumiko' means to turn. 'Lumiko ka sa unang kanto' means 'Turn at the first corner.'"
       },
       {
         "id": "a2-010-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'I am lost' in Tagalog?",
-        "options": ["Nalilito ako.", "Nawawala ako.", "Pagod ako.", "Gutom ako."],
         "correctAnswer": "Nawawala ako.",
         "explanation": "'Nawawala ako' means 'I am lost' (literally 'I am disappearing/missing'). 'Nalilito ako' means 'I am confused'. Both can be used when lost."
       },
@@ -119,24 +107,22 @@
       },
       {
         "id": "a2-010-ex-15",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to ask for help: 'Excuse me, where is the bus stop?'",
-        "options": ["hintayan", "Saan", "Excuse me", "ng", "bus", "ang"],
-        "correctAnswer": ["Excuse me", "saan", "ang", "hintayan", "ng", "bus"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'for help: 'Excuse me, where is the bus stop?' — Answer: Excuse me saan ang hintayan ng bus",
+        "correctAnswer": "Excuse me saan ang hintayan ng bus",
         "explanation": "'Excuse me, saan ang hintayan ng bus?' means 'Excuse me, where is the bus stop?' 'Hintayan' means waiting area/stop, 'ng bus' means of the bus."
       },
       {
         "id": "a2-010-ex-16",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kanto' mean?",
-        "options": ["Street", "Corner", "Block", "Road"],
         "correctAnswer": "Corner",
         "explanation": "'Kanto' means corner (of a street). It comes from Spanish 'canto'. 'Sa kanto' means at the corner. 'Kalsada' means road/street."
       },
       {
         "id": "a2-010-ex-17",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Ang palengke ay _____ dito.' (The market is far from here.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang palengke ay _____ dito.' (The market is far from here.)",
         "correctAnswer": "malayo",
         "explanation": "'Malayo' means far. 'Malayo mula dito' means 'far from here'. The opposite is 'malapit dito' (near here)."
       },
@@ -149,10 +135,9 @@
       },
       {
         "id": "a2-010-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The school is two blocks from here.'",
-        "options": ["paaralan", "Ang", "dalawang", "mula", "dito", "bloke", "ay"],
-        "correctAnswer": ["Ang", "paaralan", "ay", "dalawang", "bloke", "mula", "dito"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The school is two blocks from here.' — Answer: Ang paaralan ay dalawang bloke mula dito",
+        "correctAnswer": "Ang paaralan ay dalawang bloke mula dito",
         "explanation": "'Ang paaralan ay dalawang bloke mula dito' means 'The school is two blocks from here.' 'Paaralan' means school, 'bloke' means block (from English)."
       },
       {

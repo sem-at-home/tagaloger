@@ -10,14 +10,8 @@
     "exercises": [
       {
         "id": "dutch-a2-006-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you ask 'Where can I find the bread?' in Dutch?",
-        "options": [
-          "Waar kan ik het brood vinden?",
-          "Wat kost het brood?",
-          "Hoeveel brood heeft u?",
-          "Ik wil het brood kopen."
-        ],
         "correctAnswer": "Waar kan ik het brood vinden?",
         "explanation": "'Waar kan ik ... vinden?' means 'Where can I find ...?'. 'Brood' means bread. This is a useful phrase for asking where products are in a shop."
       },
@@ -30,49 +24,36 @@
       },
       {
         "id": "dutch-a2-006-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ik wil graag een _____ melk.' (I would like a litre of milk.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik wil graag een _____ melk.' (I would like a litre of milk.)",
         "correctAnswer": "liter",
         "explanation": "'Een liter melk' means a litre of milk. 'Ik wil graag' is a polite way to say 'I would like'. Other common quantities: een pak (a carton), een fles (a bottle), een zak (a bag)."
       },
       {
         "id": "dutch-a2-006-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "A cashier says 'Dat is vijf euro twintig.' What does this mean?",
-        "options": [
-          "That is five twenty.",
-          "That is five euros and twenty cents.",
-          "That is twenty-five euros.",
-          "That is five items."
-        ],
         "correctAnswer": "That is five euros and twenty cents.",
         "explanation": "'Vijf euro twintig' = five euros and twenty cents (5.20 euro). In Dutch, the word 'cent' is often omitted when stating prices."
       },
       {
         "id": "dutch-a2-006-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Do you have this in a larger size?'",
-        "options": ["Heeft", "u", "dit", "in", "een", "grotere", "maat"],
-        "correctAnswer": ["Heeft", "u", "dit", "in", "een", "grotere", "maat"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Do you have this in a larger size?' — Answer: Heeft u dit in een grotere maat",
+        "correctAnswer": "Heeft u dit in een grotere maat",
         "explanation": "'Heeft u dit in een grotere maat?' — 'Heeft u' is the polite form of 'do you have', 'grotere' is the comparative of 'groot' (big), 'maat' means size."
       },
       {
         "id": "dutch-a2-006-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the phrase: 'Mag ik een _____ alstublieft?' (May I have a bag please?)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the phrase: 'Mag ik een _____ alstublieft?' (May I have a bag please?)",
         "correctAnswer": "tas",
         "explanation": "'Mag ik een tas alstublieft?' means 'May I have a bag please?'. 'Mag ik' = may I, 'alstublieft' = please (formal). In Dutch supermarkets you usually pay for bags."
       },
       {
         "id": "dutch-a2-006-ex-07",
-        "type": "multiple_choice",
-        "prompt": "Which phrase means 'I am just looking, thank you'?",
-        "options": [
-          "Ik kijk alleen maar, dank u.",
-          "Ik wil alles kopen, dank u.",
-          "Ik zoek de kassa, dank u.",
-          "Ik heb geen geld, dank u."
-        ],
+        "type": "translation",
+        "prompt": "What phrase means 'I am just looking, thank you'?",
         "correctAnswer": "Ik kijk alleen maar, dank u.",
         "explanation": "'Ik kijk alleen maar' = I am just looking. 'Dank u' = thank you (formal). This is useful when a shop assistant asks if you need help."
       },
@@ -85,30 +66,23 @@
       },
       {
         "id": "dutch-a2-006-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Waar is de _____?' (Where is the checkout?)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Waar is de _____?' (Where is the checkout?)",
         "correctAnswer": "kassa",
         "explanation": "'Kassa' means checkout or cash register. 'Waar is de kassa?' = Where is the checkout? 'De kassa' is a de-word. You might also see 'zelfscankassa' (self-checkout)."
       },
       {
         "id": "dutch-a2-006-ex-10",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'Can I pay by card?' in Dutch?",
-        "options": [
-          "Kan ik met de kaart betalen?",
-          "Kan ik met contant betalen?",
-          "Kan ik de kaart kopen?",
-          "Kan ik de rekening zien?"
-        ],
         "correctAnswer": "Kan ik met de kaart betalen?",
         "explanation": "'Betalen' means to pay. 'Met de kaart' = by card. 'Kan ik met de kaart betalen?' = Can I pay by card? The alternative is 'met contant geld' (with cash)."
       },
       {
         "id": "dutch-a2-006-ex-11",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I need a litre of milk and a loaf of bread.'",
-        "options": ["Ik", "heb", "een", "liter", "melk", "en", "een", "brood", "nodig"],
-        "correctAnswer": ["Ik", "heb", "een", "liter", "melk", "en", "een", "brood", "nodig"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I need a litre of milk and a loaf of bread.' — Answer: Ik heb een liter melk en een brood nodig",
+        "correctAnswer": "Ik heb een liter melk en een brood nodig",
         "explanation": "'Ik heb een liter melk en een brood nodig.' — 'Nodig hebben' means to need. In Dutch, 'nodig' goes to the end of the sentence. 'Een brood' = a loaf of bread."
       },
       {
@@ -120,25 +94,23 @@
       },
       {
         "id": "dutch-a2-006-ex-13",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Heeft u een _____kaart?' (Do you have a loyalty card?)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Heeft u een _____kaart?' (Do you have a loyalty card?)",
         "correctAnswer": "bonus",
         "explanation": "'Bonuskaart' is the loyalty card of the Albert Heijn supermarket chain. 'Heeft u een bonuskaart?' = Do you have a loyalty card? This is a very common question at Dutch supermarkets."
       },
       {
         "id": "dutch-a2-006-ex-14",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'biologisch' mean on a product label?",
-        "options": ["Frozen", "Organic", "Low-fat", "Sugar-free"],
         "correctAnswer": "Organic",
         "explanation": "'Biologisch' means organic. You will see this label on organic products in Dutch supermarkets. Other common labels: 'vetarm' (low-fat), 'suikervrij' (sugar-free), 'diepvries' (frozen)."
       },
       {
         "id": "dutch-a2-006-ex-15",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'How much does a kilo of cheese cost?'",
-        "options": ["Hoeveel", "kost", "een", "kilo", "kaas"],
-        "correctAnswer": ["Hoeveel", "kost", "een", "kilo", "kaas"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'How much does a kilo of cheese cost?' — Answer: Hoeveel kost een kilo kaas",
+        "correctAnswer": "Hoeveel kost een kilo kaas",
         "explanation": "'Hoeveel kost een kilo kaas?' — 'Hoeveel kost' = how much does ... cost, 'een kilo kaas' = a kilo of cheese. In Dutch, no preposition is needed between the quantity and the product."
       },
       {
@@ -150,21 +122,15 @@
       },
       {
         "id": "dutch-a2-006-ex-17",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ik zoek de afdeling _____.' (I am looking for the dairy section.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik zoek de afdeling _____.' (I am looking for the dairy section.)",
         "correctAnswer": "zuivel",
         "explanation": "'Zuivel' means dairy. 'De afdeling zuivel' = the dairy section. Other supermarket sections: 'groente en fruit' (fruit and veg), 'vlees' (meat), 'brood' (bread), 'dranken' (drinks)."
       },
       {
         "id": "dutch-a2-006-ex-18",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "A shop assistant asks 'Kan ik u helpen?' What does this mean?",
-        "options": [
-          "Can I help you?",
-          "Can you help me?",
-          "Do you need a bag?",
-          "Are you ready to pay?"
-        ],
         "correctAnswer": "Can I help you?",
         "explanation": "'Kan ik u helpen?' means 'Can I help you?' — 'kan ik' (can I), 'u' (you, formal), 'helpen' (help). A common reply: 'Ja, graag' (Yes, please) or 'Nee, dank u, ik kijk alleen maar' (No thank you, I am just looking)."
       },
@@ -177,17 +143,16 @@
       },
       {
         "id": "dutch-a2-006-ex-20",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ik wil dit _____ retourneren.' (I would like to return this.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik wil dit _____ retourneren.' (I would like to return this.)",
         "correctAnswer": "graag",
         "explanation": "'Ik wil graag ... retourneren' = I would like to return ... 'Graag' makes the request polite. 'Retourneren' means to return (a product). You might need a receipt: 'kassabon'."
       },
       {
         "id": "dutch-a2-006-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I would like to pay with cash.'",
-        "options": ["Ik", "wil", "graag", "met", "contant", "geld", "betalen"],
-        "correctAnswer": ["Ik", "wil", "graag", "met", "contant", "geld", "betalen"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I would like to pay with cash.' — Answer: Ik wil graag met contant geld betalen",
+        "correctAnswer": "Ik wil graag met contant geld betalen",
         "explanation": "'Ik wil graag met contant geld betalen.' — 'Met contant geld' = with cash. 'Betalen' goes to the end as the infinitive after a modal verb. The alternative is 'met de kaart' (by card)."
       }
     ]

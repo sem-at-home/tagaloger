@@ -10,34 +10,22 @@
     "exercises": [
       {
         "id": "dutch-b1-006-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How would you suggest meeting on Thursday afternoon in Dutch?",
-        "options": [
-          "Zullen we donderdagmiddag afspreken?",
-          "Kunnen we donderdagmiddag vergeten?",
-          "Moeten we donderdagmiddag werken?",
-          "Willen we donderdagmiddag slapen?"
-        ],
         "correctAnswer": "Zullen we donderdagmiddag afspreken?",
         "explanation": "'Zullen we...?' is used to make suggestions. 'Afspreken' = to arrange to meet. 'Donderdagmiddag' = Thursday afternoon. This is a natural way to propose a meeting time."
       },
       {
         "id": "dutch-b1-006-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct phrase: 'Het spijt me, maar ik moet de afspraak _____.' (I'm sorry, but I have to cancel the appointment.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct phrase: 'Het spijt me, maar ik moet de afspraak _____.' (I'm sorry, but I have to cancel the appointment.)",
         "correctAnswer": "afzeggen",
         "explanation": "'Een afspraak afzeggen' = to cancel an appointment. 'Afzeggen' is a separable verb (zeg...af). 'Het spijt me' = I'm sorry."
       },
       {
         "id": "dutch-b1-006-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Schikt het jou om twee uur?' mean?",
-        "options": [
-          "Do you want to meet at two o'clock?",
-          "Does two o'clock suit you?",
-          "Can you come at two o'clock?",
-          "Are you free at two o'clock?"
-        ],
         "correctAnswer": "Does two o'clock suit you?",
         "explanation": "'Schikken' means to suit or be convenient. 'Schikt het jou?' = Does it suit you? This is a polite way to check if a proposed time works for someone."
       },
@@ -50,29 +38,22 @@
       },
       {
         "id": "dutch-b1-006-ex-05",
-        "type": "multiple_choice",
-        "prompt": "Which phrase confirms an appointment?",
-        "options": [
-          "Ik bevestig de afspraak.",
-          "Ik vergeet de afspraak.",
-          "Ik maak de afspraak kapot.",
-          "Ik verander de afspraak."
-        ],
+        "type": "translation",
+        "prompt": "What phrase confirms an appointment?",
         "correctAnswer": "Ik bevestig de afspraak.",
         "explanation": "'Bevestigen' = to confirm. 'Ik bevestig de afspraak' = I confirm the appointment. This is used in both formal and informal contexts."
       },
       {
         "id": "dutch-b1-006-ex-06",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I am free on Friday evening.'",
-        "options": ["Ik", "ben", "vrijdagavond", "vrij"],
-        "correctAnswer": ["Ik", "ben", "vrijdagavond", "vrij"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I am free on Friday evening.' — Answer: Ik ben vrijdagavond vrij",
+        "correctAnswer": "Ik ben vrijdagavond vrij",
         "explanation": "'Ik ben vrijdagavond vrij.' — 'vrij zijn' = to be free/available. 'Vrijdagavond' = Friday evening. Time expressions typically come before the adjective in this structure."
       },
       {
         "id": "dutch-b1-006-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'We hebben een _____ gemaakt voor volgende maandag.' (We have made an appointment for next Monday.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'We hebben een _____ gemaakt voor volgende maandag.' (We have made an appointment for next Monday.)",
         "correctAnswer": "afspraak",
         "explanation": "'Een afspraak maken' = to make an appointment. 'Volgende maandag' = next Monday. 'Afspraak' can refer to both formal appointments and informal plans to meet."
       },
@@ -85,21 +66,15 @@
       },
       {
         "id": "dutch-b1-006-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'I have a prior engagement' in Dutch?",
-        "options": [
-          "Ik heb een andere afspraak.",
-          "Ik heb geen tijd.",
-          "Ik wil niet komen.",
-          "Ik ben ziek."
-        ],
         "correctAnswer": "Ik heb een andere afspraak.",
         "explanation": "'Ik heb een andere afspraak' = I have another appointment / I have a prior engagement. This is a polite way to decline without giving too much detail. 'Andere' = other/another."
       },
       {
         "id": "dutch-b1-006-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Zullen we _____ om drie uur bij het station?' (Shall we meet at three o'clock at the station?)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'Zullen we _____ om drie uur bij het station?' (Shall we meet at three o'clock at the station?)",
         "correctAnswer": "afspreken",
         "explanation": "'Afspreken' = to arrange to meet. 'Zullen we afspreken?' = Shall we meet? 'Bij het station' = at the station. 'Om drie uur' = at three o'clock."
       },
@@ -112,24 +87,22 @@
       },
       {
         "id": "dutch-b1-006-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Unfortunately I cannot make it on Wednesday.'",
-        "options": ["Helaas", "kan", "ik", "woensdag", "niet"],
-        "correctAnswer": ["Helaas", "kan", "ik", "woensdag", "niet"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Unfortunately I cannot make it on Wednesday.' — Answer: Helaas kan ik woensdag niet",
+        "correctAnswer": "Helaas kan ik woensdag niet",
         "explanation": "'Helaas kan ik woensdag niet.' — 'Helaas' = unfortunately. 'Woensdag' = Wednesday. 'Niet kunnen' = to not be able to. This is a polite way to decline a proposed time."
       },
       {
         "id": "dutch-b1-006-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'uitstellen' mean in the context of appointments?",
-        "options": ["to cancel", "to postpone/delay", "to confirm", "to forget"],
         "correctAnswer": "to postpone/delay",
         "explanation": "'Uitstellen' = to postpone or delay. 'De vergadering uitstellen' = to postpone the meeting. Separable verb: 'stel...uit'. Different from 'afzeggen' (to cancel entirely)."
       },
       {
         "id": "dutch-b1-006-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Ik stuur je een _____ ter bevestiging.' (I will send you a reminder for confirmation.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'Ik stuur je een _____ ter bevestiging.' (I will send you a reminder for confirmation.)",
         "correctAnswer": "herinnering",
         "explanation": "'De herinnering' = the reminder. 'Ter bevestiging' = for confirmation. 'Sturen' = to send. Sending reminders for appointments is common in Dutch professional culture."
       },
@@ -142,29 +115,22 @@
       },
       {
         "id": "dutch-b1-006-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Can we move the appointment to Tuesday?'",
-        "options": ["Kunnen", "we", "de", "afspraak", "verzetten", "naar", "dinsdag"],
-        "correctAnswer": ["Kunnen", "we", "de", "afspraak", "verzetten", "naar", "dinsdag"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Can we move the appointment to Tuesday?' — Answer: Kunnen we de afspraak verzetten naar dinsdag",
+        "correctAnswer": "Kunnen we de afspraak verzetten naar dinsdag",
         "explanation": "'Kunnen we de afspraak verzetten naar dinsdag?' — 'verzetten' = to move/reschedule. 'Naar dinsdag' = to Tuesday. 'Kunnen we...?' = Can we...? Infinitive at the end."
       },
       {
         "id": "dutch-b1-006-ex-17",
-        "type": "multiple_choice",
-        "prompt": "Which phrase means 'I look forward to our meeting'?",
-        "options": [
-          "Ik zie uit naar onze afspraak.",
-          "Ik denk aan onze afspraak.",
-          "Ik wacht op onze afspraak.",
-          "Ik vergeet onze afspraak."
-        ],
+        "type": "translation",
+        "prompt": "What phrase means 'I look forward to our meeting'?",
         "correctAnswer": "Ik zie uit naar onze afspraak.",
         "explanation": "'Uitkijken naar' = to look forward to. 'Ik zie uit naar onze afspraak' = I look forward to our meeting. Separable verb: 'zie...uit'. This is a polite closing phrase in Dutch correspondence."
       },
       {
         "id": "dutch-b1-006-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Heb je mijn _____ ontvangen?' (Did you receive my message?)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'Heb je mijn _____ ontvangen?' (Did you receive my message?)",
         "correctAnswer": "bericht",
         "explanation": "'Het bericht' = the message. 'Ontvangen' = to receive. 'Heb je mijn bericht ontvangen?' = Did you receive my message? Common in digital communication about appointments."
       },
@@ -177,17 +143,15 @@
       },
       {
         "id": "dutch-b1-006-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Does Monday morning suit you?'",
-        "options": ["Schikt", "maandagochtend", "jou"],
-        "correctAnswer": ["Schikt", "maandagochtend", "jou"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Does Monday morning suit you?' — Answer: Schikt maandagochtend jou",
+        "correctAnswer": "Schikt maandagochtend jou",
         "explanation": "'Schikt maandagochtend jou?' — 'schikken' = to suit. 'Maandagochtend' = Monday morning. In questions, the verb comes first. Short and natural way to check availability."
       },
       {
         "id": "dutch-b1-006-ex-21",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'op tijd' mean?",
-        "options": ["too late", "on time", "early", "at the right time"],
         "correctAnswer": "on time",
         "explanation": "'Op tijd' = on time. 'Ik ben op tijd' = I am on time. 'Te laat' = too late. 'Te vroeg' = too early. Being 'op tijd' is considered important in Dutch culture."
       }

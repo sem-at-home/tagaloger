@@ -9,27 +9,15 @@
     "exercises": [
       {
         "id": "b1-004-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "Where is the letter writer currently studying?",
-        "options": [
-          "In Cebu",
-          "In Manila",
-          "In Davao",
-          "In Iloilo"
-        ],
         "correctAnswer": "In Manila",
         "explanation": "The letter says 'Nag-aaral ako ngayon sa Maynila' — I am currently studying in Manila. 'Nag-aaral' is the ongoing aspect of 'mag-aral' (to study)."
       },
       {
         "id": "b1-004-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What did the writer do last weekend?",
-        "options": [
-          "Visited family",
-          "Went to the beach",
-          "Studied at the library",
-          "Watched a movie"
-        ],
         "correctAnswer": "Visited family",
         "explanation": "The letter says 'Noong nakaraang Sabado, bumisita ako sa aking pamilya' — Last Saturday, I visited my family. 'Bumisita' is completed aspect of 'bumisita' (to visit)."
       },
@@ -42,46 +30,29 @@
       },
       {
         "id": "b1-004-ex-04",
-        "type": "fill_in_blank",
-        "prompt": "The writer says she will graduate _____ year. (Hint: 'sa susunod na taon')",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: The writer says she will graduate _____ year. (Hint: 'sa susunod na taon')",
         "correctAnswer": "next",
         "explanation": "'Sa susunod na taon' means 'next year'. 'Susunod' means next, 'taon' means year. The writer uses the contemplated aspect 'magtatapos' (will finish/graduate)."
       },
       {
         "id": "b1-004-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a sentence from the letter: 'I miss you very much.'",
-        "options": [
-          "kita",
-          "Namimiss",
-          "na",
-          "talaga"
-        ],
-        "correctAnswer": [
-          "Namimiss",
-          "na",
-          "talaga",
-          "kita"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a sentence from the letter: 'I miss you very much.' — Answer: Namimiss na talaga kita",
+        "correctAnswer": "Namimiss na talaga kita",
         "explanation": "'Namimiss na talaga kita' means 'I really miss you already.' 'Namimiss' is ongoing aspect of 'i-miss' (to miss). 'Talaga' means really/truly."
       },
       {
         "id": "b1-004-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'abala' mean as used in the letter?",
-        "options": [
-          "Tired",
-          "Busy",
-          "Bored",
-          "Excited"
-        ],
         "correctAnswer": "Busy",
         "explanation": "'Abala' means busy or occupied. In the letter, 'Abala na naman ako sa pag-aaral' means 'I am busy with studying again.' 'Na naman' means again/once more."
       },
       {
         "id": "b1-004-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Masarap ang pagkain ng _____ ko.' (My mother's cooking is delicious.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Masarap ang pagkain ng _____ ko.' (My mother's cooking is delicious.)",
         "correctAnswer": "nanay",
         "explanation": "'Nanay' means mother (informal). The letter mentions 'Masarap ang pagkain ng nanay ko' — My mother's cooking is delicious. 'Masarap' means delicious."
       },
@@ -94,44 +65,22 @@
       },
       {
         "id": "b1-004-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'probinsya' mean?",
-        "options": [
-          "City",
-          "Province/countryside",
-          "School",
-          "Neighborhood"
-        ],
         "correctAnswer": "Province/countryside",
         "explanation": "'Probinsya' comes from Spanish 'provincia' and means province or countryside. In Filipino culture, going to the 'probinsya' often means visiting one's hometown outside the city."
       },
       {
         "id": "b1-004-ex-10",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She slept early because she was tired.'",
-        "options": [
-          "nang",
-          "Natulog",
-          "siya",
-          "pagod",
-          "dahil",
-          "maaga"
-        ],
-        "correctAnswer": [
-          "Natulog",
-          "siya",
-          "nang",
-          "maaga",
-          "dahil",
-          "pagod",
-          "siya"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She slept early because she was tired.' — Answer: Natulog siya nang maaga dahil pagod siya",
+        "correctAnswer": "Natulog siya nang maaga dahil pagod siya",
         "explanation": "'Natulog siya nang maaga dahil pagod siya' means 'She slept early because she was tired.' 'Natulog' is completed aspect of 'matulog' (to sleep). 'Nang maaga' means early."
       },
       {
         "id": "b1-004-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Sumulat ka rin sa _____!' (Write to me too!)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Sumulat ka rin sa _____!' (Write to me too!)",
         "correctAnswer": "akin",
         "explanation": "'Akin' means me/mine (locative/genitive). 'Sumulat ka rin sa akin' means 'Write to me too!' 'Sumulat' is the contemplated/imperative form of 'sumulat' (to write)."
       },
@@ -144,40 +93,23 @@
       },
       {
         "id": "b1-004-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What aspect is 'bumisita' in the sentence 'Bumisita ako sa aking pamilya'?",
-        "options": [
-          "Contemplated",
-          "Ongoing",
-          "Completed",
-          "Imperative"
-        ],
         "correctAnswer": "Completed",
         "explanation": "'Bumisita' is the completed aspect of 'bumisita' (to visit). The -um- infix with no reduplication indicates completed aspect. Ongoing would be 'bumibisita', contemplated would be 'bibisita'."
       },
       {
         "id": "b1-004-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Masaya _____ dito sa Maynila.' (It is nice here in Manila.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Masaya _____ dito sa Maynila.' (It is nice here in Manila.)",
         "correctAnswer": "naman",
         "explanation": "'Naman' is a discourse particle that softens statements or adds nuance. 'Masaya naman dito' means 'It is nice here' with a sense of reassurance. It is very common in Filipino speech."
       },
       {
         "id": "b1-004-ex-15",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I hope you are doing well.'",
-        "options": [
-          "ka",
-          "Sana",
-          "ay",
-          "maayos"
-        ],
-        "correctAnswer": [
-          "Sana",
-          "ay",
-          "maayos",
-          "ka"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I hope you are doing well.' — Answer: Sana ay maayos ka",
+        "correctAnswer": "Sana ay maayos ka",
         "explanation": "'Sana ay maayos ka' means 'I hope you are doing well.' 'Sana' expresses hope or wish. 'Maayos' means well/fine/in order. This is a common greeting in letters."
       },
       {
@@ -189,51 +121,23 @@
       },
       {
         "id": "b1-004-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Kumusta ka na?' mean?",
-        "options": [
-          "Where are you going?",
-          "How are you now?",
-          "What are you doing?",
-          "When will you come?"
-        ],
         "correctAnswer": "How are you now?",
         "explanation": "'Kumusta' means how are you (from Spanish 'como esta'). 'Ka' is you (singular). 'Na' adds the sense of 'now/already'. 'Kumusta ka na?' is a common greeting meaning 'How are you now?'"
       },
       {
         "id": "b1-004-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang iyong _____, Maria.' (Your friend, Maria — letter closing)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang iyong _____, Maria.' (Your friend, Maria — letter closing)",
         "correctAnswer": "kaibigan",
         "explanation": "'Kaibigan' means friend. 'Ang iyong kaibigan' means 'Your friend' — a common way to close a letter in Filipino. 'Iyong' is the possessive form of 'ikaw' (you)."
       },
       {
         "id": "b1-004-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She will work at a company in Manila after graduation.'",
-        "options": [
-          "sa",
-          "Magtatrabaho",
-          "kumpanya",
-          "siya",
-          "Maynila",
-          "sa",
-          "graduation",
-          "pagkatapos",
-          "ng"
-        ],
-        "correctAnswer": [
-          "Magtatrabaho",
-          "siya",
-          "sa",
-          "isang",
-          "kumpanya",
-          "sa",
-          "Maynila",
-          "pagkatapos",
-          "ng",
-          "graduation"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She will work at a company in Manila after graduation.' — Answer: Magtatrabaho siya sa isang kumpanya sa Maynila pagkatapos ng graduation",
+        "correctAnswer": "Magtatrabaho siya sa isang kumpanya sa Maynila pagkatapos ng graduation",
         "explanation": "'Magtatrabaho siya sa isang kumpanya sa Maynila pagkatapos ng graduation' means 'She will work at a company in Manila after graduation.' 'Magtatrabaho' is contemplated aspect of 'magtrabaho'."
       },
       {

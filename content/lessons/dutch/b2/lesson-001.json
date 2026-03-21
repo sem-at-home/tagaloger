@@ -11,30 +11,36 @@
       {
         "word": "volksvertegenwoordiging",
         "note": "Literally 'people's representation' — refers to the elected parliament. A compound of 'volk' (people) + 'vertegenwoordiging' (representation).",
-        "relatedWords": ["het parlement", "de Tweede Kamer", "de volksvertegenwoordiger"]
+        "relatedWords": [
+          "het parlement",
+          "de Tweede Kamer",
+          "de volksvertegenwoordiger"
+        ]
       },
       {
         "word": "de rechtsstaat",
         "note": "The constitutional state governed by the rule of law. A foundational concept in Dutch and European political philosophy.",
-        "relatedWords": ["de grondwet", "de democratie", "de rechtsorde"]
+        "relatedWords": [
+          "de grondwet",
+          "de democratie",
+          "de rechtsorde"
+        ]
       },
       {
         "word": "het poldermodel",
         "note": "A distinctly Dutch consensus-based approach to governance and labour relations, named after cooperative polder water management.",
-        "relatedWords": ["het overleg", "de consensus", "het compromis"]
+        "relatedWords": [
+          "het overleg",
+          "de consensus",
+          "het compromis"
+        ]
       }
     ],
     "exercises": [
       {
         "id": "dutch-b2-001-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de volksvertegenwoordiging' mean?",
-        "options": [
-          "the government",
-          "the parliament / people's representation",
-          "the political party",
-          "the election campaign"
-        ],
         "correctAnswer": "the parliament / people's representation",
         "explanation": "'Volksvertegenwoordiging' literally means 'people's representation' — it refers to the elected body that represents citizens, i.e., parliament. 'Volk' = people, 'vertegenwoordiging' = representation."
       },
@@ -47,38 +53,30 @@
       },
       {
         "id": "dutch-b2-001-ex-03",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to abstain' in the context of a vote?",
-        "options": ["stemmen", "onthouding", "meerderheidsstemming", "motie"],
+        "type": "translation",
+        "prompt": "What word means 'to abstain' in the context of a vote?",
         "correctAnswer": "onthouding",
         "explanation": "'Onthouding' = abstention / abstaining from a vote. 'Stemmen' = to vote, 'meerderheidsstemming' = majority vote, 'motie' = motion (parliamentary)."
       },
       {
         "id": "dutch-b2-001-ex-04",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'De _____ tussen de twee partijen leidde tot een coalitieakkoord.' (The _____ between the two parties led to a coalition agreement.) — hint: negotiations",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'De _____ tussen de twee partijen leidde tot een coalitieakkoord.' (The _____ between the two parties led to a coalition agreement.) — hint: negotiations",
         "correctAnswer": "onderhandelingen",
         "explanation": "'Onderhandelingen' = negotiations. 'Coalitieakkoord' = coalition agreement. In Dutch politics, coalition negotiations (formatie) are a central feature of governance."
       },
       {
         "id": "dutch-b2-001-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'de rechtsstaat'?",
-        "options": [
-          "the right-wing state",
-          "the constitutional state / rule of law",
-          "the legal department",
-          "the court system"
-        ],
         "correctAnswer": "the constitutional state / rule of law",
         "explanation": "'De rechtsstaat' = the constitutional state, a state governed by the rule of law. It is a fundamental concept in Dutch and European political thought. 'Recht' = law/right, 'staat' = state."
       },
       {
         "id": "dutch-b2-001-ex-06",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Freedom of speech is a fundamental right in a democracy.'",
-        "options": ["Vrijheid", "van", "meningsuiting", "is", "een", "grondrecht", "in", "een", "democratie"],
-        "correctAnswer": ["Vrijheid", "van", "meningsuiting", "is", "een", "grondrecht", "in", "een", "democratie"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Freedom of speech is a fundamental right in a democracy.' — Answer: Vrijheid van meningsuiting is een grondrecht in een democratie",
+        "correctAnswer": "Vrijheid van meningsuiting is een grondrecht in een democratie",
         "explanation": "'Vrijheid van meningsuiting' = freedom of speech/expression. 'Grondrecht' = fundamental right / constitutional right. 'Democratie' = democracy."
       },
       {
@@ -90,34 +88,22 @@
       },
       {
         "id": "dutch-b2-001-ex-08",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het maatschappelijk middenveld' refer to?",
-        "options": [
-          "the middle class",
-          "civil society / the social middle field",
-          "the political centre",
-          "the welfare state"
-        ],
         "correctAnswer": "civil society / the social middle field",
         "explanation": "'Het maatschappelijk middenveld' = civil society — the network of organisations, associations, and institutions between the state and the individual. 'Maatschappelijk' = social/societal."
       },
       {
         "id": "dutch-b2-001-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'De _____ van de grondwet beschermt de burgers tegen willekeur.' (The _____ of the constitution protects citizens against arbitrariness.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'De _____ van de grondwet beschermt de burgers tegen willekeur.' (The _____ of the constitution protects citizens against arbitrariness.)",
         "correctAnswer": "bescherming",
         "explanation": "'Bescherming' = protection. 'Grondwet' = constitution, 'willekeur' = arbitrariness/arbitrary power, 'burgers' = citizens."
       },
       {
         "id": "dutch-b2-001-ex-10",
-        "type": "multiple_choice",
-        "prompt": "Which phrase best describes 'het poldermodel'?",
-        "options": [
-          "a system of water management",
-          "a Dutch consensus-based approach to governance and labour relations",
-          "a form of direct democracy",
-          "a type of agricultural policy"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch phrase that best describes 'het poldermodel'?",
         "correctAnswer": "a Dutch consensus-based approach to governance and labour relations",
         "explanation": "'Het poldermodel' is a distinctly Dutch concept referring to the tradition of consensus-building between government, employers, and trade unions. It is named after the cooperative effort needed to manage Dutch polders (reclaimed land)."
       },
@@ -130,30 +116,23 @@
       },
       {
         "id": "dutch-b2-001-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'De minister-president leidt de _____.' (The prime minister leads the _____.) — hint: cabinet",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'De minister-president leidt de _____.' (The prime minister leads the _____.) — hint: cabinet",
         "correctAnswer": "ministerraad",
         "explanation": "'De ministerraad' = the cabinet / council of ministers. 'Leiden' = to lead. The Dutch prime minister chairs the ministerraad, which meets weekly to discuss government policy."
       },
       {
         "id": "dutch-b2-001-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de formatie' refer to in Dutch politics?",
-        "options": [
-          "the military formation",
-          "the process of forming a new coalition government after elections",
-          "the formal opening of parliament",
-          "the election campaign"
-        ],
         "correctAnswer": "the process of forming a new coalition government after elections",
         "explanation": "'De formatie' = the coalition formation process. After Dutch elections, parties negotiate to form a coalition government. This process can take weeks or months and is led by a 'formateur' or 'informateur'."
       },
       {
         "id": "dutch-b2-001-ex-14",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Citizens have the right to demonstrate peacefully.'",
-        "options": ["Burgers", "hebben", "het", "recht", "om", "vreedzaam", "te", "demonstreren"],
-        "correctAnswer": ["Burgers", "hebben", "het", "recht", "om", "vreedzaam", "te", "demonstreren"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Citizens have the right to demonstrate peacefully.' — Answer: Burgers hebben het recht om vreedzaam te demonstreren",
+        "correctAnswer": "Burgers hebben het recht om vreedzaam te demonstreren",
         "explanation": "'Burgers hebben het recht om vreedzaam te demonstreren.' — 'het recht om...te' = the right to. 'Vreedzaam' = peacefully. 'Demonstreren' = to demonstrate/protest. This is a constitutional right in the Netherlands."
       },
       {
@@ -165,21 +144,15 @@
       },
       {
         "id": "dutch-b2-001-ex-16",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de Tweede Kamer' refer to?",
-        "options": [
-          "the second bedroom",
-          "the lower house of the Dutch parliament",
-          "the upper house of the Dutch parliament",
-          "the second political party"
-        ],
         "correctAnswer": "the lower house of the Dutch parliament",
         "explanation": "'De Tweede Kamer' = the House of Representatives, the lower house of the Dutch parliament (Staten-Generaal). It has 150 members and is the main legislative body. 'De Eerste Kamer' = the Senate (upper house)."
       },
       {
         "id": "dutch-b2-001-ex-17",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Het _____ op privacy is vastgelegd in de grondwet.' (The _____ to privacy is enshrined in the constitution.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'Het _____ op privacy is vastgelegd in de grondwet.' (The _____ to privacy is enshrined in the constitution.)",
         "correctAnswer": "recht",
         "explanation": "'Het recht op privacy' = the right to privacy. 'Vastleggen' = to enshrine/record (separable: 'vastgelegd'). 'De grondwet' = the constitution. Fundamental rights are protected by the Dutch constitution."
       },
@@ -192,24 +165,22 @@
       },
       {
         "id": "dutch-b2-001-ex-19",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to lobby' in a political context?",
-        "options": ["stemmen", "lobbyen", "debatteren", "regeren"],
+        "type": "translation",
+        "prompt": "What word means 'to lobby' in a political context?",
         "correctAnswer": "lobbyen",
         "explanation": "'Lobbyen' = to lobby — to try to influence politicians or policy. It is a loanword from English, fully integrated into Dutch. 'De lobbyist' = the lobbyist. 'Debatteren' = to debate, 'regeren' = to govern."
       },
       {
         "id": "dutch-b2-001-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The separation of powers is essential for a functioning democracy.'",
-        "options": ["De", "scheiding", "der", "machten", "is", "essentieel", "voor", "een", "functionerende", "democratie"],
-        "correctAnswer": ["De", "scheiding", "der", "machten", "is", "essentieel", "voor", "een", "functionerende", "democratie"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The separation of powers is essential for a functioning democracy.' — Answer: De scheiding der machten is essentieel voor een functionerende democratie",
+        "correctAnswer": "De scheiding der machten is essentieel voor een functionerende democratie",
         "explanation": "'De scheiding der machten' = the separation of powers (trias politica). 'Der' is a formal genitive form of 'de'. 'Functionerende democratie' = functioning democracy. This principle divides power between legislative, executive, and judicial branches."
       },
       {
         "id": "dutch-b2-001-ex-21",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'De _____ heeft het wetsvoorstel goedgekeurd.' (The _____ has approved the bill.) — hint: senate",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'De _____ heeft het wetsvoorstel goedgekeurd.' (The _____ has approved the bill.) — hint: senate",
         "correctAnswer": "Eerste Kamer",
         "explanation": "'De Eerste Kamer' = the Senate (upper house). 'Wetsvoorstel' = bill/legislative proposal. 'Goedkeuren' = to approve. The Eerste Kamer reviews and approves or rejects laws passed by the Tweede Kamer."
       },

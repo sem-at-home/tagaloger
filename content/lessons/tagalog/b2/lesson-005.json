@@ -9,24 +9,22 @@
     "exercises": [
       {
         "id": "b2-005-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which conjunction means 'while' (simultaneous actions)?",
-        "options": ["Nang", "Kung", "Habang", "Upang"],
+        "type": "translation",
+        "prompt": "What conjunction means 'while' (simultaneous actions)?",
         "correctAnswer": "Habang",
         "explanation": "'Habang' means 'while' for simultaneous actions. Example: 'Habang nagluluto siya, nakikinig siya ng musika.' (While she is cooking, she is listening to music.)"
       },
       {
         "id": "b2-005-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which conjunction introduces a past temporal clause ('when' in the past)?",
-        "options": ["Habang", "Nang", "Kung", "Upang"],
+        "type": "translation",
+        "prompt": "What conjunction introduces a past temporal clause ('when' in the past)?",
         "correctAnswer": "Nang",
         "explanation": "'Nang' introduces a past temporal clause meaning 'when'. Example: 'Nang dumating siya, natutulog na ako.' (When she arrived, I was already sleeping.) Note: 'Nang' for past 'when'; 'kapag' for future/habitual 'when'."
       },
       {
         "id": "b2-005-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: '_____ maaga kang gumising, makakarating ka sa oras.' (If you wake up early, you will arrive on time.)",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ maaga kang gumising, makakarating ka sa oras.' (If you wake up early, you will arrive on time.)",
         "correctAnswer": "Kung",
         "explanation": "'Kung' introduces conditional clauses meaning 'if'. 'Kung maaga kang gumising, makakarating ka sa oras.' — If you wake up early, you will arrive on time."
       },
@@ -39,29 +37,22 @@
       },
       {
         "id": "b2-005-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'When she heard the news, she cried.'",
-        "options": ["narinig", "Nang", "niya", "balita", "ang", "umiyak", "siya"],
-        "correctAnswer": ["Nang", "narinig", "niya", "ang", "balita", "umiyak", "siya"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'When she heard the news, she cried.' — Answer: Nang narinig niya ang balita umiyak siya",
+        "correctAnswer": "Nang narinig niya ang balita umiyak siya",
         "explanation": "'Nang narinig niya ang balita, umiyak siya' means 'When she heard the news, she cried.' 'Narinig' is completed aspect of 'marinig' (to hear). 'Umiyak' means cried."
       },
       {
         "id": "b2-005-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly uses 'habang'?",
-        "options": [
-          "Habang dumating siya, natutulog na ako.",
-          "Habang nagluluto siya, nakikinig siya ng musika.",
-          "Habang maaga kang gumising, makakarating ka.",
-          "Habang narinig niya ang balita, umiyak siya."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly uses 'habang'?",
         "correctAnswer": "Habang nagluluto siya, nakikinig siya ng musika.",
         "explanation": "'Habang' is used for simultaneous ongoing actions. Both verbs should be in ongoing aspect. 'Nagluluto' (is cooking) and 'nakikinig' (is listening) are both ongoing — this is correct."
       },
       {
         "id": "b2-005-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: '_____ siya ay bata pa, mahirap ang kanilang buhay.' (When she was still young, their life was difficult.)",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ siya ay bata pa, mahirap ang kanilang buhay.' (When she was still young, their life was difficult.)",
         "correctAnswer": "Nang",
         "explanation": "'Nang' introduces a past temporal clause. 'Nang siya ay bata pa' means 'When she was still young.' This refers to a specific past time, so 'nang' is used (not 'kapag' which is for habitual/future)."
       },
@@ -74,30 +65,23 @@
       },
       {
         "id": "b2-005-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the difference between 'nang' and 'kapag' when meaning 'when'?",
-        "options": [
-          "'Nang' is for past events; 'kapag' is for habitual or future events",
-          "'Nang' is for future events; 'kapag' is for past events",
-          "'Nang' is formal; 'kapag' is informal",
-          "They are interchangeable"
-        ],
         "correctAnswer": "'Nang' is for past events; 'kapag' is for habitual or future events",
         "explanation": "'Nang' introduces a specific past event: 'Nang dumating siya...' (When she arrived...). 'Kapag' introduces habitual or future events: 'Kapag umuulan...' (Whenever it rains...). This distinction is important in B2 Tagalog."
       },
       {
         "id": "b2-005-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: '_____ umuulan, hindi siya lumalabas.' (Whenever it rains, she doesn't go out.)",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ umuulan, hindi siya lumalabas.' (Whenever it rains, she doesn't go out.)",
         "correctAnswer": "Kapag",
         "explanation": "'Kapag' is used for habitual or recurring events. 'Kapag umuulan, hindi siya lumalabas' = 'Whenever it rains, she doesn't go out.' This is a habitual pattern, so 'kapag' is correct (not 'nang')."
       },
       {
         "id": "b2-005-ex-11",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'While he was studying, his phone rang.'",
-        "options": ["nag-aaral", "Habang", "siya", "tumunog", "telepono", "niya", "ang"],
-        "correctAnswer": ["Habang", "nag-aaral", "siya", "tumunog", "ang", "kanyang", "telepono"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'While he was studying, his phone rang.' — Answer: Habang nag-aaral siya tumunog ang kanyang telepono",
+        "correctAnswer": "Habang nag-aaral siya tumunog ang kanyang telepono",
         "explanation": "'Habang nag-aaral siya, tumunog ang kanyang telepono' — 'habang' (while), 'nag-aaral' (was studying, ongoing), 'tumunog' (rang, completed), 'telepono' (phone). Note: 'habang' clause uses ongoing aspect."
       },
       {
@@ -109,30 +93,23 @@
       },
       {
         "id": "b2-005-ex-13",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly uses 'kung' as a conditional?",
-        "options": [
-          "Kung dumating siya kahapon, nakita ko siya.",
-          "Kung maaga kang gumising, makakarating ka sa oras.",
-          "Kung nagluluto siya, nakikinig siya ng musika.",
-          "Kung narinig niya ang balita, umiyak siya."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly uses 'kung' as a conditional?",
         "correctAnswer": "Kung maaga kang gumising, makakarating ka sa oras.",
         "explanation": "'Kung' introduces a conditional (if) clause. 'Kung maaga kang gumising, makakarating ka sa oras' = 'If you wake up early, you will arrive on time.' This is a proper conditional sentence."
       },
       {
         "id": "b2-005-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: '_____ naglalaro ang mga bata, masaya ang kanilang mga mukha.' (While the children are playing, their faces are happy.)",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ naglalaro ang mga bata, masaya ang kanilang mga mukha.' (While the children are playing, their faces are happy.)",
         "correctAnswer": "Habang",
         "explanation": "'Habang' introduces simultaneous ongoing actions. 'Naglalaro' is ongoing aspect of 'maglaro' (to play). 'Masaya ang kanilang mga mukha' means their faces are happy. Both actions are simultaneous."
       },
       {
         "id": "b2-005-ex-15",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'If she works hard, she will succeed.'",
-        "options": ["magsumikap", "Kung", "siya", "magtatagumpay", "siya"],
-        "correctAnswer": ["Kung", "magsumikap", "siya", "magtatagumpay", "siya"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'If she works hard, she will succeed.' — Answer: Kung magsumikap siya magtatagumpay siya",
+        "correctAnswer": "Kung magsumikap siya magtatagumpay siya",
         "explanation": "'Kung magsumikap siya, magtatagumpay siya' = 'If she works hard, she will succeed.' 'Magsumikap' means to work hard/be diligent. 'Magtatagumpay' is future aspect of 'magtagumpay' (to succeed)."
       },
       {
@@ -144,30 +121,23 @@
       },
       {
         "id": "b2-005-ex-17",
-        "type": "multiple_choice",
-        "prompt": "Which sentence uses 'nang' correctly?",
-        "options": [
-          "Nang umuulan, hindi siya lumalabas.",
-          "Nang dumating siya, natutulog na ako.",
-          "Nang maaga kang gumising, makakarating ka.",
-          "Nang nagluluto siya, nakikinig siya ng musika."
-        ],
+        "type": "translation",
+        "prompt": "Type the Tagalog sentence that uses 'nang' correctly.",
         "correctAnswer": "Nang dumating siya, natutulog na ako.",
         "explanation": "'Nang' is for specific past events. 'Nang dumating siya, natutulog na ako' = 'When she arrived, I was already sleeping.' 'Dumating' is completed aspect. The other options use habitual or ongoing contexts where 'kapag' or 'habang' would be correct."
       },
       {
         "id": "b2-005-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: '_____ siya ay nasa ibang bansa, lagi siyang nag-iisip ng kanyang pamilya.' (While she was in another country, she always thought of her family.)",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ siya ay nasa ibang bansa, lagi siyang nag-iisip ng kanyang pamilya.' (While she was in another country, she always thought of her family.)",
         "correctAnswer": "Habang",
         "explanation": "'Habang' introduces a simultaneous ongoing state. 'Nasa ibang bansa' means in another country. 'Lagi siyang nag-iisip' means she always thought. Both the state and the action are ongoing/simultaneous."
       },
       {
         "id": "b2-005-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'When he graduated, his parents were very happy.'",
-        "options": ["nagtapos", "Nang", "siya", "masaya", "magulang", "niya", "ang", "napaka", "ng"],
-        "correctAnswer": ["Nang", "nagtapos", "siya", "napakamasaya", "ng", "kanyang", "mga", "magulang"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'When he graduated, his parents were very happy.' — Answer: Nang nagtapos siya napakamasaya ng kanyang mga magulang",
+        "correctAnswer": "Nang nagtapos siya napakamasaya ng kanyang mga magulang",
         "explanation": "'Nang nagtapos siya, napakamasaya ng kanyang mga magulang' = 'When he graduated, his parents were very happy.' 'Nagtapos' is completed aspect of 'magtapos' (to finish/graduate). 'Napakamasaya' means very happy."
       },
       {
@@ -179,9 +149,8 @@
       },
       {
         "id": "b2-005-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which conjunction would you use to say 'Whenever I eat rice, I feel full'?",
-        "options": ["Nang", "Habang", "Kapag", "Kung"],
+        "type": "translation",
+        "prompt": "What conjunction would you use to say 'Whenever I eat rice, I feel full'?",
         "correctAnswer": "Kapag",
         "explanation": "'Kapag kumakain ako ng kanin, nabubusog ako' — 'Kapag' is used for habitual/recurring events. Eating rice and feeling full is a habitual pattern. 'Nang' would be for a specific past event, 'habang' for simultaneous actions."
       }

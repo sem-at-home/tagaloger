@@ -10,50 +10,68 @@
       {
         "word": "sapagkat",
         "note": "Formal conjunction meaning 'because', used in academic writing and formal speeches instead of the colloquial 'dahil'.",
-        "relatedWords": ["dahil", "kaya", "subalit"]
+        "relatedWords": [
+          "dahil",
+          "kaya",
+          "subalit"
+        ]
       },
       {
         "word": "subalit",
         "note": "Formal conjunction meaning 'but' or 'however', used in formal writing instead of the colloquial 'pero'.",
-        "relatedWords": ["pero", "ngunit", "bagaman"]
+        "relatedWords": [
+          "pero",
+          "ngunit",
+          "bagaman"
+        ]
       },
       {
         "word": "bagaman",
         "note": "Formal conjunction meaning 'although' or 'even though', used in academic and literary writing instead of 'kahit'.",
-        "relatedWords": ["kahit", "kahit na", "gayunpaman"]
+        "relatedWords": [
+          "kahit",
+          "kahit na",
+          "gayunpaman"
+        ]
       },
       {
         "word": "upang",
         "note": "Formal conjunction meaning 'in order to' or 'so that', used in formal writing instead of the colloquial 'para'.",
-        "relatedWords": ["para", "para sa", "nang"]
+        "relatedWords": [
+          "para",
+          "para sa",
+          "nang"
+        ]
       },
       {
         "word": "pamahalaan",
         "note": "Formal noun meaning 'government', derived from 'pamahala' (to govern). Used in formal and academic contexts.",
-        "relatedWords": ["gobyerno", "administrasyon", "patakaran"]
+        "relatedWords": [
+          "gobyerno",
+          "administrasyon",
+          "patakaran"
+        ]
       }
     ],
     "exercises": [
       {
         "id": "b2-001-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the formal equivalent of 'dahil' (because)?",
-        "options": ["Kaya", "Sapagkat", "Kahit", "Habang"],
         "correctAnswer": "Sapagkat",
         "explanation": "'Sapagkat' is the formal/literary equivalent of 'dahil' (because). It is used in formal writing, speeches, and academic texts. Example: 'Nagtagumpay siya sapagkat nagsumikap siya.'"
       },
       {
         "id": "b2-001-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the formal equivalent of 'pero' (but)?",
-        "options": ["Bagaman", "Subalit", "Upang", "Habang"],
         "correctAnswer": "Subalit",
         "explanation": "'Subalit' is the formal equivalent of 'pero' (but/however). It is used in formal writing. 'Bagaman' means 'although'. Example: 'Gusto niyang pumunta, subalit wala siyang oras.'"
       },
       {
         "id": "b2-001-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the formal conjunction: 'Nagtagumpay siya _____ nagsumikap siya.' (She succeeded because she worked hard.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Nagtagumpay siya _____ nagsumikap siya.' (She succeeded because she worked hard.)",
         "correctAnswer": "sapagkat",
         "explanation": "'Sapagkat' is the formal word for 'because'. This is the type of language used in formal essays, news articles, and official documents."
       },
@@ -66,24 +84,22 @@
       },
       {
         "id": "b2-001-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a formal sentence: 'The government implemented new policies in order to improve education.'",
-        "options": ["upang", "ang", "Nagpatupad", "pamahalaan", "ng", "bagong", "patakaran", "mapabuti", "ang", "edukasyon"],
-        "correctAnswer": ["Nagpatupad", "ang", "pamahalaan", "ng", "bagong", "patakaran", "upang", "mapabuti", "ang", "edukasyon"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a formal sentence: 'The government implemented new policies in order to improve education.' — Answer: Nagpatupad ang pamahalaan ng bagong patakaran upang mapabuti ang edukasyon",
+        "correctAnswer": "Nagpatupad ang pamahalaan ng bagong patakaran upang mapabuti ang edukasyon",
         "explanation": "'Nagpatupad ang pamahalaan ng bagong patakaran upang mapabuti ang edukasyon' — formal sentence using 'upang' (in order to) and formal vocabulary like 'pamahalaan' (government) and 'patakaran' (policy)."
       },
       {
         "id": "b2-001-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the formal equivalent of 'para' (in order to)?",
-        "options": ["Sapagkat", "Subalit", "Upang", "Bagaman"],
         "correctAnswer": "Upang",
         "explanation": "'Upang' is the formal equivalent of 'para' (in order to/so that). It introduces purpose clauses in formal writing. Example: 'Nag-aral siya nang husto upang makapasa sa eksamen.'"
       },
       {
         "id": "b2-001-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Nag-aral siya nang husto _____ makapasa sa eksamen.' (She studied hard in order to pass the exam.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Nag-aral siya nang husto _____ makapasa sa eksamen.' (She studied hard in order to pass the exam.)",
         "correctAnswer": "upang",
         "explanation": "'Upang' introduces a purpose clause meaning 'in order to'. This is the formal register equivalent of 'para'. Used in academic writing and formal speeches."
       },
@@ -96,24 +112,22 @@
       },
       {
         "id": "b2-001-ex-09",
-        "type": "multiple_choice",
-        "prompt": "Which word is the formal equivalent of 'gobyerno' (government)?",
-        "options": ["Bansa", "Pamahalaan", "Lipunan", "Organisasyon"],
+        "type": "translation",
+        "prompt": "What is the formal Tagalog equivalent of 'gobyerno' (government)'?",
         "correctAnswer": "Pamahalaan",
         "explanation": "'Pamahalaan' is the formal Tagalog word for government, derived from 'pamahala' (to govern). 'Gobyerno' is borrowed from Spanish. In formal writing, 'pamahalaan' is preferred."
       },
       {
         "id": "b2-001-ex-10",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a formal sentence: 'Although the task is difficult, we must continue.'",
-        "options": ["mahirap", "Bagaman", "gawain", "ang", "magpatuloy", "kailangan", "pa", "tayo", "rin"],
-        "correctAnswer": ["Bagaman", "mahirap", "ang", "gawain", "kailangan", "pa", "rin", "tayong", "magpatuloy"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a formal sentence: 'Although the task is difficult, we must continue.' — Answer: Bagaman mahirap ang gawain kailangan pa rin tayong magpatuloy",
+        "correctAnswer": "Bagaman mahirap ang gawain kailangan pa rin tayong magpatuloy",
         "explanation": "'Bagaman mahirap ang gawain, kailangan pa rin tayong magpatuloy' — 'bagaman' (although), 'mahirap' (difficult), 'gawain' (task), 'kailangan' (must/need), 'magpatuloy' (to continue)."
       },
       {
         "id": "b2-001-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang ulat ay isinumite _____ maagang makita ng mga opisyal.' (The report was submitted so that the officials could see it early.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang ulat ay isinumite _____ maagang makita ng mga opisyal.' (The report was submitted so that the officials could see it early.)",
         "correctAnswer": "upang",
         "explanation": "'Upang' introduces a purpose clause. 'Isinumite' means was submitted. 'Opisyal' means official. This is formal register appropriate for official documents."
       },
@@ -126,30 +140,23 @@
       },
       {
         "id": "b2-001-ex-13",
-        "type": "multiple_choice",
-        "prompt": "Which sentence uses the most formal register?",
-        "options": [
-          "Pero hindi siya pumunta dahil may sakit siya.",
-          "Subalit hindi siya pumunta sapagkat may sakit siya.",
-          "Pero hindi siya pumunta kasi may sakit siya.",
-          "Hindi siya pumunta kasi may sakit."
-        ],
+        "type": "translation",
+        "prompt": "Type the Tagalog sentence that uses the most formal register.",
         "correctAnswer": "Subalit hindi siya pumunta sapagkat may sakit siya.",
         "explanation": "This sentence uses 'subalit' (formal 'but') and 'sapagkat' (formal 'because'), making it the most formal. The others use colloquial 'pero' and 'dahil'/'kasi'."
       },
       {
         "id": "b2-001-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang mga mananaliksik ay natuklasan na ang sakit ay maaaring gamutin _____ tamang gamot.' (The researchers discovered that the disease can be cured with the right medicine.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang mga mananaliksik ay natuklasan na ang sakit ay maaaring gamutin _____ tamang gamot.' (The researchers discovered that the disease can be cured with the right medicine.)",
         "correctAnswer": "sa",
         "explanation": "'Sa tamang gamot' means 'with the right medicine'. 'Mananaliksik' means researchers (formal). 'Natuklasan' means discovered. This is formal academic language."
       },
       {
         "id": "b2-001-ex-15",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a formal sentence: 'The study shows that education is the key to progress.'",
-        "options": ["pag-aaral", "Ang", "nagpapakita", "edukasyon", "susi", "na", "ang", "ay", "sa", "pag-unlad"],
-        "correctAnswer": ["Ang", "pag-aaral", "ay", "nagpapakita", "na", "ang", "edukasyon", "ay", "susi", "sa", "pag-unlad"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a formal sentence: 'The study shows that education is the key to progress.' — Answer: Ang pag-aaral ay nagpapakita na ang edukasyon ay susi sa pag-unlad",
+        "correctAnswer": "Ang pag-aaral ay nagpapakita na ang edukasyon ay susi sa pag-unlad",
         "explanation": "'Ang pag-aaral ay nagpapakita na ang edukasyon ay susi sa pag-unlad' — 'pag-aaral' (study/research), 'nagpapakita' (shows), 'susi' (key), 'pag-unlad' (progress/development)."
       },
       {
@@ -161,16 +168,15 @@
       },
       {
         "id": "b2-001-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'patakaran' mean in formal Tagalog?",
-        "options": ["Law", "Policy", "Rule", "Regulation"],
         "correctAnswer": "Policy",
         "explanation": "'Patakaran' means policy in formal Tagalog. 'Batas' means law. 'Alituntunin' means rules/regulations. 'Patakaran' is commonly used in government and academic contexts."
       },
       {
         "id": "b2-001-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang bagong _____ ng pamahalaan ay naglalayong bawasan ang kahirapan.' (The government's new policy aims to reduce poverty.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang bagong _____ ng pamahalaan ay naglalayong bawasan ang kahirapan.' (The government's new policy aims to reduce poverty.)",
         "correctAnswer": "patakaran",
         "explanation": "'Patakaran' means policy. 'Naglalayong' means aims to (ongoing aspect of 'maglayong'). 'Bawasan' means to reduce. 'Kahirapan' means poverty."
       },
@@ -183,24 +189,22 @@
       },
       {
         "id": "b2-001-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a formal sentence: 'The organization works to promote the rights of citizens.'',",
-        "options": ["nagtatrabaho", "Ang", "organisasyon", "upang", "itaguyod", "karapatan", "ng", "mga", "mamamayan", "ang"],
-        "correctAnswer": ["Ang", "organisasyon", "ay", "nagtatrabaho", "upang", "itaguyod", "ang", "karapatan", "ng", "mga", "mamamayan"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a formal sentence: 'The organization works to promote the rights of citizens.'',' — Answer: Ang organisasyon ay nagtatrabaho upang itaguyod ang karapatan ng mga mamamayan",
+        "correctAnswer": "Ang organisasyon ay nagtatrabaho upang itaguyod ang karapatan ng mga mamamayan",
         "explanation": "'Ang organisasyon ay nagtatrabaho upang itaguyod ang karapatan ng mga mamamayan' — 'organisasyon' (organization), 'nagtatrabaho' (works), 'upang' (in order to), 'itaguyod' (to promote), 'karapatan' (rights), 'mamamayan' (citizens)."
       },
       {
         "id": "b2-001-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'research' in formal Tagalog?",
-        "options": ["Pag-aaral", "Pananaliksik", "Pagsasanay", "Pagtatasa"],
+        "type": "translation",
+        "prompt": "What formal Tagalog word means 'research'?",
         "correctAnswer": "Pananaliksik",
         "explanation": "'Pananaliksik' means research (formal). 'Pag-aaral' means study/studying. 'Pagsasanay' means training/practice. 'Pagtatasa' means assessment/evaluation."
       },
       {
         "id": "b2-001-ex-22",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng lipunan ay responsibilidad ng bawat mamamayan.' (The development of society is the responsibility of every citizen.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng lipunan ay responsibilidad ng bawat mamamayan.' (The development of society is the responsibility of every citizen.)",
         "correctAnswer": "pag-unlad",
         "explanation": "'Pag-unlad' means development/progress. 'Responsibilidad' means responsibility. 'Bawat mamamayan' means every citizen. This is formal academic vocabulary."
       }

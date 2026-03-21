@@ -9,17 +9,15 @@
     "exercises": [
       {
         "id": "a2-009-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does the customer want to buy?",
-        "options": ["Fish and vegetables", "Fruit and bread", "Meat and rice", "Eggs and milk"],
         "correctAnswer": "Fish and vegetables",
         "explanation": "The passage shows the customer asking 'Magkano ang isda?' (How much is the fish?) and 'Gusto ko rin ng gulay' (I also want vegetables)."
       },
       {
         "id": "a2-009-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How much does the vendor say the fish costs per kilo?",
-        "options": ["Fifty pesos", "One hundred pesos", "Eighty pesos", "Two hundred pesos"],
         "correctAnswer": "One hundred pesos",
         "explanation": "The vendor says 'Isang daan ang isang kilo' — one hundred (pesos) for one kilo. 'Isang daan' means one hundred."
       },
@@ -32,31 +30,29 @@
       },
       {
         "id": "a2-009-ex-04",
-        "type": "fill_in_blank",
-        "prompt": "The customer says 'Dalawang kilo _____.' (Two kilos please.) Fill in the polite word.",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: The customer says 'Dalawang kilo _____.' (Two kilos please.) Fill in the polite word.",
         "correctAnswer": "po",
         "explanation": "'Po' is a respectful particle used in Filipino culture when speaking to strangers, elders, or in formal situations. It shows politeness."
       },
       {
         "id": "a2-009-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'How much are the vegetables?'",
-        "options": ["gulay", "ang", "Magkano"],
-        "correctAnswer": ["Magkano", "ang", "gulay"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'How much are the vegetables?' — Answer: Magkano ang gulay",
+        "correctAnswer": "Magkano ang gulay",
         "explanation": "'Magkano ang gulay?' means 'How much are the vegetables?' 'Magkano' is the question word for price."
       },
       {
         "id": "a2-009-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Tindero' mean?",
-        "options": ["Customer", "Male vendor/seller", "Market", "Price"],
         "correctAnswer": "Male vendor/seller",
         "explanation": "'Tindero' means a male vendor or seller. The female equivalent is 'tindera'. Both come from Spanish 'tienda' (store/shop)."
       },
       {
         "id": "a2-009-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Tatlumpung piso ang isang tali ng _____.' (Thirty pesos for one bundle of kangkong.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Tatlumpung piso ang isang tali ng _____.' (Thirty pesos for one bundle of kangkong.)",
         "correctAnswer": "kangkong",
         "explanation": "'Kangkong' is water spinach, a popular Filipino vegetable. 'Tali' means bundle/bunch. 'Tatlumpung piso' means thirty pesos."
       },
@@ -69,18 +65,16 @@
       },
       {
         "id": "a2-009-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Bumalik kayo!' mean?",
-        "options": ["Please leave!", "Come back!", "Thank you!", "Goodbye!"],
         "correctAnswer": "Come back!",
         "explanation": "'Bumalik' means to come back/return, 'kayo' is the plural/formal 'you'. Vendors often say this to encourage customers to return."
       },
       {
         "id": "a2-009-ex-10",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I want two kilos of fish.'",
-        "options": ["isda", "Gusto", "dalawang", "ko", "ng", "kilo"],
-        "correctAnswer": ["Gusto", "ko", "ng", "dalawang", "kilo", "ng", "isda"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I want two kilos of fish.' — Answer: Gusto ko ng dalawang kilo ng isda",
+        "correctAnswer": "Gusto ko ng dalawang kilo ng isda",
         "explanation": "'Gusto ko ng dalawang kilo ng isda' means 'I want two kilos of fish.' 'Dalawang kilo' means two kilos, 'ng isda' means of fish."
       },
       {
@@ -92,16 +86,15 @@
       },
       {
         "id": "a2-009-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Heto _____.' (Here it is, sir/ma'am.) — the customer pays",
+        "type": "translation",
+        "prompt": "What word completes this: 'Heto _____.' (Here it is, sir/ma'am.) — the customer pays",
         "correctAnswer": "po",
         "explanation": "'Heto' means 'here it is' or 'here you go'. Adding 'po' makes it polite. 'Heto po' is commonly said when handing something to someone."
       },
       {
         "id": "a2-009-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Sige' mean in the dialogue?",
-        "options": ["No", "Maybe", "Okay / Alright", "Wait"],
         "correctAnswer": "Okay / Alright",
         "explanation": "'Sige' means okay, alright, or go ahead. It is one of the most versatile words in Filipino, used to agree, give permission, or say goodbye."
       },
@@ -114,24 +107,22 @@
       },
       {
         "id": "a2-009-ex-15",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Thank you, come back again.'",
-        "options": ["din", "Salamat", "Bumalik", "po", "kayo"],
-        "correctAnswer": ["Salamat", "din", "po", "Bumalik", "kayo"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Thank you, come back again.' — Answer: Salamat din po Bumalik kayo",
+        "correctAnswer": "Salamat din po Bumalik kayo",
         "explanation": "'Salamat din po. Bumalik kayo!' means 'Thank you too. Come back!' 'Din' means also/too, 'po' is the polite particle, 'bumalik kayo' means come back (plural you)."
       },
       {
         "id": "a2-009-ex-16",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Mamimili' mean?",
-        "options": ["Vendor", "Customer/Shopper", "Market", "Money"],
         "correctAnswer": "Customer/Shopper",
         "explanation": "'Mamimili' means customer or shopper. It comes from the root 'bili' (buy) with the 'mami-' prefix indicating a person who buys. 'Tindero/tindera' is the vendor."
       },
       {
         "id": "a2-009-ex-17",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Gusto ko rin ng _____.' (I also want vegetables.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Gusto ko rin ng _____.' (I also want vegetables.)",
         "correctAnswer": "gulay",
         "explanation": "'Gulay' means vegetables. 'Rin' means also/too. 'Gusto ko rin ng gulay' means 'I also want vegetables.' 'Rin' is used after words ending in a vowel."
       },
@@ -144,10 +135,9 @@
       },
       {
         "id": "a2-009-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to ask: 'How much is one bundle of kangkong?'",
-        "options": ["tali", "Magkano", "kangkong", "ang", "isang", "ng"],
-        "correctAnswer": ["Magkano", "ang", "isang", "tali", "ng", "kangkong"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'How much is one bundle of kangkong?' — Answer: Magkano ang isang tali ng kangkong",
+        "correctAnswer": "Magkano ang isang tali ng kangkong",
         "explanation": "'Magkano ang isang tali ng kangkong?' means 'How much is one bundle of kangkong?' 'Tali' means bundle/bunch, 'kangkong' is water spinach."
       },
       {

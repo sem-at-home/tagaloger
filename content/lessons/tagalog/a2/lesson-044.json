@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-044-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'ko' mean in English?",
         "explanation": "'ko' means my. first person singular possessive.",
-        "options": [
-          "his/her",
-          "our (exclusive)",
-          "my",
-          "your (singular)"
-        ],
         "correctAnswer": "my"
       },
       {
         "id": "a2-044-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'your (singular)': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'your (singular)': 'Ang _____ ay importante.'",
         "explanation": "'mo' means your (singular) in Tagalog. second person singular.",
         "correctAnswer": "mo"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-044-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'our (exclusive)'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'our (exclusive)'.' — Answer: namin ay ito",
         "explanation": "The correct arrangement means 'our (exclusive)' in Tagalog. excludes listener.",
-        "options": [
-          "namin",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "namin",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "namin ay ito"
       },
       {
         "id": "a2-044-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'natin' mean in English?",
         "explanation": "'natin' means our (inclusive). includes listener.",
-        "options": [
-          "our (inclusive)",
-          "their",
-          "mine",
-          "your (plural)"
-        ],
         "correctAnswer": "our (inclusive)"
       },
       {
         "id": "a2-044-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'your (plural)': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'your (plural)': 'Ang _____ ay importante.'",
         "explanation": "'ninyo' means your (plural) in Tagalog. second person plural.",
         "correctAnswer": "ninyo"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-044-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'mine'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'mine'.' — Answer: akin ay ito",
         "explanation": "The correct arrangement means 'mine' in Tagalog. sa akin means to me.",
-        "options": [
-          "akin",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "akin",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "akin ay ito"
       },
       {
         "id": "a2-044-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'iyo' mean in English?",
         "explanation": "'iyo' means yours. sa iyo means to you.",
-        "options": [
-          "yours",
-          "ours (inclusive)",
-          "ours (exclusive)",
-          "his/hers"
-        ],
         "correctAnswer": "yours"
       },
       {
         "id": "a2-044-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'his/hers': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'his/hers': 'Ang _____ ay importante.'",
         "explanation": "'kanya' means his/hers in Tagalog. sa kanya means to him/her.",
         "correctAnswer": "kanya"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-044-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'ours (inclusive)'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'ours (inclusive)'.' — Answer: atin ay ito",
         "explanation": "The correct arrangement means 'ours (inclusive)' in Tagalog. sa atin means to us all.",
-        "options": [
-          "ito",
-          "ay",
-          "atin"
-        ],
-        "correctAnswer": [
-          "atin",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "atin ay ito"
       },
       {
         "id": "a2-044-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'inyo' mean in English?",
         "explanation": "'inyo' means yours (plural). sa inyo means to you all.",
-        "options": [
-          "my house",
-          "your book",
-          "yours (plural)",
-          "theirs"
-        ],
         "correctAnswer": "yours (plural)"
       },
       {
         "id": "a2-044-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'theirs': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'theirs': 'Ang _____ ay importante.'",
         "explanation": "'kanila' means theirs in Tagalog. sa kanila means to them.",
         "correctAnswer": "kanila"
       },
@@ -165,35 +114,22 @@
       },
       {
         "id": "a2-044-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'your book'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'your book'.' — Answer: libro mo",
         "explanation": "The correct arrangement means 'your book' in Tagalog. possessive after noun.",
-        "options": [
-          "libro",
-          "mo"
-        ],
-        "correctAnswer": [
-          "libro",
-          "mo"
-        ]
+        "correctAnswer": "libro mo"
       },
       {
         "id": "a2-044-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'aso niya' mean in English?",
         "explanation": "'aso niya' means his/her dog. possessive after noun.",
-        "options": [
-          "his/her dog",
-          "our country",
-          "their car",
-          "our school"
-        ],
         "correctAnswer": "his/her dog"
       },
       {
         "id": "a2-044-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'our school': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'our school': 'Ang _____ ay importante.'",
         "explanation": "'paaralan namin' means our school in Tagalog. exclusive our.",
         "correctAnswer": "paaralan namin"
       },
@@ -206,17 +142,10 @@
       },
       {
         "id": "a2-044-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'their car'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'their car'.' — Answer: kotse nila",
         "explanation": "The correct arrangement means 'their car' in Tagalog. third person plural.",
-        "options": [
-          "kotse",
-          "nila"
-        ],
-        "correctAnswer": [
-          "kotse",
-          "nila"
-        ]
+        "correctAnswer": "kotse nila"
       }
     ]
   },

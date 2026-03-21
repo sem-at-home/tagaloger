@@ -9,24 +9,22 @@
     "exercises": [
       {
         "id": "a2-002-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the Tagalog word for the number 5?",
-        "options": ["Apat", "Anim", "Lima", "Pito"],
         "correctAnswer": "Lima",
         "explanation": "The native Tagalog numbers are: isa (1), dalawa (2), tatlo (3), apat (4), lima (5), anim (6), pito (7), walo (8), siyam (9), sampu (10)."
       },
       {
         "id": "a2-002-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say '10' in Tagalog?",
-        "options": ["Labing-isa", "Sampu", "Dalawampu", "Siyam"],
         "correctAnswer": "Sampu",
         "explanation": "'Sampu' is the native Tagalog word for 10. 'Labing-isa' is 11, 'dalawampu' is 20, and 'siyam' is 9."
       },
       {
         "id": "a2-002-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Mayroon akong _____ (3) aso.' (I have three dogs.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Mayroon akong _____ (3) aso.' (I have three dogs.)",
         "correctAnswer": "tatlo",
         "explanation": "'Tatlo' is the Tagalog word for 3. 'Mayroon akong' means 'I have' and 'aso' means 'dog'."
       },
@@ -39,24 +37,22 @@
       },
       {
         "id": "a2-002-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'There are seven students in the class.'",
-        "options": ["pitong", "Mayroon", "estudyante", "sa", "klase", "na"],
-        "correctAnswer": ["Mayroon", "pitong", "estudyante", "sa", "klase"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'There are seven students in the class.' — Answer: Mayroon pitong estudyante sa klase",
+        "correctAnswer": "Mayroon pitong estudyante sa klase",
         "explanation": "'Mayroon pitong estudyante sa klase' means 'There are seven students in the class.' 'Pitong' is the linker form of 'pito' (seven)."
       },
       {
         "id": "a2-002-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the Tagalog word for 11?",
-        "options": ["Sampu't isa", "Labing-isa", "Labindalawa", "Labintatlo"],
         "correctAnswer": "Labing-isa",
         "explanation": "Numbers 11–19 are formed with 'labing-' prefix: labing-isa (11), labindalawa (12), labintatlo (13), labing-apat (14), labinlima (15)."
       },
       {
         "id": "a2-002-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang edad ko ay _____ (20) taon.' (I am 20 years old.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang edad ko ay _____ (20) taon.' (I am 20 years old.)",
         "correctAnswer": "dalawampu",
         "explanation": "'Dalawampu' means 20. Numbers 20, 30, 40... are formed with 'dalawa+mpu', 'tatlo+mpu', 'apat+mpu', etc. 'Edad' means age."
       },
@@ -69,32 +65,29 @@
       },
       {
         "id": "a2-002-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'first' (ordinal) in Tagalog?",
-        "options": ["Isa", "Una", "Pang-isa", "Unang-isa"],
         "correctAnswer": "Una",
         "explanation": "'Una' means first (ordinal). Ordinal numbers use the prefix 'ika-': ikalawa (second), ikatlo (third), ikaapat (fourth). 'Una' is irregular."
       },
       {
         "id": "a2-002-ex-10",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I bought four mangoes.'",
-        "options": ["mangga", "Bumili", "ako", "ng", "apat"],
-        "correctAnswer": ["Bumili", "ako", "ng", "apat", "na", "mangga"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I bought four mangoes.' — Answer: Bumili ako ng apat na mangga",
+        "correctAnswer": "Bumili ako ng apat na mangga",
         "explanation": "'Bumili ako ng apat na mangga' means 'I bought four mangoes.' The linker 'na' connects the number 'apat' to the noun 'mangga'."
       },
       {
         "id": "a2-002-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Alas-_____ na.' (It is already 8 o'clock.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Alas-_____ na.' (It is already 8 o'clock.)",
         "correctAnswer": "otso",
         "explanation": "'Otso' is the Spanish-derived word for 8 used in time expressions. Tagalog uses Spanish numbers for telling time: alas-otso = 8 o'clock."
       },
       {
         "id": "a2-002-ex-12",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Ilan?' mean?",
-        "options": ["How much (price)?", "How many?", "How far?", "How long?"],
         "correctAnswer": "How many?",
         "explanation": "'Ilan?' means 'How many?' It is used to ask about quantity. 'Magkano?' asks about price. Example: 'Ilan ang iyong kapatid?' (How many siblings do you have?)"
       },
@@ -107,25 +100,23 @@
       },
       {
         "id": "a2-002-ex-14",
-        "type": "multiple_choice",
-        "prompt": "Which number comes after 'walo' (8)?",
-        "options": ["Pito", "Sampu", "Siyam", "Anim"],
+        "type": "translation",
+        "prompt": "What number comes after 'walo' (8)?",
         "correctAnswer": "Siyam",
         "explanation": "The sequence is: ... pito (7), walo (8), siyam (9), sampu (10). 'Siyam' means nine."
       },
       {
         "id": "a2-002-ex-15",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Mayroon kaming _____ (100) piso.' (We have one hundred pesos.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Mayroon kaming _____ (100) piso.' (We have one hundred pesos.)",
         "correctAnswer": "isang daan",
         "explanation": "'Isang daan' means one hundred. 'Dalawang daan' is 200, 'tatlong daan' is 300. 'Isang libo' means one thousand."
       },
       {
         "id": "a2-002-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The second house is big.'",
-        "options": ["malaki", "bahay", "Ang", "ikalawang"],
-        "correctAnswer": ["Ang", "ikalawang", "bahay", "ay", "malaki"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The second house is big.' — Answer: Ang ikalawang bahay ay malaki",
+        "correctAnswer": "Ang ikalawang bahay ay malaki",
         "explanation": "'Ang ikalawang bahay ay malaki' means 'The second house is big.' 'Ikalawa' is the ordinal for second, '-ng' links it to 'bahay' (house)."
       },
       {
@@ -137,16 +128,15 @@
       },
       {
         "id": "a2-002-ex-18",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'zero' in Tagalog?",
-        "options": ["Wala", "Sero", "Isa", "Buo"],
         "correctAnswer": "Sero",
         "explanation": "'Sero' is the Tagalog word for zero, borrowed from Spanish 'cero'. 'Wala' means none/nothing but is not the number zero itself."
       },
       {
         "id": "a2-002-ex-19",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang aking numero ay _____ (6).' (My number is six.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang aking numero ay _____ (6).' (My number is six.)",
         "correctAnswer": "anim",
         "explanation": "'Anim' is the native Tagalog word for 6. It is used in counting and quantities. 'Numero' means number."
       },
@@ -162,22 +152,38 @@
       {
         "word": "isa",
         "note": "The native Tagalog word for one. When used before a noun, it becomes 'isang' with the linker -ng. Example: isang tao (one person).",
-        "relatedWords": ["una", "ika-isa", "iisa"]
+        "relatedWords": [
+          "una",
+          "ika-isa",
+          "iisa"
+        ]
       },
       {
         "word": "sampu",
         "note": "The native Tagalog word for ten. Numbers 11-19 are built from this: labing-isa (11), labindalawa (12), etc.",
-        "relatedWords": ["labing-isa", "labindalawa", "labintatlo"]
+        "relatedWords": [
+          "labing-isa",
+          "labindalawa",
+          "labintatlo"
+        ]
       },
       {
         "word": "daan",
         "note": "Means hundred. Used in 'isang daan' (100), 'dalawang daan' (200). Not to be confused with 'daan' meaning road or path.",
-        "relatedWords": ["isang daan", "dalawang daan", "libo"]
+        "relatedWords": [
+          "isang daan",
+          "dalawang daan",
+          "libo"
+        ]
       },
       {
         "word": "ilan",
         "note": "Question word meaning 'how many'. Used to ask about countable quantities. Different from 'magkano' which asks about price.",
-        "relatedWords": ["magkano", "gaano", "ilang"]
+        "relatedWords": [
+          "magkano",
+          "gaano",
+          "ilang"
+        ]
       }
     ]
   }

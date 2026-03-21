@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-022-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'may sakit' mean in English?",
         "explanation": "'may sakit' means sick. may sakit ako means I am sick.",
-        "options": [
-          "fever",
-          "cough",
-          "sick",
-          "painful"
-        ],
         "correctAnswer": "sick"
       },
       {
         "id": "a2-022-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'painful': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'painful': 'Ang _____ ay importante.'",
         "explanation": "'masakit' means painful in Tagalog. masakit ang ulo ko means my head hurts.",
         "correctAnswer": "masakit"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-022-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'cough'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'cough'.' — Answer: ubo ay ito",
         "explanation": "The correct arrangement means 'cough' in Tagalog. may ubo means has a cough.",
-        "options": [
-          "ubo",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "ubo",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "ubo ay ito"
       },
       {
         "id": "a2-022-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'sipon' mean in English?",
         "explanation": "'sipon' means cold/runny nose. may sipon means has a cold.",
-        "options": [
-          "cold/runny nose",
-          "medicine",
-          "hospital",
-          "prescription"
-        ],
         "correctAnswer": "cold/runny nose"
       },
       {
         "id": "a2-022-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'prescription': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'prescription': 'Ang _____ ay importante.'",
         "explanation": "'reseta' means prescription in Tagalog. from Spanish receta.",
         "correctAnswer": "reseta"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-022-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'hospital'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'hospital'.' — Answer: ospital ay ito",
         "explanation": "The correct arrangement means 'hospital' in Tagalog. from Spanish hospital.",
-        "options": [
-          "ospital",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "ospital",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "ospital ay ito"
       },
       {
         "id": "a2-022-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'nars' mean in English?",
         "explanation": "'nars' means nurse. from English nurse.",
-        "options": [
-          "nurse",
-          "dizzy",
-          "allergic",
-          "doctor"
-        ],
         "correctAnswer": "nurse"
       },
       {
         "id": "a2-022-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'doctor': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'doctor': 'Ang _____ ay importante.'",
         "explanation": "'doktor' means doctor in Tagalog. from Spanish doctor.",
         "correctAnswer": "doktor"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-022-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'dizzy'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'dizzy'.' — Answer: nahihilo ay ito",
         "explanation": "The correct arrangement means 'dizzy' in Tagalog. from hilo (dizziness).",
-        "options": [
-          "ito",
-          "ay",
-          "nahihilo"
-        ],
-        "correctAnswer": [
-          "nahihilo",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "nahihilo ay ito"
       },
       {
         "id": "a2-022-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'magpahinga' mean in English?",
         "explanation": "'magpahinga' means to rest. pahinga means rest.",
-        "options": [
-          "blood",
-          "throat",
-          "to rest",
-          "blood pressure"
-        ],
         "correctAnswer": "to rest"
       },
       {
         "id": "a2-022-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'blood pressure': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'blood pressure': 'Ang _____ ay importante.'",
         "explanation": "'presyon' means blood pressure in Tagalog. from Spanish presion.",
         "correctAnswer": "presyon"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-022-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'throat'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'throat'.' — Answer: lalamunan ay ito",
         "explanation": "The correct arrangement means 'throat' in Tagalog. masakit ang lalamunan means sore throat.",
-        "options": [
-          "lalamunan",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "lalamunan",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "lalamunan ay ito"
       },
       {
         "id": "a2-022-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pasyente' mean in English?",
         "explanation": "'pasyente' means patient. from Spanish paciente.",
-        "options": [
-          "patient",
-          "check-up",
-          "healthy",
-          "clinic"
-        ],
         "correctAnswer": "patient"
       },
       {
         "id": "a2-022-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'clinic': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'clinic': 'Ang _____ ay importante.'",
         "explanation": "'klinika' means clinic in Tagalog. from Spanish clinica.",
         "correctAnswer": "klinika"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-022-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'healthy'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'healthy'.' — Answer: malusog ay ito",
         "explanation": "The correct arrangement means 'healthy' in Tagalog. from ma- plus lusog (health).",
-        "options": [
-          "malusog",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "malusog",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "malusog ay ito"
       }
     ]
   }

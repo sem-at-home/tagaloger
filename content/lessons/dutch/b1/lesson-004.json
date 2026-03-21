@@ -10,17 +10,15 @@
     "exercises": [
       {
         "id": "dutch-b1-004-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "According to the passage, what position is Emma applying for?",
-        "options": ["accountant", "marketing manager", "software developer", "project manager"],
         "correctAnswer": "marketing manager",
         "explanation": "The passage states 'Emma solliciteert naar de functie van marketingmanager' — Emma is applying for the position of marketing manager."
       },
       {
         "id": "dutch-b1-004-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How many years of experience does Emma have?",
-        "options": ["two years", "three years", "five years", "seven years"],
         "correctAnswer": "five years",
         "explanation": "The passage says 'Zij heeft vijf jaar werkervaring in de marketingsector' — She has five years of work experience in the marketing sector."
       },
@@ -33,37 +31,29 @@
       },
       {
         "id": "dutch-b1-004-ex-04",
-        "type": "fill_in_blank",
-        "prompt": "According to the passage, Emma's greatest strength is her _____. (Hint: 'communicatieve vaardigheden')",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: According to the passage, Emma's greatest strength is her _____. (Hint: 'communicatieve vaardigheden')",
         "correctAnswer": "communication skills",
         "explanation": "'Communicatieve vaardigheden' = communication skills. 'Vaardigheden' = skills, 'communicatief' = communicative/communication-related."
       },
       {
         "id": "dutch-b1-004-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does the interviewer ask Emma at the end of the interview?",
-        "options": [
-          "When she can start",
-          "What her salary expectations are",
-          "Whether she has any questions",
-          "Why she left her previous job"
-        ],
         "correctAnswer": "whether she has any questions",
         "explanation": "The passage ends with 'De interviewer vraagt of Emma nog vragen heeft' — The interviewer asks whether Emma still has any questions. This is a standard closing question in Dutch interviews."
       },
       {
         "id": "dutch-b1-004-ex-06",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a sentence: 'Emma explains why she is suitable for this position.'",
-        "options": ["Emma", "legt", "uit", "waarom", "zij", "geschikt", "is", "voor", "deze", "functie"],
-        "correctAnswer": ["Emma", "legt", "uit", "waarom", "zij", "geschikt", "is", "voor", "deze", "functie"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a sentence: 'Emma explains why she is suitable for this position.' — Answer: Emma legt uit waarom zij geschikt is voor deze functie",
+        "correctAnswer": "Emma legt uit waarom zij geschikt is voor deze functie",
         "explanation": "'Emma legt uit waarom zij geschikt is voor deze functie.' — 'uitleggen' is a separable verb (legt...uit), 'geschikt' = suitable, 'functie' = position/role."
       },
       {
         "id": "dutch-b1-004-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'zelfverzekerd' mean as used in the passage?",
-        "options": ["nervous", "confident/self-assured", "disappointed", "surprised"],
         "correctAnswer": "confident/self-assured",
         "explanation": "'Zelfverzekerd' = confident or self-assured. 'Na het gesprek voelt Emma zich zelfverzekerd' = After the interview Emma feels confident. 'Zelf' = self, 'verzekerd' = assured/certain."
       },
@@ -76,25 +66,23 @@
       },
       {
         "id": "dutch-b1-004-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'De interviewer is _____ de indruk van haar antwoorden.' (The interviewer is impressed by her answers.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'De interviewer is _____ de indruk van haar antwoorden.' (The interviewer is impressed by her answers.)",
         "correctAnswer": "onder",
         "explanation": "'Onder de indruk zijn van' = to be impressed by. This is a fixed expression. 'De interviewer is onder de indruk van haar antwoorden' = The interviewer is impressed by her answers."
       },
       {
         "id": "dutch-b1-004-ex-10",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'sollicitatiegesprek' mean?",
-        "options": ["work meeting", "job interview", "salary negotiation", "performance review"],
         "correctAnswer": "job interview",
         "explanation": "'Het sollicitatiegesprek' = job interview. It combines 'sollicitatie' (job application) + 'gesprek' (conversation/talk). 'Ik heb morgen een sollicitatiegesprek' = I have a job interview tomorrow."
       },
       {
         "id": "dutch-b1-004-ex-11",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Emma hopes to receive a positive answer soon.'",
-        "options": ["Emma", "hoopt", "snel", "een", "positief", "antwoord", "te", "ontvangen"],
-        "correctAnswer": ["Emma", "hoopt", "snel", "een", "positief", "antwoord", "te", "ontvangen"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Emma hopes to receive a positive answer soon.' — Answer: Emma hoopt snel een positief antwoord te ontvangen",
+        "correctAnswer": "Emma hoopt snel een positief antwoord te ontvangen",
         "explanation": "'Emma hoopt snel een positief antwoord te ontvangen.' — 'hopen te' + infinitive = to hope to. 'Snel' = soon, 'positief antwoord' = positive answer, 'ontvangen' = to receive."
       },
       {
@@ -106,25 +94,23 @@
       },
       {
         "id": "dutch-b1-004-ex-13",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Emma heeft eerder bij twee andere bedrijven _____.' (Emma has previously worked at two other companies.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'Emma heeft eerder bij twee andere bedrijven _____.' (Emma has previously worked at two other companies.)",
         "correctAnswer": "gewerkt",
         "explanation": "'Werken' = to work. Past participle: 'gewerkt'. 'Eerder' = previously/earlier. 'Heeft gewerkt' = has worked (perfect tense with 'hebben')."
       },
       {
         "id": "dutch-b1-004-ex-14",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'motivatie' mean in the context of the passage?",
-        "options": ["salary", "motivation", "experience", "qualification"],
         "correctAnswer": "motivation",
         "explanation": "'De motivatie' = motivation. 'De interviewer stelt vragen over haar achtergrond en motivatie' = The interviewer asks questions about her background and motivation. Key word in job interviews."
       },
       {
         "id": "dutch-b1-004-ex-15",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I enjoy challenges and learn new things quickly.'",
-        "options": ["Ik", "hou", "van", "uitdagingen", "en", "leer", "snel", "nieuwe", "dingen"],
-        "correctAnswer": ["Ik", "hou", "van", "uitdagingen", "en", "leer", "snel", "nieuwe", "dingen"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I enjoy challenges and learn new things quickly.' — Answer: Ik hou van uitdagingen en leer snel nieuwe dingen",
+        "correctAnswer": "Ik hou van uitdagingen en leer snel nieuwe dingen",
         "explanation": "'Ik hou van uitdagingen en leer snel nieuwe dingen.' — 'houden van' = to like/enjoy, 'uitdagingen' = challenges, 'snel leren' = to learn quickly. This is Emma's quote from the passage."
       },
       {
@@ -136,16 +122,15 @@
       },
       {
         "id": "dutch-b1-004-ex-17",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Zij noemt haar communicatieve vaardigheden als haar grootste _____.' (She mentions her communication skills as her greatest strength.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'Zij noemt haar communicatieve vaardigheden als haar grootste _____.' (She mentions her communication skills as her greatest strength.)",
         "correctAnswer": "kracht",
         "explanation": "'De kracht' = strength. 'Haar grootste kracht' = her greatest strength. 'Noemen als' = to mention as / to name as. This is a key phrase from the passage."
       },
       {
         "id": "dutch-b1-004-ex-18",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "Where does Emma's job interview take place?",
-        "options": ["Amsterdam", "Utrecht", "Rotterdam", "Den Haag"],
         "correctAnswer": "Rotterdam",
         "explanation": "The passage states 'Emma is vandaag op sollicitatiegesprek bij een groot marketingbedrijf in Rotterdam' — Emma is today at a job interview at a large marketing company in Rotterdam."
       },
@@ -158,10 +143,9 @@
       },
       {
         "id": "dutch-b1-004-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The interviewer is impressed by her answers.'",
-        "options": ["De", "interviewer", "is", "onder", "de", "indruk", "van", "haar", "antwoorden"],
-        "correctAnswer": ["De", "interviewer", "is", "onder", "de", "indruk", "van", "haar", "antwoorden"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The interviewer is impressed by her answers.' — Answer: De interviewer is onder de indruk van haar antwoorden",
+        "correctAnswer": "De interviewer is onder de indruk van haar antwoorden",
         "explanation": "'De interviewer is onder de indruk van haar antwoorden.' — 'onder de indruk zijn van' = to be impressed by. 'Antwoorden' = answers. Fixed expression used in formal Dutch."
       }
     ]

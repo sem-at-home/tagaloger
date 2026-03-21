@@ -10,101 +10,71 @@
     "exercises": [
       {
         "id": "dutch-b1-021-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'recipe'?",
-        "options": [
-          "het menu",
-          "het recept",
-          "de bestelling",
-          "het gerecht"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'recipe'?",
         "correctAnswer": "het recept",
         "explanation": "'Het recept' means recipe (cooking) or prescription (medical). 'Een recept volgen' = to follow a recipe."
       },
       {
         "id": "dutch-b1-021-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'veganistisch' mean?",
-        "options": [
-          "vegetarian",
-          "vegan",
-          "organic",
-          "gluten-free"
-        ],
         "correctAnswer": "vegan",
         "explanation": "'Veganistisch' means vegan. 'Vegetarisch' = vegetarian. 'Biologisch' = organic. Dietary vocabulary."
       },
       {
         "id": "dutch-b1-021-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de korting' mean?",
-        "options": [
-          "the price",
-          "the discount",
-          "the receipt",
-          "the change"
-        ],
         "correctAnswer": "the discount",
         "explanation": "'De korting' means the discount. 'Twintig procent korting' = twenty percent discount. Common in Dutch shops."
       },
       {
         "id": "dutch-b1-021-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de vertrektijd' mean?",
-        "options": [
-          "the arrival time",
-          "the departure time",
-          "the delay",
-          "the platform"
-        ],
         "correctAnswer": "the departure time",
         "explanation": "'De vertrektijd' means the departure time. 'Vertrek' = departure, 'tijd' = time. Check the vertrektijd on the departure board."
       },
       {
         "id": "dutch-b1-021-ex-05",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to book' a ticket or hotel?",
-        "options": [
-          "bestellen",
-          "boeken",
-          "kopen",
-          "reserveren"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'to book' a ticket or hotel?",
         "correctAnswer": "boeken",
         "explanation": "'Boeken' means to book. 'Een hotel boeken' = to book a hotel. 'Reserveren' is also used but more for restaurants."
       },
       {
         "id": "dutch-b1-021-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Wij hebben een _____ gereserveerd in het restaurant. (We reserved a table at the restaurant.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Wij hebben een _____ gereserveerd in het restaurant. (We reserved a table at the restaurant.)",
         "correctAnswer": "tafel",
         "explanation": "'Een tafel reserveren' = to reserve a table. 'In het restaurant' = at the restaurant."
       },
       {
         "id": "dutch-b1-021-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Hij studeert _____ aan de universiteit. (He studies law at the university.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Hij studeert _____ aan de universiteit. (He studies law at the university.)",
         "correctAnswer": "rechten",
         "explanation": "'Rechten studeren' = to study law. 'Aan de universiteit' = at the university. Always plural."
       },
       {
         "id": "dutch-b1-021-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Ik zoek een _____ met twee slaapkamers. (I am looking for an apartment with two bedrooms.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik zoek een _____ met twee slaapkamers. (I am looking for an apartment with two bedrooms.)",
         "correctAnswer": "appartement",
         "explanation": "'Het appartement' = the apartment. 'Zoeken' = to look for. 'Slaapkamers' = bedrooms."
       },
       {
         "id": "dutch-b1-021-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Zij heeft haar _____ gehaald met goede cijfers. (She obtained her diploma with good grades.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Zij heeft haar _____ gehaald met goede cijfers. (She obtained her diploma with good grades.)",
         "correctAnswer": "diploma",
         "explanation": "'Het diploma halen' = to obtain a diploma. 'Goede cijfers' = good grades."
       },
       {
         "id": "dutch-b1-021-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Het _____ is gesloten op zondag. (The museum is closed on Sunday.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Het _____ is gesloten op zondag. (The museum is closed on Sunday.)",
         "correctAnswer": "museum",
         "explanation": "'Het museum' = the museum. 'Gesloten' = closed. 'Op zondag' = on Sunday."
       },
@@ -145,220 +115,58 @@
       },
       {
         "id": "dutch-b1-021-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We are looking for a restaurant that serves Indonesian food.'",
-        "options": [
-          "Wij",
-          "zoeken",
-          "een",
-          "restaurant",
-          "dat",
-          "Indonesisch",
-          "eten",
-          "serveert"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "zoeken",
-          "een",
-          "restaurant",
-          "dat",
-          "Indonesisch",
-          "eten",
-          "serveert"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We are looking for a restaurant that serves Indonesian food.' — Answer: Wij zoeken een restaurant dat Indonesisch eten serveert",
+        "correctAnswer": "Wij zoeken een restaurant dat Indonesisch eten serveert",
         "explanation": "Relative clause with 'dat' (het-word). 'Indonesisch eten' = Indonesian food."
       },
       {
         "id": "dutch-b1-021-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'Because of the rain, the match has been cancelled.'",
-        "options": [
-          "Vanwege",
-          "de",
-          "regen",
-          "is",
-          "de",
-          "wedstrijd",
-          "afgelast"
-        ],
-        "correctAnswer": [
-          "Vanwege",
-          "de",
-          "regen",
-          "is",
-          "de",
-          "wedstrijd",
-          "afgelast"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'Because of the rain, the match has been cancelled.' — Answer: Vanwege de regen is de wedstrijd afgelast",
+        "correctAnswer": "Vanwege de regen is de wedstrijd afgelast",
         "explanation": "'Vanwege' = because of. 'Afgelasten' = to cancel (event). Passive: 'is afgelast'."
       },
       {
         "id": "dutch-b1-021-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'She applied for a new position at the company.'",
-        "options": [
-          "Zij",
-          "heeft",
-          "gesolliciteerd",
-          "naar",
-          "een",
-          "nieuwe",
-          "functie",
-          "bij",
-          "het",
-          "bedrijf"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "heeft",
-          "gesolliciteerd",
-          "naar",
-          "een",
-          "nieuwe",
-          "functie",
-          "bij",
-          "het",
-          "bedrijf"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'She applied for a new position at the company.' — Answer: Zij heeft gesolliciteerd naar een nieuwe functie bij het bedrijf",
+        "correctAnswer": "Zij heeft gesolliciteerd naar een nieuwe functie bij het bedrijf",
         "explanation": "'Solliciteren naar' = to apply for. 'Een nieuwe functie' = a new position."
       },
       {
         "id": "dutch-b1-021-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'Yesterday I met an old friend in the city centre.'",
-        "options": [
-          "Gisteren",
-          "heb",
-          "ik",
-          "een",
-          "oude",
-          "vriend",
-          "in",
-          "het",
-          "centrum",
-          "ontmoet"
-        ],
-        "correctAnswer": [
-          "Gisteren",
-          "heb",
-          "ik",
-          "een",
-          "oude",
-          "vriend",
-          "in",
-          "het",
-          "centrum",
-          "ontmoet"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'Yesterday I met an old friend in the city centre.' — Answer: Gisteren heb ik een oude vriend in het centrum ontmoet",
+        "correctAnswer": "Gisteren heb ik een oude vriend in het centrum ontmoet",
         "explanation": "Inversion after 'gisteren'. 'Ontmoeten' = to meet. 'Het centrum' = city centre."
       },
       {
         "id": "dutch-b1-021-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'It is important to speak Dutch at work.'",
-        "options": [
-          "Het",
-          "is",
-          "belangrijk",
-          "om",
-          "op",
-          "het",
-          "werk",
-          "Nederlands",
-          "te",
-          "spreken"
-        ],
-        "correctAnswer": [
-          "Het",
-          "is",
-          "belangrijk",
-          "om",
-          "op",
-          "het",
-          "werk",
-          "Nederlands",
-          "te",
-          "spreken"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'It is important to speak Dutch at work.' — Answer: Het is belangrijk om op het werk Nederlands te spreken",
+        "correctAnswer": "Het is belangrijk om op het werk Nederlands te spreken",
         "explanation": "'Het is belangrijk om...te' = it is important to. 'Nederlands spreken' = to speak Dutch."
       },
       {
         "id": "dutch-b1-021-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'He promised that he would be on time.'",
-        "options": [
-          "Hij",
-          "beloofde",
-          "dat",
-          "hij",
-          "op",
-          "tijd",
-          "zou",
-          "zijn"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "beloofde",
-          "dat",
-          "hij",
-          "op",
-          "tijd",
-          "zou",
-          "zijn"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'He promised that he would be on time.' — Answer: Hij beloofde dat hij op tijd zou zijn",
+        "correctAnswer": "Hij beloofde dat hij op tijd zou zijn",
         "explanation": "'Beloven dat' = to promise that. 'Op tijd zijn' = to be on time. 'Zou zijn' = would be."
       },
       {
         "id": "dutch-b1-021-ex-22",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We have to separate our waste for recycling.'",
-        "options": [
-          "Wij",
-          "moeten",
-          "ons",
-          "afval",
-          "scheiden",
-          "voor",
-          "recycling"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "moeten",
-          "ons",
-          "afval",
-          "scheiden",
-          "voor",
-          "recycling"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We have to separate our waste for recycling.' — Answer: Wij moeten ons afval scheiden voor recycling",
+        "correctAnswer": "Wij moeten ons afval scheiden voor recycling",
         "explanation": "'Afval scheiden' = to separate waste. 'Voor recycling' = for recycling."
       },
       {
         "id": "dutch-b1-021-ex-23",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I go to the gym three times a week.'",
-        "options": [
-          "Ik",
-          "ga",
-          "drie",
-          "keer",
-          "per",
-          "week",
-          "naar",
-          "de",
-          "sportschool"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ga",
-          "drie",
-          "keer",
-          "per",
-          "week",
-          "naar",
-          "de",
-          "sportschool"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I go to the gym three times a week.' — Answer: Ik ga drie keer per week naar de sportschool",
+        "correctAnswer": "Ik ga drie keer per week naar de sportschool",
         "explanation": "'De sportschool' = the gym. 'Drie keer per week' = three times a week."
       }
     ]

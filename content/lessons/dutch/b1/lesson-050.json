@@ -10,101 +10,71 @@
     "exercises": [
       {
         "id": "dutch-b1-050-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de vakantiedagen' mean?",
-        "options": [
-          "sick days",
-          "holiday days",
-          "working days",
-          "weekends"
-        ],
         "correctAnswer": "holiday days",
         "explanation": "'De vakantiedagen' means holiday/vacation days. Dutch employees typically get 20-25 vakantiedagen per year."
       },
       {
         "id": "dutch-b1-050-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de magnetron' mean?",
-        "options": [
-          "the oven",
-          "the microwave",
-          "the fridge",
-          "the dishwasher"
-        ],
         "correctAnswer": "the microwave",
         "explanation": "'De magnetron' means the microwave. 'In de magnetron opwarmen' = to heat up in the microwave."
       },
       {
         "id": "dutch-b1-050-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de zoekmachine' mean?",
-        "options": [
-          "the social media",
-          "the search engine",
-          "the website",
-          "the browser"
-        ],
         "correctAnswer": "the search engine",
         "explanation": "'De zoekmachine' means the search engine. 'Zoek' = search, 'machine' = machine. Google is the most used one."
       },
       {
         "id": "dutch-b1-050-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de luchtvervuiling' mean?",
-        "options": [
-          "water pollution",
-          "air pollution",
-          "noise pollution",
-          "light pollution"
-        ],
         "correctAnswer": "air pollution",
         "explanation": "'De luchtvervuiling' means air pollution. 'Lucht' = air, 'vervuiling' = pollution. A concern in Dutch cities."
       },
       {
         "id": "dutch-b1-050-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'zich zorgen maken' mean?",
-        "options": [
-          "to be happy",
-          "to worry",
-          "to be angry",
-          "to relax"
-        ],
         "correctAnswer": "to worry",
         "explanation": "'Zich zorgen maken' means to worry. 'Ik maak me zorgen over mijn examen' = I worry about my exam."
       },
       {
         "id": "dutch-b1-050-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Ik heb gisteren een nieuwe _____ gekocht. (I bought a new bicycle yesterday.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik heb gisteren een nieuwe _____ gekocht. (I bought a new bicycle yesterday.)",
         "correctAnswer": "fiets",
         "explanation": "'De fiets' = the bicycle. 'Kopen' → 'gekocht'. Cycling is central to Dutch culture and daily life."
       },
       {
         "id": "dutch-b1-050-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "De kinderen spelen in de _____. (The children are playing in the garden.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De kinderen spelen in de _____. (The children are playing in the garden.)",
         "correctAnswer": "tuin",
         "explanation": "'De tuin' = the garden. 'Spelen in' = to play in. Many Dutch homes have a garden."
       },
       {
         "id": "dutch-b1-050-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Zij werkt als _____ op een basisschool. (She works as a teacher at a primary school.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Zij werkt als _____ op een basisschool. (She works as a teacher at a primary school.)",
         "correctAnswer": "lerares",
         "explanation": "'De lerares' = the female teacher. 'De basisschool' = primary school. 'Als' = as (profession)."
       },
       {
         "id": "dutch-b1-050-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Ik moet mijn _____ nog betalen. (I still have to pay my rent.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik moet mijn _____ nog betalen. (I still have to pay my rent.)",
         "correctAnswer": "huur",
         "explanation": "'De huur' = the rent. 'Betalen' = to pay. 'Nog' = still. Important in the Dutch rental market."
       },
       {
         "id": "dutch-b1-050-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "De _____ heeft mij een recept gegeven. (The doctor gave me a prescription.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ heeft mij een recept gegeven. (The doctor gave me a prescription.)",
         "correctAnswer": "dokter",
         "explanation": "'De dokter' = the doctor. 'Een recept geven' = to give a prescription. 'Gegeven' = past participle of 'geven'."
       },
@@ -145,178 +115,51 @@
       },
       {
         "id": "dutch-b1-050-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I am saving money to buy a new car.'",
-        "options": [
-          "Ik",
-          "spaar",
-          "geld",
-          "om",
-          "een",
-          "nieuwe",
-          "auto",
-          "te",
-          "kopen"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "spaar",
-          "geld",
-          "om",
-          "een",
-          "nieuwe",
-          "auto",
-          "te",
-          "kopen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I am saving money to buy a new car.' — Answer: Ik spaar geld om een nieuwe auto te kopen",
+        "correctAnswer": "Ik spaar geld om een nieuwe auto te kopen",
         "explanation": "'Sparen' = to save. 'Om...te kopen' = in order to buy. Purpose construction."
       },
       {
         "id": "dutch-b1-050-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'She works at a hospital in Amsterdam.'",
-        "options": [
-          "Zij",
-          "werkt",
-          "in",
-          "een",
-          "ziekenhuis",
-          "in",
-          "Amsterdam"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "werkt",
-          "in",
-          "een",
-          "ziekenhuis",
-          "in",
-          "Amsterdam"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'She works at a hospital in Amsterdam.' — Answer: Zij werkt in een ziekenhuis in Amsterdam",
+        "correctAnswer": "Zij werkt in een ziekenhuis in Amsterdam",
         "explanation": "'Werken in' = to work in/at. 'Een ziekenhuis' = a hospital."
       },
       {
         "id": "dutch-b1-050-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'Tomorrow I have an important meeting at work.'",
-        "options": [
-          "Morgen",
-          "heb",
-          "ik",
-          "een",
-          "belangrijke",
-          "vergadering",
-          "op",
-          "het",
-          "werk"
-        ],
-        "correctAnswer": [
-          "Morgen",
-          "heb",
-          "ik",
-          "een",
-          "belangrijke",
-          "vergadering",
-          "op",
-          "het",
-          "werk"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'Tomorrow I have an important meeting at work.' — Answer: Morgen heb ik een belangrijke vergadering op het werk",
+        "correctAnswer": "Morgen heb ik een belangrijke vergadering op het werk",
         "explanation": "Inversion after 'morgen': 'heb ik'. 'Belangrijke vergadering' = important meeting."
       },
       {
         "id": "dutch-b1-050-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We have been waiting for the bus for half an hour.'",
-        "options": [
-          "Wij",
-          "wachten",
-          "al",
-          "een",
-          "half",
-          "uur",
-          "op",
-          "de",
-          "bus"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "wachten",
-          "al",
-          "een",
-          "half",
-          "uur",
-          "op",
-          "de",
-          "bus"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We have been waiting for the bus for half an hour.' — Answer: Wij wachten al een half uur op de bus",
+        "correctAnswer": "Wij wachten al een half uur op de bus",
         "explanation": "'Wachten op' = to wait for. 'Al een half uur' = for half an hour already."
       },
       {
         "id": "dutch-b1-050-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'He does not know whether he can come.'",
-        "options": [
-          "Hij",
-          "weet",
-          "niet",
-          "of",
-          "hij",
-          "kan",
-          "komen"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "weet",
-          "niet",
-          "of",
-          "hij",
-          "kan",
-          "komen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'He does not know whether he can come.' — Answer: Hij weet niet of hij kan komen",
+        "correctAnswer": "Hij weet niet of hij kan komen",
         "explanation": "'Weten' = to know. 'Of hij kan komen' = whether he can come. Subordinate clause."
       },
       {
         "id": "dutch-b1-050-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The weather will be better next week.'",
-        "options": [
-          "Het",
-          "weer",
-          "wordt",
-          "volgende",
-          "week",
-          "beter"
-        ],
-        "correctAnswer": [
-          "Het",
-          "weer",
-          "wordt",
-          "volgende",
-          "week",
-          "beter"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The weather will be better next week.' — Answer: Het weer wordt volgende week beter",
+        "correctAnswer": "Het weer wordt volgende week beter",
         "explanation": "'Worden' = to become. 'Beter' = better. 'Volgende week' = next week."
       },
       {
         "id": "dutch-b1-050-ex-22",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I have forgotten my keys at home.'",
-        "options": [
-          "Ik",
-          "ben",
-          "mijn",
-          "sleutels",
-          "thuis",
-          "vergeten"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ben",
-          "mijn",
-          "sleutels",
-          "thuis",
-          "vergeten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I have forgotten my keys at home.' — Answer: Ik ben mijn sleutels thuis vergeten",
+        "correctAnswer": "Ik ben mijn sleutels thuis vergeten",
         "explanation": "'Vergeten' = to forget (takes 'zijn'). 'Sleutels' = keys. 'Thuis' = at home."
       }
     ]

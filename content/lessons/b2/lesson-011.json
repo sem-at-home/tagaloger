@@ -55,101 +55,71 @@
     "exercises": [
       {
         "id": "b2-011-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'hukuman' mean in formal Tagalog?",
-        "options": [
-          "Court",
-          "A licensed lawyer",
-          "A verdict",
-          "A formal accusation"
-        ],
         "correctAnswer": "Court",
         "explanation": "'hukuman' — Court or tribunal where legal cases are heard and adjudicated by judges and magistrates"
       },
       {
         "id": "b2-011-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'sakdal' mean in formal Tagalog?",
-        "options": [
-          "A verdict",
-          "A formal accusation",
-          "A licensed lawyer",
-          "Court"
-        ],
         "correctAnswer": "A formal accusation",
         "explanation": "'sakdal' — A formal accusation or criminal charge filed in court against a defendant in legal proceedings"
       },
       {
         "id": "b2-011-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'hatol' mean in formal Tagalog?",
-        "options": [
-          "A formal accusation",
-          "A licensed lawyer",
-          "Court",
-          "A verdict"
-        ],
         "correctAnswer": "A verdict",
         "explanation": "'hatol' — A verdict or judgment rendered by a court after hearing all evidence and arguments from both sides"
       },
       {
         "id": "b2-011-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'abogado' mean in formal Tagalog?",
-        "options": [
-          "Court",
-          "A formal accusation",
-          "A verdict",
-          "A licensed lawyer"
-        ],
         "correctAnswer": "A licensed lawyer",
         "explanation": "'abogado' — A licensed lawyer or attorney who represents clients in legal matters and court proceedings"
       },
       {
         "id": "b2-011-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'ebidensiya' mean in formal Tagalog?",
-        "options": [
-          "A formal accusation",
-          "Evidence presented in court to prove",
-          "A verdict",
-          "Court"
-        ],
         "correctAnswer": "Evidence presented in court to prove",
         "explanation": "'ebidensiya' — Evidence presented in court to prove or disprove claims during judicial proceedings"
       },
       {
         "id": "b2-011-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay nagpalabas ng hatol na nagpaparusa sa nasasakdal.' (The court issued a verdict that punishes the accused.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay nagpalabas ng hatol na nagpaparusa sa nasasakdal.' (The court issued a verdict that punishes the accused.)",
         "correctAnswer": "hukuman",
         "explanation": "'hukuman' — Court or tribunal where legal cases are heard and adjudicated by judges and magi. The complete sentence is: 'Ang hukuman ay nagpalabas ng hatol na nagpaparusa sa nasasakdal.'"
       },
       {
         "id": "b2-011-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang abogado ay humiling ng karagdagang panahon upang magsumite ng ebidensiya.' (The lawyer requested additional time to submit evidence.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang abogado ay humiling ng karagdagang panahon upang magsumite ng ebidensiya.' (The lawyer requested additional time to submit evidence.)",
         "correctAnswer": "sakdal",
         "explanation": "'sakdal' — A formal accusation or criminal charge filed in court against a defendant in leg. The complete sentence is: 'Ang abogado ay humiling ng karagdagang panahon upang magsumite ng ebidensiya.'"
       },
       {
         "id": "b2-011-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang sakdal ay ibinasura ng hukuman dahil sa kakulangan ng ebidensiya.' (The charge was dismissed by the court due to lack of evidence.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang sakdal ay ibinasura ng hukuman dahil sa kakulangan ng ebidensiya.' (The charge was dismissed by the court due to lack of evidence.)",
         "correctAnswer": "hatol",
         "explanation": "'hatol' — A verdict or judgment rendered by a court after hearing all evidence and argumen. The complete sentence is: 'Ang sakdal ay ibinasura ng hukuman dahil sa kakulangan ng ebidensiya.'"
       },
       {
         "id": "b2-011-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang mga nasasakdal ay may karapatang magkaroon ng _____.' (The accused have the right to have a lawyer.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang mga nasasakdal ay may karapatang magkaroon ng _____.' (The accused have the right to have a lawyer.)",
         "correctAnswer": "abogado",
         "explanation": "'abogado' — A licensed lawyer or attorney who represents clients in legal matters and court . The complete sentence is: 'Ang mga nasasakdal ay may karapatang magkaroon ng abogado.'"
       },
       {
         "id": "b2-011-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Inaasahan ng hukuman na ang lahat ng _____ ay maipresenta nang maayos.' (The court expects that all evidence will be presented properly.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Inaasahan ng hukuman na ang lahat ng _____ ay maipresenta nang maayos.' (The court expects that all evidence will be presented properly.)",
         "correctAnswer": "ebidensiya",
         "explanation": "'ebidensiya' — Evidence presented in court to prove or disprove claims during judicial proceedi. The complete sentence is: 'Inaasahan ng hukuman na ang lahat ng ebidensiya ay maipresenta nang maayos.'"
       },
@@ -190,183 +160,50 @@
       },
       {
         "id": "b2-011-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The court issued a verdict that punishes the accused.'",
-        "options": [
-          "nasasakdal",
-          "sa",
-          "Ang",
-          "ng",
-          "nagpalabas",
-          "ay",
-          "nagpaparusa",
-          "hukuman",
-          "na",
-          "hatol"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "hukuman",
-          "ay",
-          "nagpalabas",
-          "ng",
-          "hatol",
-          "na",
-          "nagpaparusa",
-          "sa",
-          "nasasakdal"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The court issued a verdict that punishes the accused.' — Answer: Ang hukuman ay nagpalabas ng hatol na nagpaparusa sa nasasakdal",
+        "correctAnswer": "Ang hukuman ay nagpalabas ng hatol na nagpaparusa sa nasasakdal",
         "explanation": "The correct sentence is: 'Ang hukuman ay nagpalabas ng hatol na nagpaparusa sa nasasakdal.' — The court issued a verdict that punishes the accused.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-011-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The lawyer requested additional time to submit evidence.'",
-        "options": [
-          "ng",
-          "abogado",
-          "Ang",
-          "ng",
-          "humiling",
-          "ebidensiya",
-          "magsumite",
-          "upang",
-          "ay",
-          "panahon",
-          "karagdagang"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "abogado",
-          "ay",
-          "humiling",
-          "ng",
-          "karagdagang",
-          "panahon",
-          "upang",
-          "magsumite",
-          "ng",
-          "ebidensiya"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The lawyer requested additional time to submit evidence.' — Answer: Ang abogado ay humiling ng karagdagang panahon upang magsumite ng ebidensiya",
+        "correctAnswer": "Ang abogado ay humiling ng karagdagang panahon upang magsumite ng ebidensiya",
         "explanation": "The correct sentence is: 'Ang abogado ay humiling ng karagdagang panahon upang magsumite ng ebidensiya.' — The lawyer requested additional time to submit evidence.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-011-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The charge was dismissed by the court due to lack of evidence.'",
-        "options": [
-          "Ang",
-          "ng",
-          "ng",
-          "ibinasura",
-          "sa",
-          "ebidensiya",
-          "kakulangan",
-          "dahil",
-          "sakdal",
-          "ay",
-          "hukuman"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "sakdal",
-          "ay",
-          "ibinasura",
-          "ng",
-          "hukuman",
-          "dahil",
-          "sa",
-          "kakulangan",
-          "ng",
-          "ebidensiya"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The charge was dismissed by the court due to lack of evidence.' — Answer: Ang sakdal ay ibinasura ng hukuman dahil sa kakulangan ng ebidensiya",
+        "correctAnswer": "Ang sakdal ay ibinasura ng hukuman dahil sa kakulangan ng ebidensiya",
         "explanation": "The correct sentence is: 'Ang sakdal ay ibinasura ng hukuman dahil sa kakulangan ng ebidensiya.' — The charge was dismissed by the court due to lack of evidence.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-011-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The accused have the right to have a lawyer.'",
-        "options": [
-          "ay",
-          "nasasakdal",
-          "may",
-          "magkaroon",
-          "karapatang",
-          "Ang",
-          "ng",
-          "mga",
-          "abogado"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "mga",
-          "nasasakdal",
-          "ay",
-          "may",
-          "karapatang",
-          "magkaroon",
-          "ng",
-          "abogado"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The accused have the right to have a lawyer.' — Answer: Ang mga nasasakdal ay may karapatang magkaroon ng abogado",
+        "correctAnswer": "Ang mga nasasakdal ay may karapatang magkaroon ng abogado",
         "explanation": "The correct sentence is: 'Ang mga nasasakdal ay may karapatang magkaroon ng abogado.' — The accused have the right to have a lawyer.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-011-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The court expects that all evidence will be presented properly.'",
-        "options": [
-          "ng",
-          "na",
-          "lahat",
-          "Inaasahan",
-          "ng",
-          "ang",
-          "hukuman",
-          "maayos",
-          "ebidensiya",
-          "nang",
-          "ay",
-          "maipresenta"
-        ],
-        "correctAnswer": [
-          "Inaasahan",
-          "ng",
-          "hukuman",
-          "na",
-          "ang",
-          "lahat",
-          "ng",
-          "ebidensiya",
-          "ay",
-          "maipresenta",
-          "nang",
-          "maayos"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The court expects that all evidence will be presented properly.' — Answer: Inaasahan ng hukuman na ang lahat ng ebidensiya ay maipresenta nang maayos",
+        "correctAnswer": "Inaasahan ng hukuman na ang lahat ng ebidensiya ay maipresenta nang maayos",
         "explanation": "The correct sentence is: 'Inaasahan ng hukuman na ang lahat ng ebidensiya ay maipresenta nang maayos.' — The court expects that all evidence will be presented properly.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-011-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'hatol'?",
-        "options": [
-          "abogado",
-          "desisyon",
-          "hukuman",
-          "sakdal"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'hatol'?",
         "correctAnswer": "desisyon",
         "explanation": "'desisyon' is related to 'hatol'. A verdict or judgment rendered by a court after hearing all . Related words include: desisyon, pasiya, sentensiya."
       },
       {
         "id": "b2-011-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'abogado'?",
-        "options": [
-          "manananggol",
-          "hukuman",
-          "hatol",
-          "sakdal"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'abogado'?",
         "correctAnswer": "manananggol",
         "explanation": "'manananggol' is related to 'abogado'. A licensed lawyer or attorney who represents clients in lega. Related words include: manananggol, tagapagtanggol."
       }

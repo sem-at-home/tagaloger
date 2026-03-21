@@ -36,127 +36,85 @@
     "exercises": [
       {
         "id": "dutch-a2-019-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'zon' mean in English?",
-        "options": [
-          "snow",
-          "sun",
-          "rain",
-          "wind"
-        ],
         "correctAnswer": "sun",
         "explanation": "'zon' means sun in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-019-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'regen' mean in English?",
-        "options": [
-          "wind",
-          "snow",
-          "sun",
-          "rain"
-        ],
         "correctAnswer": "rain",
         "explanation": "'regen' means rain in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-019-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'wind' mean in English?",
-        "options": [
-          "rain",
-          "snow",
-          "sun",
-          "wind"
-        ],
         "correctAnswer": "wind",
         "explanation": "'wind' means wind in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-019-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'sneeuw' mean in English?",
-        "options": [
-          "sun",
-          "snow",
-          "wind",
-          "rain"
-        ],
         "correctAnswer": "snow",
         "explanation": "'sneeuw' means snow in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-019-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'wolk' mean in English?",
-        "options": [
-          "wind",
-          "cloud",
-          "rain",
-          "sun"
-        ],
         "correctAnswer": "cloud",
         "explanation": "'wolk' means cloud in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-019-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'storm' mean in English?",
-        "options": [
-          "storm",
-          "sun",
-          "rain",
-          "wind"
-        ],
         "correctAnswer": "storm",
         "explanation": "'storm' means storm in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-019-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mist' mean in English?",
-        "options": [
-          "sun",
-          "rain",
-          "wind",
-          "fog"
-        ],
         "correctAnswer": "fog",
         "explanation": "'mist' means fog in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-019-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'snow': 'Ik zie de/het _____ daar.' (I see the snow there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'snow': 'Ik zie de/het _____ daar.' (I see the snow there.)",
         "correctAnswer": "sneeuw",
         "explanation": "'sneeuw' is the Dutch word for snow. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-019-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'cloud': 'Ik zie de/het _____ daar.' (I see the cloud there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'cloud': 'Ik zie de/het _____ daar.' (I see the cloud there.)",
         "correctAnswer": "wolk",
         "explanation": "'wolk' is the Dutch word for cloud. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-019-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'storm': 'Ik zie de/het _____ daar.' (I see the storm there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'storm': 'Ik zie de/het _____ daar.' (I see the storm there.)",
         "correctAnswer": "storm",
         "explanation": "'storm' is the Dutch word for storm. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-019-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'fog': 'Ik zie de/het _____ daar.' (I see the fog there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'fog': 'Ik zie de/het _____ daar.' (I see the fog there.)",
         "correctAnswer": "mist",
         "explanation": "'mist' is the Dutch word for fog. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-019-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'ice': 'Ik zie de/het _____ daar.' (I see the ice there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'ice': 'Ik zie de/het _____ daar.' (I see the ice there.)",
         "correctAnswer": "ijs",
         "explanation": "'ijs' is the Dutch word for ice. It is an important vocabulary word at the A2 level."
       },
@@ -197,60 +155,23 @@
       },
       {
         "id": "dutch-a2-019-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She buys new shoes'",
-        "options": [
-          "nieuwe",
-          "Zij",
-          "koopt",
-          "schoenen"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "koopt",
-          "nieuwe",
-          "schoenen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She buys new shoes' — Answer: Zij koopt nieuwe schoenen",
+        "correctAnswer": "Zij koopt nieuwe schoenen",
         "explanation": "'Zij koopt nieuwe schoenen' means 'She buys new shoes'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-019-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The museum is open today'",
-        "options": [
-          "Het",
-          "open",
-          "museum",
-          "is",
-          "vandaag"
-        ],
-        "correctAnswer": [
-          "Het",
-          "museum",
-          "is",
-          "open",
-          "vandaag"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The museum is open today' — Answer: Het museum is open vandaag",
+        "correctAnswer": "Het museum is open vandaag",
         "explanation": "'Het museum is open vandaag' means 'The museum is open today'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-019-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I learn Dutch at school'",
-        "options": [
-          "Nederlands",
-          "op",
-          "leer",
-          "school",
-          "Ik"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "leer",
-          "Nederlands",
-          "op",
-          "school"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I learn Dutch at school' — Answer: Ik leer Nederlands op school",
+        "correctAnswer": "Ik leer Nederlands op school",
         "explanation": "'Ik leer Nederlands op school' means 'I learn Dutch at school'. Pay attention to Dutch word order in this sentence."
       }
     ]

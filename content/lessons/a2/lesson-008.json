@@ -9,24 +9,22 @@
     "exercises": [
       {
         "id": "a2-008-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "In 'Kumain ang bata ng mansanas', which noun is the topic?",
-        "options": ["mansanas (apple)", "bata (child)", "kumain (ate)", "None of them"],
         "correctAnswer": "bata (child)",
         "explanation": "'Ang bata' is the topic because it is marked with 'ang'. The verb 'kumain' (actor focus form) indicates the actor is the topic."
       },
       {
         "id": "a2-008-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which verb form makes the OBJECT the topic?",
-        "options": ["kumain", "kinain", "kakain", "magkain"],
+        "type": "translation",
+        "prompt": "What verb form makes the OBJECT the topic?",
         "correctAnswer": "kinain",
         "explanation": "'Kinain' is the object focus form (completed aspect). When the object is the topic, the verb uses the -in- infix or -in suffix. Example: 'Kinain ng bata ang mansanas' (The apple was eaten by the child)."
       },
       {
         "id": "a2-008-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct verb: '_____ ng bata ang mansanas.' (The apple was eaten by the child.) — use object focus",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct verb: '_____ ng bata ang mansanas.' (The apple was eaten by the child.) — use object focus",
         "correctAnswer": "Kinain",
         "explanation": "'Kinain' is the completed object-focus form of 'kain' (eat). The -in- infix signals object focus and completed aspect."
       },
@@ -39,37 +37,29 @@
       },
       {
         "id": "a2-008-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: actor focus — 'The boy read the book.'",
-        "options": ["ng", "ang", "libro", "Bumasa", "batang", "lalaki"],
-        "correctAnswer": ["Bumasa", "ang", "batang", "lalaki", "ng", "libro"],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: actor focus — 'The boy read the book.' — Answer: Bumasa ang batang lalaki ng libro",
+        "correctAnswer": "Bumasa ang batang lalaki ng libro",
         "explanation": "'Bumasa ang batang lalaki ng libro' — actor focus: 'ang batang lalaki' (the boy) is the topic, 'ng libro' (the book) is the non-topic object."
       },
       {
         "id": "a2-008-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which sentence uses OBJECT focus correctly?",
-        "options": [
-          "Kumain ang bata ng mansanas.",
-          "Kinain ng bata ang mansanas.",
-          "Kakain ang bata ng mansanas.",
-          "Magkain ang bata ng mansanas."
-        ],
+        "type": "translation",
+        "prompt": "Type the Tagalog sentence that uses OBJECT focus correctly.",
         "correctAnswer": "Kinain ng bata ang mansanas.",
         "explanation": "In object focus, the object is marked with 'ang' and the actor with 'ng'. 'Kinain ng bata ang mansanas' = 'The apple was eaten by the child.'"
       },
       {
         "id": "a2-008-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank with the actor-focus verb: '_____ siya ng liham.' (She wrote a letter.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the blank with the actor-focus verb: '_____ siya ng liham.' (She wrote a letter.)",
         "correctAnswer": "Sumulat",
         "explanation": "'Sumulat' is the actor-focus completed form of 'sulat' (write). The -um- infix signals actor focus."
       },
       {
         "id": "a2-008-ex-08",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What infix is used to form actor focus verbs in Tagalog?",
-        "options": ["-in-", "-um-", "-an", "mag-"],
         "correctAnswer": "-um-",
         "explanation": "The -um- infix is inserted after the first consonant of the root to form actor focus verbs. Example: 'kain' becomes 'kumain', 'bili' becomes 'bumili', 'sulat' becomes 'sumulat'."
       },
@@ -82,24 +72,22 @@
       },
       {
         "id": "a2-008-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: '_____ ng babae ang damit.' (The dress was bought by the woman.) — object focus",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ ng babae ang damit.' (The dress was bought by the woman.) — object focus",
         "correctAnswer": "Binili",
         "explanation": "'Binili' is the object focus completed form of 'bili' (buy). The -in- infix signals object focus. 'Ang damit' is the topic (dress), 'ng babae' is the actor."
       },
       {
         "id": "a2-008-ex-11",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form an object-focus sentence: 'The letter was written by the student.'",
-        "options": ["ng", "ang", "liham", "Sinulat", "estudyante"],
-        "correctAnswer": ["Sinulat", "ng", "estudyante", "ang", "liham"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'an object-focus sentence: 'The letter was written by the student.' — Answer: Sinulat ng estudyante ang liham",
+        "correctAnswer": "Sinulat ng estudyante ang liham",
         "explanation": "'Sinulat ng estudyante ang liham' means 'The letter was written by the student.' Object focus: 'ang liham' is the topic, 'ng estudyante' is the actor."
       },
       {
         "id": "a2-008-ex-12",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "In 'Binasa ng bata ang libro', what is the topic?",
-        "options": ["bata (child)", "libro (book)", "binasa (read)", "ng (marker)"],
         "correctAnswer": "libro (book)",
         "explanation": "'Ang libro' is the topic because it is marked with 'ang'. 'Binasa' is the object-focus form, so the object (libro) is the topic. 'Ng bata' marks the actor."
       },
@@ -112,29 +100,22 @@
       },
       {
         "id": "a2-008-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: '_____ ang bata ng mansanas.' (The child ate an apple.) — actor focus",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ ang bata ng mansanas.' (The child ate an apple.) — actor focus",
         "correctAnswer": "Kumain",
         "explanation": "'Kumain' is the actor-focus completed form of 'kain' (eat). The -um- infix after the first consonant 'k' signals actor focus."
       },
       {
         "id": "a2-008-ex-15",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form an actor-focus sentence: 'She drank the water.'",
-        "options": ["tubig", "Uminom", "siya", "ng"],
-        "correctAnswer": ["Uminom", "siya", "ng", "tubig"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'an actor-focus sentence: 'She drank the water.' — Answer: Uminom siya ng tubig",
+        "correctAnswer": "Uminom siya ng tubig",
         "explanation": "'Uminom siya ng tubig' means 'She drank water.' Actor focus: 'siya' (she) is the topic, 'ng tubig' (water) is the non-topic object."
       },
       {
         "id": "a2-008-ex-16",
-        "type": "multiple_choice",
-        "prompt": "Which sentence is in actor focus?",
-        "options": [
-          "Kinain ng bata ang mansanas.",
-          "Binili ng babae ang damit.",
-          "Bumili ang babae ng damit.",
-          "Sinulat ng guro ang liham."
-        ],
+        "type": "translation",
+        "prompt": "What sentence is in actor focus?",
         "correctAnswer": "Bumili ang babae ng damit.",
         "explanation": "'Bumili ang babae ng damit' is actor focus: 'ang babae' (the woman) is the topic/actor, 'ng damit' is the non-topic object. The -um- infix in 'bumili' signals actor focus."
       },
@@ -147,17 +128,16 @@
       },
       {
         "id": "a2-008-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ininom _____ bata ang gatas.' (The milk was drunk by the child.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ininom _____ bata ang gatas.' (The milk was drunk by the child.)",
         "correctAnswer": "ng",
         "explanation": "In object focus, the actor is marked with 'ng'. 'Ininom ng bata ang gatas' — 'ng bata' marks the actor (child), 'ang gatas' is the topic (milk)."
       },
       {
         "id": "a2-008-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The book was read by the student.'",
-        "options": ["libro", "ng", "Binasa", "ang", "estudyante"],
-        "correctAnswer": ["Binasa", "ng", "estudyante", "ang", "libro"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The book was read by the student.' — Answer: Binasa ng estudyante ang libro",
+        "correctAnswer": "Binasa ng estudyante ang libro",
         "explanation": "'Binasa ng estudyante ang libro' means 'The book was read by the student.' Object focus: 'ang libro' is the topic, 'ng estudyante' is the actor."
       },
       {

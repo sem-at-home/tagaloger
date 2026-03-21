@@ -10,121 +10,85 @@
     "exercises": [
       {
         "id": "dutch-b1-094-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'veganistisch' mean?",
-        "options": [
-          "vegetarian",
-          "vegan",
-          "organic",
-          "gluten-free"
-        ],
         "correctAnswer": "vegan",
         "explanation": "'Veganistisch' means vegan. 'Vegetarisch' = vegetarian. 'Biologisch' = organic. Dietary vocabulary."
       },
       {
         "id": "dutch-b1-094-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de korting' mean?",
-        "options": [
-          "the price",
-          "the discount",
-          "the receipt",
-          "the change"
-        ],
         "correctAnswer": "the discount",
         "explanation": "'De korting' means the discount. 'Twintig procent korting' = twenty percent discount. Common in Dutch shops."
       },
       {
         "id": "dutch-b1-094-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de vertrektijd' mean?",
-        "options": [
-          "the arrival time",
-          "the departure time",
-          "the delay",
-          "the platform"
-        ],
         "correctAnswer": "the departure time",
         "explanation": "'De vertrektijd' means the departure time. 'Vertrek' = departure, 'tijd' = time. Check the vertrektijd on the departure board."
       },
       {
         "id": "dutch-b1-094-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to book' a ticket or hotel?",
-        "options": [
-          "bestellen",
-          "boeken",
-          "kopen",
-          "reserveren"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'to book' a ticket or hotel?",
         "correctAnswer": "boeken",
         "explanation": "'Boeken' means to book. 'Een hotel boeken' = to book a hotel. 'Reserveren' is also used but more for restaurants."
       },
       {
         "id": "dutch-b1-094-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de bestemming' mean?",
-        "options": [
-          "the departure",
-          "the destination",
-          "the connection",
-          "the route"
-        ],
         "correctAnswer": "the destination",
         "explanation": "'De bestemming' means the destination. 'Wat is uw bestemming?' = What is your destination? Used in travel contexts."
       },
       {
         "id": "dutch-b1-094-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de huurder' mean?",
-        "options": [
-          "the landlord",
-          "the tenant",
-          "the agent",
-          "the neighbour"
-        ],
         "correctAnswer": "the tenant",
         "explanation": "'De huurder' means the tenant. 'De verhuurder' = the landlord. 'Huren' = to rent. The huurder pays rent."
       },
       {
         "id": "dutch-b1-094-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Ik heb een _____ nodig voor mijn computer. (I need a charger for my computer.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik heb een _____ nodig voor mijn computer. (I need a charger for my computer.)",
         "correctAnswer": "oplader",
         "explanation": "'De oplader' = the charger. 'Nodig hebben' = to need. 'Opladen' = to charge."
       },
       {
         "id": "dutch-b1-094-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Wij hebben een nieuwe _____ in ons team. (We have a new colleague in our team.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Wij hebben een nieuwe _____ in ons team. (We have a new colleague in our team.)",
         "correctAnswer": "collega",
         "explanation": "'De collega' = the colleague. 'In ons team' = in our team. Used for both genders."
       },
       {
         "id": "dutch-b1-094-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "De _____ is heel druk in de ochtendspits. (The highway is very busy during rush hour.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ is heel druk in de ochtendspits. (The highway is very busy during rush hour.)",
         "correctAnswer": "snelweg",
         "explanation": "'De snelweg' = the highway. 'De ochtendspits' = the morning rush hour. Traffic jams are common."
       },
       {
         "id": "dutch-b1-094-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Ik wil graag een _____ openen bij deze bank. (I would like to open an account at this bank.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik wil graag een _____ openen bij deze bank. (I would like to open an account at this bank.)",
         "correctAnswer": "rekening",
         "explanation": "'Een rekening openen' = to open an account. 'Bij deze bank' = at this bank."
       },
       {
         "id": "dutch-b1-094-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Het _____ van de film was heel spannend. (The ending of the film was very exciting.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Het _____ van de film was heel spannend. (The ending of the film was very exciting.)",
         "correctAnswer": "einde",
         "explanation": "'Het einde' = the ending. 'Spannend' = exciting. 'Van de film' = of the film."
       },
       {
         "id": "dutch-b1-094-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
         "correctAnswer": "architectuur",
         "explanation": "'De architectuur' = the architecture. 'Heel modern' = very modern. The Netherlands has innovative architecture."
       },
@@ -172,144 +136,44 @@
       },
       {
         "id": "dutch-b1-094-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'He does not know whether he can come.'",
-        "options": [
-          "Hij",
-          "weet",
-          "niet",
-          "of",
-          "hij",
-          "kan",
-          "komen"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "weet",
-          "niet",
-          "of",
-          "hij",
-          "kan",
-          "komen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'He does not know whether he can come.' — Answer: Hij weet niet of hij kan komen",
+        "correctAnswer": "Hij weet niet of hij kan komen",
         "explanation": "'Weten' = to know. 'Of hij kan komen' = whether he can come. Subordinate clause."
       },
       {
         "id": "dutch-b1-094-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The weather will be better next week.'",
-        "options": [
-          "Het",
-          "weer",
-          "wordt",
-          "volgende",
-          "week",
-          "beter"
-        ],
-        "correctAnswer": [
-          "Het",
-          "weer",
-          "wordt",
-          "volgende",
-          "week",
-          "beter"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The weather will be better next week.' — Answer: Het weer wordt volgende week beter",
+        "correctAnswer": "Het weer wordt volgende week beter",
         "explanation": "'Worden' = to become. 'Beter' = better. 'Volgende week' = next week."
       },
       {
         "id": "dutch-b1-094-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I have forgotten my keys at home.'",
-        "options": [
-          "Ik",
-          "ben",
-          "mijn",
-          "sleutels",
-          "thuis",
-          "vergeten"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ben",
-          "mijn",
-          "sleutels",
-          "thuis",
-          "vergeten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I have forgotten my keys at home.' — Answer: Ik ben mijn sleutels thuis vergeten",
+        "correctAnswer": "Ik ben mijn sleutels thuis vergeten",
         "explanation": "'Vergeten' = to forget (takes 'zijn'). 'Sleutels' = keys. 'Thuis' = at home."
       },
       {
         "id": "dutch-b1-094-ex-22",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'She reads the newspaper every morning.'",
-        "options": [
-          "Zij",
-          "leest",
-          "elke",
-          "ochtend",
-          "de",
-          "krant"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "leest",
-          "elke",
-          "ochtend",
-          "de",
-          "krant"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'She reads the newspaper every morning.' — Answer: Zij leest elke ochtend de krant",
+        "correctAnswer": "Zij leest elke ochtend de krant",
         "explanation": "'Lezen' = to read. 'Elke ochtend' = every morning. 'De krant' = the newspaper."
       },
       {
         "id": "dutch-b1-094-ex-23",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'They decided to move to a bigger house.'",
-        "options": [
-          "Zij",
-          "hebben",
-          "besloten",
-          "om",
-          "naar",
-          "een",
-          "groter",
-          "huis",
-          "te",
-          "verhuizen"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "hebben",
-          "besloten",
-          "om",
-          "naar",
-          "een",
-          "groter",
-          "huis",
-          "te",
-          "verhuizen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'They decided to move to a bigger house.' — Answer: Zij hebben besloten om naar een groter huis te verhuizen",
+        "correctAnswer": "Zij hebben besloten om naar een groter huis te verhuizen",
         "explanation": "'Besluiten om...te' = to decide to. 'Verhuizen' = to move. 'Om...te' construction."
       },
       {
         "id": "dutch-b1-094-ex-24",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I enjoy cycling along the canals.'",
-        "options": [
-          "Ik",
-          "fiets",
-          "graag",
-          "langs",
-          "de",
-          "grachten"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "fiets",
-          "graag",
-          "langs",
-          "de",
-          "grachten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I enjoy cycling along the canals.' — Answer: Ik fiets graag langs de grachten",
+        "correctAnswer": "Ik fiets graag langs de grachten",
         "explanation": "'Fietsen' = to cycle. 'Graag' = gladly. 'Langs de grachten' = along the canals."
       }
     ]

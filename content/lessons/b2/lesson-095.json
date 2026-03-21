@@ -56,101 +56,71 @@
     "exercises": [
       {
         "id": "b2-095-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'dagat' mean in formal Tagalog?",
-        "options": [
-          "Sea",
-          "Sailor",
-          "Port",
-          "Vessel"
-        ],
         "correctAnswer": "Sea",
         "explanation": "'dagat' — Sea or ocean; the vast body of saltwater that covers most of the earth's surface and surrounds islands"
       },
       {
         "id": "b2-095-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mandaragat' mean in formal Tagalog?",
-        "options": [
-          "Sea",
-          "Vessel",
-          "Port",
-          "Sailor"
-        ],
         "correctAnswer": "Sailor",
         "explanation": "'mandaragat' — Sailor or seafarer; a person who works on ships and navigates the seas as their profession"
       },
       {
         "id": "b2-095-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'daungan' mean in formal Tagalog?",
-        "options": [
-          "Sailor",
-          "Port",
-          "Vessel",
-          "Sea"
-        ],
         "correctAnswer": "Port",
         "explanation": "'daungan' — Port or harbor; a place on the coast where ships dock to load and unload cargo and passengers"
       },
       {
         "id": "b2-095-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'sasakyang-dagat' mean in formal Tagalog?",
-        "options": [
-          "Sailor",
-          "Port",
-          "Vessel",
-          "Sea"
-        ],
         "correctAnswer": "Vessel",
         "explanation": "'sasakyang-dagat' — Vessel or ship; a large watercraft used for transporting goods and passengers across bodies of water"
       },
       {
         "id": "b2-095-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pangisdaan' mean in formal Tagalog?",
-        "options": [
-          "Port",
-          "Sea",
-          "Fishery",
-          "Sailor"
-        ],
         "correctAnswer": "Fishery",
         "explanation": "'pangisdaan' — Fishery or the industry of catching, processing, and selling fish and other marine products"
       },
       {
         "id": "b2-095-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay mahalagang pinagkukunan ng pagkain at kabuhayan.' (The sea is an important source of food and livelihood.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay mahalagang pinagkukunan ng pagkain at kabuhayan.' (The sea is an important source of food and livelihood.)",
         "correctAnswer": "dagat",
         "explanation": "'dagat' — Sea or ocean; the vast body of saltwater that covers most of the earth's surface. The complete sentence is: 'Ang dagat ay mahalagang pinagkukunan ng pagkain at kabuhayan.'"
       },
       {
         "id": "b2-095-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang mga _____ ay nag-aambag nang malaki sa ekonomiya ng bansa.' (Sailors contribute greatly to the nation's economy.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang mga _____ ay nag-aambag nang malaki sa ekonomiya ng bansa.' (Sailors contribute greatly to the nation's economy.)",
         "correctAnswer": "mandaragat",
         "explanation": "'mandaragat' — Sailor or seafarer; a person who works on ships and navigates the seas as their . The complete sentence is: 'Ang mga mandaragat ay nag-aambag nang malaki sa ekonomiya ng bansa.'"
       },
       {
         "id": "b2-095-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng Maynila ay isa sa mga pinakaabala sa Asya.' (The port of Manila is one of the busiest in Asia.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng Maynila ay isa sa mga pinakaabala sa Asya.' (The port of Manila is one of the busiest in Asia.)",
         "correctAnswer": "daungan",
         "explanation": "'daungan' — Port or harbor; a place on the coast where ships dock to load and unload cargo a. The complete sentence is: 'Ang daungan ng Maynila ay isa sa mga pinakaabala sa Asya.'"
       },
       {
         "id": "b2-095-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay nagdadala ng mga produkto sa iba't ibang isla.' (The vessel carries products to different islands.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay nagdadala ng mga produkto sa iba't ibang isla.' (The vessel carries products to different islands.)",
         "correctAnswer": "sasakyang-dagat",
         "explanation": "'sasakyang-dagat' — Vessel or ship; a large watercraft used for transporting goods and passengers ac. The complete sentence is: 'Ang sasakyang-dagat ay nagdadala ng mga produkto sa iba't ibang isla.'"
       },
       {
         "id": "b2-095-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay nangangailangan ng proteksyon laban sa labis na pangingisda.' (Fisheries need protection against overfishing.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay nangangailangan ng proteksyon laban sa labis na pangingisda.' (Fisheries need protection against overfishing.)",
         "correctAnswer": "pangisdaan",
         "explanation": "'pangisdaan' — Fishery or the industry of catching, processing, and selling fish and other mari. The complete sentence is: 'Ang pangisdaan ay nangangailangan ng proteksyon laban sa labis na pangingisda.'"
       },
@@ -191,183 +161,50 @@
       },
       {
         "id": "b2-095-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The sea is an important source of food and livelihood.'",
-        "options": [
-          "at",
-          "Ang",
-          "ng",
-          "ay",
-          "mahalagang",
-          "pinagkukunan",
-          "dagat",
-          "pagkain",
-          "kabuhayan"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "dagat",
-          "ay",
-          "mahalagang",
-          "pinagkukunan",
-          "ng",
-          "pagkain",
-          "at",
-          "kabuhayan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The sea is an important source of food and livelihood.' — Answer: Ang dagat ay mahalagang pinagkukunan ng pagkain at kabuhayan",
+        "correctAnswer": "Ang dagat ay mahalagang pinagkukunan ng pagkain at kabuhayan",
         "explanation": "The correct sentence is: 'Ang dagat ay mahalagang pinagkukunan ng pagkain at kabuhayan.' — The sea is an important source of food and livelihood.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-095-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Sailors contribute greatly to the nation's economy.'",
-        "options": [
-          "nag-aambag",
-          "mga",
-          "sa",
-          "nang",
-          "ekonomiya",
-          "malaki",
-          "mandaragat",
-          "ay",
-          "Ang",
-          "bansa",
-          "ng"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "mga",
-          "mandaragat",
-          "ay",
-          "nag-aambag",
-          "nang",
-          "malaki",
-          "sa",
-          "ekonomiya",
-          "ng",
-          "bansa"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Sailors contribute greatly to the nation's economy.' — Answer: Ang mga mandaragat ay nag-aambag nang malaki sa ekonomiya ng bansa",
+        "correctAnswer": "Ang mga mandaragat ay nag-aambag nang malaki sa ekonomiya ng bansa",
         "explanation": "The correct sentence is: 'Ang mga mandaragat ay nag-aambag nang malaki sa ekonomiya ng bansa.' — Sailors contribute greatly to the nation's economy.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-095-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The port of Manila is one of the busiest in Asia.'",
-        "options": [
-          "pinakaabala",
-          "Asya",
-          "ay",
-          "daungan",
-          "mga",
-          "sa",
-          "Maynila",
-          "ng",
-          "isa",
-          "Ang",
-          "sa"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "daungan",
-          "ng",
-          "Maynila",
-          "ay",
-          "isa",
-          "sa",
-          "mga",
-          "pinakaabala",
-          "sa",
-          "Asya"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The port of Manila is one of the busiest in Asia.' — Answer: Ang daungan ng Maynila ay isa sa mga pinakaabala sa Asya",
+        "correctAnswer": "Ang daungan ng Maynila ay isa sa mga pinakaabala sa Asya",
         "explanation": "The correct sentence is: 'Ang daungan ng Maynila ay isa sa mga pinakaabala sa Asya.' — The port of Manila is one of the busiest in Asia.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-095-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The vessel carries products to different islands.'",
-        "options": [
-          "sasakyang-dagat",
-          "mga",
-          "ay",
-          "produkto",
-          "nagdadala",
-          "iba't",
-          "ibang",
-          "sa",
-          "Ang",
-          "isla",
-          "ng"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "sasakyang-dagat",
-          "ay",
-          "nagdadala",
-          "ng",
-          "mga",
-          "produkto",
-          "sa",
-          "iba't",
-          "ibang",
-          "isla"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The vessel carries products to different islands.' — Answer: Ang sasakyang-dagat ay nagdadala ng mga produkto sa iba't ibang isla",
+        "correctAnswer": "Ang sasakyang-dagat ay nagdadala ng mga produkto sa iba't ibang isla",
         "explanation": "The correct sentence is: 'Ang sasakyang-dagat ay nagdadala ng mga produkto sa iba't ibang isla.' — The vessel carries products to different islands.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-095-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Fisheries need protection against overfishing.'",
-        "options": [
-          "ng",
-          "sa",
-          "na",
-          "ay",
-          "proteksyon",
-          "pangingisda",
-          "pangisdaan",
-          "labis",
-          "laban",
-          "Ang",
-          "nangangailangan"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "pangisdaan",
-          "ay",
-          "nangangailangan",
-          "ng",
-          "proteksyon",
-          "laban",
-          "sa",
-          "labis",
-          "na",
-          "pangingisda"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Fisheries need protection against overfishing.' — Answer: Ang pangisdaan ay nangangailangan ng proteksyon laban sa labis na pangingisda",
+        "correctAnswer": "Ang pangisdaan ay nangangailangan ng proteksyon laban sa labis na pangingisda",
         "explanation": "The correct sentence is: 'Ang pangisdaan ay nangangailangan ng proteksyon laban sa labis na pangingisda.' — Fisheries need protection against overfishing.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-095-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'daungan'?",
-        "options": [
-          "sasakyang-dagat",
-          "pantalan",
-          "dagat",
-          "mandaragat"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'daungan'?",
         "correctAnswer": "pantalan",
         "explanation": "'pantalan' is related to 'daungan'. Port or harbor; a place on the coast where ships dock to loa. Related words include: pantalan, pier, muelle."
       },
       {
         "id": "b2-095-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'sasakyang-dagat'?",
-        "options": [
-          "dagat",
-          "mandaragat",
-          "barko",
-          "daungan"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'sasakyang-dagat'?",
         "correctAnswer": "barko",
         "explanation": "'barko' is related to 'sasakyang-dagat'. Vessel or ship; a large watercraft used for transporting goo. Related words include: barko, bangka, ferry."
       }

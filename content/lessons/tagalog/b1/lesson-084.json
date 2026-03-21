@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "b1-084-ex-01",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Nag-_____ siya ng liham sa kanyang magulang.' (She wrote a letter to her parents.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Nag-_____ siya ng liham sa kanyang magulang.' (She wrote a letter to her parents.)",
         "correctAnswer": "sulat",
         "explanation": "'Nag-sulat' (nagsulat) means wrote. 'Liham' means letter. 'Magulang' means parents. 'Sa kanyang' means to her."
       },
       {
         "id": "b1-084-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word is a linker in Tagalog?",
-        "options": [
-          "Ang",
-          "Na",
-          "Ng",
-          "Sa"
-        ],
+        "type": "translation",
+        "prompt": "What word is a linker in Tagalog?",
         "correctAnswer": "Na",
         "explanation": "'Na' is a linker connecting modifiers to nouns. 'Ang', 'ng', and 'sa' are case markers, not linkers."
       },
@@ -36,40 +30,22 @@
       },
       {
         "id": "b1-084-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'She is as tall as her mother.'",
-        "options": [
-          "niya",
-          "Kasintangkad",
-          "ang",
-          "ina"
-        ],
-        "correctAnswer": [
-          "Kasintangkad",
-          "niya",
-          "ang",
-          "kanyang",
-          "ina"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She is as tall as her mother.' — Answer: Kasintangkad niya ang kanyang ina",
+        "correctAnswer": "Kasintangkad niya ang kanyang ina",
         "explanation": "'Kasintangkad niya ang kanyang ina' — 'kasintangkad' means as tall as. Uses 'kasin-' equality prefix."
       },
       {
         "id": "b1-084-ex-05",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Ang kanyang _____ ay masaya.' (Her feeling is happy.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang kanyang _____ ay masaya.' (Her feeling is happy.)",
         "correctAnswer": "pakiramdam",
         "explanation": "'Pakiramdam' means feeling or sensation. 'Ang kanyang pakiramdam' means her feeling. Root word is 'ramdam' (to feel)."
       },
       {
         "id": "b1-084-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'I am happy' in Tagalog?",
-        "options": [
-          "Malungkot ako.",
-          "Masaya ako.",
-          "Nagagalit ako.",
-          "Natatakot ako."
-        ],
         "correctAnswer": "Masaya ako.",
         "explanation": "'Masaya' means happy. 'Malungkot' means sad, 'nagagalit' means angry, 'natatakot' means scared."
       },
@@ -82,41 +58,22 @@
       },
       {
         "id": "b1-084-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'We will meet at the restaurant later.'",
-        "options": [
-          "sa",
-          "Magkikita",
-          "mamaya",
-          "restaurant",
-          "tayo"
-        ],
-        "correctAnswer": [
-          "Magkikita",
-          "tayo",
-          "sa",
-          "restaurant",
-          "mamaya"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'We will meet at the restaurant later.' — Answer: Magkikita tayo sa restaurant mamaya",
+        "correctAnswer": "Magkikita tayo sa restaurant mamaya",
         "explanation": "'Magkikita tayo sa restaurant mamaya' — 'magkikita' is contemplated reciprocal form. 'Mamaya' means later."
       },
       {
         "id": "b1-084-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Masarap ang _____ ng nanay ko.' (My mother's cooking is delicious.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Masarap ang _____ ng nanay ko.' (My mother's cooking is delicious.)",
         "correctAnswer": "luto",
         "explanation": "'Luto' means cooking or cooked food. 'Masarap' means delicious. 'Nanay ko' means my mother."
       },
       {
         "id": "b1-084-ex-10",
-        "type": "multiple_choice",
-        "prompt": "Which is the ongoing aspect of 'sumulat'?",
-        "options": [
-          "Sumulat",
-          "Sumusulat",
-          "Susulat",
-          "Sinulat"
-        ],
+        "type": "translation",
+        "prompt": "What is the ongoing aspect of 'sumulat'?",
         "correctAnswer": "Sumusulat",
         "explanation": "'Sumusulat' is the ongoing aspect with -um- infix and reduplication. Completed: sumulat, Contemplated: susulat."
       },
@@ -129,43 +86,22 @@
       },
       {
         "id": "b1-084-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'The children are playing in the park.'",
-        "options": [
-          "mga",
-          "sa",
-          "Naglalaro",
-          "bata",
-          "parke",
-          "ang"
-        ],
-        "correctAnswer": [
-          "Naglalaro",
-          "ang",
-          "mga",
-          "bata",
-          "sa",
-          "parke"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The children are playing in the park.' — Answer: Naglalaro ang mga bata sa parke",
+        "correctAnswer": "Naglalaro ang mga bata sa parke",
         "explanation": "'Naglalaro ang mga bata sa parke' — 'naglalaro' is ongoing aspect of 'maglaro' (to play). 'Mga bata' means children."
       },
       {
         "id": "b1-084-ex-13",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Ang _____ niya ay nasa Quezon City.' (Her school is in Quezon City.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ niya ay nasa Quezon City.' (Her school is in Quezon City.)",
         "correctAnswer": "paaralan",
         "explanation": "'Paaralan' means school, derived from 'aral' (lesson/study). Quezon City is the largest city in Metro Manila."
       },
       {
         "id": "b1-084-ex-14",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kailangan' express?",
-        "options": [
-          "Want",
-          "Ability",
-          "Necessity",
-          "Permission"
-        ],
         "correctAnswer": "Necessity",
         "explanation": "'Kailangan' expresses necessity or need, similar to English 'must' or 'need to'. 'Gusto' expresses want."
       },
@@ -178,41 +114,22 @@
       },
       {
         "id": "b1-084-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'She was able to buy a new phone.'",
-        "options": [
-          "bagong",
-          "Nakabili",
-          "cellphone",
-          "ng",
-          "siya"
-        ],
-        "correctAnswer": [
-          "Nakabili",
-          "siya",
-          "ng",
-          "bagong",
-          "cellphone"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She was able to buy a new phone.' — Answer: Nakabili siya ng bagong cellphone",
+        "correctAnswer": "Nakabili siya ng bagong cellphone",
         "explanation": "'Nakabili siya ng bagong cellphone' — 'nakabili' is completed ability form of 'bumili' (to buy)."
       },
       {
         "id": "b1-084-ex-17",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Bumaba siya sa _____ ng bus.' (She got off at the bus stop.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Bumaba siya sa _____ ng bus.' (She got off at the bus stop.)",
         "correctAnswer": "hintayan",
         "explanation": "'Hintayan' means stop or waiting area. 'Bumaba' means got off/descended. 'Ng bus' specifies the bus stop."
       },
       {
         "id": "b1-084-ex-18",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'always'?",
-        "options": [
-          "Minsan",
-          "Palagi",
-          "Bihira",
-          "Kailanman"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'always'?",
         "correctAnswer": "Palagi",
         "explanation": "'Palagi' means always. 'Minsan' means sometimes, 'bihira' means rarely, 'kailanman' means ever/never."
       },
@@ -225,24 +142,9 @@
       },
       {
         "id": "b1-084-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'She reads the newspaper every morning.'",
-        "options": [
-          "tuwing",
-          "Nagbabasa",
-          "pahayagan",
-          "ng",
-          "umaga",
-          "siya"
-        ],
-        "correctAnswer": [
-          "Nagbabasa",
-          "siya",
-          "ng",
-          "pahayagan",
-          "tuwing",
-          "umaga"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She reads the newspaper every morning.' — Answer: Nagbabasa siya ng pahayagan tuwing umaga",
+        "correctAnswer": "Nagbabasa siya ng pahayagan tuwing umaga",
         "explanation": "'Nagbabasa siya ng pahayagan tuwing umaga' — 'nagbabasa' is ongoing aspect of 'magbasa' (to read)."
       }
     ]

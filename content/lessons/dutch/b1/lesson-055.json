@@ -10,107 +10,71 @@
     "exercises": [
       {
         "id": "dutch-b1-055-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'meeting' in a professional context?",
-        "options": [
-          "de vergadering",
-          "de afspraak",
-          "het gesprek",
-          "de bijeenkomst"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'meeting' in a professional context?",
         "correctAnswer": "de vergadering",
         "explanation": "'De vergadering' means a formal meeting. 'Een vergadering bijwonen' = to attend a meeting."
       },
       {
         "id": "dutch-b1-055-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het ziekteverzuim' mean?",
-        "options": [
-          "health insurance",
-          "sick leave/absenteeism",
-          "disability",
-          "retirement"
-        ],
         "correctAnswer": "sick leave/absenteeism",
         "explanation": "'Het ziekteverzuim' means sick leave or absenteeism. 'Ziekte' = illness, 'verzuim' = absence."
       },
       {
         "id": "dutch-b1-055-ex-03",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'recipe'?",
-        "options": [
-          "het menu",
-          "het recept",
-          "de bestelling",
-          "het gerecht"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'recipe'?",
         "correctAnswer": "het recept",
         "explanation": "'Het recept' means recipe (cooking) or prescription (medical). 'Een recept volgen' = to follow a recipe."
       },
       {
         "id": "dutch-b1-055-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'veganistisch' mean?",
-        "options": [
-          "vegetarian",
-          "vegan",
-          "organic",
-          "gluten-free"
-        ],
         "correctAnswer": "vegan",
         "explanation": "'Veganistisch' means vegan. 'Vegetarisch' = vegetarian. 'Biologisch' = organic. Dietary vocabulary."
       },
       {
         "id": "dutch-b1-055-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de korting' mean?",
-        "options": [
-          "the price",
-          "the discount",
-          "the receipt",
-          "the change"
-        ],
         "correctAnswer": "the discount",
         "explanation": "'De korting' means the discount. 'Twintig procent korting' = twenty percent discount. Common in Dutch shops."
       },
       {
         "id": "dutch-b1-055-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de vertrektijd' mean?",
-        "options": [
-          "the arrival time",
-          "the departure time",
-          "the delay",
-          "the platform"
-        ],
         "correctAnswer": "the departure time",
         "explanation": "'De vertrektijd' means the departure time. 'Vertrek' = departure, 'tijd' = time. Check the vertrektijd on the departure board."
       },
       {
         "id": "dutch-b1-055-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "De _____ begint om negen uur. (The lesson starts at nine o'clock.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ begint om negen uur. (The lesson starts at nine o'clock.)",
         "correctAnswer": "les",
         "explanation": "'De les' = the lesson/class. 'Beginnen om' = to start at. 'Om negen uur' = at nine o'clock."
       },
       {
         "id": "dutch-b1-055-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Ik moet mijn _____ verlengen bij de gemeente. (I have to renew my passport at the municipality.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik moet mijn _____ verlengen bij de gemeente. (I have to renew my passport at the municipality.)",
         "correctAnswer": "paspoort",
         "explanation": "'Het paspoort' = the passport. 'Verlengen' = to renew. 'Bij de gemeente' = at the municipality."
       },
       {
         "id": "dutch-b1-055-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Zij heeft een _____ gestuurd naar haar baas. (She sent an email to her boss.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Zij heeft een _____ gestuurd naar haar baas. (She sent an email to her boss.)",
         "correctAnswer": "e-mail",
         "explanation": "'Een e-mail sturen' = to send an email. 'Naar haar baas' = to her boss. Standard workplace communication."
       },
       {
         "id": "dutch-b1-055-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Het _____ is vandaag erg slecht. (The weather is very bad today.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Het _____ is vandaag erg slecht. (The weather is very bad today.)",
         "correctAnswer": "weer",
         "explanation": "'Het weer' = the weather. 'Erg slecht' = very bad. Discussing weather is a favourite Dutch pastime."
       },
@@ -158,126 +122,37 @@
       },
       {
         "id": "dutch-b1-055-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'Can you tell me where the station is?'",
-        "options": [
-          "Kun",
-          "je",
-          "mij",
-          "vertellen",
-          "waar",
-          "het",
-          "station",
-          "is"
-        ],
-        "correctAnswer": [
-          "Kun",
-          "je",
-          "mij",
-          "vertellen",
-          "waar",
-          "het",
-          "station",
-          "is"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'Can you tell me where the station is?' — Answer: Kun je mij vertellen waar het station is",
+        "correctAnswer": "Kun je mij vertellen waar het station is",
         "explanation": "Indirect question: 'waar het station is' — verb at end. 'Vertellen' = to tell."
       },
       {
         "id": "dutch-b1-055-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I would like to order a coffee with milk.'",
-        "options": [
-          "Ik",
-          "wil",
-          "graag",
-          "een",
-          "koffie",
-          "met",
-          "melk",
-          "bestellen"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "wil",
-          "graag",
-          "een",
-          "koffie",
-          "met",
-          "melk",
-          "bestellen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I would like to order a coffee with milk.' — Answer: Ik wil graag een koffie met melk bestellen",
+        "correctAnswer": "Ik wil graag een koffie met melk bestellen",
         "explanation": "'Bestellen' = to order. 'Koffie met melk' = coffee with milk. Polite ordering."
       },
       {
         "id": "dutch-b1-055-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'Although it is raining, we go for a walk.'",
-        "options": [
-          "Hoewel",
-          "het",
-          "regent",
-          "gaan",
-          "we",
-          "wandelen"
-        ],
-        "correctAnswer": [
-          "Hoewel",
-          "het",
-          "regent",
-          "gaan",
-          "we",
-          "wandelen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'Although it is raining, we go for a walk.' — Answer: Hoewel het regent gaan we wandelen",
+        "correctAnswer": "Hoewel het regent gaan we wandelen",
         "explanation": "'Hoewel' = although. After subordinate clause, main clause starts with verb: 'gaan we'."
       },
       {
         "id": "dutch-b1-055-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'He asked whether I wanted to come along.'",
-        "options": [
-          "Hij",
-          "vroeg",
-          "of",
-          "ik",
-          "mee",
-          "wilde",
-          "komen"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "vroeg",
-          "of",
-          "ik",
-          "mee",
-          "wilde",
-          "komen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'He asked whether I wanted to come along.' — Answer: Hij vroeg of ik mee wilde komen",
+        "correctAnswer": "Hij vroeg of ik mee wilde komen",
         "explanation": "'Vragen of' = to ask whether. 'Meekomen' = to come along. Subordinate clause word order."
       },
       {
         "id": "dutch-b1-055-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The museum is open from Tuesday to Sunday.'",
-        "options": [
-          "Het",
-          "museum",
-          "is",
-          "open",
-          "van",
-          "dinsdag",
-          "tot",
-          "zondag"
-        ],
-        "correctAnswer": [
-          "Het",
-          "museum",
-          "is",
-          "open",
-          "van",
-          "dinsdag",
-          "tot",
-          "zondag"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The museum is open from Tuesday to Sunday.' — Answer: Het museum is open van dinsdag tot zondag",
+        "correctAnswer": "Het museum is open van dinsdag tot zondag",
         "explanation": "'Van...tot' = from...to. 'Open' = open. Common opening hours format."
       }
     ],

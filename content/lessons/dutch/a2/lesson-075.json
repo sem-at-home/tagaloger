@@ -36,127 +36,85 @@
     "exercises": [
       {
         "id": "dutch-a2-075-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'geld' mean in English?",
-        "options": [
-          "money",
-          "checkout",
-          "price",
-          "shop"
-        ],
         "correctAnswer": "money",
         "explanation": "'geld' means money in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-075-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'prijs' mean in English?",
-        "options": [
-          "shop",
-          "price",
-          "money",
-          "checkout"
-        ],
         "correctAnswer": "price",
         "explanation": "'prijs' means price in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-075-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'winkel' mean in English?",
-        "options": [
-          "checkout",
-          "shop",
-          "money",
-          "price"
-        ],
         "correctAnswer": "shop",
         "explanation": "'winkel' means shop in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-075-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kassa' mean in English?",
-        "options": [
-          "checkout",
-          "shop",
-          "price",
-          "money"
-        ],
         "correctAnswer": "checkout",
         "explanation": "'kassa' means checkout in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-075-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'korting' mean in English?",
-        "options": [
-          "shop",
-          "money",
-          "discount",
-          "price"
-        ],
         "correctAnswer": "discount",
         "explanation": "'korting' means discount in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-075-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bon' mean in English?",
-        "options": [
-          "price",
-          "receipt",
-          "shop",
-          "money"
-        ],
         "correctAnswer": "receipt",
         "explanation": "'bon' means receipt in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-075-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'tas' mean in English?",
-        "options": [
-          "bag",
-          "money",
-          "price",
-          "shop"
-        ],
         "correctAnswer": "bag",
         "explanation": "'tas' means bag in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-075-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'checkout': 'Ik zie de/het _____ daar.' (I see the checkout there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'checkout': 'Ik zie de/het _____ daar.' (I see the checkout there.)",
         "correctAnswer": "kassa",
         "explanation": "'kassa' is the Dutch word for checkout. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-075-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'discount': 'Ik zie de/het _____ daar.' (I see the discount there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'discount': 'Ik zie de/het _____ daar.' (I see the discount there.)",
         "correctAnswer": "korting",
         "explanation": "'korting' is the Dutch word for discount. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-075-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'receipt': 'Ik zie de/het _____ daar.' (I see the receipt there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'receipt': 'Ik zie de/het _____ daar.' (I see the receipt there.)",
         "correctAnswer": "bon",
         "explanation": "'bon' is the Dutch word for receipt. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-075-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'bag': 'Ik zie de/het _____ daar.' (I see the bag there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'bag': 'Ik zie de/het _____ daar.' (I see the bag there.)",
         "correctAnswer": "tas",
         "explanation": "'tas' is the Dutch word for bag. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-075-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'coin': 'Ik zie de/het _____ daar.' (I see the coin there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'coin': 'Ik zie de/het _____ daar.' (I see the coin there.)",
         "correctAnswer": "munt",
         "explanation": "'munt' is the Dutch word for coin. It is an important vocabulary word at the A2 level."
       },
@@ -197,64 +155,23 @@
       },
       {
         "id": "dutch-a2-075-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I go to the market tomorrow'",
-        "options": [
-          "de",
-          "morgen",
-          "Ik",
-          "markt",
-          "ga",
-          "naar"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ga",
-          "morgen",
-          "naar",
-          "de",
-          "markt"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I go to the market tomorrow' — Answer: Ik ga morgen naar de markt",
+        "correctAnswer": "Ik ga morgen naar de markt",
         "explanation": "'Ik ga morgen naar de markt' means 'I go to the market tomorrow'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-075-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'He swims every Saturday'",
-        "options": [
-          "zaterdag",
-          "Hij",
-          "zwemt",
-          "elke"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "zwemt",
-          "elke",
-          "zaterdag"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'He swims every Saturday' — Answer: Hij zwemt elke zaterdag",
+        "correctAnswer": "Hij zwemt elke zaterdag",
         "explanation": "'Hij zwemt elke zaterdag' means 'He swims every Saturday'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-075-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The cat sleeps on the couch'",
-        "options": [
-          "De",
-          "de",
-          "kat",
-          "op",
-          "bank",
-          "slaapt"
-        ],
-        "correctAnswer": [
-          "De",
-          "kat",
-          "slaapt",
-          "op",
-          "de",
-          "bank"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The cat sleeps on the couch' — Answer: De kat slaapt op de bank",
+        "correctAnswer": "De kat slaapt op de bank",
         "explanation": "'De kat slaapt op de bank' means 'The cat sleeps on the couch'. Pay attention to Dutch word order in this sentence."
       }
     ]

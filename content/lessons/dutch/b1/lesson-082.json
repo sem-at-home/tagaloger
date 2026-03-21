@@ -10,121 +10,85 @@
     "exercises": [
       {
         "id": "dutch-b1-082-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'furnished'?",
-        "options": [
-          "gemeubileerd",
-          "ongemeubileerd",
-          "gerenoveerd",
-          "beschikbaar"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'furnished'?",
         "correctAnswer": "gemeubileerd",
         "explanation": "'Gemeubileerd' means furnished. 'Een gemeubileerd appartement' = a furnished apartment. 'Ongemeubileerd' = unfurnished."
       },
       {
         "id": "dutch-b1-082-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de verwarming' mean?",
-        "options": [
-          "the air conditioning",
-          "the heating",
-          "the insulation",
-          "the ventilation"
-        ],
         "correctAnswer": "the heating",
         "explanation": "'De verwarming' means the heating. 'De verwarming aanzetten' = to turn on the heating. Essential in Dutch winters."
       },
       {
         "id": "dutch-b1-082-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het diploma' mean?",
-        "options": [
-          "the report card",
-          "the diploma/degree",
-          "the textbook",
-          "the exam"
-        ],
         "correctAnswer": "the diploma/degree",
         "explanation": "'Het diploma' means the diploma or degree. 'Een diploma halen' = to obtain a diploma. Important in Dutch education."
       },
       {
         "id": "dutch-b1-082-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to graduate'?",
-        "options": [
-          "studeren",
-          "afstuderen",
-          "slagen",
-          "leren"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'to graduate'?",
         "correctAnswer": "afstuderen",
         "explanation": "'Afstuderen' means to graduate. 'Zij is vorig jaar afgestudeerd' = She graduated last year. 'Slagen' = to pass an exam."
       },
       {
         "id": "dutch-b1-082-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het wachtwoord' mean?",
-        "options": [
-          "the username",
-          "the password",
-          "the website",
-          "the email"
-        ],
         "correctAnswer": "the password",
         "explanation": "'Het wachtwoord' means the password. 'Wacht' = wait/guard, 'woord' = word. 'Uw wachtwoord wijzigen' = to change your password."
       },
       {
         "id": "dutch-b1-082-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to download'?",
-        "options": [
-          "uploaden",
-          "downloaden",
-          "opslaan",
-          "verwijderen"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'to download'?",
         "correctAnswer": "downloaden",
         "explanation": "'Downloaden' means to download. 'Een bestand downloaden' = to download a file. 'Uploaden' = to upload."
       },
       {
         "id": "dutch-b1-082-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Ik heb een _____ nodig voor mijn computer. (I need a charger for my computer.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik heb een _____ nodig voor mijn computer. (I need a charger for my computer.)",
         "correctAnswer": "oplader",
         "explanation": "'De oplader' = the charger. 'Nodig hebben' = to need. 'Opladen' = to charge."
       },
       {
         "id": "dutch-b1-082-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Wij hebben een nieuwe _____ in ons team. (We have a new colleague in our team.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Wij hebben een nieuwe _____ in ons team. (We have a new colleague in our team.)",
         "correctAnswer": "collega",
         "explanation": "'De collega' = the colleague. 'In ons team' = in our team. Used for both genders."
       },
       {
         "id": "dutch-b1-082-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "De _____ is heel druk in de ochtendspits. (The highway is very busy during rush hour.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ is heel druk in de ochtendspits. (The highway is very busy during rush hour.)",
         "correctAnswer": "snelweg",
         "explanation": "'De snelweg' = the highway. 'De ochtendspits' = the morning rush hour. Traffic jams are common."
       },
       {
         "id": "dutch-b1-082-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Ik wil graag een _____ openen bij deze bank. (I would like to open an account at this bank.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik wil graag een _____ openen bij deze bank. (I would like to open an account at this bank.)",
         "correctAnswer": "rekening",
         "explanation": "'Een rekening openen' = to open an account. 'Bij deze bank' = at this bank."
       },
       {
         "id": "dutch-b1-082-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Het _____ van de film was heel spannend. (The ending of the film was very exciting.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Het _____ van de film was heel spannend. (The ending of the film was very exciting.)",
         "correctAnswer": "einde",
         "explanation": "'Het einde' = the ending. 'Spannend' = exciting. 'Van de film' = of the film."
       },
       {
         "id": "dutch-b1-082-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
         "correctAnswer": "architectuur",
         "explanation": "'De architectuur' = the architecture. 'Heel modern' = very modern. The Netherlands has innovative architecture."
       },
@@ -172,140 +136,44 @@
       },
       {
         "id": "dutch-b1-082-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We are going to the cinema this evening.'",
-        "options": [
-          "Wij",
-          "gaan",
-          "vanavond",
-          "naar",
-          "de",
-          "bioscoop"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "gaan",
-          "vanavond",
-          "naar",
-          "de",
-          "bioscoop"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We are going to the cinema this evening.' — Answer: Wij gaan vanavond naar de bioscoop",
+        "correctAnswer": "Wij gaan vanavond naar de bioscoop",
         "explanation": "'Naar de bioscoop gaan' = to go to the cinema. 'Vanavond' = this evening."
       },
       {
         "id": "dutch-b1-082-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'She has to work overtime today.'",
-        "options": [
-          "Zij",
-          "moet",
-          "vandaag",
-          "overwerken"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "moet",
-          "vandaag",
-          "overwerken"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'She has to work overtime today.' — Answer: Zij moet vandaag overwerken",
+        "correctAnswer": "Zij moet vandaag overwerken",
         "explanation": "'Overwerken' = to work overtime. 'Vandaag' = today. Infinitive at end after modal."
       },
       {
         "id": "dutch-b1-082-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The children have already done their homework.'",
-        "options": [
-          "De",
-          "kinderen",
-          "hebben",
-          "hun",
-          "huiswerk",
-          "al",
-          "gemaakt"
-        ],
-        "correctAnswer": [
-          "De",
-          "kinderen",
-          "hebben",
-          "hun",
-          "huiswerk",
-          "al",
-          "gemaakt"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The children have already done their homework.' — Answer: De kinderen hebben hun huiswerk al gemaakt",
+        "correctAnswer": "De kinderen hebben hun huiswerk al gemaakt",
         "explanation": "'Huiswerk maken' = to do homework. 'Al' = already. Perfect tense: 'hebben gemaakt'."
       },
       {
         "id": "dutch-b1-082-ex-22",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'Can you tell me where the station is?'",
-        "options": [
-          "Kun",
-          "je",
-          "mij",
-          "vertellen",
-          "waar",
-          "het",
-          "station",
-          "is"
-        ],
-        "correctAnswer": [
-          "Kun",
-          "je",
-          "mij",
-          "vertellen",
-          "waar",
-          "het",
-          "station",
-          "is"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'Can you tell me where the station is?' — Answer: Kun je mij vertellen waar het station is",
+        "correctAnswer": "Kun je mij vertellen waar het station is",
         "explanation": "Indirect question: 'waar het station is' — verb at end. 'Vertellen' = to tell."
       },
       {
         "id": "dutch-b1-082-ex-23",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I would like to order a coffee with milk.'",
-        "options": [
-          "Ik",
-          "wil",
-          "graag",
-          "een",
-          "koffie",
-          "met",
-          "melk",
-          "bestellen"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "wil",
-          "graag",
-          "een",
-          "koffie",
-          "met",
-          "melk",
-          "bestellen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I would like to order a coffee with milk.' — Answer: Ik wil graag een koffie met melk bestellen",
+        "correctAnswer": "Ik wil graag een koffie met melk bestellen",
         "explanation": "'Bestellen' = to order. 'Koffie met melk' = coffee with milk. Polite ordering."
       },
       {
         "id": "dutch-b1-082-ex-24",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'Although it is raining, we go for a walk.'",
-        "options": [
-          "Hoewel",
-          "het",
-          "regent",
-          "gaan",
-          "we",
-          "wandelen"
-        ],
-        "correctAnswer": [
-          "Hoewel",
-          "het",
-          "regent",
-          "gaan",
-          "we",
-          "wandelen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'Although it is raining, we go for a walk.' — Answer: Hoewel het regent gaan we wandelen",
+        "correctAnswer": "Hoewel het regent gaan we wandelen",
         "explanation": "'Hoewel' = although. After subordinate clause, main clause starts with verb: 'gaan we'."
       }
     ]

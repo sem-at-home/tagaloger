@@ -10,50 +10,59 @@
       {
         "word": "opisina",
         "note": "Borrowed from Spanish 'oficina', meaning office. Used for any workplace office environment in the Philippines.",
-        "relatedWords": ["trabaho", "kumpanya", "empleyado"]
+        "relatedWords": [
+          "trabaho",
+          "kumpanya",
+          "empleyado"
+        ]
       },
       {
         "word": "propesyon",
         "note": "Borrowed from Spanish 'profesión', meaning profession or career. Used when discussing someone's line of work.",
-        "relatedWords": ["trabaho", "hanapbuhay", "karera"]
+        "relatedWords": [
+          "trabaho",
+          "hanapbuhay",
+          "karera"
+        ]
       },
       {
         "word": "sweldo",
         "note": "Borrowed from Spanish 'sueldo', meaning salary or wages. Commonly used in everyday conversation about pay.",
-        "relatedWords": ["bayad", "kita", "sahod"]
+        "relatedWords": [
+          "bayad",
+          "kita",
+          "sahod"
+        ]
       },
       {
         "word": "pulong",
         "note": "Tagalog word for meeting or assembly. Used in both professional and community contexts when people gather to discuss matters.",
-        "relatedWords": ["kumperensya", "talakayan", "pagtitipon"]
+        "relatedWords": [
+          "kumperensya",
+          "talakayan",
+          "pagtitipon"
+        ]
       }
     ],
     "exercises": [
       {
         "id": "b1-001-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'opisina' mean?",
-        "options": ["Hospital", "School", "Office", "Store"],
         "correctAnswer": "Office",
         "explanation": "'Opisina' comes from the Spanish 'oficina' and means office. 'Ospital' is hospital, 'eskwela' is school, and 'tindahan' is store."
       },
       {
         "id": "b1-001-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'I am looking for a job' in Tagalog?",
-        "options": [
-          "Nagtatrabaho ako.",
-          "Naghahanap ako ng trabaho.",
-          "Mayroon akong trabaho.",
-          "Gusto ko ng trabaho."
-        ],
         "correctAnswer": "Naghahanap ako ng trabaho.",
         "explanation": "'Naghahanap' is the ongoing aspect of 'maghanap' (to look for/search). 'Naghahanap ako ng trabaho' means 'I am looking for a job.'"
       },
       {
         "id": "b1-001-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ang kanyang _____ ay doktor.' (His/her profession is doctor.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang kanyang _____ ay doktor.' (His/her profession is doctor.)",
         "correctAnswer": "propesyon",
         "explanation": "'Propesyon' means profession (from Spanish 'profesión'). Other professions: 'abogado' (lawyer), 'inhinyero' (engineer), 'nars' (nurse)."
       },
@@ -66,24 +75,22 @@
       },
       {
         "id": "b1-001-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'He has been working here for five years.'",
-        "options": ["na", "siya", "limang", "dito", "Nagtatrabaho", "taon"],
-        "correctAnswer": ["Nagtatrabaho", "na", "siya", "dito", "nang", "limang", "taon"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'He has been working here for five years.' — Answer: Nagtatrabaho na siya dito nang limang taon",
+        "correctAnswer": "Nagtatrabaho na siya dito nang limang taon",
         "explanation": "'Nagtatrabaho na siya dito nang limang taon' means 'He has been working here for five years.' 'Nang' here marks duration of time."
       },
       {
         "id": "b1-001-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'sweldo' mean?",
-        "options": ["Bonus", "Salary", "Loan", "Tax"],
         "correctAnswer": "Salary",
         "explanation": "'Sweldo' comes from Spanish 'sueldo' and means salary or wages. 'Bonus' is the same in Tagalog, 'utang' means loan, and 'buwis' means tax."
       },
       {
         "id": "b1-001-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'May _____ kami bukas sa opisina.' (We have a meeting tomorrow at the office.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'May _____ kami bukas sa opisina.' (We have a meeting tomorrow at the office.)",
         "correctAnswer": "pulong",
         "explanation": "'Pulong' means meeting. 'May pulong kami bukas' means 'We have a meeting tomorrow.' 'Bukas' means tomorrow."
       },
@@ -96,24 +103,22 @@
       },
       {
         "id": "b1-001-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'overtime' in Tagalog?",
-        "options": ["Dagdag-oras", "Sobrang trabaho", "Overtime", "Labis na oras"],
         "correctAnswer": "Overtime",
         "explanation": "'Overtime' is used directly in Tagalog as a loanword. You may also hear 'OT' as an abbreviation. 'Dagdag-oras' is a literal translation but less commonly used."
       },
       {
         "id": "b1-001-ex-10",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She applied for a promotion at work.'",
-        "options": ["sa", "nag-apply", "trabaho", "Siya", "ng", "promotion"],
-        "correctAnswer": ["Nag-apply", "siya", "ng", "promotion", "sa", "trabaho"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She applied for a promotion at work.' — Answer: Nag-apply siya ng promotion sa trabaho",
+        "correctAnswer": "Nag-apply siya ng promotion sa trabaho",
         "explanation": "'Nag-apply siya ng promotion sa trabaho' means 'She applied for a promotion at work.' 'Nag-apply' uses the English loanword with Tagalog completed aspect prefix."
       },
       {
         "id": "b1-001-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ang aking _____ ay nagsimula sa alas-otso ng umaga.' (My shift started at eight in the morning.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang aking _____ ay nagsimula sa alas-otso ng umaga.' (My shift started at eight in the morning.)",
         "correctAnswer": "shift",
         "explanation": "'Shift' is used as a loanword in Tagalog for a work shift. 'Nagsimula' means started (completed aspect). 'Alas-otso ng umaga' means eight in the morning."
       },
@@ -126,25 +131,23 @@
       },
       {
         "id": "b1-001-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'empleyado' mean?",
-        "options": ["Employer", "Employee", "Manager", "Customer"],
         "correctAnswer": "Employee",
         "explanation": "'Empleyado' comes from Spanish 'empleado' and means employee. 'Employer' is 'employer' or 'amo/boss'. 'Tagapamahala' means manager."
       },
       {
         "id": "b1-001-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ang kanyang _____ ay mabait at matulungin.' (His/her boss is kind and helpful.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang kanyang _____ ay mabait at matulungin.' (His/her boss is kind and helpful.)",
         "correctAnswer": "boss",
         "explanation": "'Boss' is used as a loanword in Tagalog. You can also say 'amo' (master/employer) or 'tagapamahala' (manager). 'Mabait' means kind, 'matulungin' means helpful."
       },
       {
         "id": "b1-001-ex-15",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The company gives bonuses every December.'",
-        "options": ["bawat", "nagbibigay", "Disyembre", "ng", "ang", "kumpanya", "bonus"],
-        "correctAnswer": ["Ang", "kumpanya", "ay", "nagbibigay", "ng", "bonus", "bawat", "Disyembre"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The company gives bonuses every December.' — Answer: Ang kumpanya ay nagbibigay ng bonus bawat Disyembre",
+        "correctAnswer": "Ang kumpanya ay nagbibigay ng bonus bawat Disyembre",
         "explanation": "'Ang kumpanya ay nagbibigay ng bonus bawat Disyembre' means 'The company gives bonuses every December.' 'Nagbibigay' is ongoing aspect of 'magbigay' (to give). 'Bawat' means every."
       },
       {
@@ -156,16 +159,15 @@
       },
       {
         "id": "b1-001-ex-17",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to retire' in Tagalog?",
-        "options": ["Mag-resign", "Mag-retire", "Mag-absent", "Mag-leave"],
+        "type": "translation",
+        "prompt": "What is the Tagalog word for 'to retire'?",
         "correctAnswer": "Mag-retire",
         "explanation": "'Mag-retire' uses the English loanword with Tagalog verb prefix 'mag-'. 'Mag-resign' means to resign, 'mag-absent' means to be absent, 'mag-leave' means to take leave."
       },
       {
         "id": "b1-001-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Pumirma siya ng _____ para sa bagong trabaho.' (She signed a contract for the new job.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Pumirma siya ng _____ para sa bagong trabaho.' (She signed a contract for the new job.)",
         "correctAnswer": "kontrata",
         "explanation": "'Kontrata' comes from Spanish 'contrato' and means contract. 'Pumirma' is completed aspect of 'pumirma' (to sign). 'Para sa' means for."
       },
@@ -178,10 +180,9 @@
       },
       {
         "id": "b1-001-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'He was promoted to manager last year.'",
-        "options": ["na-promote", "manager", "Siya", "noong", "bilang", "nakaraang", "taon"],
-        "correctAnswer": ["Siya", "ay", "na-promote", "bilang", "manager", "noong", "nakaraang", "taon"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'He was promoted to manager last year.' — Answer: Siya ay na-promote bilang manager noong nakaraang taon",
+        "correctAnswer": "Siya ay na-promote bilang manager noong nakaraang taon",
         "explanation": "'Siya ay na-promote bilang manager noong nakaraang taon' means 'He was promoted to manager last year.' 'Na-promote' uses English loanword with passive prefix 'na-'. 'Bilang' means as/in the role of."
       }
     ]

@@ -10,141 +10,99 @@
     "exercises": [
       {
         "id": "dutch-b1-076-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de zoekmachine' mean?",
-        "options": [
-          "the social media",
-          "the search engine",
-          "the website",
-          "the browser"
-        ],
         "correctAnswer": "the search engine",
         "explanation": "'De zoekmachine' means the search engine. 'Zoek' = search, 'machine' = machine. Google is the most used one."
       },
       {
         "id": "dutch-b1-076-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de luchtvervuiling' mean?",
-        "options": [
-          "water pollution",
-          "air pollution",
-          "noise pollution",
-          "light pollution"
-        ],
         "correctAnswer": "air pollution",
         "explanation": "'De luchtvervuiling' means air pollution. 'Lucht' = air, 'vervuiling' = pollution. A concern in Dutch cities."
       },
       {
         "id": "dutch-b1-076-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'zich zorgen maken' mean?",
-        "options": [
-          "to be happy",
-          "to worry",
-          "to be angry",
-          "to relax"
-        ],
         "correctAnswer": "to worry",
         "explanation": "'Zich zorgen maken' means to worry. 'Ik maak me zorgen over mijn examen' = I worry about my exam."
       },
       {
         "id": "dutch-b1-076-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'meeting' in a professional context?",
-        "options": [
-          "de vergadering",
-          "de afspraak",
-          "het gesprek",
-          "de bijeenkomst"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'meeting' in a professional context?",
         "correctAnswer": "de vergadering",
         "explanation": "'De vergadering' means a formal meeting. 'Een vergadering bijwonen' = to attend a meeting."
       },
       {
         "id": "dutch-b1-076-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het ziekteverzuim' mean?",
-        "options": [
-          "health insurance",
-          "sick leave/absenteeism",
-          "disability",
-          "retirement"
-        ],
         "correctAnswer": "sick leave/absenteeism",
         "explanation": "'Het ziekteverzuim' means sick leave or absenteeism. 'Ziekte' = illness, 'verzuim' = absence."
       },
       {
         "id": "dutch-b1-076-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'recipe'?",
-        "options": [
-          "het menu",
-          "het recept",
-          "de bestelling",
-          "het gerecht"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'recipe'?",
         "correctAnswer": "het recept",
         "explanation": "'Het recept' means recipe (cooking) or prescription (medical). 'Een recept volgen' = to follow a recipe."
       },
       {
         "id": "dutch-b1-076-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'veganistisch' mean?",
-        "options": [
-          "vegetarian",
-          "vegan",
-          "organic",
-          "gluten-free"
-        ],
         "correctAnswer": "vegan",
         "explanation": "'Veganistisch' means vegan. 'Vegetarisch' = vegetarian. 'Biologisch' = organic. Dietary vocabulary."
       },
       {
         "id": "dutch-b1-076-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Ik heb een _____ nodig voor mijn computer. (I need a charger for my computer.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik heb een _____ nodig voor mijn computer. (I need a charger for my computer.)",
         "correctAnswer": "oplader",
         "explanation": "'De oplader' = the charger. 'Nodig hebben' = to need. 'Opladen' = to charge."
       },
       {
         "id": "dutch-b1-076-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Wij hebben een nieuwe _____ in ons team. (We have a new colleague in our team.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Wij hebben een nieuwe _____ in ons team. (We have a new colleague in our team.)",
         "correctAnswer": "collega",
         "explanation": "'De collega' = the colleague. 'In ons team' = in our team. Used for both genders."
       },
       {
         "id": "dutch-b1-076-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "De _____ is heel druk in de ochtendspits. (The highway is very busy during rush hour.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ is heel druk in de ochtendspits. (The highway is very busy during rush hour.)",
         "correctAnswer": "snelweg",
         "explanation": "'De snelweg' = the highway. 'De ochtendspits' = the morning rush hour. Traffic jams are common."
       },
       {
         "id": "dutch-b1-076-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Ik wil graag een _____ openen bij deze bank. (I would like to open an account at this bank.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik wil graag een _____ openen bij deze bank. (I would like to open an account at this bank.)",
         "correctAnswer": "rekening",
         "explanation": "'Een rekening openen' = to open an account. 'Bij deze bank' = at this bank."
       },
       {
         "id": "dutch-b1-076-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Het _____ van de film was heel spannend. (The ending of the film was very exciting.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Het _____ van de film was heel spannend. (The ending of the film was very exciting.)",
         "correctAnswer": "einde",
         "explanation": "'Het einde' = the ending. 'Spannend' = exciting. 'Van de film' = of the film."
       },
       {
         "id": "dutch-b1-076-ex-13",
-        "type": "fill_in_blank",
-        "prompt": "De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
         "correctAnswer": "architectuur",
         "explanation": "'De architectuur' = the architecture. 'Heel modern' = very modern. The Netherlands has innovative architecture."
       },
       {
         "id": "dutch-b1-076-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "De _____ van het concert begint om acht uur. (The show starts at eight o'clock.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ van het concert begint om acht uur. (The show starts at eight o'clock.)",
         "correctAnswer": "voorstelling",
         "explanation": "'De voorstelling' = the performance/show. 'Beginnen om' = to start at. Used for concerts and theatre."
       },
@@ -192,108 +150,30 @@
       },
       {
         "id": "dutch-b1-076-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'He promised that he would be on time.'",
-        "options": [
-          "Hij",
-          "beloofde",
-          "dat",
-          "hij",
-          "op",
-          "tijd",
-          "zou",
-          "zijn"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "beloofde",
-          "dat",
-          "hij",
-          "op",
-          "tijd",
-          "zou",
-          "zijn"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'He promised that he would be on time.' — Answer: Hij beloofde dat hij op tijd zou zijn",
+        "correctAnswer": "Hij beloofde dat hij op tijd zou zijn",
         "explanation": "'Beloven dat' = to promise that. 'Op tijd zijn' = to be on time. 'Zou zijn' = would be."
       },
       {
         "id": "dutch-b1-076-ex-22",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We have to separate our waste for recycling.'",
-        "options": [
-          "Wij",
-          "moeten",
-          "ons",
-          "afval",
-          "scheiden",
-          "voor",
-          "recycling"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "moeten",
-          "ons",
-          "afval",
-          "scheiden",
-          "voor",
-          "recycling"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We have to separate our waste for recycling.' — Answer: Wij moeten ons afval scheiden voor recycling",
+        "correctAnswer": "Wij moeten ons afval scheiden voor recycling",
         "explanation": "'Afval scheiden' = to separate waste. 'Voor recycling' = for recycling."
       },
       {
         "id": "dutch-b1-076-ex-23",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I go to the gym three times a week.'",
-        "options": [
-          "Ik",
-          "ga",
-          "drie",
-          "keer",
-          "per",
-          "week",
-          "naar",
-          "de",
-          "sportschool"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ga",
-          "drie",
-          "keer",
-          "per",
-          "week",
-          "naar",
-          "de",
-          "sportschool"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I go to the gym three times a week.' — Answer: Ik ga drie keer per week naar de sportschool",
+        "correctAnswer": "Ik ga drie keer per week naar de sportschool",
         "explanation": "'De sportschool' = the gym. 'Drie keer per week' = three times a week."
       },
       {
         "id": "dutch-b1-076-ex-24",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I need to call the plumber because the tap is leaking.'",
-        "options": [
-          "Ik",
-          "moet",
-          "de",
-          "loodgieter",
-          "bellen",
-          "omdat",
-          "de",
-          "kraan",
-          "lekt"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "moet",
-          "de",
-          "loodgieter",
-          "bellen",
-          "omdat",
-          "de",
-          "kraan",
-          "lekt"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I need to call the plumber because the tap is leaking.' — Answer: Ik moet de loodgieter bellen omdat de kraan lekt",
+        "correctAnswer": "Ik moet de loodgieter bellen omdat de kraan lekt",
         "explanation": "'De loodgieter' = the plumber. 'De kraan' = the tap. 'Lekken' = to leak."
       }
     ]

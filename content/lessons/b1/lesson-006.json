@@ -9,24 +9,22 @@
     "exercises": [
       {
         "id": "b1-006-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which ligature connects 'malaki' (big) to 'bahay' (house) in 'a big house'?",
-        "options": ["na", "-ng", "Either na or -ng", "No ligature needed"],
+        "type": "translation",
+        "prompt": "What ligature connects 'malaki' (big) to 'bahay' (house) in 'a big house'?",
         "correctAnswer": "-ng",
         "explanation": "'Malaki' ends in a vowel 'i', so the ligature '-ng' is attached: 'malaking bahay' (big house). If the word ends in a consonant, use 'na': 'mabait na bata' (good child)."
       },
       {
         "id": "b1-006-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which is correct: 'mabait ___ bata' (good child)?",
-        "options": ["mabait-ng bata", "mabaitng bata", "mabait na bata", "mabait ng bata"],
+        "type": "translation",
+        "prompt": "What is correct: 'mabait ___ bata' (good child)?",
         "correctAnswer": "mabait na bata",
         "explanation": "'Mabait' ends in the consonant 't', so the ligature 'na' is used (as a separate word): 'mabait na bata'. The rule: consonant ending → 'na'; vowel or 'n' ending → '-ng'."
       },
       {
         "id": "b1-006-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the ligature: 'Bumili siya ng pula_____ damit.' (She bought a red dress.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the ligature: 'Bumili siya ng pula_____ damit.' (She bought a red dress.)",
         "correctAnswer": "ng",
         "explanation": "'Pula' ends in the vowel 'a', so the ligature '-ng' is attached: 'pulang damit' (red dress). The full sentence: 'Bumili siya ng pulang damit.'"
       },
@@ -39,37 +37,29 @@
       },
       {
         "id": "b1-006-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She is a kind and intelligent woman.'",
-        "options": ["na", "at", "matalino", "babae", "Siya", "mabait", "ay", "na"],
-        "correctAnswer": ["Siya", "ay", "isang", "mabait", "at", "matalinong", "babae"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She is a kind and intelligent woman.' — Answer: Siya ay isang mabait at matalinong babae",
+        "correctAnswer": "Siya ay isang mabait at matalinong babae",
         "explanation": "'Siya ay isang mabait at matalinong babae' — 'mabait' (ends in t) uses 'na' but here 'at' (and) connects them; 'matalino' (ends in o) uses '-ng': 'matalinong babae'."
       },
       {
         "id": "b1-006-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which phrase correctly uses the ligature?",
-        "options": [
-          "magandang babae",
-          "maganda na babae",
-          "maganda babae",
-          "magandang-babae"
-        ],
+        "type": "translation",
+        "prompt": "What phrase correctly uses the ligature?",
         "correctAnswer": "magandang babae",
         "explanation": "'Maganda' ends in the vowel 'a', so '-ng' is attached: 'magandang babae' (beautiful woman). This is the correct form."
       },
       {
         "id": "b1-006-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the ligature: 'Mayroon siyang bago_____ kotse.' (She has a new car.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the ligature: 'Mayroon siyang bago_____ kotse.' (She has a new car.)",
         "correctAnswer": "ng",
         "explanation": "'Bago' ends in the vowel 'o', so '-ng' is attached: 'bagong kotse' (new car). Full sentence: 'Mayroon siyang bagong kotse.'"
       },
       {
         "id": "b1-006-ex-08",
-        "type": "multiple_choice",
-        "prompt": "Which ligature is used after a word ending in 'n'?",
-        "options": ["na", "-ng", "Either na or -ng", "No ligature"],
+        "type": "translation",
+        "prompt": "What ligature is used after a word ending in 'n'?",
         "correctAnswer": "-ng",
         "explanation": "Words ending in 'n' use the '-ng' ligature (attached as a suffix). Example: 'mabilis' ends in 's' → 'mabilis na'; 'malaman' ends in 'n' → 'malamang'. The 'n' + 'ng' = 'ng' sound."
       },
@@ -82,29 +72,22 @@
       },
       {
         "id": "b1-006-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the ligature: 'Kumain siya ng masustansya_____ pagkain.' (She ate nutritious food.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the ligature: 'Kumain siya ng masustansya_____ pagkain.' (She ate nutritious food.)",
         "correctAnswer": "ng",
         "explanation": "'Masustansya' ends in the vowel 'a', so '-ng' is attached: 'masustansyang pagkain' (nutritious food). 'Masustansya' means nutritious (from Spanish 'sustancia')."
       },
       {
         "id": "b1-006-ex-11",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'He is a hardworking and honest person.'",
-        "options": ["tao", "masipag", "Siya", "tapat", "at", "ay", "na"],
-        "correctAnswer": ["Siya", "ay", "isang", "masipag", "at", "tapat", "na", "tao"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'He is a hardworking and honest person.' — Answer: Siya ay isang masipag at tapat na tao",
+        "correctAnswer": "Siya ay isang masipag at tapat na tao",
         "explanation": "'Siya ay isang masipag at tapat na tao' — 'masipag' (ends in g) uses '-ng' but 'at' connects; 'tapat' (ends in t, consonant) uses 'na': 'tapat na tao' (honest person)."
       },
       {
         "id": "b1-006-ex-12",
-        "type": "multiple_choice",
-        "prompt": "Which phrase is INCORRECT?",
-        "options": [
-          "malinis na silid",
-          "maliwanag na kwarto",
-          "tahimikng lugar",
-          "magandang tanawin"
-        ],
+        "type": "translation",
+        "prompt": "What phrase is INCORRECT?",
         "correctAnswer": "tahimikng lugar",
         "explanation": "'Tahimik' ends in 'k' (consonant), so the correct ligature is 'na' (separate word): 'tahimik na lugar' (quiet place). 'Tahimikng' is incorrect — '-ng' is only for vowel or 'n' endings."
       },
@@ -117,24 +100,22 @@
       },
       {
         "id": "b1-006-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the ligature: 'Gusto niya ng malamig_____ tubig.' (She wants cold water.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the ligature: 'Gusto niya ng malamig_____ tubig.' (She wants cold water.)",
         "correctAnswer": "ng",
         "explanation": "'Malamig' ends in 'g' — wait, 'g' is a consonant, so 'na' should be used: 'malamig na tubig'. But the blank asks for the ligature form. The correct answer is 'na' (separate word). Here the blank represents the ligature particle."
       },
       {
         "id": "b1-006-ex-15",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She bought a beautiful and expensive dress.'",
-        "options": ["maganda", "Bumili", "damit", "siya", "mahal", "at", "ng", "na"],
-        "correctAnswer": ["Bumili", "siya", "ng", "maganda", "at", "mahal", "na", "damit"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She bought a beautiful and expensive dress.' — Answer: Bumili siya ng maganda at mahal na damit",
+        "correctAnswer": "Bumili siya ng maganda at mahal na damit",
         "explanation": "'Bumili siya ng maganda at mahal na damit' — 'maganda' (ends in a) would use '-ng' but 'at' connects; 'mahal' (ends in l, consonant) uses 'na': 'mahal na damit' (expensive dress)."
       },
       {
         "id": "b1-006-ex-16",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct ligature form for 'mabilis' (fast) + 'kotse' (car)?",
-        "options": ["mabilis na kotse", "mabilisng kotse", "mabilis-ng kotse", "mabilisang kotse"],
         "correctAnswer": "mabilis na kotse",
         "explanation": "'Mabilis' ends in 's' (consonant), so the ligature 'na' is used as a separate word: 'mabilis na kotse' (fast car). Never attach '-ng' to a word ending in a consonant (except 'n')."
       },
@@ -147,17 +128,16 @@
       },
       {
         "id": "b1-006-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the ligature: 'Siya ay isang matalino_____ estudyante.' (She is an intelligent student.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the ligature: 'Siya ay isang matalino_____ estudyante.' (She is an intelligent student.)",
         "correctAnswer": "ng",
         "explanation": "'Matalino' ends in the vowel 'o', so '-ng' is attached: 'matalinong estudyante' (intelligent student). Full sentence: 'Siya ay isang matalinong estudyante.'"
       },
       {
         "id": "b1-006-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'He wants a quiet and clean room.'",
-        "options": ["malinis", "Gusto", "kwarto", "tahimik", "niya", "at", "ng", "na"],
-        "correctAnswer": ["Gusto", "niya", "ng", "tahimik", "at", "malinis", "na", "kwarto"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'He wants a quiet and clean room.' — Answer: Gusto niya ng tahimik at malinis na kwarto",
+        "correctAnswer": "Gusto niya ng tahimik at malinis na kwarto",
         "explanation": "'Gusto niya ng tahimik at malinis na kwarto' — 'tahimik' (ends in k, consonant) and 'malinis' (ends in s, consonant) both use 'na'. Here 'at' connects them and 'na' follows 'malinis': 'malinis na kwarto'."
       },
       {

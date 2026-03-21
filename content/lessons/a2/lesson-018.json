@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-018-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'magkano' mean in English?",
         "explanation": "'magkano' means how much. question word for price.",
-        "options": [
-          "to try on",
-          "expensive",
-          "how much",
-          "size"
-        ],
         "correctAnswer": "how much"
       },
       {
         "id": "a2-018-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'size': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'size': 'Ang _____ ay importante.'",
         "explanation": "'sukat' means size in Tagalog. anong sukat mo means what is your size.",
         "correctAnswer": "sukat"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-018-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'expensive'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'expensive'.' — Answer: mahal ay ito",
         "explanation": "The correct arrangement means 'expensive' in Tagalog. masyadong mahal means too expensive.",
-        "options": [
-          "mahal",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "mahal",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "mahal ay ito"
       },
       {
         "id": "a2-018-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mura' mean in English?",
         "explanation": "'mura' means cheap. opposite of mahal. Affordable.",
-        "options": [
-          "cheap",
-          "dress",
-          "pants",
-          "store"
-        ],
         "correctAnswer": "cheap"
       },
       {
         "id": "a2-018-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'store': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'store': 'Ang _____ ay importante.'",
         "explanation": "'tindahan' means store in Tagalog. tindahan ng damit means clothing store.",
         "correctAnswer": "tindahan"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-018-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'pants'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'pants'.' — Answer: pantalon ay ito",
         "explanation": "The correct arrangement means 'pants' in Tagalog. from Spanish pantalon.",
-        "options": [
-          "pantalon",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "pantalon",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "pantalon ay ito"
       },
       {
         "id": "a2-018-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'sapatos' mean in English?",
         "explanation": "'sapatos' means shoes. from Spanish zapatos.",
-        "options": [
-          "shoes",
-          "to bargain",
-          "sale/discount",
-          "slippers"
-        ],
         "correctAnswer": "shoes"
       },
       {
         "id": "a2-018-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'slippers': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'slippers': 'Ang _____ ay importante.'",
         "explanation": "'tsinelas' means slippers in Tagalog. most common footwear in Philippines.",
         "correctAnswer": "tsinelas"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-018-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'to bargain'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'to bargain'.' — Answer: tumawad ay ito",
         "explanation": "The correct arrangement means 'to bargain' in Tagalog. common in markets not in malls.",
-        "options": [
-          "ito",
-          "ay",
-          "tumawad"
-        ],
-        "correctAnswer": [
-          "tumawad",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "tumawad ay ito"
       },
       {
         "id": "a2-018-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'presyo' mean in English?",
         "explanation": "'presyo' means price. from Spanish precio.",
-        "options": [
-          "change (money)",
-          "color",
-          "price",
-          "payment"
-        ],
         "correctAnswer": "price"
       },
       {
         "id": "a2-018-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'payment': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'payment': 'Ang _____ ay importante.'",
         "explanation": "'bayad' means payment in Tagalog. magbayad means to pay.",
         "correctAnswer": "bayad"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-018-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'color'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'color'.' — Answer: kulay ay ito",
         "explanation": "The correct arrangement means 'color' in Tagalog. anong kulay means what color.",
-        "options": [
-          "kulay",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "kulay",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "kulay ay ito"
       },
       {
         "id": "a2-018-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pula' mean in English?",
         "explanation": "'pula' means red. kulay pula means red color.",
-        "options": [
-          "red",
-          "white",
-          "black",
-          "blue"
-        ],
         "correctAnswer": "red"
       },
       {
         "id": "a2-018-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'blue': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'blue': 'Ang _____ ay importante.'",
         "explanation": "'asul' means blue in Tagalog. from Spanish azul.",
         "correctAnswer": "asul"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-018-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'black'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'black'.' — Answer: itim ay ito",
         "explanation": "The correct arrangement means 'black' in Tagalog. kulay itim means black color.",
-        "options": [
-          "itim",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "itim",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "itim ay ito"
       }
     ]
   }

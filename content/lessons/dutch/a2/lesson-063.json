@@ -36,127 +36,85 @@
     "exercises": [
       {
         "id": "dutch-a2-063-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pan' mean in English?",
-        "options": [
-          "pan",
-          "plate",
-          "knife",
-          "fork"
-        ],
         "correctAnswer": "pan",
         "explanation": "'pan' means pan in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-063-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bord' mean in English?",
-        "options": [
-          "knife",
-          "fork",
-          "pan",
-          "plate"
-        ],
         "correctAnswer": "plate",
         "explanation": "'bord' means plate in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-063-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mes' mean in English?",
-        "options": [
-          "knife",
-          "pan",
-          "fork",
-          "plate"
-        ],
         "correctAnswer": "knife",
         "explanation": "'mes' means knife in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-063-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'vork' mean in English?",
-        "options": [
-          "pan",
-          "knife",
-          "fork",
-          "plate"
-        ],
         "correctAnswer": "fork",
         "explanation": "'vork' means fork in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-063-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'lepel' mean in English?",
-        "options": [
-          "pan",
-          "knife",
-          "spoon",
-          "plate"
-        ],
         "correctAnswer": "spoon",
         "explanation": "'lepel' means spoon in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-063-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'glas' mean in English?",
-        "options": [
-          "pan",
-          "plate",
-          "glass",
-          "knife"
-        ],
         "correctAnswer": "glass",
         "explanation": "'glas' means glass in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-063-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kopje' mean in English?",
-        "options": [
-          "plate",
-          "cup",
-          "pan",
-          "knife"
-        ],
         "correctAnswer": "cup",
         "explanation": "'kopje' means cup in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-063-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'fork': 'Ik zie de/het _____ daar.' (I see the fork there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'fork': 'Ik zie de/het _____ daar.' (I see the fork there.)",
         "correctAnswer": "vork",
         "explanation": "'vork' is the Dutch word for fork. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-063-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'spoon': 'Ik zie de/het _____ daar.' (I see the spoon there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'spoon': 'Ik zie de/het _____ daar.' (I see the spoon there.)",
         "correctAnswer": "lepel",
         "explanation": "'lepel' is the Dutch word for spoon. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-063-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'glass': 'Ik zie de/het _____ daar.' (I see the glass there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'glass': 'Ik zie de/het _____ daar.' (I see the glass there.)",
         "correctAnswer": "glas",
         "explanation": "'glas' is the Dutch word for glass. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-063-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'cup': 'Ik zie de/het _____ daar.' (I see the cup there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'cup': 'Ik zie de/het _____ daar.' (I see the cup there.)",
         "correctAnswer": "kopje",
         "explanation": "'kopje' is the Dutch word for cup. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-063-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'bowl': 'Ik zie de/het _____ daar.' (I see the bowl there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'bowl': 'Ik zie de/het _____ daar.' (I see the bowl there.)",
         "correctAnswer": "kom",
         "explanation": "'kom' is the Dutch word for bowl. It is an important vocabulary word at the A2 level."
       },
@@ -197,60 +155,23 @@
       },
       {
         "id": "dutch-a2-063-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'He works at the office'",
-        "options": [
-          "kantoor",
-          "werkt",
-          "Hij",
-          "op"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "werkt",
-          "op",
-          "kantoor"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'He works at the office' — Answer: Hij werkt op kantoor",
+        "correctAnswer": "Hij werkt op kantoor",
         "explanation": "'Hij werkt op kantoor' means 'He works at the office'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-063-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The children play outside'",
-        "options": [
-          "spelen",
-          "buiten",
-          "De",
-          "kinderen"
-        ],
-        "correctAnswer": [
-          "De",
-          "kinderen",
-          "spelen",
-          "buiten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The children play outside' — Answer: De kinderen spelen buiten",
+        "correctAnswer": "De kinderen spelen buiten",
         "explanation": "'De kinderen spelen buiten' means 'The children play outside'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-063-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I drink coffee in the morning'",
-        "options": [
-          "koffie",
-          "ochtend",
-          "Ik",
-          "drink",
-          "de",
-          "in"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "drink",
-          "koffie",
-          "in",
-          "de",
-          "ochtend"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I drink coffee in the morning' — Answer: Ik drink koffie in de ochtend",
+        "correctAnswer": "Ik drink koffie in de ochtend",
         "explanation": "'Ik drink koffie in de ochtend' means 'I drink coffee in the morning'. Pay attention to Dutch word order in this sentence."
       }
     ]

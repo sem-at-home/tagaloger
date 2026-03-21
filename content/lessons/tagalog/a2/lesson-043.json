@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-043-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'guro' mean in English?",
         "explanation": "'guro' means teacher. native Tagalog word.",
-        "options": [
-          "nurse",
-          "engineer",
-          "teacher",
-          "doctor"
-        ],
         "correctAnswer": "teacher"
       },
       {
         "id": "a2-043-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'doctor': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'doctor': 'Ang _____ ay importante.'",
         "explanation": "'doktor' means doctor in Tagalog. from Spanish doctor.",
         "correctAnswer": "doktor"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-043-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'engineer'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'engineer'.' — Answer: inhinyero ay ito",
         "explanation": "The correct arrangement means 'engineer' in Tagalog. from Spanish ingeniero.",
-        "options": [
-          "inhinyero",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "inhinyero",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "inhinyero ay ito"
       },
       {
         "id": "a2-043-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'abogado' mean in English?",
         "explanation": "'abogado' means lawyer. from Spanish abogado.",
-        "options": [
-          "lawyer",
-          "driver",
-          "farmer",
-          "police officer"
-        ],
         "correctAnswer": "lawyer"
       },
       {
         "id": "a2-043-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'police officer': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'police officer': 'Ang _____ ay importante.'",
         "explanation": "'pulis' means police officer in Tagalog. from Spanish policia.",
         "correctAnswer": "pulis"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-043-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'farmer'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'farmer'.' — Answer: magsasaka ay ito",
         "explanation": "The correct arrangement means 'farmer' in Tagalog. from saka (farm).",
-        "options": [
-          "magsasaka",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "magsasaka",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "magsasaka ay ito"
       },
       {
         "id": "a2-043-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'negosyante' mean in English?",
         "explanation": "'negosyante' means businessman. from Spanish negociante.",
-        "options": [
-          "businessman",
-          "pilot",
-          "dentist",
-          "chef"
-        ],
         "correctAnswer": "businessman"
       },
       {
         "id": "a2-043-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'chef': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'chef': 'Ang _____ ay importante.'",
         "explanation": "'chef' means chef in Tagalog. kusinero is Spanish-derived.",
         "correctAnswer": "chef"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-043-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'pilot'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'pilot'.' — Answer: piloto ay ito",
         "explanation": "The correct arrangement means 'pilot' in Tagalog. from Spanish piloto.",
-        "options": [
-          "ito",
-          "ay",
-          "piloto"
-        ],
-        "correctAnswer": [
-          "piloto",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "piloto ay ito"
       },
       {
         "id": "a2-043-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'empleyado' mean in English?",
         "explanation": "'empleyado' means employee. from Spanish empleado.",
-        "options": [
-          "architect",
-          "firefighter",
-          "employee",
-          "mechanic"
-        ],
         "correctAnswer": "employee"
       },
       {
         "id": "a2-043-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'mechanic': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'mechanic': 'Ang _____ ay importante.'",
         "explanation": "'mekaniko' means mechanic in Tagalog. from Spanish mecanico.",
         "correctAnswer": "mekaniko"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-043-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'firefighter'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'firefighter'.' — Answer: bombero ay ito",
         "explanation": "The correct arrangement means 'firefighter' in Tagalog. from Spanish bombero.",
-        "options": [
-          "bombero",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "bombero",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "bombero ay ito"
       },
       {
         "id": "a2-043-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'karpintero' mean in English?",
         "explanation": "'karpintero' means carpenter. from Spanish carpintero.",
-        "options": [
-          "carpenter",
-          "retired",
-          "job/work",
-          "secretary"
-        ],
         "correctAnswer": "carpenter"
       },
       {
         "id": "a2-043-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'secretary': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'secretary': 'Ang _____ ay importante.'",
         "explanation": "'sekretarya' means secretary in Tagalog. from Spanish secretaria.",
         "correctAnswer": "sekretarya"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-043-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'job/work'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'job/work'.' — Answer: trabaho ay ito",
         "explanation": "The correct arrangement means 'job/work' in Tagalog. from Spanish trabajo.",
-        "options": [
-          "trabaho",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "trabaho",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "trabaho ay ito"
       }
     ],
     "vocabularyNotes": [

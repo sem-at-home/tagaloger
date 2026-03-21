@@ -56,101 +56,71 @@
     "exercises": [
       {
         "id": "b2-079-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kasaysayan' mean in formal Tagalog?",
-        "options": [
-          "Hero",
-          "Heritage",
-          "History",
-          "Revolution"
-        ],
         "correctAnswer": "History",
         "explanation": "'kasaysayan' — History or the study of past events and their significance in shaping the present and future of nations"
       },
       {
         "id": "b2-079-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pamana' mean in formal Tagalog?",
-        "options": [
-          "History",
-          "Hero",
-          "Heritage",
-          "Revolution"
-        ],
         "correctAnswer": "Heritage",
         "explanation": "'pamana' — Heritage or the traditions, achievements, and cultural values passed down from previous generations"
       },
       {
         "id": "b2-079-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bayani' mean in formal Tagalog?",
-        "options": [
-          "History",
-          "Heritage",
-          "Revolution",
-          "Hero"
-        ],
         "correctAnswer": "Hero",
         "explanation": "'bayani' — Hero or a person admired for their courage, outstanding achievements, and noble qualities in service to the nation"
       },
       {
         "id": "b2-079-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'rebolusyon' mean in formal Tagalog?",
-        "options": [
-          "Hero",
-          "History",
-          "Heritage",
-          "Revolution"
-        ],
         "correctAnswer": "Revolution",
         "explanation": "'rebolusyon' — Revolution or a fundamental change in political power or organizational structures through collective action"
       },
       {
         "id": "b2-079-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kolonyalismo' mean in formal Tagalog?",
-        "options": [
-          "Colonialism",
-          "Hero",
-          "History",
-          "Heritage"
-        ],
         "correctAnswer": "Colonialism",
         "explanation": "'kolonyalismo' — Colonialism or the practice of acquiring political control over another country and exploiting its resources"
       },
       {
         "id": "b2-079-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng Pilipinas ay puno ng pakikibaka para sa kalayaan.' (Philippine history is full of struggles for freedom.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng Pilipinas ay puno ng pakikibaka para sa kalayaan.' (Philippine history is full of struggles for freedom.)",
         "correctAnswer": "kasaysayan",
         "explanation": "'kasaysayan' — History or the study of past events and their significance in shaping the presen. The complete sentence is: 'Ang kasaysayan ng Pilipinas ay puno ng pakikibaka para sa kalayaan.'"
       },
       {
         "id": "b2-079-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng ating mga ninuno ay dapat nating pangalagaan.' (The heritage of our ancestors must be preserved.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng ating mga ninuno ay dapat nating pangalagaan.' (The heritage of our ancestors must be preserved.)",
         "correctAnswer": "pamana",
         "explanation": "'pamana' — Heritage or the traditions, achievements, and cultural values passed down from p. The complete sentence is: 'Ang pamana ng ating mga ninuno ay dapat nating pangalagaan.'"
       },
       {
         "id": "b2-079-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Si Jose Rizal ay itinuturing na pambansang _____ ng Pilipinas.' (Jose Rizal is considered the national hero of the Philippines.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Si Jose Rizal ay itinuturing na pambansang _____ ng Pilipinas.' (Jose Rizal is considered the national hero of the Philippines.)",
         "correctAnswer": "bayani",
         "explanation": "'bayani' — Hero or a person admired for their courage, outstanding achievements, and noble . The complete sentence is: 'Si Jose Rizal ay itinuturing na pambansang bayani ng Pilipinas.'"
       },
       {
         "id": "b2-079-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng 1896 ay nagbigay-daan sa kasarinlan ng bansa.' (The revolution of 1896 paved the way for the nation's independence.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng 1896 ay nagbigay-daan sa kasarinlan ng bansa.' (The revolution of 1896 paved the way for the nation's independence.)",
         "correctAnswer": "rebolusyon",
         "explanation": "'rebolusyon' — Revolution or a fundamental change in political power or organizational structur. The complete sentence is: 'Ang rebolusyon ng 1896 ay nagbigay-daan sa kasarinlan ng bansa.'"
       },
       {
         "id": "b2-079-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay nagdulot ng malalim na epekto sa kultura ng Pilipinas.' (Colonialism caused deep effects on Philippine culture.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay nagdulot ng malalim na epekto sa kultura ng Pilipinas.' (Colonialism caused deep effects on Philippine culture.)",
         "correctAnswer": "kolonyalismo",
         "explanation": "'kolonyalismo' — Colonialism or the practice of acquiring political control over another country . The complete sentence is: 'Ang kolonyalismo ay nagdulot ng malalim na epekto sa kultura ng Pilipinas.'"
       },
@@ -191,183 +161,50 @@
       },
       {
         "id": "b2-079-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Philippine history is full of struggles for freedom.'",
-        "options": [
-          "kalayaan",
-          "ay",
-          "Pilipinas",
-          "Ang",
-          "puno",
-          "sa",
-          "pakikibaka",
-          "kasaysayan",
-          "ng",
-          "para",
-          "ng"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "kasaysayan",
-          "ng",
-          "Pilipinas",
-          "ay",
-          "puno",
-          "ng",
-          "pakikibaka",
-          "para",
-          "sa",
-          "kalayaan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Philippine history is full of struggles for freedom.' — Answer: Ang kasaysayan ng Pilipinas ay puno ng pakikibaka para sa kalayaan",
+        "correctAnswer": "Ang kasaysayan ng Pilipinas ay puno ng pakikibaka para sa kalayaan",
         "explanation": "The correct sentence is: 'Ang kasaysayan ng Pilipinas ay puno ng pakikibaka para sa kalayaan.' — Philippine history is full of struggles for freedom.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-079-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The heritage of our ancestors must be preserved.'",
-        "options": [
-          "ng",
-          "Ang",
-          "nating",
-          "mga",
-          "ay",
-          "pangalagaan",
-          "dapat",
-          "pamana",
-          "ating",
-          "ninuno"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "pamana",
-          "ng",
-          "ating",
-          "mga",
-          "ninuno",
-          "ay",
-          "dapat",
-          "nating",
-          "pangalagaan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The heritage of our ancestors must be preserved.' — Answer: Ang pamana ng ating mga ninuno ay dapat nating pangalagaan",
+        "correctAnswer": "Ang pamana ng ating mga ninuno ay dapat nating pangalagaan",
         "explanation": "The correct sentence is: 'Ang pamana ng ating mga ninuno ay dapat nating pangalagaan.' — The heritage of our ancestors must be preserved.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-079-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Jose Rizal is considered the national hero of the Philippines.'",
-        "options": [
-          "Si",
-          "na",
-          "itinuturing",
-          "Jose",
-          "Rizal",
-          "Pilipinas",
-          "pambansang",
-          "ay",
-          "bayani",
-          "ng"
-        ],
-        "correctAnswer": [
-          "Si",
-          "Jose",
-          "Rizal",
-          "ay",
-          "itinuturing",
-          "na",
-          "pambansang",
-          "bayani",
-          "ng",
-          "Pilipinas"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Jose Rizal is considered the national hero of the Philippines.' — Answer: Si Jose Rizal ay itinuturing na pambansang bayani ng Pilipinas",
+        "correctAnswer": "Si Jose Rizal ay itinuturing na pambansang bayani ng Pilipinas",
         "explanation": "The correct sentence is: 'Si Jose Rizal ay itinuturing na pambansang bayani ng Pilipinas.' — Jose Rizal is considered the national hero of the Philippines.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-079-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The revolution of 1896 paved the way for the nation's independence.'",
-        "options": [
-          "rebolusyon",
-          "1896",
-          "bansa",
-          "ay",
-          "ng",
-          "Ang",
-          "ng",
-          "sa",
-          "kasarinlan",
-          "nagbigay-daan"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "rebolusyon",
-          "ng",
-          "1896",
-          "ay",
-          "nagbigay-daan",
-          "sa",
-          "kasarinlan",
-          "ng",
-          "bansa"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The revolution of 1896 paved the way for the nation's independence.' — Answer: Ang rebolusyon ng 1896 ay nagbigay-daan sa kasarinlan ng bansa",
+        "correctAnswer": "Ang rebolusyon ng 1896 ay nagbigay-daan sa kasarinlan ng bansa",
         "explanation": "The correct sentence is: 'Ang rebolusyon ng 1896 ay nagbigay-daan sa kasarinlan ng bansa.' — The revolution of 1896 paved the way for the nation's independence.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-079-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Colonialism caused deep effects on Philippine culture.'",
-        "options": [
-          "ng",
-          "epekto",
-          "ay",
-          "nagdulot",
-          "kolonyalismo",
-          "Pilipinas",
-          "na",
-          "kultura",
-          "malalim",
-          "Ang",
-          "ng",
-          "sa"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "kolonyalismo",
-          "ay",
-          "nagdulot",
-          "ng",
-          "malalim",
-          "na",
-          "epekto",
-          "sa",
-          "kultura",
-          "ng",
-          "Pilipinas"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Colonialism caused deep effects on Philippine culture.' — Answer: Ang kolonyalismo ay nagdulot ng malalim na epekto sa kultura ng Pilipinas",
+        "correctAnswer": "Ang kolonyalismo ay nagdulot ng malalim na epekto sa kultura ng Pilipinas",
         "explanation": "The correct sentence is: 'Ang kolonyalismo ay nagdulot ng malalim na epekto sa kultura ng Pilipinas.' — Colonialism caused deep effects on Philippine culture.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-079-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'bayani'?",
-        "options": [
-          "pamana",
-          "rebolusyon",
-          "kasaysayan",
-          "magiting"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'bayani'?",
         "correctAnswer": "magiting",
         "explanation": "'magiting' is related to 'bayani'. Hero or a person admired for their courage, outstanding achi. Related words include: magiting, mandirigma, lider."
       },
       {
         "id": "b2-079-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'rebolusyon'?",
-        "options": [
-          "kasaysayan",
-          "pamana",
-          "himagsikan",
-          "bayani"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'rebolusyon'?",
         "correctAnswer": "himagsikan",
         "explanation": "'himagsikan' is related to 'rebolusyon'. Revolution or a fundamental change in political power or org. Related words include: himagsikan, pag-aalsa, pagbabago."
       }

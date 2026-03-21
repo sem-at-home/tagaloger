@@ -10,121 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-066-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to sleep' in Dutch?",
-        "options": [
-          "eten",
-          "werken",
-          "slapen",
-          "lopen"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'to sleep'?",
         "correctAnswer": "slapen",
         "explanation": "'Slapen' means to sleep. Ik slaap, jij slaapt, hij slaapt."
       },
       {
         "id": "dutch-a2-066-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'nieuw' mean?",
-        "options": [
-          "Old",
-          "New",
-          "Big",
-          "Small"
-        ],
         "correctAnswer": "New",
         "explanation": "'Nieuw' means new. The opposite is oud (old)."
       },
       {
         "id": "dutch-a2-066-ex-03",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'street' in Dutch?",
-        "options": [
-          "straat",
-          "plein",
-          "brug",
-          "gracht"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'street'?",
         "correctAnswer": "straat",
         "explanation": "'Straat' means street. De straat uses the common article de."
       },
       {
         "id": "dutch-a2-066-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'ziekenhuis' in English?",
-        "options": [
-          "School",
-          "Hospital",
-          "Library",
-          "Museum"
-        ],
         "correctAnswer": "Hospital",
         "explanation": "'Ziekenhuis' means hospital. It is a compound word: ziek (sick) + huis (house)."
       },
       {
         "id": "dutch-a2-066-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'huis' mean?",
-        "options": [
-          "House",
-          "Car",
-          "Tree",
-          "Dog"
-        ],
         "correctAnswer": "House",
         "explanation": "'Huis' means house in Dutch. Het huis uses the neuter article het."
       },
       {
         "id": "dutch-a2-066-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to eat' in Dutch?",
-        "options": [
-          "drinken",
-          "eten",
-          "slapen",
-          "lopen"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'to eat'?",
         "correctAnswer": "eten",
         "explanation": "'Eten' means to eat. It is a regular verb: ik eet, jij eet, hij eet."
       },
       {
         "id": "dutch-a2-066-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Wij hebben een grote _____' (garden)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij hebben een grote _____' (garden)",
         "correctAnswer": "tuin",
         "explanation": "The answer is 'tuin' (garden). 'Wij hebben een grote tuin' means 'We have a big garden'."
       },
       {
         "id": "dutch-a2-066-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Zij koopt nieuwe _____' (shoes)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij koopt nieuwe _____' (shoes)",
         "correctAnswer": "schoenen",
         "explanation": "The answer is 'schoenen' (shoes). 'Zij koopt nieuwe schoenen' means 'She buys new shoes'."
       },
       {
         "id": "dutch-a2-066-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Het _____ is open vandaag' (museum)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Het _____ is open vandaag' (museum)",
         "correctAnswer": "museum",
         "explanation": "The answer is 'museum' (museum). 'Het museum is open vandaag' means 'The museum is open today'."
       },
       {
         "id": "dutch-a2-066-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Ik leer _____ op school' (Dutch)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik leer _____ op school' (Dutch)",
         "correctAnswer": "Nederlands",
         "explanation": "The answer is 'Nederlands' (Dutch). 'Ik leer Nederlands op school' means 'I learn Dutch at school'."
       },
       {
         "id": "dutch-a2-066-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De bus komt over vijf _____' (minutes)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De bus komt over vijf _____' (minutes)",
         "correctAnswer": "minuten",
         "explanation": "The answer is 'minuten' (minutes). 'De bus komt over vijf minuten' means 'The bus comes in five minutes'."
       },
       {
         "id": "dutch-a2-066-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Hij speelt _____ in een band' (guitar)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hij speelt _____ in een band' (guitar)",
         "correctAnswer": "gitaar",
         "explanation": "The answer is 'gitaar' (guitar). 'Hij speelt gitaar in een band' means 'He plays guitar in a band'."
       },
@@ -158,86 +122,30 @@
       },
       {
         "id": "dutch-a2-066-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'The museum is open today'",
-        "options": [
-          "is",
-          "museum",
-          "open",
-          "vandaag",
-          "Het"
-        ],
-        "correctAnswer": [
-          "Het",
-          "museum",
-          "is",
-          "open",
-          "vandaag"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'The museum is open today' — Answer: Het museum is open vandaag",
+        "correctAnswer": "Het museum is open vandaag",
         "explanation": "'Het museum is open vandaag' means 'The museum is open today'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-066-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'I learn Dutch at school'",
-        "options": [
-          "school",
-          "Ik",
-          "leer",
-          "Nederlands",
-          "op"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "leer",
-          "Nederlands",
-          "op",
-          "school"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'I learn Dutch at school' — Answer: Ik leer Nederlands op school",
+        "correctAnswer": "Ik leer Nederlands op school",
         "explanation": "'Ik leer Nederlands op school' means 'I learn Dutch at school'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-066-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'The bus comes in five minutes'",
-        "options": [
-          "bus",
-          "De",
-          "komt",
-          "minuten",
-          "over",
-          "vijf"
-        ],
-        "correctAnswer": [
-          "De",
-          "bus",
-          "komt",
-          "over",
-          "vijf",
-          "minuten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'The bus comes in five minutes' — Answer: De bus komt over vijf minuten",
+        "correctAnswer": "De bus komt over vijf minuten",
         "explanation": "'De bus komt over vijf minuten' means 'The bus comes in five minutes'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-066-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'He plays guitar in a band'",
-        "options": [
-          "gitaar",
-          "Hij",
-          "band",
-          "een",
-          "speelt",
-          "in"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "speelt",
-          "gitaar",
-          "in",
-          "een",
-          "band"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'He plays guitar in a band' — Answer: Hij speelt gitaar in een band",
+        "correctAnswer": "Hij speelt gitaar in een band",
         "explanation": "'Hij speelt gitaar in een band' means 'He plays guitar in a band'. This is a common conversational pattern in Dutch."
       }
     ]

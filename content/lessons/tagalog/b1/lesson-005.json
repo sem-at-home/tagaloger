@@ -10,50 +10,59 @@
       {
         "word": "lagnat",
         "note": "The Tagalog word for fever. A very common ailment in the Philippines due to the tropical climate. Often used in the phrase 'may lagnat' (has a fever).",
-        "relatedWords": ["sakit", "gamot", "doktor"]
+        "relatedWords": [
+          "sakit",
+          "gamot",
+          "doktor"
+        ]
       },
       {
         "word": "gamot",
         "note": "The Tagalog word for medicine or remedy. Can refer to both pharmaceutical medicine and traditional herbal remedies used in Filipino folk medicine.",
-        "relatedWords": ["reseta", "botika", "inumin"]
+        "relatedWords": [
+          "reseta",
+          "botika",
+          "inumin"
+        ]
       },
       {
         "word": "ospital",
         "note": "Borrowed from Spanish 'hospital', meaning hospital. The main medical facility in the Philippines. 'Klinika' refers to a smaller clinic.",
-        "relatedWords": ["doktor", "nars", "emerhensiyang silid"]
+        "relatedWords": [
+          "doktor",
+          "nars",
+          "emerhensiyang silid"
+        ]
       },
       {
         "word": "masakit",
         "note": "Tagalog adjective meaning painful or hurting. Used with body parts to describe pain, e.g., 'masakit ang ulo ko' (my head hurts). Root word is 'sakit' (pain/illness).",
-        "relatedWords": ["sakit", "hapdi", "kirot"]
+        "relatedWords": [
+          "sakit",
+          "hapdi",
+          "kirot"
+        ]
       }
     ],
     "exercises": [
       {
         "id": "b1-005-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'masakit ang ulo ko' mean?",
-        "options": ["My stomach hurts", "My head hurts", "My back hurts", "My foot hurts"],
         "correctAnswer": "My head hurts",
         "explanation": "'Ulo' means head. 'Masakit' means painful/hurts. 'Masakit ang ulo ko' literally means 'My head is painful.' Other body parts: 'tiyan' (stomach), 'likod' (back), 'paa' (foot)."
       },
       {
         "id": "b1-005-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'I have a fever' in Tagalog?",
-        "options": [
-          "Mayroon akong sipon.",
-          "Mayroon akong lagnat.",
-          "Mayroon akong ubo.",
-          "Mayroon akong sugat."
-        ],
         "correctAnswer": "Mayroon akong lagnat.",
         "explanation": "'Lagnat' means fever. 'Sipon' means cold/runny nose, 'ubo' means cough, 'sugat' means wound. 'Mayroon akong' means 'I have'."
       },
       {
         "id": "b1-005-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Pumunta siya sa _____ dahil may sakit siya.' (She went to the doctor because she was sick.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Pumunta siya sa _____ dahil may sakit siya.' (She went to the doctor because she was sick.)",
         "correctAnswer": "doktor",
         "explanation": "'Doktor' means doctor. 'Dahil' means because. 'May sakit' means sick/has an illness. 'Ospital' is hospital, 'klinika' is clinic."
       },
@@ -66,24 +75,22 @@
       },
       {
         "id": "b1-005-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The doctor said I need to rest.'",
-        "options": ["na", "Sinabi", "kailangan", "ng", "doktor", "magpahinga", "ako"],
-        "correctAnswer": ["Sinabi", "ng", "doktor", "na", "kailangan", "akong", "magpahinga"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The doctor said I need to rest.' — Answer: Sinabi ng doktor na kailangan akong magpahinga",
+        "correctAnswer": "Sinabi ng doktor na kailangan akong magpahinga",
         "explanation": "'Sinabi ng doktor na kailangan akong magpahinga' means 'The doctor said I need to rest.' 'Sinabi' is completed aspect of 'sabihin' (to say). 'Magpahinga' means to rest."
       },
       {
         "id": "b1-005-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'sipon' mean?",
-        "options": ["Cough", "Fever", "Cold/runny nose", "Headache"],
         "correctAnswer": "Cold/runny nose",
         "explanation": "'Sipon' means cold or runny nose. 'Ubo' means cough, 'lagnat' means fever, 'sakit ng ulo' means headache. These are common ailments discussed in Filipino households."
       },
       {
         "id": "b1-005-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ang kanyang _____ ay nasa kanang bahagi ng katawan.' (His appendix is on the right side of the body.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang kanyang _____ ay nasa kanang bahagi ng katawan.' (His appendix is on the right side of the body.)",
         "correctAnswer": "apendiks",
         "explanation": "'Apendiks' is the Tagalog word for appendix (from English). 'Kanang bahagi' means right side. 'Katawan' means body. 'Apendisitis' is appendicitis."
       },
@@ -96,24 +103,22 @@
       },
       {
         "id": "b1-005-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'botika'?",
-        "options": ["Hospital", "Pharmacy/drugstore", "Clinic", "Laboratory"],
         "correctAnswer": "Pharmacy/drugstore",
         "explanation": "'Botika' comes from Spanish 'botica' and means pharmacy or drugstore. It is where you buy medicine in the Philippines. 'Ospital' is hospital, 'klinika' is clinic."
       },
       {
         "id": "b1-005-ex-10",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She needs to have a blood test.'",
-        "options": ["ng", "Kailangan", "dugo", "niyang", "magpa-test"],
-        "correctAnswer": ["Kailangan", "niyang", "magpa-test", "ng", "dugo"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She needs to have a blood test.' — Answer: Kailangan niyang magpa-test ng dugo",
+        "correctAnswer": "Kailangan niyang magpa-test ng dugo",
         "explanation": "'Kailangan niyang magpa-test ng dugo' means 'She needs to have a blood test.' 'Magpa-test' uses English loanword with causative prefix 'magpa-'. 'Dugo' means blood."
       },
       {
         "id": "b1-005-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Mayroon siyang _____ sa kanyang braso.' (She has a wound on her arm.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Mayroon siyang _____ sa kanyang braso.' (She has a wound on her arm.)",
         "correctAnswer": "sugat",
         "explanation": "'Sugat' means wound or injury. 'Braso' means arm (from Spanish 'brazo'). 'Mayroon siyang sugat' means 'She has a wound.'"
       },
@@ -126,30 +131,23 @@
       },
       {
         "id": "b1-005-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'I am allergic to shrimp' in Tagalog?",
-        "options": [
-          "Ayaw ko ng hipon.",
-          "Allergic ako sa hipon.",
-          "Masama ang hipon sa akin.",
-          "Hindi ko gusto ang hipon."
-        ],
         "correctAnswer": "Allergic ako sa hipon.",
         "explanation": "'Allergic' is used as a loanword in Tagalog. 'Hipon' means shrimp. 'Allergic ako sa hipon' is the most natural way to say 'I am allergic to shrimp' in Filipino."
       },
       {
         "id": "b1-005-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Kailangan niyang mag-_____ nang tatlong beses sa isang araw.' (She needs to take it three times a day.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Kailangan niyang mag-_____ nang tatlong beses sa isang araw.' (She needs to take it three times a day.)",
         "correctAnswer": "inom",
         "explanation": "'Mag-inom' means to drink/take (medicine). 'Tatlong beses' means three times. 'Sa isang araw' means in a day. This is a common instruction for taking medicine."
       },
       {
         "id": "b1-005-ex-15",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'He broke his leg in an accident.'",
-        "options": ["sa", "Nabali", "aksidente", "ang", "binti", "niya", "isang"],
-        "correctAnswer": ["Nabali", "ang", "binti", "niya", "sa", "isang", "aksidente"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'He broke his leg in an accident.' — Answer: Nabali ang binti niya sa isang aksidente",
+        "correctAnswer": "Nabali ang binti niya sa isang aksidente",
         "explanation": "'Nabali ang binti niya sa isang aksidente' means 'His leg broke in an accident.' 'Nabali' is completed passive form meaning 'was broken'. 'Binti' means leg/shin. 'Aksidente' means accident."
       },
       {
@@ -161,16 +159,15 @@
       },
       {
         "id": "b1-005-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'nars' mean?",
-        "options": ["Doctor", "Nurse", "Pharmacist", "Patient"],
         "correctAnswer": "Nurse",
         "explanation": "'Nars' comes from English 'nurse' and means nurse. 'Doktor' means doctor, 'parmasyutiko' means pharmacist, 'pasyente' means patient."
       },
       {
         "id": "b1-005-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Pumunta siya sa _____ para magpa-check-up.' (She went to the clinic for a check-up.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Pumunta siya sa _____ para magpa-check-up.' (She went to the clinic for a check-up.)",
         "correctAnswer": "klinika",
         "explanation": "'Klinika' means clinic (from Spanish 'clínica'). 'Magpa-check-up' means to have a check-up (causative form with English loanword). 'Para' means in order to/for."
       },
@@ -183,10 +180,9 @@
       },
       {
         "id": "b1-005-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I feel dizzy and nauseous.'",
-        "options": ["at", "Nahihilo", "ako", "naduduwal"],
-        "correctAnswer": ["Nahihilo", "ako", "at", "naduduwal"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I feel dizzy and nauseous.' — Answer: Nahihilo ako at naduduwal",
+        "correctAnswer": "Nahihilo ako at naduduwal",
         "explanation": "'Nahihilo ako at naduduwal' means 'I feel dizzy and nauseous.' 'Nahihilo' is ongoing form of 'mahilo' (to feel dizzy). 'Naduduwal' is ongoing form of 'maduwal' (to feel nauseous)."
       }
     ]

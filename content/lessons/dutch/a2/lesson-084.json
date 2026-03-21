@@ -10,121 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-084-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'nieuw' mean?",
-        "options": [
-          "Old",
-          "New",
-          "Big",
-          "Small"
-        ],
         "correctAnswer": "New",
         "explanation": "'Nieuw' means new. The opposite is oud (old)."
       },
       {
         "id": "dutch-a2-084-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'street' in Dutch?",
-        "options": [
-          "straat",
-          "plein",
-          "brug",
-          "gracht"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'street'?",
         "correctAnswer": "straat",
         "explanation": "'Straat' means street. De straat uses the common article de."
       },
       {
         "id": "dutch-a2-084-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'ziekenhuis' in English?",
-        "options": [
-          "School",
-          "Hospital",
-          "Library",
-          "Museum"
-        ],
         "correctAnswer": "Hospital",
         "explanation": "'Ziekenhuis' means hospital. It is a compound word: ziek (sick) + huis (house)."
       },
       {
         "id": "dutch-a2-084-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'huis' mean?",
-        "options": [
-          "House",
-          "Car",
-          "Tree",
-          "Dog"
-        ],
         "correctAnswer": "House",
         "explanation": "'Huis' means house in Dutch. Het huis uses the neuter article het."
       },
       {
         "id": "dutch-a2-084-ex-05",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to eat' in Dutch?",
-        "options": [
-          "drinken",
-          "eten",
-          "slapen",
-          "lopen"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'to eat'?",
         "correctAnswer": "eten",
         "explanation": "'Eten' means to eat. It is a regular verb: ik eet, jij eet, hij eet."
       },
       {
         "id": "dutch-a2-084-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'school' in Dutch?",
-        "options": [
-          "School",
-          "Werk",
-          "Huis",
-          "Winkel"
-        ],
         "correctAnswer": "School",
         "explanation": "'School' is the same in Dutch and English. De school uses the common article de."
       },
       {
         "id": "dutch-a2-084-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Wij hebben een grote _____' (garden)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij hebben een grote _____' (garden)",
         "correctAnswer": "tuin",
         "explanation": "The correct answer is 'tuin' which means garden. Wij hebben een grote tuin means 'We have a big garden'."
       },
       {
         "id": "dutch-a2-084-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Zij koopt nieuwe _____' (shoes)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij koopt nieuwe _____' (shoes)",
         "correctAnswer": "schoenen",
         "explanation": "The correct answer is 'schoenen' which means shoes. Zij koopt nieuwe schoenen means 'She buys new shoes'."
       },
       {
         "id": "dutch-a2-084-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Het _____ is open vandaag' (museum)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Het _____ is open vandaag' (museum)",
         "correctAnswer": "museum",
         "explanation": "The correct answer is 'museum' which means museum. Het museum is open vandaag means 'The museum is open today'."
       },
       {
         "id": "dutch-a2-084-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ik leer _____ op school' (Dutch)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik leer _____ op school' (Dutch)",
         "correctAnswer": "Nederlands",
         "explanation": "The correct answer is 'Nederlands' which means Dutch. Ik leer Nederlands op school means 'I learn Dutch at school'."
       },
       {
         "id": "dutch-a2-084-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'De bus komt over vijf _____' (minutes)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De bus komt over vijf _____' (minutes)",
         "correctAnswer": "minuten",
         "explanation": "The correct answer is 'minuten' which means minutes. De bus komt over vijf minuten means 'The bus comes in five minutes'."
       },
       {
         "id": "dutch-a2-084-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Hij speelt _____ in een band' (guitar)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hij speelt _____ in een band' (guitar)",
         "correctAnswer": "gitaar",
         "explanation": "The correct answer is 'gitaar' which means guitar. Hij speelt gitaar in een band means 'He plays guitar in a band'."
       },
@@ -158,80 +122,30 @@
       },
       {
         "id": "dutch-a2-084-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'We drink tea after eating'",
-        "options": [
-          "het",
-          "Wij",
-          "eten",
-          "drinken",
-          "na",
-          "thee"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "drinken",
-          "thee",
-          "na",
-          "het",
-          "eten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'We drink tea after eating' — Answer: Wij drinken thee na het eten",
+        "correctAnswer": "Wij drinken thee na het eten",
         "explanation": "'Wij drinken thee na het eten' means 'We drink tea after eating'. The verb takes the second position in Dutch main clauses."
       },
       {
         "id": "dutch-a2-084-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'I go to the shop'",
-        "options": [
-          "winkel",
-          "ga",
-          "de",
-          "Ik",
-          "naar"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ga",
-          "naar",
-          "de",
-          "winkel"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'I go to the shop' — Answer: Ik ga naar de winkel",
+        "correctAnswer": "Ik ga naar de winkel",
         "explanation": "'Ik ga naar de winkel' means 'I go to the shop'. The verb takes the second position in Dutch main clauses."
       },
       {
         "id": "dutch-a2-084-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'She reads a book'",
-        "options": [
-          "een",
-          "boek",
-          "leest",
-          "Zij"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "leest",
-          "een",
-          "boek"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'She reads a book' — Answer: Zij leest een boek",
+        "correctAnswer": "Zij leest een boek",
         "explanation": "'Zij leest een boek' means 'She reads a book'. The verb takes the second position in Dutch main clauses."
       },
       {
         "id": "dutch-a2-084-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'We live in Amsterdam'",
-        "options": [
-          "Amsterdam",
-          "wonen",
-          "Wij",
-          "in"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "wonen",
-          "in",
-          "Amsterdam"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'We live in Amsterdam' — Answer: Wij wonen in Amsterdam",
+        "correctAnswer": "Wij wonen in Amsterdam",
         "explanation": "'Wij wonen in Amsterdam' means 'We live in Amsterdam'. The verb takes the second position in Dutch main clauses."
       }
     ]

@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-046-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'airport' mean in English?",
         "explanation": "'airport' means airport. borrowed from English.",
-        "options": [
-          "ticket",
-          "passport",
-          "airport",
-          "airplane"
-        ],
         "correctAnswer": "airport"
       },
       {
         "id": "a2-046-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'airplane': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'airplane': 'Ang _____ ay importante.'",
         "explanation": "'eroplano' means airplane in Tagalog. from Spanish aeroplano.",
         "correctAnswer": "eroplano"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-046-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'passport'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'passport'.' — Answer: passport ay ito",
         "explanation": "The correct arrangement means 'passport' in Tagalog. travel document.",
-        "options": [
-          "passport",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "passport",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "passport ay ito"
       },
       {
         "id": "a2-046-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'boarding pass' mean in English?",
         "explanation": "'boarding pass' means boarding pass. for boarding the plane.",
-        "options": [
-          "boarding pass",
-          "luggage",
-          "gate",
-          "check-in"
-        ],
         "correctAnswer": "boarding pass"
       },
       {
         "id": "a2-046-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'check-in': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'check-in': 'Ang _____ ay importante.'",
         "explanation": "'check-in' means check-in in Tagalog. airport check-in counter.",
         "correctAnswer": "check-in"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-046-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'gate'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'gate'.' — Answer: gate ay ito",
         "explanation": "The correct arrangement means 'gate' in Tagalog. boarding gate.",
-        "options": [
-          "gate",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "gate",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "gate ay ito"
       },
       {
         "id": "a2-046-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'departure' mean in English?",
         "explanation": "'departure' means departure. flight departure.",
-        "options": [
-          "departure",
-          "immigration",
-          "delay",
-          "arrival"
-        ],
         "correctAnswer": "departure"
       },
       {
         "id": "a2-046-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'arrival': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'arrival': 'Ang _____ ay importante.'",
         "explanation": "'arrival' means arrival in Tagalog. flight arrival.",
         "correctAnswer": "arrival"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-046-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'immigration'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'immigration'.' — Answer: immigration ay ito",
         "explanation": "The correct arrangement means 'immigration' in Tagalog. passport control.",
-        "options": [
-          "ito",
-          "ay",
-          "immigration"
-        ],
-        "correctAnswer": [
-          "immigration",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "immigration ay ito"
       },
       {
         "id": "a2-046-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'customs' mean in English?",
         "explanation": "'customs' means customs. baggage inspection.",
-        "options": [
-          "pilot",
-          "flight attendant",
-          "customs",
-          "duty free"
-        ],
         "correctAnswer": "customs"
       },
       {
         "id": "a2-046-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'duty free': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'duty free': 'Ang _____ ay importante.'",
         "explanation": "'duty free' means duty free in Tagalog. tax-free shopping.",
         "correctAnswer": "duty free"
       },
@@ -165,35 +114,22 @@
       },
       {
         "id": "a2-046-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'flight attendant'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'flight attendant'.' — Answer: flight attendant",
         "explanation": "The correct arrangement means 'flight attendant' in Tagalog. cabin crew.",
-        "options": [
-          "flight",
-          "attendant"
-        ],
-        "correctAnswer": [
-          "flight",
-          "attendant"
-        ]
+        "correctAnswer": "flight attendant"
       },
       {
         "id": "a2-046-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'domestic' mean in English?",
         "explanation": "'domestic' means domestic. domestic flights.",
-        "options": [
-          "domestic",
-          "terminal",
-          "trip",
-          "international"
-        ],
         "correctAnswer": "domestic"
       },
       {
         "id": "a2-046-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'international': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'international': 'Ang _____ ay importante.'",
         "explanation": "'international' means international in Tagalog. international flights.",
         "correctAnswer": "international"
       },
@@ -206,19 +142,10 @@
       },
       {
         "id": "a2-046-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'trip'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'trip'.' — Answer: byahe ay ito",
         "explanation": "The correct arrangement means 'trip' in Tagalog. air travel trip.",
-        "options": [
-          "byahe",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "byahe",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "byahe ay ito"
       }
     ]
   }

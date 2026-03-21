@@ -56,101 +56,71 @@
     "exercises": [
       {
         "id": "b2-051-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'arkitektura' mean in formal Tagalog?",
-        "options": [
-          "City",
-          "Architecture",
-          "Planning",
-          "Infrastructure"
-        ],
         "correctAnswer": "Architecture",
         "explanation": "'arkitektura' — Architecture or the art and science of designing buildings and structures for human habitation and use"
       },
       {
         "id": "b2-051-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'lungsod' mean in formal Tagalog?",
-        "options": [
-          "City",
-          "Infrastructure",
-          "Planning",
-          "Architecture"
-        ],
         "correctAnswer": "City",
         "explanation": "'lungsod' — City or urban area with a large population, infrastructure, and administrative governance structures"
       },
       {
         "id": "b2-051-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'imprastraktura' mean in formal Tagalog?",
-        "options": [
-          "Planning",
-          "Infrastructure",
-          "Architecture",
-          "City"
-        ],
         "correctAnswer": "Infrastructure",
         "explanation": "'imprastraktura' — Infrastructure or the basic physical systems and facilities needed for a society to function properly"
       },
       {
         "id": "b2-051-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pagpaplano' mean in formal Tagalog?",
-        "options": [
-          "City",
-          "Planning",
-          "Architecture",
-          "Infrastructure"
-        ],
         "correctAnswer": "Planning",
         "explanation": "'pagpaplano' — Planning or the process of making detailed arrangements for achieving specific urban development goals"
       },
       {
         "id": "b2-051-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pamayanan' mean in formal Tagalog?",
-        "options": [
-          "City",
-          "Architecture",
-          "Community",
-          "Infrastructure"
-        ],
         "correctAnswer": "Community",
         "explanation": "'pamayanan' — Community or a group of people living together in a particular area sharing common interests and resources"
       },
       {
         "id": "b2-051-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng mga lumang simbahan ay nagpapakita ng impluwensiya ng Espanya.' (The architecture of old churches shows the influence of Spain.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng mga lumang simbahan ay nagpapakita ng impluwensiya ng Espanya.' (The architecture of old churches shows the influence of Spain.)",
         "correctAnswer": "arkitektura",
         "explanation": "'arkitektura' — Architecture or the art and science of designing buildings and structures for hu. The complete sentence is: 'Ang arkitektura ng mga lumang simbahan ay nagpapakita ng impluwensiya ng Espanya.'"
       },
       {
         "id": "b2-051-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng Maynila ay isa sa mga pinakamatataong _____ sa mundo.' (The city of Manila is one of the most densely populated cities in the world.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng Maynila ay isa sa mga pinakamatataong _____ sa mundo.' (The city of Manila is one of the most densely populated cities in the world.)",
         "correctAnswer": "lungsod",
         "explanation": "'lungsod' — City or urban area with a large population, infrastructure, and administrative g. The complete sentence is: 'Ang lungsod ng Maynila ay isa sa mga pinakamatataong lungsod sa mundo.'"
       },
       {
         "id": "b2-051-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng bansa ay kailangang paunlarin para sa ekonomiya.' (The country's infrastructure needs to be developed for the economy.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng bansa ay kailangang paunlarin para sa ekonomiya.' (The country's infrastructure needs to be developed for the economy.)",
         "correctAnswer": "imprastraktura",
         "explanation": "'imprastraktura' — Infrastructure or the basic physical systems and facilities needed for a society. The complete sentence is: 'Ang imprastraktura ng bansa ay kailangang paunlarin para sa ekonomiya.'"
       },
       {
         "id": "b2-051-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng lungsod ay dapat isaalang-alang ang kapakanan ng lahat.' (City planning should consider the welfare of everyone.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng lungsod ay dapat isaalang-alang ang kapakanan ng lahat.' (City planning should consider the welfare of everyone.)",
         "correctAnswer": "pagpaplano",
         "explanation": "'pagpaplano' — Planning or the process of making detailed arrangements for achieving specific u. The complete sentence is: 'Ang pagpaplano ng lungsod ay dapat isaalang-alang ang kapakanan ng lahat.'"
       },
       {
         "id": "b2-051-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay nagtutulungan upang mapabuti ang kanilang kapaligiran.' (The community works together to improve their environment.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay nagtutulungan upang mapabuti ang kanilang kapaligiran.' (The community works together to improve their environment.)",
         "correctAnswer": "pamayanan",
         "explanation": "'pamayanan' — Community or a group of people living together in a particular area sharing comm. The complete sentence is: 'Ang pamayanan ay nagtutulungan upang mapabuti ang kanilang kapaligiran.'"
       },
@@ -191,185 +161,50 @@
       },
       {
         "id": "b2-051-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The architecture of old churches shows the influence of Spain.'",
-        "options": [
-          "mga",
-          "simbahan",
-          "arkitektura",
-          "lumang",
-          "ay",
-          "ng",
-          "Ang",
-          "impluwensiya",
-          "Espanya",
-          "ng",
-          "ng",
-          "nagpapakita"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "arkitektura",
-          "ng",
-          "mga",
-          "lumang",
-          "simbahan",
-          "ay",
-          "nagpapakita",
-          "ng",
-          "impluwensiya",
-          "ng",
-          "Espanya"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The architecture of old churches shows the influence of Spain.' — Answer: Ang arkitektura ng mga lumang simbahan ay nagpapakita ng impluwensiya ng Espanya",
+        "correctAnswer": "Ang arkitektura ng mga lumang simbahan ay nagpapakita ng impluwensiya ng Espanya",
         "explanation": "The correct sentence is: 'Ang arkitektura ng mga lumang simbahan ay nagpapakita ng impluwensiya ng Espanya.' — The architecture of old churches shows the influence of Spain.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-051-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The city of Manila is one of the most densely populated cities in the world.'",
-        "options": [
-          "lungsod",
-          "sa",
-          "ay",
-          "Maynila",
-          "mga",
-          "pinakamatataong",
-          "sa",
-          "isa",
-          "mundo",
-          "ng",
-          "lungsod",
-          "Ang"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "lungsod",
-          "ng",
-          "Maynila",
-          "ay",
-          "isa",
-          "sa",
-          "mga",
-          "pinakamatataong",
-          "lungsod",
-          "sa",
-          "mundo"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The city of Manila is one of the most densely populated cities in the world.' — Answer: Ang lungsod ng Maynila ay isa sa mga pinakamatataong lungsod sa mundo",
+        "correctAnswer": "Ang lungsod ng Maynila ay isa sa mga pinakamatataong lungsod sa mundo",
         "explanation": "The correct sentence is: 'Ang lungsod ng Maynila ay isa sa mga pinakamatataong lungsod sa mundo.' — The city of Manila is one of the most densely populated cities in the world.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-051-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The country's infrastructure needs to be developed for the economy.'",
-        "options": [
-          "bansa",
-          "ekonomiya",
-          "ng",
-          "Ang",
-          "kailangang",
-          "paunlarin",
-          "sa",
-          "ay",
-          "para",
-          "imprastraktura"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "imprastraktura",
-          "ng",
-          "bansa",
-          "ay",
-          "kailangang",
-          "paunlarin",
-          "para",
-          "sa",
-          "ekonomiya"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The country's infrastructure needs to be developed for the economy.' — Answer: Ang imprastraktura ng bansa ay kailangang paunlarin para sa ekonomiya",
+        "correctAnswer": "Ang imprastraktura ng bansa ay kailangang paunlarin para sa ekonomiya",
         "explanation": "The correct sentence is: 'Ang imprastraktura ng bansa ay kailangang paunlarin para sa ekonomiya.' — The country's infrastructure needs to be developed for the economy.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-051-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'City planning should consider the welfare of everyone.'",
-        "options": [
-          "lahat",
-          "ay",
-          "isaalang-alang",
-          "pagpaplano",
-          "ng",
-          "lungsod",
-          "ang",
-          "ng",
-          "dapat",
-          "kapakanan",
-          "Ang"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "pagpaplano",
-          "ng",
-          "lungsod",
-          "ay",
-          "dapat",
-          "isaalang-alang",
-          "ang",
-          "kapakanan",
-          "ng",
-          "lahat"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'City planning should consider the welfare of everyone.' — Answer: Ang pagpaplano ng lungsod ay dapat isaalang-alang ang kapakanan ng lahat",
+        "correctAnswer": "Ang pagpaplano ng lungsod ay dapat isaalang-alang ang kapakanan ng lahat",
         "explanation": "The correct sentence is: 'Ang pagpaplano ng lungsod ay dapat isaalang-alang ang kapakanan ng lahat.' — City planning should consider the welfare of everyone.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-051-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The community works together to improve their environment.'",
-        "options": [
-          "kanilang",
-          "upang",
-          "kapaligiran",
-          "pamayanan",
-          "mapabuti",
-          "Ang",
-          "ay",
-          "nagtutulungan",
-          "ang"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "pamayanan",
-          "ay",
-          "nagtutulungan",
-          "upang",
-          "mapabuti",
-          "ang",
-          "kanilang",
-          "kapaligiran"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The community works together to improve their environment.' — Answer: Ang pamayanan ay nagtutulungan upang mapabuti ang kanilang kapaligiran",
+        "correctAnswer": "Ang pamayanan ay nagtutulungan upang mapabuti ang kanilang kapaligiran",
         "explanation": "The correct sentence is: 'Ang pamayanan ay nagtutulungan upang mapabuti ang kanilang kapaligiran.' — The community works together to improve their environment.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-051-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'imprastraktura'?",
-        "options": [
-          "kalsada",
-          "arkitektura",
-          "pagpaplano",
-          "lungsod"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'imprastraktura'?",
         "correctAnswer": "kalsada",
         "explanation": "'kalsada' is related to 'imprastraktura'. Infrastructure or the basic physical systems and facilities . Related words include: kalsada, tulay, gusali."
       },
       {
         "id": "b2-051-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'pagpaplano'?",
-        "options": [
-          "disenyo",
-          "imprastraktura",
-          "lungsod",
-          "arkitektura"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'pagpaplano'?",
         "correctAnswer": "disenyo",
         "explanation": "'disenyo' is related to 'pagpaplano'. Planning or the process of making detailed arrangements for . Related words include: disenyo, estratehiya, balangkas."
       }

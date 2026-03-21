@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-014-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pagkain' mean in English?",
         "explanation": "'pagkain' means food. general term for food. Masarap na pagkain means delicious food.",
-        "options": [
-          "order",
-          "delicious",
-          "food",
-          "menu"
-        ],
         "correctAnswer": "food"
       },
       {
         "id": "a2-014-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'menu': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'menu': 'Ang _____ ay importante.'",
         "explanation": "'menu' means menu in Tagalog. borrowed from English. Talaan ng pagkain is the native term.",
         "correctAnswer": "menu"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-014-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'delicious'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'delicious'.' — Answer: masarap ay ito",
         "explanation": "The correct arrangement means 'delicious' in Tagalog. from ma- plus sarap. Most common food compliment.",
-        "options": [
-          "masarap",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "masarap",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "masarap ay ito"
       },
       {
         "id": "a2-014-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'busog' mean in English?",
         "explanation": "'busog' means full (from eating). busog na ako means I am full. Opposite is gutom (hungry).",
-        "options": [
-          "full (from eating)",
-          "cooked rice",
-          "bill/check",
-          "water"
-        ],
         "correctAnswer": "full (from eating)"
       },
       {
         "id": "a2-014-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'water': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'water': 'Ang _____ ay importante.'",
         "explanation": "'tubig' means water in Tagalog. isang baso ng tubig means one glass of water.",
         "correctAnswer": "tubig"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-014-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'bill/check'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'bill/check'.' — Answer: bill ay ito",
         "explanation": "The correct arrangement means 'bill/check' in Tagalog. pakikuha ang bill means please get the bill.",
-        "options": [
-          "bill",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "bill",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "bill ay ito"
       },
       {
         "id": "a2-014-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'sinigang' mean in English?",
         "explanation": "'sinigang' means sour soup. traditional Filipino soup with tamarind and vegetables.",
-        "options": [
-          "sour soup",
-          "special",
-          "drink/beverage",
-          "adobo"
-        ],
         "correctAnswer": "sour soup"
       },
       {
         "id": "a2-014-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'adobo': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'adobo': 'Ang _____ ay importante.'",
         "explanation": "'adobo' means adobo in Tagalog. considered the national dish. Made with soy sauce and vinegar.",
         "correctAnswer": "adobo"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-014-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'special'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'special'.' — Answer: espesyal ay ito",
         "explanation": "The correct arrangement means 'special' in Tagalog. from Spanish especial. Daily special at restaurants.",
-        "options": [
-          "ito",
-          "ay",
-          "espesyal"
-        ],
-        "correctAnswer": [
-          "espesyal",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "espesyal ay ito"
       },
       {
         "id": "a2-014-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'maalat' mean in English?",
         "explanation": "'maalat' means salty. from ma- plus alat. Medyo maalat means a little salty.",
-        "options": [
-          "dinner",
-          "lunch",
-          "salty",
-          "spicy"
-        ],
         "correctAnswer": "salty"
       },
       {
         "id": "a2-014-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'spicy': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'spicy': 'Ang _____ ay importante.'",
         "explanation": "'maanghang' means spicy in Tagalog. from ma- plus anghang. Filipino food can be spicy.",
         "correctAnswer": "maanghang"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-014-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'lunch'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'lunch'.' — Answer: tanghalian ay ito",
         "explanation": "The correct arrangement means 'lunch' in Tagalog. midday meal. The main meal for many Filipinos.",
-        "options": [
-          "tanghalian",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "tanghalian",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "tanghalian ay ito"
       },
       {
         "id": "a2-014-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'almusal' mean in English?",
         "explanation": "'almusal' means breakfast. morning meal. From Spanish almorzar.",
-        "options": [
-          "breakfast",
-          "fork",
-          "plate",
-          "spoon"
-        ],
         "correctAnswer": "breakfast"
       },
       {
         "id": "a2-014-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'spoon': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'spoon': 'Ang _____ ay importante.'",
         "explanation": "'kutsara' means spoon in Tagalog. from Spanish cuchara. Main eating utensil in Philippines.",
         "correctAnswer": "kutsara"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-014-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'plate'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'plate'.' — Answer: plato ay ito",
         "explanation": "The correct arrangement means 'plate' in Tagalog. from Spanish plato. Pinggan is the native Tagalog word.",
-        "options": [
-          "plato",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "plato",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "plato ay ito"
       }
     ]
   }

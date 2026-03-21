@@ -10,24 +10,22 @@
     "exercises": [
       {
         "id": "dutch-a2-005-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct conjugation of 'werken' (to work) for 'hij' (he)?",
-        "options": ["werk", "werken", "werkt", "werkten"],
         "correctAnswer": "werkt",
         "explanation": "For hij/zij/het (he/she/it), add '-t' to the stem. Stem of 'werken' = 'werk'. So: hij werkt (he works)."
       },
       {
         "id": "dutch-a2-005-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'We live in Rotterdam' in Dutch?",
-        "options": ["Wij woont in Rotterdam.", "Wij wonen in Rotterdam.", "Wij woon in Rotterdam.", "Wij woonde in Rotterdam."],
         "correctAnswer": "Wij wonen in Rotterdam.",
         "explanation": "For wij/jullie/zij (we/you plural/they), use the full infinitive form. Stem of 'wonen' = 'woon', plural = 'wonen'. So: wij wonen."
       },
       {
         "id": "dutch-a2-005-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct verb form: 'Ik _____ (lezen) een boek.' (I am reading a book.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct verb form: 'Ik _____ (lezen) een boek.' (I am reading a book.)",
         "correctAnswer": "lees",
         "explanation": "For 'ik' (I), use the bare stem. Stem of 'lezen' = 'lees' (the z becomes s at the end of a stem). So: ik lees (I read)."
       },
@@ -40,39 +38,36 @@
       },
       {
         "id": "dutch-a2-005-ex-05",
-        "type": "multiple_choice",
-        "prompt": "Which is the correct conjugation of 'schrijven' (to write) for 'jij' (you)?",
-        "options": ["schrijven", "schrijft", "schrijf", "schrijvt"],
+        "type": "translation",
+        "prompt": "What is the correct conjugation of 'schrijven' (to write) for 'jij' (you)?",
         "correctAnswer": "schrijft",
         "explanation": "For 'jij' (you singular), add '-t' to the stem. Stem of 'schrijven' = 'schrijf'. So: jij schrijft. Note: when 'jij' follows the verb (inversion), the '-t' is dropped: 'Schrijf jij een brief?'"
       },
       {
         "id": "dutch-a2-005-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct verb form: 'Zij _____ (kopen) nieuwe schoenen.' (They are buying new shoes.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct verb form: 'Zij _____ (kopen) nieuwe schoenen.' (They are buying new shoes.)",
         "correctAnswer": "kopen",
         "explanation": "For 'zij' (they), use the full infinitive form. 'Kopen' stays 'kopen' for plural subjects. So: zij kopen (they buy)."
       },
       {
         "id": "dutch-a2-005-ex-07",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Every day he drinks two cups of coffee.'",
-        "options": ["drinkt", "hij", "Elke", "dag", "twee", "kopjes", "koffie"],
-        "correctAnswer": ["Elke", "dag", "drinkt", "hij", "twee", "kopjes", "koffie"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Every day he drinks two cups of coffee.' — Answer: Elke dag drinkt hij twee kopjes koffie",
+        "correctAnswer": "Elke dag drinkt hij twee kopjes koffie",
         "explanation": "'Elke dag drinkt hij twee kopjes koffie.' — When a time expression starts the sentence, the verb comes second (verb-second rule), so 'drinkt' comes before 'hij'."
       },
       {
         "id": "dutch-a2-005-ex-08",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct conjugation of 'fietsen' (to cycle) for 'ik' (I)?",
-        "options": ["fietsen", "fietst", "fiets", "fietste"],
         "correctAnswer": "fiets",
         "explanation": "For 'ik' (I), use the bare stem. Stem of 'fietsen' = 'fiets'. So: ik fiets (I cycle). The stem is found by removing '-en' from the infinitive."
       },
       {
         "id": "dutch-a2-005-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct verb form: 'U _____ (spreken) heel goed Nederlands.' (You speak Dutch very well.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct verb form: 'U _____ (spreken) heel goed Nederlands.' (You speak Dutch very well.)",
         "correctAnswer": "spreekt",
         "explanation": "For 'u' (formal you), add '-t' to the stem. Stem of 'spreken' = 'spreek'. So: u spreekt. 'U' is the formal/polite form of 'you' in Dutch."
       },
@@ -85,30 +80,23 @@
       },
       {
         "id": "dutch-a2-005-ex-11",
-        "type": "multiple_choice",
-        "prompt": "Which sentence is correct?",
-        "options": [
-          "Jullie werkt in de winkel.",
-          "Jullie werken in de winkel.",
-          "Jullie werkten in de winkel.",
-          "Jullie werk in de winkel."
-        ],
+        "type": "translation",
+        "prompt": "What sentence is correct?",
         "correctAnswer": "Jullie werken in de winkel.",
         "explanation": "For 'jullie' (you plural), use the infinitive form. 'Werken' is the infinitive of 'werken'. So: jullie werken (you all work). 'In de winkel' = in the shop."
       },
       {
         "id": "dutch-a2-005-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct verb form: 'Wij _____ (eten) om zes uur.' (We eat at six o'clock.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct verb form: 'Wij _____ (eten) om zes uur.' (We eat at six o'clock.)",
         "correctAnswer": "eten",
         "explanation": "For 'wij' (we), use the infinitive form. 'Eten' stays 'eten' for plural subjects. So: wij eten (we eat). 'Om zes uur' = at six o'clock."
       },
       {
         "id": "dutch-a2-005-ex-13",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She reads a book every evening.'",
-        "options": ["Zij", "leest", "elke", "avond", "een", "boek"],
-        "correctAnswer": ["Zij", "leest", "elke", "avond", "een", "boek"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She reads a book every evening.' — Answer: Zij leest elke avond een boek",
+        "correctAnswer": "Zij leest elke avond een boek",
         "explanation": "'Zij leest elke avond een boek.' — 'Leest' is the third-person singular of 'lezen' (to read). Stem 'lees' + t = 'leest'. 'Elke avond' = every evening."
       },
       {
@@ -120,25 +108,23 @@
       },
       {
         "id": "dutch-a2-005-ex-15",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct conjugation of 'hebben' (to have) for 'hij' (he)?",
-        "options": ["heb", "hebben", "heeft", "had"],
         "correctAnswer": "heeft",
         "explanation": "'Hebben' is an irregular verb. Conjugation: ik heb, jij hebt, hij/zij/het heeft, wij/jullie/zij hebben. 'Heeft' is the third-person singular form."
       },
       {
         "id": "dutch-a2-005-ex-16",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct verb form: 'Ik _____ (zijn) student.' (I am a student.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct verb form: 'Ik _____ (zijn) student.' (I am a student.)",
         "correctAnswer": "ben",
         "explanation": "'Zijn' (to be) is highly irregular. Conjugation: ik ben, jij bent, hij/zij/het is, wij/jullie/zij zijn. 'Ben' is the first-person singular form."
       },
       {
         "id": "dutch-a2-005-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Do you (informal) live in Amsterdam?'",
-        "options": ["Woon", "jij", "in", "Amsterdam"],
-        "correctAnswer": ["Woon", "jij", "in", "Amsterdam"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Do you (informal) live in Amsterdam?' — Answer: Woon jij in Amsterdam",
+        "correctAnswer": "Woon jij in Amsterdam",
         "explanation": "'Woon jij in Amsterdam?' — In a question with inversion, 'jij' follows the verb and the '-t' is dropped: 'woon jij' not 'woont jij'. This is the inversion rule for 'jij'."
       },
       {
@@ -150,21 +136,15 @@
       },
       {
         "id": "dutch-a2-005-ex-19",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly uses inversion (verb-second rule)?",
-        "options": [
-          "Morgen ik ga naar de markt.",
-          "Morgen ga ik naar de markt.",
-          "Morgen ik gaat naar de markt.",
-          "Morgen gaat ik naar de markt."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly uses inversion (verb-second rule)?",
         "correctAnswer": "Morgen ga ik naar de markt.",
         "explanation": "When a time expression like 'morgen' (tomorrow) starts the sentence, the verb must come second: 'Morgen ga ik naar de markt.' — 'ga' (go) comes before 'ik'. This is the verb-second (V2) rule."
       },
       {
         "id": "dutch-a2-005-ex-20",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct verb form: 'Hij _____ (zijn) erg moe.' (He is very tired.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct verb form: 'Hij _____ (zijn) erg moe.' (He is very tired.)",
         "correctAnswer": "is",
         "explanation": "'Is' is the third-person singular of 'zijn' (to be). 'Hij is erg moe' = He is very tired. 'Erg' means very, 'moe' means tired."
       },

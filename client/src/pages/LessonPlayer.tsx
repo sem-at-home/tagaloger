@@ -9,15 +9,14 @@ import { getLessonsForTier } from '../services/lessonManager';
 import {
   createQuizSession,
   evaluateAnswer,
-  calculateScore,
 } from '../services/quizEngine';
+import { getEditsForLesson } from '../services/exerciseEditStore';
+import { mergeExerciseEdits } from '../services/mergeExerciseEdits';
 import { useLanguage } from '../context/LanguageContext';
 import type { Lesson, Exercise, AnswerResult, QuizSession } from '../types';
-import MultipleChoice from '../components/exercises/MultipleChoice';
-import FillInBlank from '../components/exercises/FillInBlank';
 import Translation from '../components/exercises/Translation';
-import SentenceReorder from '../components/exercises/SentenceReorder';
 import ReadingPassageView from '../components/ReadingPassageView';
+import EditOverlay from '../components/EditOverlay';
 import './LessonPlayer.css';
 
 const LESSON_STATE_KEY = 'tla_lesson_state';
@@ -66,6 +65,11 @@ export default function LessonPlayer() {
   // For vocabulary lessons: show/hide the vocabulary note panel
   const [showVocabPanel, setShowVocabPanel] = useState(true);
 
+  // Question editor state
+  const [originalLesson, setOriginalLesson] = useState<Lesson | null>(null);
+  const [editedIds, setEditedIds] = useState<Set<string>>(new Set());
+  const [editingExercise, setEditingExercise] = useState<Exercise | null>(null);
+
   // Fetch lesson
   useEffect(() => {
     if (!tier || !id) return;
@@ -77,28 +81,50 @@ export default function LessonPlayer() {
         return res.json() as Promise<Lesson>;
       })
       .then((data) => {
-        setLesson(data);
-        const newSession = createQuizSession(data);
-        setSession(newSession);
+        setOriginalLesson(data);
 
-        // Resume from saved position
-        const saved = loadLessonState();
-        if (saved && saved.lessonId === data.id) {
-          const pos = Math.min(saved.position, data.content.exercises.length - 1);
-          setCurrentIndex(pos >= 0 ? pos : 0);
-        } else {
-          setCurrentIndex(0);
-        }
+        // Try to load and merge local edits from IndexedDB
+        getEditsForLesson(data.id)
+          .then((edits) => {
+            const merged = mergeExerciseEdits(data, edits);
+            setLesson(merged);
+            setEditedIds(new Set(edits.map((e) => e.exerciseId)));
+          })
+          .catch(() => {
+            // Fall back to unmerged static lesson on IndexedDB read failure
+            setLesson(data);
+            setEditedIds(new Set());
+            window.dispatchEvent(
+              new CustomEvent('app-toast', {
+                detail: { message: 'Could not load your edits.', type: 'warning' },
+              })
+            );
+          })
+          .then(() => {
+            // Common setup after lesson is set (merged or not)
+            const lessonToUse = data; // use static data for session/position setup
+            const newSession = createQuizSession(lessonToUse);
+            setSession(newSession);
 
-        // Mark as in_progress
-        const progress = loadProgress(activeLanguage.code);
-        if (progress) {
-          const allLessons = [data]; // minimal — just need this lesson for status update
-          const updated = updateLessonStatus(progress, data.id, 'in_progress', allLessons);
-          persistProgress(updated, activeLanguage.code);
-        }
+            // Resume from saved position
+            const saved = loadLessonState();
+            if (saved && saved.lessonId === lessonToUse.id) {
+              const pos = Math.min(saved.position, lessonToUse.content.exercises.length - 1);
+              setCurrentIndex(pos >= 0 ? pos : 0);
+            } else {
+              setCurrentIndex(0);
+            }
 
-        setLoading(false);
+            // Mark as in_progress
+            const progress = loadProgress(activeLanguage.code);
+            if (progress) {
+              const allLessons = [lessonToUse];
+              const updated = updateLessonStatus(progress, lessonToUse.id, 'in_progress', allLessons);
+              persistProgress(updated, activeLanguage.code);
+            }
+
+            setLoading(false);
+          });
       })
       .catch(() => {
         setError('Failed to load lesson. Please try again.');
@@ -122,8 +148,9 @@ export default function LessonPlayer() {
     };
   }, [savePosition]);
 
-  function handleAnswer(exercise: Exercise, submitted: string | string[]) {
+  function handleAnswer(exercise: Exercise, submitted: string) {
     const result = evaluateAnswer(exercise, submitted);
+
     const updatedResults = { ...results, [exercise.id]: result };
     setResults(updatedResults);
 
@@ -148,26 +175,39 @@ export default function LessonPlayer() {
     if (!lesson || !session) return;
     const nextIndex = currentIndex + 1;
     if (nextIndex >= lesson.content.exercises.length) {
-      // All exercises done — calculate score
-      const finalSession = calculateScore({
-        ...session,
-        answers: Object.fromEntries(
-          lesson.content.exercises.map((ex) => [
-            ex.id,
-            session.answers[ex.id] ?? '',
-          ])
-        ),
-      });
-      setFinalScore(finalSession.score ?? 0);
+      // Compute score from results
+      const totalExercises = lesson.content.exercises.length;
+      let correctCount = 0;
+      for (const ex of lesson.content.exercises) {
+        const r = results[ex.id];
+        if (r && r.correct) correctCount++;
+      }
+      const score = totalExercises > 0 ? Math.round((correctCount / totalExercises) * 100) : 0;
+      setFinalScore(score);
+      // Update session as complete
+      setSession(prev => prev ? { ...prev, score, complete: true } : prev);
       setQuizDone(true);
 
-      if ((finalSession.score ?? 0) >= 70) {
-        // Mark complete
-        const progress = loadProgress(activeLanguage.code);
-        if (progress) {
-          const updated = updateLessonStatus(progress, lesson.id, 'complete', [lesson]);
+      // Persist progress with score
+      const progress = loadProgress(activeLanguage.code);
+      if (progress) {
+        if (score >= 70) {
+          // Mark lesson complete
+          const completed = updateLessonStatus(progress, lesson.id, 'complete', [lesson]);
+          persistProgress(completed, activeLanguage.code);
+        } else {
+          persistProgress(progress, activeLanguage.code);
+        }
+      } else if (score >= 70) {
+        // Fallback: no progress loaded but score passes — shouldn't normally happen
+        const freshProgress = loadProgress(activeLanguage.code);
+        if (freshProgress) {
+          const updated = updateLessonStatus(freshProgress, lesson.id, 'complete', [lesson]);
           persistProgress(updated, activeLanguage.code);
         }
+      }
+
+      if (score >= 70) {
         // Clear saved position
         localStorage.removeItem(LESSON_STATE_KEY);
       }
@@ -316,38 +356,25 @@ export default function LessonPlayer() {
 
       {currentExercise && (
         <div className="exercise-wrap">
-          {currentExercise.type === 'multiple_choice' && (
-            <MultipleChoice
-              exercise={currentExercise}
-              onSubmit={(ans) => handleAnswer(currentExercise, ans)}
-              result={currentResult ?? null}
-              disabled={hasAnswered}
-            />
-          )}
-          {currentExercise.type === 'fill_in_blank' && (
-            <FillInBlank
-              exercise={currentExercise}
-              onSubmit={(ans) => handleAnswer(currentExercise, ans)}
-              result={currentResult ?? null}
-              disabled={hasAnswered}
-            />
-          )}
-          {currentExercise.type === 'translation' && (
-            <Translation
-              exercise={currentExercise}
-              onSubmit={(ans) => handleAnswer(currentExercise, ans)}
-              result={currentResult ?? null}
-              disabled={hasAnswered}
-            />
-          )}
-          {currentExercise.type === 'sentence_reorder' && (
-            <SentenceReorder
-              exercise={currentExercise}
-              onSubmit={(ans) => handleAnswer(currentExercise, ans)}
-              result={currentResult ?? null}
-              disabled={hasAnswered}
-            />
-          )}
+          <div className="exercise-header-row">
+            <button
+              className="btn-edit-exercise"
+              onClick={() => setEditingExercise(currentExercise)}
+              aria-label={`Edit exercise ${currentExercise.id}`}
+            >
+              ✏️ Edit
+            </button>
+            {editedIds.has(currentExercise.id) && (
+              <span className="edited-badge" aria-label="This exercise has been edited">✏️ Edited</span>
+            )}
+          </div>
+
+          <Translation
+            exercise={currentExercise}
+            onSubmit={(ans) => handleAnswer(currentExercise, ans)}
+            result={currentResult ?? null}
+            disabled={hasAnswered}
+          />
 
           {hasAnswered && (
             <button className="btn-next" onClick={handleNext}>
@@ -355,6 +382,64 @@ export default function LessonPlayer() {
             </button>
           )}
         </div>
+      )}
+
+      {editingExercise && lesson && (
+        <EditOverlay
+          exercise={editingExercise}
+          lessonId={lesson.id}
+          hasLocalEdit={editedIds.has(editingExercise.id)}
+          onSave={(updated) => {
+            // Update the displayed exercise in lesson state
+            setLesson((prev) => {
+              if (!prev) return prev;
+              return {
+                ...prev,
+                content: {
+                  ...prev.content,
+                  exercises: prev.content.exercises.map((ex) =>
+                    ex.id === updated.id ? updated : ex
+                  ),
+                },
+              };
+            });
+            // Add to edited IDs set
+            setEditedIds((prev) => new Set([...prev, updated.id]));
+            // Close overlay
+            setEditingExercise(null);
+          }}
+          onReset={() => {
+            // Restore original exercise from originalLesson
+            if (originalLesson) {
+              const originalExercise = originalLesson.content.exercises.find(
+                (ex) => ex.id === editingExercise.id
+              );
+              if (originalExercise) {
+                setLesson((prev) => {
+                  if (!prev) return prev;
+                  return {
+                    ...prev,
+                    content: {
+                      ...prev.content,
+                      exercises: prev.content.exercises.map((ex) =>
+                        ex.id === originalExercise.id ? originalExercise : ex
+                      ),
+                    },
+                  };
+                });
+              }
+            }
+            // Remove from edited IDs set
+            setEditedIds((prev) => {
+              const next = new Set(prev);
+              next.delete(editingExercise.id);
+              return next;
+            });
+            // Close overlay
+            setEditingExercise(null);
+          }}
+          onCancel={() => setEditingExercise(null)}
+        />
       )}
     </div>
   );

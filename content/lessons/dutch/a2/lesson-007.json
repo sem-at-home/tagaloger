@@ -10,41 +10,29 @@
     "exercises": [
       {
         "id": "dutch-a2-007-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly negates 'Ik heb een auto.' (I have a car.)?",
-        "options": [
-          "Ik heb niet een auto.",
-          "Ik heb geen auto.",
-          "Ik niet heb een auto.",
-          "Ik heb een auto niet."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly negates 'Ik heb een auto.' (I have a car.)?",
         "correctAnswer": "Ik heb geen auto.",
         "explanation": "Use 'geen' to negate an indefinite noun (a/an or any). 'Een auto' becomes 'geen auto'. 'Geen' replaces the article 'een'."
       },
       {
         "id": "dutch-a2-007-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly negates 'Hij werkt vandaag.' (He works today.)?",
-        "options": [
-          "Hij geen werkt vandaag.",
-          "Hij werkt geen vandaag.",
-          "Hij werkt niet vandaag.",
-          "Niet hij werkt vandaag."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly negates 'Hij werkt vandaag.' (He works today.)?",
         "correctAnswer": "Hij werkt niet vandaag.",
         "explanation": "Use 'niet' to negate a verb or adverb. 'Niet' is placed after the verb and its direct object, often at the end or before the element being negated."
       },
       {
         "id": "dutch-a2-007-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Fill in 'niet' or 'geen': 'Ik drink _____ koffie.' (I don't drink coffee.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in 'niet' or 'geen': 'Ik drink _____ koffie.' (I don't drink coffee.)",
         "correctAnswer": "geen",
         "explanation": "'Koffie' here is an uncountable noun without an article, so use 'geen'. 'Ik drink geen koffie' = I don't drink coffee / I drink no coffee."
       },
       {
         "id": "dutch-a2-007-ex-04",
-        "type": "fill_in_blank",
-        "prompt": "Fill in 'niet' or 'geen': 'De film is _____ interessant.' (The film is not interesting.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in 'niet' or 'geen': 'De film is _____ interessant.' (The film is not interesting.)",
         "correctAnswer": "niet",
         "explanation": "Use 'niet' to negate an adjective. 'De film is niet interessant' = The film is not interesting. 'Niet' comes directly before the adjective."
       },
@@ -57,42 +45,29 @@
       },
       {
         "id": "dutch-a2-007-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which sentence means 'I do not like this restaurant'?",
-        "options": [
-          "Ik vind dit restaurant geen leuk.",
-          "Ik vind dit restaurant niet leuk.",
-          "Ik geen vind dit restaurant leuk.",
-          "Ik vind geen dit restaurant leuk."
-        ],
+        "type": "translation",
+        "prompt": "What sentence means 'I do not like this restaurant'?",
         "correctAnswer": "Ik vind dit restaurant niet leuk.",
         "explanation": "'Niet' negates the adjective 'leuk' (nice/fun). 'Ik vind dit restaurant niet leuk' = I don't find this restaurant nice. 'Niet' comes before the adjective at the end."
       },
       {
         "id": "dutch-a2-007-ex-07",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'We do not have any time today.'",
-        "options": ["Wij", "hebben", "vandaag", "geen", "tijd"],
-        "correctAnswer": ["Wij", "hebben", "vandaag", "geen", "tijd"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'We do not have any time today.' — Answer: Wij hebben vandaag geen tijd",
+        "correctAnswer": "Wij hebben vandaag geen tijd",
         "explanation": "'Wij hebben vandaag geen tijd.' — 'Tijd' (time) is an uncountable noun, so use 'geen'. The time adverb 'vandaag' comes before 'geen tijd'."
       },
       {
         "id": "dutch-a2-007-ex-08",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly negates 'Ik heb de sleutels.' (I have the keys.)?",
-        "options": [
-          "Ik heb geen sleutels.",
-          "Ik heb niet de sleutels.",
-          "Ik heb de sleutels niet.",
-          "Ik niet heb de sleutels."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly negates 'Ik heb de sleutels.' (I have the keys.)?",
         "correctAnswer": "Ik heb de sleutels niet.",
         "explanation": "When negating a noun with a definite article ('de'/'het'), use 'niet' placed after the noun. 'Ik heb de sleutels niet' = I don't have the keys. 'Geen' is only for indefinite or article-less nouns."
       },
       {
         "id": "dutch-a2-007-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in 'niet' or 'geen': 'Hij heeft _____ vrienden in de stad.' (He has no friends in the city.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in 'niet' or 'geen': 'Hij heeft _____ vrienden in de stad.' (He has no friends in the city.)",
         "correctAnswer": "geen",
         "explanation": "'Vrienden' (friends) is a plural noun without an article, so use 'geen'. 'Hij heeft geen vrienden in de stad' = He has no friends in the city."
       },
@@ -105,30 +80,23 @@
       },
       {
         "id": "dutch-a2-007-ex-11",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly negates 'Zij is moe.' (She is tired.)?",
-        "options": [
-          "Zij is geen moe.",
-          "Zij geen is moe.",
-          "Zij is niet moe.",
-          "Niet zij is moe."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly negates 'Zij is moe.' (She is tired.)?",
         "correctAnswer": "Zij is niet moe.",
         "explanation": "Use 'niet' to negate an adjective after 'zijn' (to be). 'Zij is niet moe' = She is not tired. 'Niet' comes directly before the adjective 'moe'."
       },
       {
         "id": "dutch-a2-007-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in 'niet' or 'geen': 'Wij hebben _____ brood meer.' (We have no more bread.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in 'niet' or 'geen': 'Wij hebben _____ brood meer.' (We have no more bread.)",
         "correctAnswer": "geen",
         "explanation": "'Brood' is an uncountable noun without an article, so use 'geen'. 'Wij hebben geen brood meer' = We have no more bread. 'Meer' means more/anymore."
       },
       {
         "id": "dutch-a2-007-ex-13",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She does not work on Mondays.'",
-        "options": ["Zij", "werkt", "niet", "op", "maandag"],
-        "correctAnswer": ["Zij", "werkt", "niet", "op", "maandag"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She does not work on Mondays.' — Answer: Zij werkt niet op maandag",
+        "correctAnswer": "Zij werkt niet op maandag",
         "explanation": "'Zij werkt niet op maandag.' — 'Niet' negates the verb and comes before the prepositional phrase 'op maandag' (on Mondays). 'Maandag' means Monday."
       },
       {
@@ -140,30 +108,23 @@
       },
       {
         "id": "dutch-a2-007-ex-15",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly negates 'Ik eet vlees.' (I eat meat.)?",
-        "options": [
-          "Ik eet niet vlees.",
-          "Ik eet geen vlees.",
-          "Ik niet eet vlees.",
-          "Ik eet vlees niet."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly negates 'Ik eet vlees.' (I eat meat.)?",
         "correctAnswer": "Ik eet geen vlees.",
         "explanation": "'Vlees' (meat) is an uncountable noun without an article, so use 'geen'. 'Ik eet geen vlees' = I don't eat meat / I eat no meat."
       },
       {
         "id": "dutch-a2-007-ex-16",
-        "type": "fill_in_blank",
-        "prompt": "Fill in 'niet' or 'geen': 'De kinderen spelen _____ buiten vandaag.' (The children are not playing outside today.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in 'niet' or 'geen': 'De kinderen spelen _____ buiten vandaag.' (The children are not playing outside today.)",
         "correctAnswer": "niet",
         "explanation": "Use 'niet' to negate a verb. 'De kinderen spelen niet buiten vandaag' = The children are not playing outside today. 'Niet' comes after the verb and before the adverb of place."
       },
       {
         "id": "dutch-a2-007-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I do not understand this sentence.'",
-        "options": ["Ik", "begrijp", "deze", "zin", "niet"],
-        "correctAnswer": ["Ik", "begrijp", "deze", "zin", "niet"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I do not understand this sentence.' — Answer: Ik begrijp deze zin niet",
+        "correctAnswer": "Ik begrijp deze zin niet",
         "explanation": "'Ik begrijp deze zin niet.' — 'Begrijp' is the stem of 'begrijpen' (to understand). 'Niet' comes at the end when negating the verb with a definite direct object. 'Zin' means sentence."
       },
       {
@@ -175,21 +136,15 @@
       },
       {
         "id": "dutch-a2-007-ex-19",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly negates 'Ik ken de buurman.' (I know the neighbour.)?",
-        "options": [
-          "Ik ken geen buurman.",
-          "Ik ken niet de buurman.",
-          "Ik ken de buurman niet.",
-          "Ik niet ken de buurman."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly negates 'Ik ken de buurman.' (I know the neighbour.)?",
         "correctAnswer": "Ik ken de buurman niet.",
         "explanation": "When negating a noun with a definite article ('de'), use 'niet' placed after the noun. 'Ik ken de buurman niet' = I don't know the neighbour. 'Buurman' means neighbour (male)."
       },
       {
         "id": "dutch-a2-007-ex-20",
-        "type": "fill_in_blank",
-        "prompt": "Fill in 'niet' or 'geen': 'Dat is _____ mijn boek.' (That is not my book.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in 'niet' or 'geen': 'Dat is _____ mijn boek.' (That is not my book.)",
         "correctAnswer": "niet",
         "explanation": "Use 'niet' to negate a possessive pronoun. 'Dat is niet mijn boek' = That is not my book. 'Niet' comes before the possessive 'mijn'. You cannot use 'geen' before possessives."
       },

@@ -8,7 +8,6 @@ const NAV_LINKS = [
   { to: '/', label: 'Dashboard' },
   { to: '/lessons', label: 'Lessons' },
   { to: '/vocabulary', label: 'Vocabulary' },
-  { to: '/progress', label: 'Progress' },
 ] as const;
 
 export default function NavBar() {

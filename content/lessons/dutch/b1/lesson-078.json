@@ -10,101 +10,71 @@
     "exercises": [
       {
         "id": "dutch-b1-078-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het diploma' mean?",
-        "options": [
-          "the report card",
-          "the diploma/degree",
-          "the textbook",
-          "the exam"
-        ],
         "correctAnswer": "the diploma/degree",
         "explanation": "'Het diploma' means the diploma or degree. 'Een diploma halen' = to obtain a diploma. Important in Dutch education."
       },
       {
         "id": "dutch-b1-078-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to graduate'?",
-        "options": [
-          "studeren",
-          "afstuderen",
-          "slagen",
-          "leren"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'to graduate'?",
         "correctAnswer": "afstuderen",
         "explanation": "'Afstuderen' means to graduate. 'Zij is vorig jaar afgestudeerd' = She graduated last year. 'Slagen' = to pass an exam."
       },
       {
         "id": "dutch-b1-078-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het wachtwoord' mean?",
-        "options": [
-          "the username",
-          "the password",
-          "the website",
-          "the email"
-        ],
         "correctAnswer": "the password",
         "explanation": "'Het wachtwoord' means the password. 'Wacht' = wait/guard, 'woord' = word. 'Uw wachtwoord wijzigen' = to change your password."
       },
       {
         "id": "dutch-b1-078-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to download'?",
-        "options": [
-          "uploaden",
-          "downloaden",
-          "opslaan",
-          "verwijderen"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'to download'?",
         "correctAnswer": "downloaden",
         "explanation": "'Downloaden' means to download. 'Een bestand downloaden' = to download a file. 'Uploaden' = to upload."
       },
       {
         "id": "dutch-b1-078-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'hernieuwbare energie' mean?",
-        "options": [
-          "nuclear energy",
-          "renewable energy",
-          "fossil fuel",
-          "solar panel"
-        ],
         "correctAnswer": "renewable energy",
         "explanation": "'Hernieuwbare energie' means renewable energy. 'Hernieuwbaar' = renewable. The Netherlands invests in wind and solar."
       },
       {
         "id": "dutch-b1-078-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Ik heb een _____ gemaakt bij de tandarts. (I made an appointment with the dentist.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik heb een _____ gemaakt bij de tandarts. (I made an appointment with the dentist.)",
         "correctAnswer": "afspraak",
         "explanation": "'Een afspraak maken' = to make an appointment. 'Bij de tandarts' = with the dentist. Common scheduling phrase."
       },
       {
         "id": "dutch-b1-078-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "De trein heeft twintig minuten _____. (The train has a twenty-minute delay.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De trein heeft twintig minuten _____. (The train has a twenty-minute delay.)",
         "correctAnswer": "vertraging",
         "explanation": "'Vertraging hebben' = to be delayed. 'Twintig minuten vertraging' = a twenty-minute delay."
       },
       {
         "id": "dutch-b1-078-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Wij moeten de _____ voor vrijdag inleveren. (We have to submit the report by Friday.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Wij moeten de _____ voor vrijdag inleveren. (We have to submit the report by Friday.)",
         "correctAnswer": "rapportage",
         "explanation": "'De rapportage' = the report. 'Inleveren' = to submit. 'Voor vrijdag' = by Friday. Professional Dutch."
       },
       {
         "id": "dutch-b1-078-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Hij is _____ geworden na het goede nieuws. (He became happy after the good news.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Hij is _____ geworden na het goede nieuws. (He became happy after the good news.)",
         "correctAnswer": "blij",
         "explanation": "'Blij worden' = to become happy. 'Na het goede nieuws' = after the good news. Common emotion adjective."
       },
       {
         "id": "dutch-b1-078-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Kun je het _____ even opendoen? (Can you open the window?)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Kun je het _____ even opendoen? (Can you open the window?)",
         "correctAnswer": "raam",
         "explanation": "'Het raam' = the window. 'Opendoen' = to open. 'Even' softens the request. Common everyday request."
       },
@@ -145,130 +115,37 @@
       },
       {
         "id": "dutch-b1-078-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'They decided to move to a bigger house.'",
-        "options": [
-          "Zij",
-          "hebben",
-          "besloten",
-          "om",
-          "naar",
-          "een",
-          "groter",
-          "huis",
-          "te",
-          "verhuizen"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "hebben",
-          "besloten",
-          "om",
-          "naar",
-          "een",
-          "groter",
-          "huis",
-          "te",
-          "verhuizen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'They decided to move to a bigger house.' — Answer: Zij hebben besloten om naar een groter huis te verhuizen",
+        "correctAnswer": "Zij hebben besloten om naar een groter huis te verhuizen",
         "explanation": "'Besluiten om...te' = to decide to. 'Verhuizen' = to move. 'Om...te' construction."
       },
       {
         "id": "dutch-b1-078-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I enjoy cycling along the canals.'",
-        "options": [
-          "Ik",
-          "fiets",
-          "graag",
-          "langs",
-          "de",
-          "grachten"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "fiets",
-          "graag",
-          "langs",
-          "de",
-          "grachten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I enjoy cycling along the canals.' — Answer: Ik fiets graag langs de grachten",
+        "correctAnswer": "Ik fiets graag langs de grachten",
         "explanation": "'Fietsen' = to cycle. 'Graag' = gladly. 'Langs de grachten' = along the canals."
       },
       {
         "id": "dutch-b1-078-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The doctor said that I should rest more.'",
-        "options": [
-          "De",
-          "dokter",
-          "zei",
-          "dat",
-          "ik",
-          "meer",
-          "moet",
-          "rusten"
-        ],
-        "correctAnswer": [
-          "De",
-          "dokter",
-          "zei",
-          "dat",
-          "ik",
-          "meer",
-          "moet",
-          "rusten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The doctor said that I should rest more.' — Answer: De dokter zei dat ik meer moet rusten",
+        "correctAnswer": "De dokter zei dat ik meer moet rusten",
         "explanation": "'Zeggen dat' = to say that. 'Meer rusten' = to rest more. Verb at end of subordinate clause."
       },
       {
         "id": "dutch-b1-078-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We are looking for a restaurant that serves Indonesian food.'",
-        "options": [
-          "Wij",
-          "zoeken",
-          "een",
-          "restaurant",
-          "dat",
-          "Indonesisch",
-          "eten",
-          "serveert"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "zoeken",
-          "een",
-          "restaurant",
-          "dat",
-          "Indonesisch",
-          "eten",
-          "serveert"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We are looking for a restaurant that serves Indonesian food.' — Answer: Wij zoeken een restaurant dat Indonesisch eten serveert",
+        "correctAnswer": "Wij zoeken een restaurant dat Indonesisch eten serveert",
         "explanation": "Relative clause with 'dat' (het-word). 'Indonesisch eten' = Indonesian food."
       },
       {
         "id": "dutch-b1-078-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'Because of the rain, the match has been cancelled.'",
-        "options": [
-          "Vanwege",
-          "de",
-          "regen",
-          "is",
-          "de",
-          "wedstrijd",
-          "afgelast"
-        ],
-        "correctAnswer": [
-          "Vanwege",
-          "de",
-          "regen",
-          "is",
-          "de",
-          "wedstrijd",
-          "afgelast"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'Because of the rain, the match has been cancelled.' — Answer: Vanwege de regen is de wedstrijd afgelast",
+        "correctAnswer": "Vanwege de regen is de wedstrijd afgelast",
         "explanation": "'Vanwege' = because of. 'Afgelasten' = to cancel (event). Passive: 'is afgelast'."
       }
     ]

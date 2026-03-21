@@ -11,50 +11,68 @@
       {
         "word": "klimaatverandering",
         "note": "Climate change — one of the most discussed environmental topics in the Netherlands. 'Klimaat' = climate, 'verandering' = change. The Netherlands is particularly vulnerable to rising sea levels.",
-        "relatedWords": ["het klimaat", "de opwarming", "de broeikasgassen"]
+        "relatedWords": [
+          "het klimaat",
+          "de opwarming",
+          "de broeikasgassen"
+        ]
       },
       {
         "word": "duurzaam",
         "note": "Sustainable or durable. 'Duurzame energie' = sustainable energy. 'Duurzaamheid' = sustainability. A key concept in Dutch environmental policy and everyday life.",
-        "relatedWords": ["duurzaamheid", "hernieuwbaar", "milieuvriendelijk"]
+        "relatedWords": [
+          "duurzaamheid",
+          "hernieuwbaar",
+          "milieuvriendelijk"
+        ]
       },
       {
         "word": "de vervuiling",
         "note": "Pollution — from the verb 'vervuilen' (to pollute). 'Luchtvervuiling' = air pollution, 'watervervuiling' = water pollution. 'De vervuiling verminderen' = to reduce pollution.",
-        "relatedWords": ["vervuilen", "luchtvervuiling", "watervervuiling"]
+        "relatedWords": [
+          "vervuilen",
+          "luchtvervuiling",
+          "watervervuiling"
+        ]
       },
       {
         "word": "recyclen",
         "note": "To recycle. In the Netherlands, recycling is taken very seriously with separate bins for paper, glass, plastic, and organic waste. 'Wij recyclen ons afval' = We recycle our waste.",
-        "relatedWords": ["het afval", "de vuilnisbak", "scheiden"]
+        "relatedWords": [
+          "het afval",
+          "de vuilnisbak",
+          "scheiden"
+        ]
       },
       {
         "word": "de uitstoot",
         "note": "Emissions — particularly CO2 emissions. 'De uitstoot verminderen' = to reduce emissions. 'De CO2-uitstoot' = CO2 emissions. Central term in climate policy discussions in Dutch.",
-        "relatedWords": ["CO2", "de broeikasgassen", "verminderen"]
+        "relatedWords": [
+          "CO2",
+          "de broeikasgassen",
+          "verminderen"
+        ]
       }
     ],
     "exercises": [
       {
         "id": "dutch-b1-009-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'klimaatverandering' mean?",
-        "options": ["air pollution", "climate change", "deforestation", "renewable energy"],
         "correctAnswer": "climate change",
         "explanation": "'Klimaatverandering' = climate change. 'Klimaat' = climate, 'verandering' = change. This is a key term in environmental discussions in Dutch."
       },
       {
         "id": "dutch-b1-009-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to recycle'?",
-        "options": ["vervuilen", "recyclen", "verbranden", "besparen"],
+        "type": "translation",
+        "prompt": "What word means 'to recycle'?",
         "correctAnswer": "recyclen",
         "explanation": "'Recyclen' = to recycle. 'Vervuilen' = to pollute, 'verbranden' = to burn, 'besparen' = to save/conserve. 'Wij recyclen ons afval' = We recycle our waste."
       },
       {
         "id": "dutch-b1-009-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'De _____ van de oceanen is een groot probleem.' (The pollution of the oceans is a big problem.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'De _____ van de oceanen is een groot probleem.' (The pollution of the oceans is a big problem.)",
         "correctAnswer": "vervuiling",
         "explanation": "'De vervuiling' = the pollution. 'Vervuilen' = to pollute, 'vervuiling' = pollution. 'De vervuiling van de oceanen' = the pollution of the oceans."
       },
@@ -67,29 +85,22 @@
       },
       {
         "id": "dutch-b1-009-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de uitstoot verminderen' mean?",
-        "options": [
-          "to increase emissions",
-          "to reduce emissions",
-          "to measure emissions",
-          "to ignore emissions"
-        ],
         "correctAnswer": "to reduce emissions",
         "explanation": "'De uitstoot' = emissions (of CO2, etc.). 'Verminderen' = to reduce/decrease. 'De uitstoot verminderen' = to reduce emissions. This phrase is common in climate policy discussions."
       },
       {
         "id": "dutch-b1-009-ex-06",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The government wants to protect the forests.'",
-        "options": ["De", "overheid", "wil", "de", "bossen", "beschermen"],
-        "correctAnswer": ["De", "overheid", "wil", "de", "bossen", "beschermen"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The government wants to protect the forests.' — Answer: De overheid wil de bossen beschermen",
+        "correctAnswer": "De overheid wil de bossen beschermen",
         "explanation": "'De overheid wil de bossen beschermen.' — 'de overheid' = the government, 'willen' = to want, 'de bossen' = the forests, 'beschermen' = to protect."
       },
       {
         "id": "dutch-b1-009-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Zonnepanelen zijn een vorm van _____ energie.' (Solar panels are a form of sustainable energy.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'Zonnepanelen zijn een vorm van _____ energie.' (Solar panels are a form of sustainable energy.)",
         "correctAnswer": "duurzame",
         "explanation": "'Duurzaam' = sustainable/durable. 'Duurzame energie' = sustainable energy. 'Zonnepanelen' = solar panels. 'Duurzaamheid' = sustainability — a key concept in Dutch environmental policy."
       },
@@ -102,16 +113,15 @@
       },
       {
         "id": "dutch-b1-009-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het broeikaseffect' mean?",
-        "options": ["the ozone layer", "the greenhouse effect", "global warming", "acid rain"],
         "correctAnswer": "the greenhouse effect",
         "explanation": "'Het broeikaseffect' = the greenhouse effect. 'Broeikas' = greenhouse (literally 'brooding/incubating house'). 'Het broeikaseffect versterkt de opwarming van de aarde' = The greenhouse effect intensifies global warming."
       },
       {
         "id": "dutch-b1-009-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Wij moeten zuinig omgaan met _____.' (We must use water sparingly.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'Wij moeten zuinig omgaan met _____.' (We must use water sparingly.)",
         "correctAnswer": "water",
         "explanation": "'Zuinig omgaan met' = to use sparingly / to be careful with. 'Water' = water. 'Zuinig omgaan met water' = to conserve water. 'Zuinig' = economical/thrifty."
       },
@@ -124,32 +134,29 @@
       },
       {
         "id": "dutch-b1-009-ex-12",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'deforestation'?",
-        "options": ["de bebossing", "de ontbossing", "de herbebossing", "de bosbrand"],
+        "type": "translation",
+        "prompt": "What word means 'deforestation'?",
         "correctAnswer": "de ontbossing",
         "explanation": "'De ontbossing' = deforestation. 'Ont-' is a prefix meaning removal/undoing. 'Bos' = forest. 'De bebossing' = afforestation (planting trees), 'herbebossing' = reforestation."
       },
       {
         "id": "dutch-b1-009-ex-13",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'We must separate our waste.'",
-        "options": ["Wij", "moeten", "ons", "afval", "scheiden"],
-        "correctAnswer": ["Wij", "moeten", "ons", "afval", "scheiden"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'We must separate our waste.' — Answer: Wij moeten ons afval scheiden",
+        "correctAnswer": "Wij moeten ons afval scheiden",
         "explanation": "'Wij moeten ons afval scheiden.' — 'afval scheiden' = to separate waste (for recycling). 'Ons afval' = our waste. In the Netherlands, waste separation is mandatory in most municipalities."
       },
       {
         "id": "dutch-b1-009-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'De _____ van de aarde stijgt door de uitstoot van CO2.' (The temperature of the earth is rising due to CO2 emissions.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'De _____ van de aarde stijgt door de uitstoot van CO2.' (The temperature of the earth is rising due to CO2 emissions.)",
         "correctAnswer": "temperatuur",
         "explanation": "'De temperatuur' = the temperature. 'Stijgen' = to rise. 'Door de uitstoot van CO2' = due to CO2 emissions. 'De temperatuur stijgt' = the temperature is rising."
       },
       {
         "id": "dutch-b1-009-ex-15",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'milieuvriendelijk' mean?",
-        "options": ["environmentally harmful", "eco-friendly/environmentally friendly", "biodegradable", "recyclable"],
         "correctAnswer": "eco-friendly/environmentally friendly",
         "explanation": "'Milieuvriendelijk' = eco-friendly or environmentally friendly. 'Milieu' = environment, 'vriendelijk' = friendly. 'Een milieuvriendelijke auto' = an eco-friendly car."
       },
@@ -162,24 +169,22 @@
       },
       {
         "id": "dutch-b1-009-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Solar panels produce clean energy.'",
-        "options": ["Zonnepanelen", "produceren", "schone", "energie"],
-        "correctAnswer": ["Zonnepanelen", "produceren", "schone", "energie"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Solar panels produce clean energy.' — Answer: Zonnepanelen produceren schone energie",
+        "correctAnswer": "Zonnepanelen produceren schone energie",
         "explanation": "'Zonnepanelen produceren schone energie.' — 'zonnepanelen' = solar panels, 'produceren' = to produce, 'schone energie' = clean energy. 'Schoon' = clean."
       },
       {
         "id": "dutch-b1-009-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'De _____ van de zee stijgt door de opwarming van de aarde.' (The sea level is rising due to global warming.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'De _____ van de zee stijgt door de opwarming van de aarde.' (The sea level is rising due to global warming.)",
         "correctAnswer": "zeespiegel",
         "explanation": "'De zeespiegel' = the sea level. 'Stijgen' = to rise. 'De opwarming van de aarde' = global warming. Rising sea levels are a major concern for the Netherlands, which lies largely below sea level."
       },
       {
         "id": "dutch-b1-009-ex-19",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'besparen' mean in an environmental context?",
-        "options": ["to waste", "to save/conserve", "to pollute", "to recycle"],
         "correctAnswer": "to save/conserve",
         "explanation": "'Besparen' = to save or conserve. 'Energie besparen' = to save energy. 'Water besparen' = to conserve water. 'Besparing' = saving/conservation. Key term in sustainability discussions."
       },
@@ -192,17 +197,15 @@
       },
       {
         "id": "dutch-b1-009-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'It is important to protect nature for future generations.'",
-        "options": ["Het", "is", "belangrijk", "om", "de", "natuur", "te", "beschermen", "voor", "toekomstige", "generaties"],
-        "correctAnswer": ["Het", "is", "belangrijk", "om", "de", "natuur", "te", "beschermen", "voor", "toekomstige", "generaties"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'It is important to protect nature for future generations.' — Answer: Het is belangrijk om de natuur te beschermen voor toekomstige generaties",
+        "correctAnswer": "Het is belangrijk om de natuur te beschermen voor toekomstige generaties",
         "explanation": "'Het is belangrijk om de natuur te beschermen voor toekomstige generaties.' — 'Het is belangrijk om te' + infinitive = It is important to. 'Toekomstige generaties' = future generations."
       },
       {
         "id": "dutch-b1-009-ex-22",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de opwarming van de aarde' mean?",
-        "options": ["the cooling of the earth", "global warming", "the ozone layer", "climate adaptation"],
         "correctAnswer": "global warming",
         "explanation": "'De opwarming van de aarde' = global warming. 'Opwarming' = warming (from 'opwarmen' = to warm up). 'De aarde' = the earth. This is the standard Dutch term for global warming."
       }

@@ -9,108 +9,78 @@
     "exercises": [
       {
         "id": "b2-072-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Dahil sa matinding bagyo, nasuspinde ang mga klase.'?",
-        "options": [
-          "Because of the strong typhoon, classes were suspended.",
-          "Because of the strong typhoon, classes were suspended incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "Because of the strong typhoon, classes were suspended.",
         "explanation": "'Dahil sa matinding bagyo, nasuspinde ang mga klase.' correctly translates to 'Because of the strong typhoon, classes were suspended.'. This demonstrates the adverbial clause placement pattern in formal Tagalog."
       },
       {
         "id": "b2-072-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Kapag naipatupad ang reporma, mapapabuti ang sistema.'?",
-        "options": [
-          "When the reform is implemented, the system will improve.",
-          "When the reform is implemented, the system will improve incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "When the reform is implemented, the system will improve.",
         "explanation": "'Kapag naipatupad ang reporma, mapapabuti ang sistema.' correctly translates to 'When the reform is implemented, the system will improve.'. This demonstrates the adverbial clause placement pattern in formal Tagalog."
       },
       {
         "id": "b2-072-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Sa kabila ng mga pagsubok, nanatiling matatag ang komunidad.'?",
-        "options": [
-          "Despite the trials, the community remained strong.",
-          "Despite the trials, the community remained strong incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "Despite the trials, the community remained strong.",
         "explanation": "'Sa kabila ng mga pagsubok, nanatiling matatag ang komunidad.' correctly translates to 'Despite the trials, the community remained strong.'. This demonstrates the adverbial clause placement pattern in formal Tagalog."
       },
       {
         "id": "b2-072-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Upang maiwasan ang aksidente, sundin ang mga panuntunan.'?",
-        "options": [
-          "In order to avoid accidents, follow the rules.",
-          "In order to avoid accidents, follow the rules incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "In order to avoid accidents, follow the rules.",
         "explanation": "'Upang maiwasan ang aksidente, sundin ang mga panuntunan.' correctly translates to 'In order to avoid accidents, follow the rules.'. This demonstrates the adverbial clause placement pattern in formal Tagalog."
       },
       {
         "id": "b2-072-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Habang lumalaki ang populasyon, tumataas ang demand sa pagkain.'?",
-        "options": [
-          "As the population grows, the demand for food increases.",
-          "As the population grows, the demand for food increases incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "As the population grows, the demand for food increases.",
         "explanation": "'Habang lumalaki ang populasyon, tumataas ang demand sa pagkain.' correctly translates to 'As the population grows, the demand for food increases.'. This demonstrates the adverbial clause placement pattern in formal Tagalog."
       },
       {
         "id": "b2-072-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: '_____ sa matinding bagyo, nasuspinde ang mga klase.' (Because of the strong typhoon, classes were suspended.)",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ sa matinding bagyo, nasuspinde ang mga klase.' (Because of the strong typhoon, classes were suspended.)",
         "correctAnswer": "Dahil",
         "explanation": "The missing word is 'Dahil'. The complete sentence 'Dahil sa matinding bagyo, nasuspinde ang mga klase.' means 'Because of the strong typhoon, classes were suspended.'. This illustrates adverbial clause placement."
       },
       {
         "id": "b2-072-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Kapag _____ ang reporma, mapapabuti ang sistema.' (When the reform is implemented, the system will improve.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Kapag _____ ang reporma, mapapabuti ang sistema.' (When the reform is implemented, the system will improve.)",
         "correctAnswer": "naipatupad",
         "explanation": "The missing word is 'naipatupad'. The complete sentence 'Kapag naipatupad ang reporma, mapapabuti ang sistema.' means 'When the reform is implemented, the system will improve.'. This illustrates adverbial clause placement."
       },
       {
         "id": "b2-072-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Sa kabila _____ mga pagsubok, nanatiling matatag ang komunidad.' (Despite the trials, the community remained strong.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Sa kabila _____ mga pagsubok, nanatiling matatag ang komunidad.' (Despite the trials, the community remained strong.)",
         "correctAnswer": "ng",
         "explanation": "The missing word is 'ng'. The complete sentence 'Sa kabila ng mga pagsubok, nanatiling matatag ang komunidad.' means 'Despite the trials, the community remained strong.'. This illustrates adverbial clause placement."
       },
       {
         "id": "b2-072-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Upang maiwasan ang _____ sundin ang mga panuntunan.' (In order to avoid accidents, follow the rules.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Upang maiwasan ang _____ sundin ang mga panuntunan.' (In order to avoid accidents, follow the rules.)",
         "correctAnswer": "aksidente,",
         "explanation": "The missing word is 'aksidente,'. The complete sentence 'Upang maiwasan ang aksidente, sundin ang mga panuntunan.' means 'In order to avoid accidents, follow the rules.'. This illustrates adverbial clause placement."
       },
       {
         "id": "b2-072-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Habang lumalaki ang populasyon, _____ ang demand sa pagkain.' (As the population grows, the demand for food increases.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Habang lumalaki ang populasyon, _____ ang demand sa pagkain.' (As the population grows, the demand for food increases.)",
         "correctAnswer": "tumataas",
         "explanation": "The missing word is 'tumataas'. The complete sentence 'Habang lumalaki ang populasyon, tumataas ang demand sa pagkain.' means 'As the population grows, the demand for food increases.'. This illustrates adverbial clause placement."
       },
       {
         "id": "b2-072-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Dahil sa matinding bagyo, nasuspinde _____ mga klase.' (Because of the strong typhoon, classes were suspended.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Dahil sa matinding bagyo, nasuspinde _____ mga klase.' (Because of the strong typhoon, classes were suspended.)",
         "correctAnswer": "ang",
         "explanation": "The missing word is 'ang'. The complete sentence 'Dahil sa matinding bagyo, nasuspinde ang mga klase.' means 'Because of the strong typhoon, classes were suspended.'. This illustrates adverbial clause placement."
       },
@@ -151,146 +121,43 @@
       },
       {
         "id": "b2-072-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Because of the strong typhoon, classes were suspended.'",
-        "options": [
-          "ang",
-          "matinding",
-          "Dahil",
-          "mga",
-          "sa",
-          "nasuspinde",
-          "klase",
-          "bagyo"
-        ],
-        "correctAnswer": [
-          "Dahil",
-          "sa",
-          "matinding",
-          "bagyo",
-          "nasuspinde",
-          "ang",
-          "mga",
-          "klase"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Because of the strong typhoon, classes were suspended.' — Answer: Dahil sa matinding bagyo nasuspinde ang mga klase",
+        "correctAnswer": "Dahil sa matinding bagyo nasuspinde ang mga klase",
         "explanation": "The correct sentence is: 'Dahil sa matinding bagyo, nasuspinde ang mga klase.' — 'Because of the strong typhoon, classes were suspended.'. This demonstrates adverbial clause placement in Tagalog."
       },
       {
         "id": "b2-072-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'When the reform is implemented, the system will improve.'",
-        "options": [
-          "Kapag",
-          "mapapabuti",
-          "ang",
-          "naipatupad",
-          "sistema",
-          "ang",
-          "reporma"
-        ],
-        "correctAnswer": [
-          "Kapag",
-          "naipatupad",
-          "ang",
-          "reporma",
-          "mapapabuti",
-          "ang",
-          "sistema"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'When the reform is implemented, the system will improve.' — Answer: Kapag naipatupad ang reporma mapapabuti ang sistema",
+        "correctAnswer": "Kapag naipatupad ang reporma mapapabuti ang sistema",
         "explanation": "The correct sentence is: 'Kapag naipatupad ang reporma, mapapabuti ang sistema.' — 'When the reform is implemented, the system will improve.'. This demonstrates adverbial clause placement in Tagalog."
       },
       {
         "id": "b2-072-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Despite the trials, the community remained strong.'",
-        "options": [
-          "matatag",
-          "Sa",
-          "mga",
-          "ang",
-          "nanatiling",
-          "komunidad",
-          "pagsubok",
-          "kabila",
-          "ng"
-        ],
-        "correctAnswer": [
-          "Sa",
-          "kabila",
-          "ng",
-          "mga",
-          "pagsubok",
-          "nanatiling",
-          "matatag",
-          "ang",
-          "komunidad"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Despite the trials, the community remained strong.' — Answer: Sa kabila ng mga pagsubok nanatiling matatag ang komunidad",
+        "correctAnswer": "Sa kabila ng mga pagsubok nanatiling matatag ang komunidad",
         "explanation": "The correct sentence is: 'Sa kabila ng mga pagsubok, nanatiling matatag ang komunidad.' — 'Despite the trials, the community remained strong.'. This demonstrates adverbial clause placement in Tagalog."
       },
       {
         "id": "b2-072-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'In order to avoid accidents, follow the rules.'",
-        "options": [
-          "ang",
-          "mga",
-          "ang",
-          "Upang",
-          "maiwasan",
-          "sundin",
-          "panuntunan",
-          "aksidente"
-        ],
-        "correctAnswer": [
-          "Upang",
-          "maiwasan",
-          "ang",
-          "aksidente",
-          "sundin",
-          "ang",
-          "mga",
-          "panuntunan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'In order to avoid accidents, follow the rules.' — Answer: Upang maiwasan ang aksidente sundin ang mga panuntunan",
+        "correctAnswer": "Upang maiwasan ang aksidente sundin ang mga panuntunan",
         "explanation": "The correct sentence is: 'Upang maiwasan ang aksidente, sundin ang mga panuntunan.' — 'In order to avoid accidents, follow the rules.'. This demonstrates adverbial clause placement in Tagalog."
       },
       {
         "id": "b2-072-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'As the population grows, the demand for food increases.'",
-        "options": [
-          "lumalaki",
-          "ang",
-          "pagkain",
-          "sa",
-          "demand",
-          "ang",
-          "populasyon",
-          "Habang",
-          "tumataas"
-        ],
-        "correctAnswer": [
-          "Habang",
-          "lumalaki",
-          "ang",
-          "populasyon",
-          "tumataas",
-          "ang",
-          "demand",
-          "sa",
-          "pagkain"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'As the population grows, the demand for food increases.' — Answer: Habang lumalaki ang populasyon tumataas ang demand sa pagkain",
+        "correctAnswer": "Habang lumalaki ang populasyon tumataas ang demand sa pagkain",
         "explanation": "The correct sentence is: 'Habang lumalaki ang populasyon, tumataas ang demand sa pagkain.' — 'As the population grows, the demand for food increases.'. This demonstrates adverbial clause placement in Tagalog."
       },
       {
         "id": "b2-072-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following best describes adverbial clause placement?",
-        "options": [
-          "In Tagalog, adverbial clauses can be placed before or after ...",
-          "A type of Filipino food",
-          "A traditional dance form",
-          "A geographical feature"
-        ],
+        "type": "translation",
+        "prompt": "What of the following best describes adverbial clause placement?",
         "correctAnswer": "In Tagalog, adverbial clauses can be placed before or after ...",
         "explanation": "Adverbial Clause Placement — In Tagalog, adverbial clauses can be placed before or after the main clause, with different effects . This is a key grammar concept at the B2 level."
       }

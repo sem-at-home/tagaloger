@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "b1-021-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kailangan' express?",
-        "options": [
-          "Want",
-          "Ability",
-          "Necessity",
-          "Permission"
-        ],
         "correctAnswer": "Necessity",
         "explanation": "'Kailangan' expresses necessity or need, similar to English 'must' or 'need to'. 'Gusto' expresses want."
       },
       {
         "id": "b1-021-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Ang kanyang _____ ay malapit sa simbahan.' (Her house is near the church.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang kanyang _____ ay malapit sa simbahan.' (Her house is near the church.)",
         "correctAnswer": "bahay",
         "explanation": "'Bahay' means house. 'Malapit sa' means near. 'Simbahan' means church. This describes a location relationship."
       },
@@ -36,45 +30,22 @@
       },
       {
         "id": "b1-021-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'He should rest because he is sick.'",
-        "options": [
-          "dahil",
-          "Dapat",
-          "may",
-          "magpahinga",
-          "sakit",
-          "siya",
-          "siya"
-        ],
-        "correctAnswer": [
-          "Dapat",
-          "siyang",
-          "magpahinga",
-          "dahil",
-          "may",
-          "sakit",
-          "siya"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'He should rest because he is sick.' — Answer: Dapat siyang magpahinga dahil may sakit siya",
+        "correctAnswer": "Dapat siyang magpahinga dahil may sakit siya",
         "explanation": "'Dapat siyang magpahinga dahil may sakit siya' — 'dapat' means should. 'May sakit' means sick."
       },
       {
         "id": "b1-021-ex-05",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'always'?",
-        "options": [
-          "Minsan",
-          "Palagi",
-          "Bihira",
-          "Kailanman"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'always'?",
         "correctAnswer": "Palagi",
         "explanation": "'Palagi' means always. 'Minsan' means sometimes, 'bihira' means rarely, 'kailanman' means ever/never."
       },
       {
         "id": "b1-021-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Bumili siya ng _____ sa palengke.' (She bought vegetables at the market.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Bumili siya ng _____ sa palengke.' (She bought vegetables at the market.)",
         "correctAnswer": "gulay",
         "explanation": "'Gulay' means vegetables. The palengke (market) is where Filipinos typically buy fresh produce and other food items."
       },
@@ -87,45 +58,22 @@
       },
       {
         "id": "b1-021-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'The doctor said she needs to rest.'",
-        "options": [
-          "na",
-          "ng",
-          "Sinabi",
-          "magpahinga",
-          "kailangan",
-          "doktor",
-          "siyang"
-        ],
-        "correctAnswer": [
-          "Sinabi",
-          "ng",
-          "doktor",
-          "na",
-          "kailangan",
-          "siyang",
-          "magpahinga"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The doctor said she needs to rest.' — Answer: Sinabi ng doktor na kailangan siyang magpahinga",
+        "correctAnswer": "Sinabi ng doktor na kailangan siyang magpahinga",
         "explanation": "'Sinabi ng doktor na kailangan siyang magpahinga' — 'sinabi' is completed aspect of 'sabihin' (to say)."
       },
       {
         "id": "b1-021-ex-09",
-        "type": "multiple_choice",
-        "prompt": "Which word is a linker in Tagalog?",
-        "options": [
-          "Ang",
-          "Na",
-          "Ng",
-          "Sa"
-        ],
+        "type": "translation",
+        "prompt": "What word is a linker in Tagalog?",
         "correctAnswer": "Na",
         "explanation": "'Na' is a linker connecting modifiers to nouns. 'Ang', 'ng', and 'sa' are case markers, not linkers."
       },
       {
         "id": "b1-021-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Ang _____ niya ay doktor sa ospital.' (Her father is a doctor at the hospital.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ niya ay doktor sa ospital.' (Her father is a doctor at the hospital.)",
         "correctAnswer": "tatay",
         "explanation": "'Tatay' means father (informal). 'Doktor' means doctor. 'Sa ospital' means at the hospital."
       },
@@ -138,47 +86,22 @@
       },
       {
         "id": "b1-021-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'She is cooking dinner for her family.'",
-        "options": [
-          "para",
-          "Nagluluto",
-          "pamilya",
-          "siya",
-          "hapunan",
-          "sa",
-          "ng",
-          "kanyang"
-        ],
-        "correctAnswer": [
-          "Nagluluto",
-          "siya",
-          "ng",
-          "hapunan",
-          "para",
-          "sa",
-          "kanyang",
-          "pamilya"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She is cooking dinner for her family.' — Answer: Nagluluto siya ng hapunan para sa kanyang pamilya",
+        "correctAnswer": "Nagluluto siya ng hapunan para sa kanyang pamilya",
         "explanation": "'Nagluluto siya ng hapunan para sa kanyang pamilya' — ongoing aspect of 'magluto'. 'Para sa' means for."
       },
       {
         "id": "b1-021-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'I am happy' in Tagalog?",
-        "options": [
-          "Malungkot ako.",
-          "Masaya ako.",
-          "Nagagalit ako.",
-          "Natatakot ako."
-        ],
         "correctAnswer": "Masaya ako.",
         "explanation": "'Masaya' means happy. 'Malungkot' means sad, 'nagagalit' means angry, 'natatakot' means scared."
       },
       {
         "id": "b1-021-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Pumunta siya sa _____ para bumili ng gamot.' (She went to the pharmacy to buy medicine.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Pumunta siya sa _____ para bumili ng gamot.' (She went to the pharmacy to buy medicine.)",
         "correctAnswer": "botika",
         "explanation": "'Botika' means pharmacy or drugstore, from Spanish 'botica'. 'Gamot' means medicine. 'Para bumili' means in order to buy."
       },
@@ -191,43 +114,22 @@
       },
       {
         "id": "b1-021-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'She walks to the office every day.'",
-        "options": [
-          "araw-araw",
-          "sa",
-          "Naglalakad",
-          "opisina",
-          "siya",
-          "papunta"
-        ],
-        "correctAnswer": [
-          "Naglalakad",
-          "siya",
-          "papunta",
-          "sa",
-          "opisina",
-          "araw-araw"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She walks to the office every day.' — Answer: Naglalakad siya papunta sa opisina araw-araw",
+        "correctAnswer": "Naglalakad siya papunta sa opisina araw-araw",
         "explanation": "'Naglalakad siya papunta sa opisina araw-araw' — 'naglalakad' is ongoing aspect. 'Araw-araw' means every day."
       },
       {
         "id": "b1-021-ex-17",
-        "type": "multiple_choice",
-        "prompt": "Which is the ongoing aspect of 'sumulat'?",
-        "options": [
-          "Sumulat",
-          "Sumusulat",
-          "Susulat",
-          "Sinulat"
-        ],
+        "type": "translation",
+        "prompt": "What is the ongoing aspect of 'sumulat'?",
         "correctAnswer": "Sumusulat",
         "explanation": "'Sumusulat' is the ongoing aspect with -um- infix and reduplication. Completed: sumulat, Contemplated: susulat."
       },
       {
         "id": "b1-021-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Kailangan niyang pumirma ng _____ bago magsimula.' (She needs to sign a contract before starting.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Kailangan niyang pumirma ng _____ bago magsimula.' (She needs to sign a contract before starting.)",
         "correctAnswer": "kontrata",
         "explanation": "'Kontrata' means contract, from Spanish 'contrato'. 'Pumirma' means to sign. 'Bago magsimula' means before starting."
       },
@@ -240,45 +142,22 @@
       },
       {
         "id": "b1-021-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'I need to buy medicine at the pharmacy.'",
-        "options": [
-          "sa",
-          "ng",
-          "Kailangan",
-          "gamot",
-          "bumili",
-          "ko",
-          "botika"
-        ],
-        "correctAnswer": [
-          "Kailangan",
-          "kong",
-          "bumili",
-          "ng",
-          "gamot",
-          "sa",
-          "botika"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I need to buy medicine at the pharmacy.' — Answer: Kailangan kong bumili ng gamot sa botika",
+        "correctAnswer": "Kailangan kong bumili ng gamot sa botika",
         "explanation": "'Kailangan kong bumili ng gamot sa botika' — 'kailangan' means need. 'Botika' means pharmacy."
       },
       {
         "id": "b1-021-ex-21",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kailangan' express?",
-        "options": [
-          "Want",
-          "Ability",
-          "Necessity",
-          "Permission"
-        ],
         "correctAnswer": "Necessity",
         "explanation": "'Kailangan' expresses necessity or need, similar to English 'must' or 'need to'. 'Gusto' expresses want."
       },
       {
         "id": "b1-021-ex-22",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Ang kanyang _____ ay malapit sa simbahan.' (Her house is near the church.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang kanyang _____ ay malapit sa simbahan.' (Her house is near the church.)",
         "correctAnswer": "bahay",
         "explanation": "'Bahay' means house. 'Malapit sa' means near. 'Simbahan' means church. This describes a location relationship."
       },

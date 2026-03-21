@@ -10,49 +10,36 @@
     "exercises": [
       {
         "id": "dutch-b1-002-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly uses the perfect tense of 'werken' (to work)?",
-        "options": [
-          "Ik ben gisteren gewerkt.",
-          "Ik heb gisteren gewerkt.",
-          "Ik had gisteren gewerkt.",
-          "Ik heb gisteren werkte."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly uses the perfect tense of 'werken' (to work)?",
         "correctAnswer": "Ik heb gisteren gewerkt.",
         "explanation": "'Werken' takes 'hebben' as auxiliary. The past participle is 'gewerkt' (ge- + stem + t/d). 'Ik heb gisteren gewerkt' = I worked yesterday."
       },
       {
         "id": "dutch-b1-002-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly uses the perfect tense of 'gaan' (to go)?",
-        "options": [
-          "Zij heeft naar huis gegaan.",
-          "Zij is naar huis gegaan.",
-          "Zij heeft naar huis gaan.",
-          "Zij is naar huis geging."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly uses the perfect tense of 'gaan' (to go)?",
         "correctAnswer": "Zij is naar huis gegaan.",
         "explanation": "'Gaan' takes 'zijn' as auxiliary because it expresses movement from one place to another. 'Zij is naar huis gegaan' = She has gone home / She went home."
       },
       {
         "id": "dutch-b1-002-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct auxiliary: 'Wij _____ de hele dag in het park geweest.' (We have been in the park all day.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct auxiliary: 'Wij _____ de hele dag in het park geweest.' (We have been in the park all day.)",
         "correctAnswer": "zijn",
         "explanation": "'Zijn' (to be) takes 'zijn' as its auxiliary in the perfect tense. 'Geweest' is the past participle of 'zijn'. 'Wij zijn geweest' = We have been."
       },
       {
         "id": "dutch-b1-002-ex-04",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct past participle: 'Hij heeft een boek _____.' (He has read a book.) — verb: lezen",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct past participle: 'Hij heeft een boek _____.' (He has read a book.) — verb: lezen",
         "correctAnswer": "gelezen",
         "explanation": "'Lezen' is an irregular verb. Its past participle is 'gelezen'. 'Hij heeft een boek gelezen' = He has read a book. Irregular participles must be memorised."
       },
       {
         "id": "dutch-b1-002-ex-05",
-        "type": "multiple_choice",
-        "prompt": "Which verb takes 'zijn' in the perfect tense?",
-        "options": ["kopen", "eten", "komen", "schrijven"],
+        "type": "translation",
+        "prompt": "What verb takes 'zijn' in the perfect tense?",
         "correctAnswer": "komen",
         "explanation": "'Komen' (to come) expresses movement and takes 'zijn': 'Hij is gekomen' = He has come. The others (kopen, eten, schrijven) all take 'hebben'."
       },
@@ -65,42 +52,29 @@
       },
       {
         "id": "dutch-b1-002-ex-07",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She has travelled to France.'",
-        "options": ["Zij", "is", "naar", "Frankrijk", "gereisd"],
-        "correctAnswer": ["Zij", "is", "naar", "Frankrijk", "gereisd"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She has travelled to France.' — Answer: Zij is naar Frankrijk gereisd",
+        "correctAnswer": "Zij is naar Frankrijk gereisd",
         "explanation": "'Reizen' (to travel) takes 'zijn' because it expresses movement. Past participle: 'gereisd'. 'Zij is naar Frankrijk gereisd' = She has travelled to France."
       },
       {
         "id": "dutch-b1-002-ex-08",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct perfect tense of 'schrijven' (to write) for 'I'?",
-        "options": [
-          "Ik ben geschreven.",
-          "Ik heb geschreven.",
-          "Ik heb schrijven.",
-          "Ik ben schrijven."
-        ],
         "correctAnswer": "Ik heb geschreven.",
         "explanation": "'Schrijven' takes 'hebben'. Its past participle is 'geschreven' (irregular). 'Ik heb geschreven' = I have written."
       },
       {
         "id": "dutch-b1-002-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct auxiliary: 'De kinderen _____ buiten gespeeld.' (The children have played outside.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct auxiliary: 'De kinderen _____ buiten gespeeld.' (The children have played outside.)",
         "correctAnswer": "hebben",
         "explanation": "'Spelen' takes 'hebben'. Regular past participle: 'gespeeld' (ge- + speel + d). 'De kinderen hebben buiten gespeeld' = The children have played outside."
       },
       {
         "id": "dutch-b1-002-ex-10",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly uses the perfect tense of 'worden' (to become)?",
-        "options": [
-          "Hij heeft ziek geworden.",
-          "Hij is ziek geworden.",
-          "Hij heeft ziek worden.",
-          "Hij is ziek gewordt."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly uses the perfect tense of 'worden' (to become)?",
         "correctAnswer": "Hij is ziek geworden.",
         "explanation": "'Worden' (to become) expresses a change of state and takes 'zijn'. Past participle: 'geworden'. 'Hij is ziek geworden' = He has become ill / He got sick."
       },
@@ -113,24 +87,22 @@
       },
       {
         "id": "dutch-b1-002-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct past participle: 'Wij hebben gisteren veel _____ .' (We drank a lot yesterday.) — verb: drinken",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct past participle: 'Wij hebben gisteren veel _____ .' (We drank a lot yesterday.) — verb: drinken",
         "correctAnswer": "gedronken",
         "explanation": "'Drinken' is irregular. Past participle: 'gedronken'. 'Hebben' is the auxiliary. 'Wij hebben veel gedronken' = We drank a lot / We have drunk a lot."
       },
       {
         "id": "dutch-b1-002-ex-13",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'He has lived in Amsterdam for five years.'",
-        "options": ["Hij", "heeft", "vijf", "jaar", "in", "Amsterdam", "gewoond"],
-        "correctAnswer": ["Hij", "heeft", "vijf", "jaar", "in", "Amsterdam", "gewoond"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'He has lived in Amsterdam for five years.' — Answer: Hij heeft vijf jaar in Amsterdam gewoond",
+        "correctAnswer": "Hij heeft vijf jaar in Amsterdam gewoond",
         "explanation": "'Wonen' (to live/reside) takes 'hebben'. Regular past participle: 'gewoond'. 'Vijf jaar' = five years. 'Hij heeft vijf jaar in Amsterdam gewoond' = He has lived in Amsterdam for five years."
       },
       {
         "id": "dutch-b1-002-ex-14",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the past participle of 'rijden' (to drive/ride)?",
-        "options": ["gereden", "gerijd", "gerijden", "gereden"],
         "correctAnswer": "gereden",
         "explanation": "'Rijden' is irregular. Past participle: 'gereden'. It takes 'zijn' when expressing movement: 'Hij is naar Utrecht gereden' = He drove to Utrecht."
       },
@@ -143,30 +115,23 @@
       },
       {
         "id": "dutch-b1-002-ex-16",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct auxiliary: 'Mijn zus _____ vorig jaar gestorven.' (My sister died last year.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct auxiliary: 'Mijn zus _____ vorig jaar gestorven.' (My sister died last year.)",
         "correctAnswer": "is",
         "explanation": "'Sterven' (to die) expresses a change of state and takes 'zijn'. Past participle: 'gestorven'. 'Vorig jaar' = last year. 'Mijn zus is gestorven' = My sister has died / died."
       },
       {
         "id": "dutch-b1-002-ex-17",
-        "type": "multiple_choice",
-        "prompt": "Which sentence is correct?",
-        "options": [
-          "Ik heb naar de winkel gelopen.",
-          "Ik ben naar de winkel gelopen.",
-          "Ik heb naar de winkel lopen.",
-          "Ik ben naar de winkel geloopt."
-        ],
+        "type": "translation",
+        "prompt": "What sentence is correct?",
         "correctAnswer": "Ik ben naar de winkel gelopen.",
         "explanation": "'Lopen' (to walk) takes 'zijn' when expressing movement from A to B. Past participle: 'gelopen'. 'Ik ben naar de winkel gelopen' = I walked to the shop."
       },
       {
         "id": "dutch-b1-002-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Have you already eaten?'",
-        "options": ["Heb", "jij", "al", "gegeten"],
-        "correctAnswer": ["Heb", "jij", "al", "gegeten"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Have you already eaten?' — Answer: Heb jij al gegeten",
+        "correctAnswer": "Heb jij al gegeten",
         "explanation": "'Heb jij al gegeten?' — In questions, the auxiliary comes first. 'Al' = already. 'Eten' takes 'hebben', past participle 'gegeten'. This is a common everyday question."
       },
       {
@@ -178,16 +143,15 @@
       },
       {
         "id": "dutch-b1-002-ex-20",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct past participle: 'Zij heeft de brief _____.' (She has sent the letter.) — verb: sturen",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct past participle: 'Zij heeft de brief _____.' (She has sent the letter.) — verb: sturen",
         "correctAnswer": "gestuurd",
         "explanation": "'Sturen' is a regular verb. Stem: 'stuur'. Past participle: 'gestuurd' (ge- + stuur + d). 'Hebben' is the auxiliary. 'Zij heeft de brief gestuurd' = She has sent the letter."
       },
       {
         "id": "dutch-b1-002-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which verb takes 'zijn' in the perfect tense?",
-        "options": ["koken", "groeien", "lezen", "betalen"],
+        "type": "translation",
+        "prompt": "What verb takes 'zijn' in the perfect tense?",
         "correctAnswer": "groeien",
         "explanation": "'Groeien' (to grow) expresses a change of state and takes 'zijn': 'De boom is gegroeid' = The tree has grown. The others (koken, lezen, betalen) all take 'hebben'."
       }

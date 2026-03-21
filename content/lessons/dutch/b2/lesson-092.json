@@ -9,50 +9,23 @@
     "introduction": "Dutch negation goes beyond simple 'niet' and 'geen'. This lesson covers double negation avoidance, negative adverbs, and the scope of negation in complex sentences.",
     "exercises": [
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Er _____ veel studenten in de bibliotheek.' (There _____ many students in the library.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Er _____ veel studenten in de bibliotheek.' (There _____ many students in the library.)",
         "correctAnswer": "zijn",
         "explanation": "Existential 'er' + 'zijn' (plural): 'Er zijn veel studenten'. 'Er' introduces new information about existence.",
         "id": "dutch-b2-092-ex-01"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the past participle of 'schrijven'?",
-        "options": [
-          "geschreven",
-          "geschrijfd",
-          "schrijvend",
-          "geschrijven"
-        ],
         "correctAnswer": "geschreven",
         "explanation": "'Schrijven' → 'geschreven' (strong verb). Past participle with 'ge-' prefix and vowel change. 'Het boek is geschreven' = The book is written.",
         "id": "dutch-b2-092-ex-02"
       },
       {
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I wonder whether he will understand it.'",
-        "options": [
-          "Ik",
-          "vraag",
-          "me",
-          "af",
-          "of",
-          "hij",
-          "het",
-          "zal",
-          "begrijpen"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "vraag",
-          "me",
-          "af",
-          "of",
-          "hij",
-          "het",
-          "zal",
-          "begrijpen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I wonder whether he will understand it.' — Answer: Ik vraag me af of hij het zal begrijpen",
+        "correctAnswer": "Ik vraag me af of hij het zal begrijpen",
         "explanation": "'Zich afvragen' = to wonder (reflexive, separable). 'Of' = whether. Verb cluster 'zal begrijpen' at end of subordinate clause.",
         "id": "dutch-b2-092-ex-03"
       },
@@ -64,28 +37,22 @@
         "id": "dutch-b2-092-ex-04"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De door de regering _____ wet is controversieel.' (The law _____ by the government is controversial.) — hint: proposed",
+        "type": "translation",
+        "prompt": "What word completes this: 'De door de regering _____ wet is controversieel.' (The law _____ by the government is controversial.) — hint: proposed",
         "correctAnswer": "voorgestelde",
         "explanation": "Extended participial phrase: 'de door de regering voorgestelde wet'. 'Voorgesteld' = proposed (past participle of 'voorstellen'). Pre-nominal modification.",
         "id": "dutch-b2-092-ex-05"
       },
       {
-        "type": "multiple_choice",
-        "prompt": "Which sentence uses the subjunctive mood?",
-        "options": [
-          "Hij is ziek.",
-          "Leve de koning!",
-          "Ik ga naar huis.",
-          "Zij werkt hard."
-        ],
+        "type": "translation",
+        "prompt": "Type the Dutch sentence that uses the subjunctive mood.",
         "correctAnswer": "Leve de koning!",
         "explanation": "'Leve de koning!' (Long live the king!) uses the subjunctive of 'leven'. The subjunctive survives in fixed expressions in modern Dutch.",
         "id": "dutch-b2-092-ex-06"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct relative pronoun: 'De vrouw _____ daar staat, is mijn zus.' (The woman _____ stands there is my sister.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct relative pronoun: 'De vrouw _____ daar staat, is mijn zus.' (The woman _____ stands there is my sister.)",
         "correctAnswer": "die",
         "explanation": "'Die' is used as a relative pronoun for de-words and people. 'De vrouw die daar staat' = the woman who stands there.",
         "id": "dutch-b2-092-ex-07"
@@ -98,45 +65,22 @@
         "id": "dutch-b2-092-ex-08"
       },
       {
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The book that I read was interesting.'",
-        "options": [
-          "Het",
-          "boek",
-          "dat",
-          "ik",
-          "las",
-          "was",
-          "interessant"
-        ],
-        "correctAnswer": [
-          "Het",
-          "boek",
-          "dat",
-          "ik",
-          "las",
-          "was",
-          "interessant"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The book that I read was interesting.' — Answer: Het boek dat ik las was interessant",
+        "correctAnswer": "Het boek dat ik las was interessant",
         "explanation": "'Dat' is used for het-words in relative clauses. The verb 'las' goes to the end of the relative clause.",
         "id": "dutch-b2-092-ex-09"
       },
       {
-        "type": "multiple_choice",
-        "prompt": "Which conjunction sends the verb to the end of the clause?",
-        "options": [
-          "en",
-          "maar",
-          "omdat",
-          "dus"
-        ],
+        "type": "translation",
+        "prompt": "What conjunction sends the verb to the end of the clause?",
         "correctAnswer": "omdat",
         "explanation": "'Omdat' (because) is a subordinating conjunction that sends the finite verb to the end of the clause. 'En', 'maar', 'dus' are coordinating.",
         "id": "dutch-b2-092-ex-10"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Als ik meer tijd _____, zou ik vaker lezen.' (If I had more time, I would read more often.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Als ik meer tijd _____, zou ik vaker lezen.' (If I had more time, I would read more often.)",
         "correctAnswer": "had",
         "explanation": "Unreal present condition: past tense 'had' in the als-clause + 'zou' in the main clause. This expresses a hypothetical situation.",
         "id": "dutch-b2-092-ex-11"
@@ -149,58 +93,29 @@
         "id": "dutch-b2-092-ex-12"
       },
       {
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly uses a reflexive verb?",
-        "options": [
-          "Ik was de auto.",
-          "Ik was me.",
-          "Ik was hem.",
-          "Ik was het."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly uses a reflexive verb?",
         "correctAnswer": "Ik was me.",
         "explanation": "'Zich wassen' = to wash oneself (reflexive). 'Ik was me' = I wash myself. Without 'me', 'Ik was de auto' = I wash the car (transitive).",
         "id": "dutch-b2-092-ex-13"
       },
       {
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I know that he has already left.'",
-        "options": [
-          "Ik",
-          "weet",
-          "dat",
-          "hij",
-          "al",
-          "is",
-          "vertrokken"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "weet",
-          "dat",
-          "hij",
-          "al",
-          "is",
-          "vertrokken"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I know that he has already left.' — Answer: Ik weet dat hij al is vertrokken",
+        "correctAnswer": "Ik weet dat hij al is vertrokken",
         "explanation": "In subordinate clauses, the verb cluster goes to the end: 'dat hij al is vertrokken'. 'Vertrekken' uses 'zijn' as auxiliary.",
         "id": "dutch-b2-092-ex-14"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Zij _____ zich voor haar gedrag.' (She is ashamed of her behaviour.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij _____ zich voor haar gedrag.' (She is ashamed of her behaviour.)",
         "correctAnswer": "schaamt",
         "explanation": "'Zich schamen' = to be ashamed (obligatory reflexive). 'Zij schaamt zich' = she is ashamed. 'Gedrag' = behaviour.",
         "id": "dutch-b2-092-ex-15"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the diminutive of 'het huis'?",
-        "options": [
-          "het huisje",
-          "de huisje",
-          "het huisken",
-          "de huisje"
-        ],
         "correctAnswer": "het huisje",
         "explanation": "'Het huis' → 'het huisje'. All diminutives are het-words. The suffix '-je' is added after words ending in a vowel or certain consonants.",
         "id": "dutch-b2-092-ex-16"
@@ -213,44 +128,23 @@
         "id": "dutch-b2-092-ex-17"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Ik bel je morgen _____.' (I will call you tomorrow.) — hint: separable prefix of 'opbellen'",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik bel je morgen _____.' (I will call you tomorrow.) — hint: separable prefix of 'opbellen'",
         "correctAnswer": "op",
         "explanation": "'Opbellen' = to call (phone). In main clauses, the prefix separates: 'Ik bel je op'. The prefix goes to the end of the clause.",
         "id": "dutch-b2-092-ex-18"
       },
       {
-        "type": "multiple_choice",
-        "prompt": "Which phrase uses the genitive case?",
-        "options": [
-          "van het huis",
-          "des tijds",
-          "met de auto",
-          "voor de kinderen"
-        ],
+        "type": "translation",
+        "prompt": "What phrase uses the genitive case?",
         "correctAnswer": "des tijds",
         "explanation": "'Des tijds' = of time (genitive). 'Des' is the masculine/neuter genitive article. This form survives in fixed expressions like 'de tand des tijds'.",
         "id": "dutch-b2-092-ex-19"
       },
       {
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'Because it was raining, we stayed inside.'",
-        "options": [
-          "Omdat",
-          "het",
-          "regende",
-          "bleven",
-          "wij",
-          "binnen"
-        ],
-        "correctAnswer": [
-          "Omdat",
-          "het",
-          "regende",
-          "bleven",
-          "wij",
-          "binnen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'Because it was raining, we stayed inside.' — Answer: Omdat het regende bleven wij binnen",
+        "correctAnswer": "Omdat het regende bleven wij binnen",
         "explanation": "'Omdat' sends the verb to the end of the subordinate clause. The main clause has inversion: 'bleven wij'.",
         "id": "dutch-b2-092-ex-20"
       },

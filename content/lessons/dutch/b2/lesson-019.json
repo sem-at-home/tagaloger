@@ -38,40 +38,15 @@
     ],
     "exercises": [
       {
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'Every citizen has the right to a fair trial.'",
-        "options": [
-          "Iedere",
-          "burger",
-          "heeft",
-          "recht",
-          "op",
-          "een",
-          "eerlijk",
-          "proces"
-        ],
-        "correctAnswer": [
-          "Iedere",
-          "burger",
-          "heeft",
-          "recht",
-          "op",
-          "een",
-          "eerlijk",
-          "proces"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'Every citizen has the right to a fair trial.' — Answer: Iedere burger heeft recht op een eerlijk proces",
+        "correctAnswer": "Iedere burger heeft recht op een eerlijk proces",
         "explanation": "'Recht op' = right to. 'Een eerlijk proces' = a fair trial. A fundamental legal principle.",
         "id": "dutch-b2-019-ex-01"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de duurzaamheid' mean?",
-        "options": [
-          "durability",
-          "sustainability",
-          "endurance",
-          "permanence"
-        ],
         "correctAnswer": "sustainability",
         "explanation": "'De duurzaamheid' = sustainability. 'Duurzaam' = sustainable/lasting. Central to Dutch environmental policy.",
         "id": "dutch-b2-019-ex-02"
@@ -84,46 +59,23 @@
         "id": "dutch-b2-019-ex-03"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De _____ van broeikasgassen moet drastisch worden verminderd.' (The _____ of greenhouse gases must be drastically reduced.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De _____ van broeikasgassen moet drastisch worden verminderd.' (The _____ of greenhouse gases must be drastically reduced.)",
         "correctAnswer": "uitstoot",
         "explanation": "'De uitstoot' = the emission. 'Broeikasgassen' = greenhouse gases. 'Verminderen' = to reduce.",
         "id": "dutch-b2-019-ex-04"
       },
       {
-        "type": "multiple_choice",
-        "prompt": "Which word means 'renewable energy'?",
-        "options": [
-          "hernieuwbare energie",
-          "kernenergie",
-          "fossiele brandstof",
-          "windkracht"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'renewable energy'?",
         "correctAnswer": "hernieuwbare energie",
         "explanation": "'Hernieuwbare energie' = renewable energy. 'Hernieuwbaar' = renewable. Includes solar, wind, and hydropower.",
         "id": "dutch-b2-019-ex-05"
       },
       {
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The Netherlands must transition to a circular economy.'",
-        "options": [
-          "Nederland",
-          "moet",
-          "overgaan",
-          "naar",
-          "een",
-          "circulaire",
-          "economie"
-        ],
-        "correctAnswer": [
-          "Nederland",
-          "moet",
-          "overgaan",
-          "naar",
-          "een",
-          "circulaire",
-          "economie"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The Netherlands must transition to a circular economy.' — Answer: Nederland moet overgaan naar een circulaire economie",
+        "correctAnswer": "Nederland moet overgaan naar een circulaire economie",
         "explanation": "'Overgaan naar' = to transition to. 'Circulaire economie' = circular economy. A key Dutch policy goal.",
         "id": "dutch-b2-019-ex-06"
       },
@@ -135,34 +87,22 @@
         "id": "dutch-b2-019-ex-07"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de huisarts' mean?",
-        "options": [
-          "the house artist",
-          "the general practitioner",
-          "the hospital doctor",
-          "the nurse"
-        ],
         "correctAnswer": "the general practitioner",
         "explanation": "'De huisarts' = the GP / general practitioner. 'Huis' = house, 'arts' = doctor. The first point of contact in Dutch healthcare.",
         "id": "dutch-b2-019-ex-08"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De _____ stelde een nauwkeurige diagnose.' (The _____ made an accurate diagnosis.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De _____ stelde een nauwkeurige diagnose.' (The _____ made an accurate diagnosis.)",
         "correctAnswer": "arts",
         "explanation": "'De arts' = the doctor/physician. 'Nauwkeurig' = accurate/precise. 'Diagnose stellen' = to make a diagnosis.",
         "id": "dutch-b2-019-ex-09"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de begroting' mean?",
-        "options": [
-          "the budget",
-          "the calculation",
-          "the profit",
-          "the investment"
-        ],
         "correctAnswer": "the budget",
         "explanation": "'De begroting' = the budget (especially government budget). 'Begroten' = to budget/estimate costs.",
         "id": "dutch-b2-019-ex-10"
@@ -175,21 +115,15 @@
         "id": "dutch-b2-019-ex-11"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De _____ op de beurs daalde met tien procent.' (The _____ on the stock exchange fell by ten percent.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De _____ op de beurs daalde met tien procent.' (The _____ on the stock exchange fell by ten percent.)",
         "correctAnswer": "koers",
         "explanation": "'De koers' = the exchange rate / stock price. 'De beurs' = the stock exchange. 'Dalen' = to fall/decline.",
         "id": "dutch-b2-019-ex-12"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het meesterwerk' mean?",
-        "options": [
-          "the master's degree",
-          "the masterpiece",
-          "the master plan",
-          "the workshop"
-        ],
         "correctAnswer": "the masterpiece",
         "explanation": "'Het meesterwerk' = the masterpiece. 'Meester' = master, 'werk' = work. Used for exceptional works of art.",
         "id": "dutch-b2-019-ex-13"
@@ -202,21 +136,15 @@
         "id": "dutch-b2-019-ex-14"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De _____ publiceerde een kritisch artikel over de regering.' (The _____ published a critical article about the government.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De _____ publiceerde een kritisch artikel over de regering.' (The _____ published a critical article about the government.)",
         "correctAnswer": "redactie",
         "explanation": "'De redactie' = the editorial board. 'Kritisch' = critical. 'Publiceren' = to publish.",
         "id": "dutch-b2-019-ex-15"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de berichtgeving' mean?",
-        "options": [
-          "the messaging app",
-          "the news coverage/reporting",
-          "the announcement",
-          "the notification"
-        ],
         "correctAnswer": "the news coverage/reporting",
         "explanation": "'De berichtgeving' = news coverage/reporting. 'Bericht' = report/message, 'geving' = giving.",
         "id": "dutch-b2-019-ex-16"
@@ -229,34 +157,22 @@
         "id": "dutch-b2-019-ex-17"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het geweten' mean?",
-        "options": [
-          "the knowledge",
-          "the conscience",
-          "the witness",
-          "the awareness"
-        ],
         "correctAnswer": "the conscience",
         "explanation": "'Het geweten' = the conscience — the inner sense of right and wrong. Related to 'weten' (to know).",
         "id": "dutch-b2-019-ex-18"
       },
       {
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Kunstmatige _____ verandert de manier waarop wij werken.' (Artificial _____ is changing the way we work.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Kunstmatige _____ verandert de manier waarop wij werken.' (Artificial _____ is changing the way we work.)",
         "correctAnswer": "intelligentie",
         "explanation": "'Kunstmatige intelligentie' = artificial intelligence (AI). 'Kunstmatig' = artificial. A major topic in Dutch tech discourse.",
         "id": "dutch-b2-019-ex-19"
       },
       {
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de digitalisering' mean?",
-        "options": [
-          "the digital divide",
-          "digitalisation",
-          "the digital age",
-          "digital marketing"
-        ],
         "correctAnswer": "digitalisation",
         "explanation": "'De digitalisering' = digitalisation — the process of converting to digital technology. A key policy area.",
         "id": "dutch-b2-019-ex-20"

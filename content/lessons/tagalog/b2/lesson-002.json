@@ -9,34 +9,22 @@
     "exercises": [
       {
         "id": "b2-002-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'the book that I read' in Tagalog?",
-        "options": [
-          "ang libro na binasa ko",
-          "ang libro kung saan binasa ko",
-          "ang libro na binasa niya",
-          "ang libro upang binasa ko"
-        ],
         "correctAnswer": "ang libro na binasa ko",
         "explanation": "In Tagalog, relative clauses are formed with the ligature 'na'. 'Ang libro na binasa ko' = 'the book that I read'. The ligature 'na' connects the noun to the relative clause."
       },
       {
         "id": "b2-002-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which phrase means 'the place where she was born'?",
-        "options": [
-          "ang lugar na ipinanganak siya",
-          "ang lugar kung saan siya ipinanganak",
-          "ang lugar na siya ipinanganak",
-          "ang lugar upang ipinanganak siya"
-        ],
+        "type": "translation",
+        "prompt": "What phrase means 'the place where she was born'?",
         "correctAnswer": "ang lugar kung saan siya ipinanganak",
         "explanation": "'Kung saan' is used for relative clauses referring to places (where). 'Ang lugar kung saan siya ipinanganak' = 'the place where she was born'. 'Ipinanganak' means was born."
       },
       {
         "id": "b2-002-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang tao _____ nagsalita ay kilala ko.' (The person who spoke is someone I know.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang tao _____ nagsalita ay kilala ko.' (The person who spoke is someone I know.)",
         "correctAnswer": "na",
         "explanation": "'Na' is the ligature used to introduce relative clauses. 'Ang tao na nagsalita ay kilala ko' = 'The person who spoke is someone I know.' 'Kilala ko' means I know (him/her)."
       },
@@ -49,29 +37,22 @@
       },
       {
         "id": "b2-002-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The city where I grew up is beautiful.'",
-        "options": ["lungsod", "Ang", "lumaki", "maganda", "saan", "kung", "ako", "ay"],
-        "correctAnswer": ["Ang", "lungsod", "kung", "saan", "ako", "lumaki", "ay", "maganda"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The city where I grew up is beautiful.' — Answer: Ang lungsod kung saan ako lumaki ay maganda",
+        "correctAnswer": "Ang lungsod kung saan ako lumaki ay maganda",
         "explanation": "'Ang lungsod kung saan ako lumaki ay maganda' means 'The city where I grew up is beautiful.' 'Lumaki' is completed aspect of 'lumaki' (to grow up)."
       },
       {
         "id": "b2-002-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly uses a relative clause?",
-        "options": [
-          "Ang babae na nagsalita ay guro.",
-          "Ang babae kung saan nagsalita ay guro.",
-          "Ang babae upang nagsalita ay guro.",
-          "Ang babae dahil nagsalita ay guro."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly uses a relative clause?",
         "correctAnswer": "Ang babae na nagsalita ay guro.",
         "explanation": "'Ang babae na nagsalita ay guro' = 'The woman who spoke is a teacher.' For people and things (not places), use 'na' as the relative clause marker."
       },
       {
         "id": "b2-002-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang ospital _____ siya ipinanganak ay nasa Maynila.' (The hospital where she was born is in Manila.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang ospital _____ siya ipinanganak ay nasa Maynila.' (The hospital where she was born is in Manila.)",
         "correctAnswer": "kung saan",
         "explanation": "'Kung saan' is used for place relative clauses. 'Ang ospital kung saan siya ipinanganak ay nasa Maynila' = 'The hospital where she was born is in Manila.'"
       },
@@ -84,30 +65,23 @@
       },
       {
         "id": "b2-002-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'the school where she studies' in Tagalog?",
-        "options": [
-          "ang paaralan na nag-aaral siya",
-          "ang paaralan kung saan siya nag-aaral",
-          "ang paaralan na siya nag-aaral",
-          "ang paaralan upang nag-aaral siya"
-        ],
         "correctAnswer": "ang paaralan kung saan siya nag-aaral",
         "explanation": "'Kung saan' is used for places. 'Ang paaralan kung saan siya nag-aaral' = 'the school where she studies'. 'Paaralan' means school. 'Nag-aaral' is ongoing aspect of 'mag-aral' (to study)."
       },
       {
         "id": "b2-002-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang pelikula _____ napanood namin ay napakaganda.' (The movie that we watched was very beautiful.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang pelikula _____ napanood namin ay napakaganda.' (The movie that we watched was very beautiful.)",
         "correctAnswer": "na",
         "explanation": "'Na' connects the noun 'pelikula' (movie) to the relative clause 'napanood namin' (that we watched). 'Napanood' is completed aspect of 'manood' (to watch). 'Napakaganda' means very beautiful."
       },
       {
         "id": "b2-002-ex-11",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The man who helped me is my neighbor.'",
-        "options": ["tao", "Ang", "tumulong", "na", "sa", "akin", "kapitbahay", "ko", "ay"],
-        "correctAnswer": ["Ang", "tao", "na", "tumulong", "sa", "akin", "ay", "aking", "kapitbahay"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The man who helped me is my neighbor.' — Answer: Ang tao na tumulong sa akin ay aking kapitbahay",
+        "correctAnswer": "Ang tao na tumulong sa akin ay aking kapitbahay",
         "explanation": "'Ang tao na tumulong sa akin ay aking kapitbahay' = 'The man who helped me is my neighbor.' 'Tumulong' is completed aspect of 'tumulong' (to help). 'Kapitbahay' means neighbor."
       },
       {
@@ -119,30 +93,23 @@
       },
       {
         "id": "b2-002-ex-13",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly uses 'kung saan'?",
-        "options": [
-          "Ang libro kung saan binasa ko ay kawili-wili.",
-          "Ang parke kung saan kami naglaro ay malaki.",
-          "Ang tao kung saan nagsalita ay guro.",
-          "Ang pagkain kung saan niluto niya ay masarap."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly uses 'kung saan'?",
         "correctAnswer": "Ang parke kung saan kami naglaro ay malaki.",
         "explanation": "'Kung saan' is used for places. 'Ang parke kung saan kami naglaro ay malaki' = 'The park where we played is big.' 'Parke' means park. 'Naglaro' means played."
       },
       {
         "id": "b2-002-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang bahay _____ siya lumaki ay nasa probinsya.' (The house where she grew up is in the province.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang bahay _____ siya lumaki ay nasa probinsya.' (The house where she grew up is in the province.)",
         "correctAnswer": "kung saan",
         "explanation": "'Kung saan' is used for place relative clauses. 'Ang bahay kung saan siya lumaki ay nasa probinsya' = 'The house where she grew up is in the province.' 'Probinsya' means province."
       },
       {
         "id": "b2-002-ex-15",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The book that she wrote became famous.'",
-        "options": ["libro", "Ang", "isinulat", "na", "niya", "sikat", "naging", "ay"],
-        "correctAnswer": ["Ang", "libro", "na", "isinulat", "niya", "ay", "naging", "sikat"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The book that she wrote became famous.' — Answer: Ang libro na isinulat niya ay naging sikat",
+        "correctAnswer": "Ang libro na isinulat niya ay naging sikat",
         "explanation": "'Ang libro na isinulat niya ay naging sikat' = 'The book that she wrote became famous.' 'Isinulat' is completed aspect of 'isulat' (to write). 'Naging sikat' means became famous."
       },
       {
@@ -154,30 +121,23 @@
       },
       {
         "id": "b2-002-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'the reason why she left' in Tagalog?",
-        "options": [
-          "ang dahilan na umalis siya",
-          "ang dahilan kung bakit siya umalis",
-          "ang dahilan kung saan siya umalis",
-          "ang dahilan na siya umalis"
-        ],
         "correctAnswer": "ang dahilan kung bakit siya umalis",
         "explanation": "'Kung bakit' is used for reason relative clauses (why). 'Ang dahilan kung bakit siya umalis' = 'the reason why she left'. 'Dahilan' means reason. 'Umalis' means left."
       },
       {
         "id": "b2-002-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang mga estudyante _____ nagtapos ng pag-aaral ay naghanap ng trabaho.' (The students who finished their studies looked for work.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang mga estudyante _____ nagtapos ng pag-aaral ay naghanap ng trabaho.' (The students who finished their studies looked for work.)",
         "correctAnswer": "na",
         "explanation": "'Na' connects 'mga estudyante' (students) to the relative clause 'nagtapos ng pag-aaral' (who finished their studies). 'Nagtapos' is completed aspect of 'magtapos' (to finish/graduate)."
       },
       {
         "id": "b2-002-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The company where he works is very large.'",
-        "options": ["kumpanya", "Ang", "nagtatrabaho", "saan", "kung", "siya", "malaki", "napaka", "ay"],
-        "correctAnswer": ["Ang", "kumpanya", "kung", "saan", "siya", "nagtatrabaho", "ay", "napakalaki"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The company where he works is very large.' — Answer: Ang kumpanya kung saan siya nagtatrabaho ay napakalaki",
+        "correctAnswer": "Ang kumpanya kung saan siya nagtatrabaho ay napakalaki",
         "explanation": "'Ang kumpanya kung saan siya nagtatrabaho ay napakalaki' = 'The company where he works is very large.' 'Kumpanya' means company. 'Nagtatrabaho' means works (ongoing). 'Napakalaki' means very large."
       },
       {
@@ -189,14 +149,8 @@
       },
       {
         "id": "b2-002-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which is the correct way to say 'the time when she arrived'?",
-        "options": [
-          "ang oras na dumating siya",
-          "ang oras kung saan siya dumating",
-          "ang oras kung kailan siya dumating",
-          "ang oras na siya dumating"
-        ],
+        "type": "translation",
+        "prompt": "What is the correct way to say 'the time when she arrived'?",
         "correctAnswer": "ang oras kung kailan siya dumating",
         "explanation": "'Kung kailan' is used for time relative clauses (when). 'Ang oras kung kailan siya dumating' = 'the time when she arrived'. 'Dumating' means arrived."
       }

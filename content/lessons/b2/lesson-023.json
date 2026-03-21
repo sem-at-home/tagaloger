@@ -53,101 +53,71 @@
     "exercises": [
       {
         "id": "b2-023-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kalikasan' mean in formal Tagalog?",
-        "options": [
-          "Pollution",
-          "Biodiversity",
-          "Climate change referring to long-term shifts in global temperatures and weather patterns",
-          "Nature"
-        ],
         "correctAnswer": "Nature",
         "explanation": "'kalikasan' — Nature or the natural environment including all living organisms and their physical surroundings"
       },
       {
         "id": "b2-023-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'polusyon' mean in formal Tagalog?",
-        "options": [
-          "Biodiversity",
-          "Nature",
-          "Climate change referring to long-term shifts in global temperatures and weather patterns",
-          "Pollution"
-        ],
         "correctAnswer": "Pollution",
         "explanation": "'polusyon' — Pollution or contamination of the environment caused by harmful substances and human activities"
       },
       {
         "id": "b2-023-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pagbabago ng klima' mean in formal Tagalog?",
-        "options": [
-          "Nature",
-          "Climate change referring to long-term shifts in global temperatures and weather patterns",
-          "Pollution",
-          "Biodiversity"
-        ],
         "correctAnswer": "Climate change referring to long-term shifts in global temperatures and weather patterns",
         "explanation": "'pagbabago ng klima' — Climate change referring to long-term shifts in global temperatures and weather patterns"
       },
       {
         "id": "b2-023-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'biodibersidad' mean in formal Tagalog?",
-        "options": [
-          "Climate change referring to long-term shifts in global temperatures and weather patterns",
-          "Nature",
-          "Pollution",
-          "Biodiversity"
-        ],
         "correctAnswer": "Biodiversity",
         "explanation": "'biodibersidad' — Biodiversity or the variety of plant and animal life in a particular habitat or ecosystem"
       },
       {
         "id": "b2-023-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'sustentabilidad' mean in formal Tagalog?",
-        "options": [
-          "Pollution",
-          "Nature",
-          "Climate change referring to long-term shifts in global temperatures and weather patterns",
-          "Sustainability"
-        ],
         "correctAnswer": "Sustainability",
         "explanation": "'sustentabilidad' — Sustainability or the practice of using resources responsibly to meet present needs without compromising future generations"
       },
       {
         "id": "b2-023-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang pangangalaga sa _____ ay responsibilidad ng bawat mamamayan.' (Protecting nature is the responsibility of every citizen.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang pangangalaga sa _____ ay responsibilidad ng bawat mamamayan.' (Protecting nature is the responsibility of every citizen.)",
         "correctAnswer": "kalikasan",
         "explanation": "'kalikasan' — Nature or the natural environment including all living organisms and their physi. The complete sentence is: 'Ang pangangalaga sa kalikasan ay responsibilidad ng bawat mamamayan.'"
       },
       {
         "id": "b2-023-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ sa hangin ay nagdudulot ng malubhang problema sa kalusugan.' (Air pollution causes serious health problems.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ sa hangin ay nagdudulot ng malubhang problema sa kalusugan.' (Air pollution causes serious health problems.)",
         "correctAnswer": "polusyon",
         "explanation": "'polusyon' — Pollution or contamination of the environment caused by harmful substances and h. The complete sentence is: 'Ang polusyon sa hangin ay nagdudulot ng malubhang problema sa kalusugan.'"
       },
       {
         "id": "b2-023-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay nagbabanta sa biodibersidad ng bansa.' (Climate change threatens the biodiversity of the country.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay nagbabanta sa biodibersidad ng bansa.' (Climate change threatens the biodiversity of the country.)",
         "correctAnswer": "pagbabago ng klima",
         "explanation": "'pagbabago ng klima' — Climate change referring to long-term shifts in global temperatures and weather . The complete sentence is: 'Ang pagbabago ng klima ay nagbabanta sa biodibersidad ng bansa.'"
       },
       {
         "id": "b2-023-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang sustentabilidad ay mahalaga para sa kinabukasan ng mga susunod na henerasyon.' (Sustainability is important for the future of the next generations.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang sustentabilidad ay mahalaga para sa kinabukasan ng mga susunod na henerasyon.' (Sustainability is important for the future of the next generations.)",
         "correctAnswer": "biodibersidad",
         "explanation": "'biodibersidad' — Biodiversity or the variety of plant and animal life in a particular habitat or . The complete sentence is: 'Ang sustentabilidad ay mahalaga para sa kinabukasan ng mga susunod na henerasyon.'"
       },
       {
         "id": "b2-023-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang pamahalaan ay nagpatupad ng mga patakaran laban sa polusyon.' (The government implemented policies against pollution.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang pamahalaan ay nagpatupad ng mga patakaran laban sa polusyon.' (The government implemented policies against pollution.)",
         "correctAnswer": "sustentabilidad",
         "explanation": "'sustentabilidad' — Sustainability or the practice of using resources responsibly to meet present ne. The complete sentence is: 'Ang pamahalaan ay nagpatupad ng mga patakaran laban sa polusyon.'"
       },
@@ -188,181 +158,50 @@
       },
       {
         "id": "b2-023-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Protecting nature is the responsibility of every citizen.'",
-        "options": [
-          "Ang",
-          "kalikasan",
-          "bawat",
-          "responsibilidad",
-          "ng",
-          "pangangalaga",
-          "ay",
-          "sa",
-          "mamamayan"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "pangangalaga",
-          "sa",
-          "kalikasan",
-          "ay",
-          "responsibilidad",
-          "ng",
-          "bawat",
-          "mamamayan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Protecting nature is the responsibility of every citizen.' — Answer: Ang pangangalaga sa kalikasan ay responsibilidad ng bawat mamamayan",
+        "correctAnswer": "Ang pangangalaga sa kalikasan ay responsibilidad ng bawat mamamayan",
         "explanation": "The correct sentence is: 'Ang pangangalaga sa kalikasan ay responsibilidad ng bawat mamamayan.' — Protecting nature is the responsibility of every citizen.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-023-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Air pollution causes serious health problems.'",
-        "options": [
-          "hangin",
-          "nagdudulot",
-          "polusyon",
-          "ng",
-          "Ang",
-          "kalusugan",
-          "problema",
-          "sa",
-          "malubhang",
-          "sa",
-          "ay"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "polusyon",
-          "sa",
-          "hangin",
-          "ay",
-          "nagdudulot",
-          "ng",
-          "malubhang",
-          "problema",
-          "sa",
-          "kalusugan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Air pollution causes serious health problems.' — Answer: Ang polusyon sa hangin ay nagdudulot ng malubhang problema sa kalusugan",
+        "correctAnswer": "Ang polusyon sa hangin ay nagdudulot ng malubhang problema sa kalusugan",
         "explanation": "The correct sentence is: 'Ang polusyon sa hangin ay nagdudulot ng malubhang problema sa kalusugan.' — Air pollution causes serious health problems.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-023-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Climate change threatens the biodiversity of the country.'",
-        "options": [
-          "klima",
-          "Ang",
-          "bansa",
-          "pagbabago",
-          "biodibersidad",
-          "ng",
-          "ng",
-          "sa",
-          "ay",
-          "nagbabanta"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "pagbabago",
-          "ng",
-          "klima",
-          "ay",
-          "nagbabanta",
-          "sa",
-          "biodibersidad",
-          "ng",
-          "bansa"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Climate change threatens the biodiversity of the country.' — Answer: Ang pagbabago ng klima ay nagbabanta sa biodibersidad ng bansa",
+        "correctAnswer": "Ang pagbabago ng klima ay nagbabanta sa biodibersidad ng bansa",
         "explanation": "The correct sentence is: 'Ang pagbabago ng klima ay nagbabanta sa biodibersidad ng bansa.' — Climate change threatens the biodiversity of the country.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-023-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Sustainability is important for the future of the next generations.'",
-        "options": [
-          "susunod",
-          "henerasyon",
-          "sustentabilidad",
-          "sa",
-          "ng",
-          "na",
-          "mga",
-          "ay",
-          "Ang",
-          "kinabukasan",
-          "mahalaga",
-          "para"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "sustentabilidad",
-          "ay",
-          "mahalaga",
-          "para",
-          "sa",
-          "kinabukasan",
-          "ng",
-          "mga",
-          "susunod",
-          "na",
-          "henerasyon"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Sustainability is important for the future of the next generations.' — Answer: Ang sustentabilidad ay mahalaga para sa kinabukasan ng mga susunod na henerasyon",
+        "correctAnswer": "Ang sustentabilidad ay mahalaga para sa kinabukasan ng mga susunod na henerasyon",
         "explanation": "The correct sentence is: 'Ang sustentabilidad ay mahalaga para sa kinabukasan ng mga susunod na henerasyon.' — Sustainability is important for the future of the next generations.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-023-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The government implemented policies against pollution.'",
-        "options": [
-          "ay",
-          "mga",
-          "nagpatupad",
-          "ng",
-          "pamahalaan",
-          "sa",
-          "patakaran",
-          "Ang",
-          "laban",
-          "polusyon"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "pamahalaan",
-          "ay",
-          "nagpatupad",
-          "ng",
-          "mga",
-          "patakaran",
-          "laban",
-          "sa",
-          "polusyon"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The government implemented policies against pollution.' — Answer: Ang pamahalaan ay nagpatupad ng mga patakaran laban sa polusyon",
+        "correctAnswer": "Ang pamahalaan ay nagpatupad ng mga patakaran laban sa polusyon",
         "explanation": "The correct sentence is: 'Ang pamahalaan ay nagpatupad ng mga patakaran laban sa polusyon.' — The government implemented policies against pollution.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-023-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'pagbabago ng klima'?",
-        "options": [
-          "kalikasan",
-          "biodibersidad",
-          "global warming",
-          "polusyon"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'pagbabago ng klima'?",
         "correctAnswer": "global warming",
         "explanation": "'global warming' is related to 'pagbabago ng klima'. Climate change referring to long-term shifts in global tempe. Related words include: global warming, init ng mundo."
       },
       {
         "id": "b2-023-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'biodibersidad'?",
-        "options": [
-          "pagbabago ng klima",
-          "polusyon",
-          "kalikasan",
-          "pagkakaiba-iba"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'biodibersidad'?",
         "correctAnswer": "pagkakaiba-iba",
         "explanation": "'pagkakaiba-iba' is related to 'biodibersidad'. Biodiversity or the variety of plant and animal life in a pa. Related words include: pagkakaiba-iba, uri ng buhay."
       }

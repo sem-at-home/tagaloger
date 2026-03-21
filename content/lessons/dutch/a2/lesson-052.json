@@ -10,121 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-052-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'fiets' in English?",
-        "options": [
-          "Car",
-          "Bicycle",
-          "Train",
-          "Bus"
-        ],
         "correctAnswer": "Bicycle",
         "explanation": "'Fiets' means bicycle. The Netherlands has more bicycles than people."
       },
       {
         "id": "dutch-a2-052-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'good' in Dutch?",
-        "options": [
-          "slecht",
-          "goed",
-          "mooi",
-          "groot"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'good'?",
         "correctAnswer": "goed",
         "explanation": "'Goed' means good. It is used in many expressions like goedemorgen (good morning)."
       },
       {
         "id": "dutch-a2-052-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'duur' mean?",
-        "options": [
-          "Cheap",
-          "Free",
-          "Expensive",
-          "New"
-        ],
         "correctAnswer": "Expensive",
         "explanation": "'Duur' means expensive. The opposite is goedkoop (cheap)."
       },
       {
         "id": "dutch-a2-052-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'friend' in Dutch?",
-        "options": [
-          "vriend",
-          "broer",
-          "buur",
-          "leraar"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'friend'?",
         "correctAnswer": "vriend",
         "explanation": "'Vriend' means friend (male). The female form is vriendin."
       },
       {
         "id": "dutch-a2-052-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'stad' in English?",
-        "options": [
-          "Village",
-          "Country",
-          "City",
-          "Street"
-        ],
         "correctAnswer": "City",
         "explanation": "'Stad' means city. De stad uses the common article de. Amsterdam is the largest stad."
       },
       {
         "id": "dutch-a2-052-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to sleep' in Dutch?",
-        "options": [
-          "eten",
-          "werken",
-          "slapen",
-          "lopen"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'to sleep'?",
         "correctAnswer": "slapen",
         "explanation": "'Slapen' means to sleep. Ik slaap, jij slaapt, hij slaapt."
       },
       {
         "id": "dutch-a2-052-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'De _____ zijn heel mooi' (flowers)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De _____ zijn heel mooi' (flowers)",
         "correctAnswer": "bloemen",
         "explanation": "The correct answer is 'bloemen' which means flowers. De bloemen zijn heel mooi means 'The flowers are very beautiful'."
       },
       {
         "id": "dutch-a2-052-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ik ga morgen naar de _____' (market)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik ga morgen naar de _____' (market)",
         "correctAnswer": "markt",
         "explanation": "The correct answer is 'markt' which means market. Ik ga morgen naar de markt means 'I go to the market tomorrow'."
       },
       {
         "id": "dutch-a2-052-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Hij _____ elke zaterdag' (swims)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hij _____ elke zaterdag' (swims)",
         "correctAnswer": "zwemt",
         "explanation": "The correct answer is 'zwemt' which means swims. Hij zwemt elke zaterdag means 'He swims every Saturday'."
       },
       {
         "id": "dutch-a2-052-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'De kat _____ op de bank' (sleeps)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De kat _____ op de bank' (sleeps)",
         "correctAnswer": "slaapt",
         "explanation": "The correct answer is 'slaapt' which means sleeps. De kat slaapt op de bank means 'The cat sleeps on the couch'."
       },
       {
         "id": "dutch-a2-052-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Wij hebben een grote _____' (garden)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij hebben een grote _____' (garden)",
         "correctAnswer": "tuin",
         "explanation": "The correct answer is 'tuin' which means garden. Wij hebben een grote tuin means 'We have a big garden'."
       },
       {
         "id": "dutch-a2-052-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Zij koopt nieuwe _____' (shoes)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij koopt nieuwe _____' (shoes)",
         "correctAnswer": "schoenen",
         "explanation": "The correct answer is 'schoenen' which means shoes. Zij koopt nieuwe schoenen means 'She buys new shoes'."
       },
@@ -158,86 +122,30 @@
       },
       {
         "id": "dutch-a2-052-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'I pay with my debit card'",
-        "options": [
-          "met",
-          "Ik",
-          "mijn",
-          "betaal",
-          "pinpas"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "betaal",
-          "met",
-          "mijn",
-          "pinpas"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'I pay with my debit card' — Answer: Ik betaal met mijn pinpas",
+        "correctAnswer": "Ik betaal met mijn pinpas",
         "explanation": "'Ik betaal met mijn pinpas' means 'I pay with my debit card'. The verb takes the second position in Dutch main clauses."
       },
       {
         "id": "dutch-a2-052-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'The child plays in the park'",
-        "options": [
-          "het",
-          "in",
-          "park",
-          "speelt",
-          "kind",
-          "Het"
-        ],
-        "correctAnswer": [
-          "Het",
-          "kind",
-          "speelt",
-          "in",
-          "het",
-          "park"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'The child plays in the park' — Answer: Het kind speelt in het park",
+        "correctAnswer": "Het kind speelt in het park",
         "explanation": "'Het kind speelt in het park' means 'The child plays in the park'. The verb takes the second position in Dutch main clauses."
       },
       {
         "id": "dutch-a2-052-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'We drink tea after eating'",
-        "options": [
-          "het",
-          "Wij",
-          "drinken",
-          "na",
-          "thee",
-          "eten"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "drinken",
-          "thee",
-          "na",
-          "het",
-          "eten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'We drink tea after eating' — Answer: Wij drinken thee na het eten",
+        "correctAnswer": "Wij drinken thee na het eten",
         "explanation": "'Wij drinken thee na het eten' means 'We drink tea after eating'. The verb takes the second position in Dutch main clauses."
       },
       {
         "id": "dutch-a2-052-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'I go to the shop'",
-        "options": [
-          "naar",
-          "winkel",
-          "Ik",
-          "ga",
-          "de"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ga",
-          "naar",
-          "de",
-          "winkel"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'I go to the shop' — Answer: Ik ga naar de winkel",
+        "correctAnswer": "Ik ga naar de winkel",
         "explanation": "'Ik ga naar de winkel' means 'I go to the shop'. The verb takes the second position in Dutch main clauses."
       }
     ]

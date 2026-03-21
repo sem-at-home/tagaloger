@@ -10,14 +10,8 @@
     "exercises": [
       {
         "id": "dutch-a2-010-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you ask 'Excuse me, where is the train station?' in Dutch?",
-        "options": [
-          "Pardon, waar is het treinstation?",
-          "Pardon, hoe laat is de trein?",
-          "Pardon, hoeveel kost het treinstation?",
-          "Pardon, wanneer gaat de trein?"
-        ],
         "correctAnswer": "Pardon, waar is het treinstation?",
         "explanation": "'Pardon' is used to politely get someone's attention. 'Waar is' means 'where is'. 'Het treinstation' = the train station (het-word)."
       },
@@ -30,49 +24,36 @@
       },
       {
         "id": "dutch-a2-010-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Complete the direction: 'Ga _____ rechtdoor en dan is het aan uw linkerhand.' (Go straight ahead first and then it is on your left.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the direction: 'Ga _____ rechtdoor en dan is het aan uw linkerhand.' (Go straight ahead first and then it is on your left.)",
         "correctAnswer": "eerst",
         "explanation": "'Ga eerst rechtdoor' = Go straight ahead first. 'Rechtdoor' means straight ahead. 'Aan uw linkerhand' = on your left. 'Eerst' (first) is commonly used to sequence directions."
       },
       {
         "id": "dutch-a2-010-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "Someone says 'Het is op vijf minuten lopen.' What does this mean?",
-        "options": [
-          "It is a five-minute drive.",
-          "It is a five-minute walk.",
-          "It is five streets away.",
-          "It opens in five minutes."
-        ],
         "correctAnswer": "It is a five-minute walk.",
         "explanation": "'Op ... minuten lopen' means 'a ... minute walk away'. 'Lopen' here refers to walking. You can also say 'op vijf minuten rijden' for a five-minute drive."
       },
       {
         "id": "dutch-a2-010-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Go straight ahead and then turn right.'",
-        "options": ["Ga", "rechtdoor", "en", "sla", "dan", "rechtsaf"],
-        "correctAnswer": ["Ga", "rechtdoor", "en", "sla", "dan", "rechtsaf"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Go straight ahead and then turn right.' — Answer: Ga rechtdoor en sla dan rechtsaf",
+        "correctAnswer": "Ga rechtdoor en sla dan rechtsaf",
         "explanation": "'Ga rechtdoor en sla dan rechtsaf.' — 'Ga rechtdoor' = go straight ahead, 'sla dan rechtsaf' = then turn right. 'Dan' (then) links the two instructions."
       },
       {
         "id": "dutch-a2-010-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which phrase means 'Is it far from here?'",
-        "options": [
-          "Is het ver van hier?",
-          "Is het dichtbij hier?",
-          "Hoe ver is het centrum?",
-          "Waar is het hier?"
-        ],
+        "type": "translation",
+        "prompt": "What phrase means 'Is it far from here?'",
         "correctAnswer": "Is het ver van hier?",
         "explanation": "'Ver' means far, 'van hier' means from here. The opposite is 'dichtbij' (nearby). 'Is het ver van hier?' is a natural way to ask about distance."
       },
       {
         "id": "dutch-a2-010-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Het museum is _____ de hoek.' (The museum is around the corner.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Het museum is _____ de hoek.' (The museum is around the corner.)",
         "correctAnswer": "om",
         "explanation": "'Om de hoek' means around the corner. 'Het museum is om de hoek.' Other useful prepositions for directions: 'naast' (next to), 'tegenover' (opposite), 'voor' (in front of)."
       },
@@ -85,30 +66,23 @@
       },
       {
         "id": "dutch-a2-010-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'Take the second street on the right' in Dutch?",
-        "options": [
-          "Neem de tweede straat rechts.",
-          "Neem de tweede straat links.",
-          "Ga de tweede straat rechtdoor.",
-          "Sla de tweede straat linksaf."
-        ],
         "correctAnswer": "Neem de tweede straat rechts.",
         "explanation": "'Neem' is the imperative of 'nemen' (to take). 'De tweede straat rechts' = the second street on the right. 'Tweede' is the ordinal for second."
       },
       {
         "id": "dutch-a2-010-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Het hotel is _____ het station.' (The hotel is opposite the station.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Het hotel is _____ het station.' (The hotel is opposite the station.)",
         "correctAnswer": "tegenover",
         "explanation": "'Tegenover' means opposite or across from. 'Het hotel is tegenover het station' = The hotel is opposite the station. Other location words: 'naast' (next to), 'achter' (behind), 'voor' (in front of)."
       },
       {
         "id": "dutch-a2-010-ex-11",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Excuse me, how do I get to the city centre?'",
-        "options": ["Pardon", "hoe", "kom", "ik", "bij", "het", "centrum"],
-        "correctAnswer": ["Pardon", "hoe", "kom", "ik", "bij", "het", "centrum"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Excuse me, how do I get to the city centre?' — Answer: Pardon hoe kom ik bij het centrum",
+        "correctAnswer": "Pardon hoe kom ik bij het centrum",
         "explanation": "'Pardon, hoe kom ik bij het centrum?' — 'Hoe kom ik bij ...' = How do I get to ... 'Bij het centrum' = to the city centre. 'Pardon' is used to politely address a stranger."
       },
       {
@@ -120,25 +94,23 @@
       },
       {
         "id": "dutch-a2-010-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'linkerhand' mean in the phrase 'aan uw linkerhand'?",
-        "options": ["Right hand", "Left hand", "Left side", "Right side"],
         "correctAnswer": "Left hand",
         "explanation": "'Linkerhand' means left hand. 'Aan uw linkerhand' = on your left (literally on your left hand). The opposite is 'rechterhand' (right hand). 'Aan uw rechterhand' = on your right."
       },
       {
         "id": "dutch-a2-010-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'U kunt de bus _____ bij de halte.' (You can take the bus at the stop.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'U kunt de bus _____ bij de halte.' (You can take the bus at the stop.)",
         "correctAnswer": "nemen",
         "explanation": "'Nemen' means to take. 'U kunt de bus nemen bij de halte' = You can take the bus at the stop. 'Halte' means bus stop or tram stop. 'Kunt' is the second/third-person singular of 'kunnen' (can)."
       },
       {
         "id": "dutch-a2-010-ex-15",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The pharmacy is on the left side of the street.'",
-        "options": ["De", "apotheek", "is", "aan", "de", "linkerkant", "van", "de", "straat"],
-        "correctAnswer": ["De", "apotheek", "is", "aan", "de", "linkerkant", "van", "de", "straat"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The pharmacy is on the left side of the street.' — Answer: De apotheek is aan de linkerkant van de straat",
+        "correctAnswer": "De apotheek is aan de linkerkant van de straat",
         "explanation": "'De apotheek is aan de linkerkant van de straat.' — 'Apotheek' = pharmacy, 'linkerkant' = left side, 'van de straat' = of the street. 'Aan de linkerkant' = on the left side."
       },
       {
@@ -150,30 +122,23 @@
       },
       {
         "id": "dutch-a2-010-ex-17",
-        "type": "multiple_choice",
-        "prompt": "Which phrase means 'at the end of the street'?",
-        "options": [
-          "aan het begin van de straat",
-          "aan het einde van de straat",
-          "in het midden van de straat",
-          "naast de straat"
-        ],
+        "type": "translation",
+        "prompt": "What phrase means 'at the end of the street'?",
         "correctAnswer": "aan het einde van de straat",
         "explanation": "'Aan het einde van de straat' = at the end of the street. 'Einde' means end. 'Aan het begin van de straat' = at the beginning of the street. 'In het midden' = in the middle."
       },
       {
         "id": "dutch-a2-010-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Sla _____ bij de kerk.' (Turn right at the church.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Sla _____ bij de kerk.' (Turn right at the church.)",
         "correctAnswer": "rechtsaf",
         "explanation": "'Rechtsaf' means to the right. 'Sla rechtsaf bij de kerk' = Turn right at the church. 'Linksaf' = to the left. 'Sla ... af' is the imperative form of 'afslaan' (to turn)."
       },
       {
         "id": "dutch-a2-010-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The library is behind the town hall.'",
-        "options": ["De", "bibliotheek", "is", "achter", "het", "stadhuis"],
-        "correctAnswer": ["De", "bibliotheek", "is", "achter", "het", "stadhuis"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The library is behind the town hall.' — Answer: De bibliotheek is achter het stadhuis",
+        "correctAnswer": "De bibliotheek is achter het stadhuis",
         "explanation": "'De bibliotheek is achter het stadhuis.' — 'Bibliotheek' = library (de-word), 'achter' = behind, 'stadhuis' = town hall (het-word). 'Achter' is a preposition of place."
       },
       {
@@ -185,14 +150,8 @@
       },
       {
         "id": "dutch-a2-010-ex-21",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'You cannot miss it' in Dutch?",
-        "options": [
-          "U kunt het niet missen.",
-          "U kunt het niet vinden.",
-          "U kunt het niet zien.",
-          "U kunt het niet begrijpen."
-        ],
         "correctAnswer": "U kunt het niet missen.",
         "explanation": "'U kunt het niet missen' = You cannot miss it. 'Missen' means to miss. This phrase is commonly used when giving directions to reassure someone that the destination is easy to find."
       }

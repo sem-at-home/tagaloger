@@ -36,127 +36,85 @@
     "exercises": [
       {
         "id": "dutch-a2-015-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'broek' mean in English?",
-        "options": [
-          "trousers",
-          "shoes",
-          "dress",
-          "coat"
-        ],
         "correctAnswer": "trousers",
         "explanation": "'broek' means trousers in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-015-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'schoenen' mean in English?",
-        "options": [
-          "coat",
-          "trousers",
-          "dress",
-          "shoes"
-        ],
         "correctAnswer": "shoes",
         "explanation": "'schoenen' means shoes in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-015-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'jas' mean in English?",
-        "options": [
-          "dress",
-          "coat",
-          "trousers",
-          "shoes"
-        ],
         "correctAnswer": "coat",
         "explanation": "'jas' means coat in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-015-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'jurk' mean in English?",
-        "options": [
-          "dress",
-          "trousers",
-          "shoes",
-          "coat"
-        ],
         "correctAnswer": "dress",
         "explanation": "'jurk' means dress in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-015-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'overhemd' mean in English?",
-        "options": [
-          "shirt",
-          "trousers",
-          "coat",
-          "shoes"
-        ],
         "correctAnswer": "shirt",
         "explanation": "'overhemd' means shirt in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-015-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'rok' mean in English?",
-        "options": [
-          "skirt",
-          "coat",
-          "trousers",
-          "shoes"
-        ],
         "correctAnswer": "skirt",
         "explanation": "'rok' means skirt in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-015-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'trui' mean in English?",
-        "options": [
-          "coat",
-          "sweater",
-          "trousers",
-          "shoes"
-        ],
         "correctAnswer": "sweater",
         "explanation": "'trui' means sweater in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-015-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'dress': 'Ik zie de/het _____ daar.' (I see the dress there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'dress': 'Ik zie de/het _____ daar.' (I see the dress there.)",
         "correctAnswer": "jurk",
         "explanation": "'jurk' is the Dutch word for dress. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-015-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'shirt': 'Ik zie de/het _____ daar.' (I see the shirt there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'shirt': 'Ik zie de/het _____ daar.' (I see the shirt there.)",
         "correctAnswer": "overhemd",
         "explanation": "'overhemd' is the Dutch word for shirt. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-015-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'skirt': 'Ik zie de/het _____ daar.' (I see the skirt there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'skirt': 'Ik zie de/het _____ daar.' (I see the skirt there.)",
         "correctAnswer": "rok",
         "explanation": "'rok' is the Dutch word for skirt. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-015-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'sweater': 'Ik zie de/het _____ daar.' (I see the sweater there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'sweater': 'Ik zie de/het _____ daar.' (I see the sweater there.)",
         "correctAnswer": "trui",
         "explanation": "'trui' is the Dutch word for sweater. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-015-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'hat': 'Ik zie de/het _____ daar.' (I see the hat there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'hat': 'Ik zie de/het _____ daar.' (I see the hat there.)",
         "correctAnswer": "muts",
         "explanation": "'muts' is the Dutch word for hat. It is an important vocabulary word at the A2 level."
       },
@@ -197,64 +155,23 @@
       },
       {
         "id": "dutch-a2-015-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I go to the market tomorrow'",
-        "options": [
-          "markt",
-          "de",
-          "Ik",
-          "ga",
-          "naar",
-          "morgen"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ga",
-          "morgen",
-          "naar",
-          "de",
-          "markt"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I go to the market tomorrow' — Answer: Ik ga morgen naar de markt",
+        "correctAnswer": "Ik ga morgen naar de markt",
         "explanation": "'Ik ga morgen naar de markt' means 'I go to the market tomorrow'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-015-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'He swims every Saturday'",
-        "options": [
-          "elke",
-          "Hij",
-          "zwemt",
-          "zaterdag"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "zwemt",
-          "elke",
-          "zaterdag"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'He swims every Saturday' — Answer: Hij zwemt elke zaterdag",
+        "correctAnswer": "Hij zwemt elke zaterdag",
         "explanation": "'Hij zwemt elke zaterdag' means 'He swims every Saturday'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-015-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The cat sleeps on the couch'",
-        "options": [
-          "bank",
-          "kat",
-          "De",
-          "slaapt",
-          "op",
-          "de"
-        ],
-        "correctAnswer": [
-          "De",
-          "kat",
-          "slaapt",
-          "op",
-          "de",
-          "bank"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The cat sleeps on the couch' — Answer: De kat slaapt op de bank",
+        "correctAnswer": "De kat slaapt op de bank",
         "explanation": "'De kat slaapt op de bank' means 'The cat sleeps on the couch'. Pay attention to Dutch word order in this sentence."
       }
     ]

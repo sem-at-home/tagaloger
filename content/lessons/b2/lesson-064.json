@@ -9,108 +9,78 @@
     "exercises": [
       {
         "id": "b2-064-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Samantalang lumalaki ang ekonomiya, lumalala rin ang polusyon.'?",
-        "options": [
-          "While the economy is growing, pollution is also worsening.",
-          "While the economy is growing, pollution is also worsening incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "While the economy is growing, pollution is also worsening.",
         "explanation": "'Samantalang lumalaki ang ekonomiya, lumalala rin ang polusyon.' correctly translates to 'While the economy is growing, pollution is also worsening.'. This demonstrates the temporal clauses and sequencing pattern in formal Tagalog."
       },
       {
         "id": "b2-064-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Bago ipatupad ang batas, kailangan itong suriin ng Kongreso.'?",
-        "options": [
-          "Before implementing the law, Congress needs to review it.",
-          "Before implementing the law, Congress needs to review it incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "Before implementing the law, Congress needs to review it.",
         "explanation": "'Bago ipatupad ang batas, kailangan itong suriin ng Kongreso.' correctly translates to 'Before implementing the law, Congress needs to review it.'. This demonstrates the temporal clauses and sequencing pattern in formal Tagalog."
       },
       {
         "id": "b2-064-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Matapos ang konsultasyon, nagbigay ng rekomendasyon ang eksperto.'?",
-        "options": [
-          "After the consultation, the expert gave recommendations.",
-          "After the consultation, the expert gave recommendations incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "After the consultation, the expert gave recommendations.",
         "explanation": "'Matapos ang konsultasyon, nagbigay ng rekomendasyon ang eksperto.' correctly translates to 'After the consultation, the expert gave recommendations.'. This demonstrates the temporal clauses and sequencing pattern in formal Tagalog."
       },
       {
         "id": "b2-064-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Mula nang itatag ang organisasyon, marami na itong natulungan.'?",
-        "options": [
-          "Since the organization was established, it has helped many.",
-          "Since the organization was established, it has helped many incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "Since the organization was established, it has helped many.",
         "explanation": "'Mula nang itatag ang organisasyon, marami na itong natulungan.' correctly translates to 'Since the organization was established, it has helped many.'. This demonstrates the temporal clauses and sequencing pattern in formal Tagalog."
       },
       {
         "id": "b2-064-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Hanggang may kahirapan, may pangangailangan para sa reporma.'?",
-        "options": [
-          "As long as there is poverty, there is a need for reform.",
-          "As long as there is poverty, there is a need for reform incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "As long as there is poverty, there is a need for reform.",
         "explanation": "'Hanggang may kahirapan, may pangangailangan para sa reporma.' correctly translates to 'As long as there is poverty, there is a need for reform.'. This demonstrates the temporal clauses and sequencing pattern in formal Tagalog."
       },
       {
         "id": "b2-064-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: '_____ lumalaki ang ekonomiya, lumalala rin ang polusyon.' (While the economy is growing, pollution is also worsening.)",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ lumalaki ang ekonomiya, lumalala rin ang polusyon.' (While the economy is growing, pollution is also worsening.)",
         "correctAnswer": "Samantalang",
         "explanation": "The missing word is 'Samantalang'. The complete sentence 'Samantalang lumalaki ang ekonomiya, lumalala rin ang polusyon.' means 'While the economy is growing, pollution is also worsening.'. This illustrates temporal clauses and sequencing."
       },
       {
         "id": "b2-064-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Bago _____ ang batas, kailangan itong suriin ng Kongreso.' (Before implementing the law, Congress needs to review it.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Bago _____ ang batas, kailangan itong suriin ng Kongreso.' (Before implementing the law, Congress needs to review it.)",
         "correctAnswer": "ipatupad",
         "explanation": "The missing word is 'ipatupad'. The complete sentence 'Bago ipatupad ang batas, kailangan itong suriin ng Kongreso.' means 'Before implementing the law, Congress needs to review it.'. This illustrates temporal clauses and sequencing."
       },
       {
         "id": "b2-064-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Matapos ang _____ nagbigay ng rekomendasyon ang eksperto.' (After the consultation, the expert gave recommendations.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Matapos ang _____ nagbigay ng rekomendasyon ang eksperto.' (After the consultation, the expert gave recommendations.)",
         "correctAnswer": "konsultasyon,",
         "explanation": "The missing word is 'konsultasyon,'. The complete sentence 'Matapos ang konsultasyon, nagbigay ng rekomendasyon ang eksperto.' means 'After the consultation, the expert gave recommendations.'. This illustrates temporal clauses and sequencing."
       },
       {
         "id": "b2-064-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Mula n_____ itatag ang organisasyon, marami na itong natulungan.' (Since the organization was established, it has helped many.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Mula n_____ itatag ang organisasyon, marami na itong natulungan.' (Since the organization was established, it has helped many.)",
         "correctAnswer": "ang",
         "explanation": "The missing word is 'ang'. The complete sentence 'Mula nang itatag ang organisasyon, marami na itong natulungan.' means 'Since the organization was established, it has helped many.'. This illustrates temporal clauses and sequencing."
       },
       {
         "id": "b2-064-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Hanggang may kahirapan, may _____ para sa reporma.' (As long as there is poverty, there is a need for reform.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hanggang may kahirapan, may _____ para sa reporma.' (As long as there is poverty, there is a need for reform.)",
         "correctAnswer": "pangangailangan",
         "explanation": "The missing word is 'pangangailangan'. The complete sentence 'Hanggang may kahirapan, may pangangailangan para sa reporma.' means 'As long as there is poverty, there is a need for reform.'. This illustrates temporal clauses and sequencing."
       },
       {
         "id": "b2-064-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Samantalang lumalaki ang ekonomiya, lumalala _____ ang polusyon.' (While the economy is growing, pollution is also worsening.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Samantalang lumalaki ang ekonomiya, lumalala _____ ang polusyon.' (While the economy is growing, pollution is also worsening.)",
         "correctAnswer": "rin",
         "explanation": "The missing word is 'rin'. The complete sentence 'Samantalang lumalaki ang ekonomiya, lumalala rin ang polusyon.' means 'While the economy is growing, pollution is also worsening.'. This illustrates temporal clauses and sequencing."
       },
@@ -151,148 +121,43 @@
       },
       {
         "id": "b2-064-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'While the economy is growing, pollution is also worsening.'",
-        "options": [
-          "ekonomiya",
-          "ang",
-          "polusyon",
-          "lumalaki",
-          "rin",
-          "lumalala",
-          "Samantalang",
-          "ang"
-        ],
-        "correctAnswer": [
-          "Samantalang",
-          "lumalaki",
-          "ang",
-          "ekonomiya",
-          "lumalala",
-          "rin",
-          "ang",
-          "polusyon"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'While the economy is growing, pollution is also worsening.' — Answer: Samantalang lumalaki ang ekonomiya lumalala rin ang polusyon",
+        "correctAnswer": "Samantalang lumalaki ang ekonomiya lumalala rin ang polusyon",
         "explanation": "The correct sentence is: 'Samantalang lumalaki ang ekonomiya, lumalala rin ang polusyon.' — 'While the economy is growing, pollution is also worsening.'. This demonstrates temporal clauses and sequencing in Tagalog."
       },
       {
         "id": "b2-064-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Before implementing the law, Congress needs to review it.'",
-        "options": [
-          "ang",
-          "Kongreso",
-          "kailangan",
-          "Bago",
-          "batas",
-          "itong",
-          "ipatupad",
-          "ng",
-          "suriin"
-        ],
-        "correctAnswer": [
-          "Bago",
-          "ipatupad",
-          "ang",
-          "batas",
-          "kailangan",
-          "itong",
-          "suriin",
-          "ng",
-          "Kongreso"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Before implementing the law, Congress needs to review it.' — Answer: Bago ipatupad ang batas kailangan itong suriin ng Kongreso",
+        "correctAnswer": "Bago ipatupad ang batas kailangan itong suriin ng Kongreso",
         "explanation": "The correct sentence is: 'Bago ipatupad ang batas, kailangan itong suriin ng Kongreso.' — 'Before implementing the law, Congress needs to review it.'. This demonstrates temporal clauses and sequencing in Tagalog."
       },
       {
         "id": "b2-064-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'After the consultation, the expert gave recommendations.'",
-        "options": [
-          "ang",
-          "ng",
-          "rekomendasyon",
-          "Matapos",
-          "ang",
-          "konsultasyon",
-          "eksperto",
-          "nagbigay"
-        ],
-        "correctAnswer": [
-          "Matapos",
-          "ang",
-          "konsultasyon",
-          "nagbigay",
-          "ng",
-          "rekomendasyon",
-          "ang",
-          "eksperto"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'After the consultation, the expert gave recommendations.' — Answer: Matapos ang konsultasyon nagbigay ng rekomendasyon ang eksperto",
+        "correctAnswer": "Matapos ang konsultasyon nagbigay ng rekomendasyon ang eksperto",
         "explanation": "The correct sentence is: 'Matapos ang konsultasyon, nagbigay ng rekomendasyon ang eksperto.' — 'After the consultation, the expert gave recommendations.'. This demonstrates temporal clauses and sequencing in Tagalog."
       },
       {
         "id": "b2-064-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Since the organization was established, it has helped many.'",
-        "options": [
-          "marami",
-          "itong",
-          "Mula",
-          "natulungan",
-          "itatag",
-          "organisasyon",
-          "nang",
-          "ang",
-          "na"
-        ],
-        "correctAnswer": [
-          "Mula",
-          "nang",
-          "itatag",
-          "ang",
-          "organisasyon",
-          "marami",
-          "na",
-          "itong",
-          "natulungan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Since the organization was established, it has helped many.' — Answer: Mula nang itatag ang organisasyon marami na itong natulungan",
+        "correctAnswer": "Mula nang itatag ang organisasyon marami na itong natulungan",
         "explanation": "The correct sentence is: 'Mula nang itatag ang organisasyon, marami na itong natulungan.' — 'Since the organization was established, it has helped many.'. This demonstrates temporal clauses and sequencing in Tagalog."
       },
       {
         "id": "b2-064-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'As long as there is poverty, there is a need for reform.'",
-        "options": [
-          "pangangailangan",
-          "may",
-          "para",
-          "sa",
-          "may",
-          "Hanggang",
-          "reporma",
-          "kahirapan"
-        ],
-        "correctAnswer": [
-          "Hanggang",
-          "may",
-          "kahirapan",
-          "may",
-          "pangangailangan",
-          "para",
-          "sa",
-          "reporma"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'As long as there is poverty, there is a need for reform.' — Answer: Hanggang may kahirapan may pangangailangan para sa reporma",
+        "correctAnswer": "Hanggang may kahirapan may pangangailangan para sa reporma",
         "explanation": "The correct sentence is: 'Hanggang may kahirapan, may pangangailangan para sa reporma.' — 'As long as there is poverty, there is a need for reform.'. This demonstrates temporal clauses and sequencing in Tagalog."
       },
       {
         "id": "b2-064-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following best describes temporal clauses and sequencing?",
-        "options": [
-          "Temporal clauses in Tagalog use conjunctions like 'habang' (...",
-          "A type of Filipino food",
-          "A traditional dance form",
-          "A geographical feature"
-        ],
+        "type": "translation",
+        "prompt": "What of the following best describes temporal clauses and sequencing?",
         "correctAnswer": "Temporal clauses in Tagalog use conjunctions like 'habang' (...",
         "explanation": "Temporal Clauses and Sequencing — Temporal clauses in Tagalog use conjunctions like 'habang' (while), 'bago' (before), 'pagkatapos' (a. This is a key grammar concept at the B2 level."
       }

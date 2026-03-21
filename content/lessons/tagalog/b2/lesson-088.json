@@ -9,108 +9,78 @@
     "exercises": [
       {
         "id": "b2-088-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Ginoong Tagapangulo, nais ko pong magpahayag ng aking opinyon.'?",
-        "options": [
-          "Mr. Chairman, I would like to express my opinion respectfully.",
-          "Mr. Chairman, I would like to express my opinion respectfully incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "Mr. Chairman, I would like to express my opinion respectfully.",
         "explanation": "'Ginoong Tagapangulo, nais ko pong magpahayag ng aking opinyon.' correctly translates to 'Mr. Chairman, I would like to express my opinion respectfully.'. This demonstrates the honorific and respectful forms pattern in formal Tagalog."
       },
       {
         "id": "b2-088-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Maaari po bang malaman ang inyong desisyon sa usapin?'?",
-        "options": [
-          "May we respectfully know your decision on the matter?",
-          "May we respectfully know your decision on the matter? incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "May we respectfully know your decision on the matter?",
         "explanation": "'Maaari po bang malaman ang inyong desisyon sa usapin?' correctly translates to 'May we respectfully know your decision on the matter?'. This demonstrates the honorific and respectful forms pattern in formal Tagalog."
       },
       {
         "id": "b2-088-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Salamat po sa inyong suporta sa aming programa.'?",
-        "options": [
-          "Thank you respectfully for your support of our program.",
-          "Thank you respectfully for your support of our program incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "Thank you respectfully for your support of our program.",
         "explanation": "'Salamat po sa inyong suporta sa aming programa.' correctly translates to 'Thank you respectfully for your support of our program.'. This demonstrates the honorific and respectful forms pattern in formal Tagalog."
       },
       {
         "id": "b2-088-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Ipinagbibigay-alam po namin na ang pulong ay ipinagpaliban.'?",
-        "options": [
-          "We respectfully inform you that the meeting has been postponed.",
-          "We respectfully inform you that the meeting has been postponed incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "We respectfully inform you that the meeting has been postponed.",
         "explanation": "'Ipinagbibigay-alam po namin na ang pulong ay ipinagpaliban.' correctly translates to 'We respectfully inform you that the meeting has been postponed.'. This demonstrates the honorific and respectful forms pattern in formal Tagalog."
       },
       {
         "id": "b2-088-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Nais po naming hilingin ang inyong patnubay sa bagay na ito.'?",
-        "options": [
-          "We respectfully wish to request your guidance on this matter.",
-          "We respectfully wish to request your guidance on this matter incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "We respectfully wish to request your guidance on this matter.",
         "explanation": "'Nais po naming hilingin ang inyong patnubay sa bagay na ito.' correctly translates to 'We respectfully wish to request your guidance on this matter.'. This demonstrates the honorific and respectful forms pattern in formal Tagalog."
       },
       {
         "id": "b2-088-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: '_____ Tagapangulo, nais ko pong magpahayag ng aking opinyon.' (Mr. Chairman, I would like to express my opinion respectfully.)",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ Tagapangulo, nais ko pong magpahayag ng aking opinyon.' (Mr. Chairman, I would like to express my opinion respectfully.)",
         "correctAnswer": "Ginoong",
         "explanation": "The missing word is 'Ginoong'. The complete sentence 'Ginoong Tagapangulo, nais ko pong magpahayag ng aking opinyon.' means 'Mr. Chairman, I would like to express my opinion respectfully.'. This illustrates honorific and respectful forms."
       },
       {
         "id": "b2-088-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Maaari _____ bang malaman ang inyong desisyon sa usapin?' (May we respectfully know your decision on the matter?)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Maaari _____ bang malaman ang inyong desisyon sa usapin?' (May we respectfully know your decision on the matter?)",
         "correctAnswer": "po",
         "explanation": "The missing word is 'po'. The complete sentence 'Maaari po bang malaman ang inyong desisyon sa usapin?' means 'May we respectfully know your decision on the matter?'. This illustrates honorific and respectful forms."
       },
       {
         "id": "b2-088-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Salamat po _____ inyong suporta sa aming programa.' (Thank you respectfully for your support of our program.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Salamat po _____ inyong suporta sa aming programa.' (Thank you respectfully for your support of our program.)",
         "correctAnswer": "sa",
         "explanation": "The missing word is 'sa'. The complete sentence 'Salamat po sa inyong suporta sa aming programa.' means 'Thank you respectfully for your support of our program.'. This illustrates honorific and respectful forms."
       },
       {
         "id": "b2-088-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ipi_____gbibigay-alam po namin na ang pulong ay ipinagpaliban.' (We respectfully inform you that the meeting has been postponed.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ipi_____gbibigay-alam po namin na ang pulong ay ipinagpaliban.' (We respectfully inform you that the meeting has been postponed.)",
         "correctAnswer": "na",
         "explanation": "The missing word is 'na'. The complete sentence 'Ipinagbibigay-alam po namin na ang pulong ay ipinagpaliban.' means 'We respectfully inform you that the meeting has been postponed.'. This illustrates honorific and respectful forms."
       },
       {
         "id": "b2-088-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Nais po naming hilingin _____ inyong patnubay sa bagay na ito.' (We respectfully wish to request your guidance on this matter.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Nais po naming hilingin _____ inyong patnubay sa bagay na ito.' (We respectfully wish to request your guidance on this matter.)",
         "correctAnswer": "ang",
         "explanation": "The missing word is 'ang'. The complete sentence 'Nais po naming hilingin ang inyong patnubay sa bagay na ito.' means 'We respectfully wish to request your guidance on this matter.'. This illustrates honorific and respectful forms."
       },
       {
         "id": "b2-088-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ginoong Tagapangulo, nais ko pong _____ ng aking opinyon.' (Mr. Chairman, I would like to express my opinion respectfully.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ginoong Tagapangulo, nais ko pong _____ ng aking opinyon.' (Mr. Chairman, I would like to express my opinion respectfully.)",
         "correctAnswer": "magpahayag",
         "explanation": "The missing word is 'magpahayag'. The complete sentence 'Ginoong Tagapangulo, nais ko pong magpahayag ng aking opinyon.' means 'Mr. Chairman, I would like to express my opinion respectfully.'. This illustrates honorific and respectful forms."
       },
@@ -151,154 +121,43 @@
       },
       {
         "id": "b2-088-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Mr. Chairman, I would like to express my opinion respectfully.'",
-        "options": [
-          "opinyon",
-          "nais",
-          "Tagapangulo",
-          "ko",
-          "aking",
-          "pong",
-          "ng",
-          "Ginoong",
-          "magpahayag"
-        ],
-        "correctAnswer": [
-          "Ginoong",
-          "Tagapangulo",
-          "nais",
-          "ko",
-          "pong",
-          "magpahayag",
-          "ng",
-          "aking",
-          "opinyon"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Mr. Chairman, I would like to express my opinion respectfully.' — Answer: Ginoong Tagapangulo nais ko pong magpahayag ng aking opinyon",
+        "correctAnswer": "Ginoong Tagapangulo nais ko pong magpahayag ng aking opinyon",
         "explanation": "The correct sentence is: 'Ginoong Tagapangulo, nais ko pong magpahayag ng aking opinyon.' — 'Mr. Chairman, I would like to express my opinion respectfully.'. This demonstrates honorific and respectful forms in Tagalog."
       },
       {
         "id": "b2-088-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'May we respectfully know your decision on the matter?'",
-        "options": [
-          "inyong",
-          "malaman",
-          "sa",
-          "ang",
-          "desisyon",
-          "usapin",
-          "Maaari",
-          "po",
-          "bang"
-        ],
-        "correctAnswer": [
-          "Maaari",
-          "po",
-          "bang",
-          "malaman",
-          "ang",
-          "inyong",
-          "desisyon",
-          "sa",
-          "usapin"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'May we respectfully know your decision on the matter?' — Answer: Maaari po bang malaman ang inyong desisyon sa usapin",
+        "correctAnswer": "Maaari po bang malaman ang inyong desisyon sa usapin",
         "explanation": "The correct sentence is: 'Maaari po bang malaman ang inyong desisyon sa usapin?' — 'May we respectfully know your decision on the matter?'. This demonstrates honorific and respectful forms in Tagalog."
       },
       {
         "id": "b2-088-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Thank you respectfully for your support of our program.'",
-        "options": [
-          "sa",
-          "Salamat",
-          "po",
-          "programa",
-          "aming",
-          "suporta",
-          "inyong",
-          "sa"
-        ],
-        "correctAnswer": [
-          "Salamat",
-          "po",
-          "sa",
-          "inyong",
-          "suporta",
-          "sa",
-          "aming",
-          "programa"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Thank you respectfully for your support of our program.' — Answer: Salamat po sa inyong suporta sa aming programa",
+        "correctAnswer": "Salamat po sa inyong suporta sa aming programa",
         "explanation": "The correct sentence is: 'Salamat po sa inyong suporta sa aming programa.' — 'Thank you respectfully for your support of our program.'. This demonstrates honorific and respectful forms in Tagalog."
       },
       {
         "id": "b2-088-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'We respectfully inform you that the meeting has been postponed.'",
-        "options": [
-          "ang",
-          "pulong",
-          "namin",
-          "po",
-          "ay",
-          "Ipinagbibigay-alam",
-          "na",
-          "ipinagpaliban"
-        ],
-        "correctAnswer": [
-          "Ipinagbibigay-alam",
-          "po",
-          "namin",
-          "na",
-          "ang",
-          "pulong",
-          "ay",
-          "ipinagpaliban"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'We respectfully inform you that the meeting has been postponed.' — Answer: Ipinagbibigay-alam po namin na ang pulong ay ipinagpaliban",
+        "correctAnswer": "Ipinagbibigay-alam po namin na ang pulong ay ipinagpaliban",
         "explanation": "The correct sentence is: 'Ipinagbibigay-alam po namin na ang pulong ay ipinagpaliban.' — 'We respectfully inform you that the meeting has been postponed.'. This demonstrates honorific and respectful forms in Tagalog."
       },
       {
         "id": "b2-088-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'We respectfully wish to request your guidance on this matter.'",
-        "options": [
-          "ito",
-          "patnubay",
-          "hilingin",
-          "po",
-          "na",
-          "Nais",
-          "sa",
-          "inyong",
-          "naming",
-          "bagay",
-          "ang"
-        ],
-        "correctAnswer": [
-          "Nais",
-          "po",
-          "naming",
-          "hilingin",
-          "ang",
-          "inyong",
-          "patnubay",
-          "sa",
-          "bagay",
-          "na",
-          "ito"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'We respectfully wish to request your guidance on this matter.' — Answer: Nais po naming hilingin ang inyong patnubay sa bagay na ito",
+        "correctAnswer": "Nais po naming hilingin ang inyong patnubay sa bagay na ito",
         "explanation": "The correct sentence is: 'Nais po naming hilingin ang inyong patnubay sa bagay na ito.' — 'We respectfully wish to request your guidance on this matter.'. This demonstrates honorific and respectful forms in Tagalog."
       },
       {
         "id": "b2-088-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following best describes honorific and respectful forms?",
-        "options": [
-          "Tagalog has a rich system of honorific and respectful forms....",
-          "A type of Filipino food",
-          "A traditional dance form",
-          "A geographical feature"
-        ],
+        "type": "translation",
+        "prompt": "What of the following best describes honorific and respectful forms?",
         "correctAnswer": "Tagalog has a rich system of honorific and respectful forms....",
         "explanation": "Honorific and Respectful Forms — Tagalog has a rich system of honorific and respectful forms. 'Po' and 'opo' add respect to statement. This is a key grammar concept at the B2 level."
       }

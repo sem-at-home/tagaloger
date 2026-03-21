@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "b1-098-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'because'?",
-        "options": [
-          "Pero",
-          "Dahil",
-          "Kaya",
-          "Habang"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'because'?",
         "correctAnswer": "Dahil",
         "explanation": "'Dahil' means because. 'Pero' means but, 'kaya' means so/therefore, 'habang' means while."
       },
       {
         "id": "b1-098-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'May _____ sa labas, magdala ka ng payong.' (It is raining outside, bring an umbrella.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'May _____ sa labas, magdala ka ng payong.' (It is raining outside, bring an umbrella.)",
         "correctAnswer": "ulan",
         "explanation": "'Ulan' means rain. 'May ulan' means there is rain/it is raining. 'Payong' means umbrella. 'Sa labas' means outside."
       },
@@ -36,45 +30,22 @@
       },
       {
         "id": "b1-098-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'She always arrives early at work.'",
-        "options": [
-          "nang",
-          "Palaging",
-          "sa",
-          "siya",
-          "trabaho",
-          "maaga",
-          "dumarating"
-        ],
-        "correctAnswer": [
-          "Palaging",
-          "dumarating",
-          "siya",
-          "nang",
-          "maaga",
-          "sa",
-          "trabaho"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She always arrives early at work.' — Answer: Palaging dumarating siya nang maaga sa trabaho",
+        "correctAnswer": "Palaging dumarating siya nang maaga sa trabaho",
         "explanation": "'Palaging dumarating siya nang maaga sa trabaho' — 'palagi' means always. 'Dumarating' is ongoing aspect."
       },
       {
         "id": "b1-098-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pinakamalapit' mean?",
-        "options": [
-          "Farthest",
-          "Nearest",
-          "Biggest",
-          "Smallest"
-        ],
         "correctAnswer": "Nearest",
         "explanation": "'Pinakamalapit' is the superlative of 'malapit' (near). 'Pinaka-' is the superlative prefix in Tagalog."
       },
       {
         "id": "b1-098-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete: '_____ siya sa kanyang mga kaibigan.' (She misses her friends.)",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ siya sa kanyang mga kaibigan.' (She misses her friends.)",
         "correctAnswer": "Namimiss",
         "explanation": "'Namimiss' is the ongoing aspect of 'i-miss' (to miss someone). Uses English loanword with Tagalog ongoing aspect form."
       },
@@ -87,47 +58,22 @@
       },
       {
         "id": "b1-098-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'She prefers coffee over tea.'",
-        "options": [
-          "kaysa",
-          "gusto",
-          "sa",
-          "Mas",
-          "kape",
-          "niya",
-          "tsaa",
-          "ang"
-        ],
-        "correctAnswer": [
-          "Mas",
-          "gusto",
-          "niya",
-          "ang",
-          "kape",
-          "kaysa",
-          "sa",
-          "tsaa"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She prefers coffee over tea.' — Answer: Mas gusto niya ang kape kaysa sa tsaa",
+        "correctAnswer": "Mas gusto niya ang kape kaysa sa tsaa",
         "explanation": "'Mas gusto niya ang kape kaysa sa tsaa' — 'mas gusto' means prefers. 'Kaysa sa' means over/than."
       },
       {
         "id": "b1-098-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the meaning of 'bahay'?",
-        "options": [
-          "Car",
-          "House",
-          "Tree",
-          "Road"
-        ],
         "correctAnswer": "House",
         "explanation": "'Bahay' is the basic Tagalog word for house or home. It is one of the most fundamental vocabulary words."
       },
       {
         "id": "b1-098-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Pumasa siya sa _____ dahil nag-aral siya nang mabuti.' (She passed the exam because she studied well.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Pumasa siya sa _____ dahil nag-aral siya nang mabuti.' (She passed the exam because she studied well.)",
         "correctAnswer": "pagsusulit",
         "explanation": "'Pagsusulit' means exam or test. 'Pumasa' means passed. 'Nang mabuti' means well/properly."
       },
@@ -140,45 +86,22 @@
       },
       {
         "id": "b1-098-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'She has been living here for five years.'",
-        "options": [
-          "na",
-          "Nakatira",
-          "dito",
-          "siya",
-          "limang",
-          "taon",
-          "nang"
-        ],
-        "correctAnswer": [
-          "Nakatira",
-          "na",
-          "siya",
-          "dito",
-          "nang",
-          "limang",
-          "taon"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She has been living here for five years.' — Answer: Nakatira na siya dito nang limang taon",
+        "correctAnswer": "Nakatira na siya dito nang limang taon",
         "explanation": "'Nakatira na siya dito nang limang taon' — 'nakatira' means living/residing. 'Nang limang taon' means for five years."
       },
       {
         "id": "b1-098-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'palengke' mean?",
-        "options": [
-          "School",
-          "Market",
-          "Hospital",
-          "Church"
-        ],
         "correctAnswer": "Market",
         "explanation": "'Palengke' comes from Spanish 'palenque' and means market. It refers to the traditional wet market in the Philippines."
       },
       {
         "id": "b1-098-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Naghahanap siya ng _____ na apartment.' (She is looking for a cheap apartment.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Naghahanap siya ng _____ na apartment.' (She is looking for a cheap apartment.)",
         "correctAnswer": "murang",
         "explanation": "'Murang' is the linker form of 'mura' (cheap/affordable). 'Naghahanap' is ongoing aspect of 'maghanap' (to look for)."
       },
@@ -191,45 +114,22 @@
       },
       {
         "id": "b1-098-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'It might rain later, bring an umbrella.'",
-        "options": [
-          "payong",
-          "mamaya",
-          "magdala",
-          "Baka",
-          "ka",
-          "umulan",
-          "ng"
-        ],
-        "correctAnswer": [
-          "Baka",
-          "umulan",
-          "mamaya",
-          "magdala",
-          "ka",
-          "ng",
-          "payong"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'It might rain later, bring an umbrella.' — Answer: Baka umulan mamaya magdala ka ng payong",
+        "correctAnswer": "Baka umulan mamaya magdala ka ng payong",
         "explanation": "'Baka umulan mamaya, magdala ka ng payong' — 'baka' expresses possibility. 'Payong' means umbrella."
       },
       {
         "id": "b1-098-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'malungkot' mean?",
-        "options": [
-          "Angry",
-          "Happy",
-          "Sad",
-          "Scared"
-        ],
         "correctAnswer": "Sad",
         "explanation": "'Malungkot' means sad. From root 'lungkot' (sadness). 'Masaya' means happy, 'nagagalit' means angry."
       },
       {
         "id": "b1-098-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Ang _____ niya ay nasa bangko.' (Her savings are in the bank.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ niya ay nasa bangko.' (Her savings are in the bank.)",
         "correctAnswer": "ipon",
         "explanation": "'Ipon' means savings. 'Nasa bangko' means in the bank. 'Mag-ipon' means to save money."
       },
@@ -242,45 +142,22 @@
       },
       {
         "id": "b1-098-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'He studied well for the exam.'",
-        "options": [
-          "nang",
-          "pagsusulit",
-          "Nag-aral",
-          "para",
-          "mabuti",
-          "sa",
-          "siya"
-        ],
-        "correctAnswer": [
-          "Nag-aral",
-          "siya",
-          "nang",
-          "mabuti",
-          "para",
-          "sa",
-          "pagsusulit"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'He studied well for the exam.' — Answer: Nag-aral siya nang mabuti para sa pagsusulit",
+        "correctAnswer": "Nag-aral siya nang mabuti para sa pagsusulit",
         "explanation": "'Nag-aral siya nang mabuti para sa pagsusulit' — 'nag-aral' is completed aspect. 'Nang mabuti' means well."
       },
       {
         "id": "b1-098-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'because'?",
-        "options": [
-          "Pero",
-          "Dahil",
-          "Kaya",
-          "Habang"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'because'?",
         "correctAnswer": "Dahil",
         "explanation": "'Dahil' means because. 'Pero' means but, 'kaya' means so/therefore, 'habang' means while."
       },
       {
         "id": "b1-098-ex-22",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'May _____ sa labas, magdala ka ng payong.' (It is raining outside, bring an umbrella.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'May _____ sa labas, magdala ka ng payong.' (It is raining outside, bring an umbrella.)",
         "correctAnswer": "ulan",
         "explanation": "'Ulan' means rain. 'May ulan' means there is rain/it is raining. 'Payong' means umbrella. 'Sa labas' means outside."
       }

@@ -10,127 +10,85 @@
     "exercises": [
       {
         "id": "dutch-b1-011-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'gezellig' mean?",
-        "options": [
-          "boring",
-          "cosy/convivial",
-          "expensive",
-          "traditional"
-        ],
         "correctAnswer": "cosy/convivial",
         "explanation": "'Gezellig' is a uniquely Dutch concept meaning cosy, convivial, or pleasant. Untranslatable but essential!"
       },
       {
         "id": "dutch-b1-011-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'teleurgesteld' mean?",
-        "options": [
-          "excited",
-          "disappointed",
-          "relieved",
-          "confused"
-        ],
         "correctAnswer": "disappointed",
         "explanation": "'Teleurgesteld' means disappointed. 'Ik ben teleurgesteld in het resultaat' = I am disappointed in the result."
       },
       {
         "id": "dutch-b1-011-ex-03",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'proud'?",
-        "options": [
-          "trots",
-          "boos",
-          "bang",
-          "blij"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'proud'?",
         "correctAnswer": "trots",
         "explanation": "'Trots' means proud. 'Ik ben trots op je' = I am proud of you. 'Trots zijn op' = to be proud of."
       },
       {
         "id": "dutch-b1-011-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de vakantiedagen' mean?",
-        "options": [
-          "sick days",
-          "holiday days",
-          "working days",
-          "weekends"
-        ],
         "correctAnswer": "holiday days",
         "explanation": "'De vakantiedagen' means holiday/vacation days. Dutch employees typically get 20-25 vakantiedagen per year."
       },
       {
         "id": "dutch-b1-011-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de magnetron' mean?",
-        "options": [
-          "the oven",
-          "the microwave",
-          "the fridge",
-          "the dishwasher"
-        ],
         "correctAnswer": "the microwave",
         "explanation": "'De magnetron' means the microwave. 'In de magnetron opwarmen' = to heat up in the microwave."
       },
       {
         "id": "dutch-b1-011-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de zoekmachine' mean?",
-        "options": [
-          "the social media",
-          "the search engine",
-          "the website",
-          "the browser"
-        ],
         "correctAnswer": "the search engine",
         "explanation": "'De zoekmachine' means the search engine. 'Zoek' = search, 'machine' = machine. Google is the most used one."
       },
       {
         "id": "dutch-b1-011-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de luchtvervuiling' mean?",
-        "options": [
-          "water pollution",
-          "air pollution",
-          "noise pollution",
-          "light pollution"
-        ],
         "correctAnswer": "air pollution",
         "explanation": "'De luchtvervuiling' means air pollution. 'Lucht' = air, 'vervuiling' = pollution. A concern in Dutch cities."
       },
       {
         "id": "dutch-b1-011-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
         "correctAnswer": "architectuur",
         "explanation": "'De architectuur' = the architecture. 'Heel modern' = very modern. The Netherlands has innovative architecture."
       },
       {
         "id": "dutch-b1-011-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "De _____ van het concert begint om acht uur. (The show starts at eight o'clock.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ van het concert begint om acht uur. (The show starts at eight o'clock.)",
         "correctAnswer": "voorstelling",
         "explanation": "'De voorstelling' = the performance/show. 'Beginnen om' = to start at. Used for concerts and theatre."
       },
       {
         "id": "dutch-b1-011-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "De _____ is elke dinsdag en vrijdag. (The market is every Tuesday and Friday.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ is elke dinsdag en vrijdag. (The market is every Tuesday and Friday.)",
         "correctAnswer": "markt",
         "explanation": "'De markt' = the market. Many Dutch cities have weekly outdoor markets for fresh produce."
       },
       {
         "id": "dutch-b1-011-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "De _____ van de vergadering is gewijzigd. (The time of the meeting has been changed.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ van de vergadering is gewijzigd. (The time of the meeting has been changed.)",
         "correctAnswer": "tijd",
         "explanation": "'De tijd' = the time. 'Gewijzigd' = changed. 'De vergadering' = the meeting."
       },
       {
         "id": "dutch-b1-011-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Het _____ in Nederland is gematigd. (The climate in the Netherlands is temperate.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Het _____ in Nederland is gematigd. (The climate in the Netherlands is temperate.)",
         "correctAnswer": "klimaat",
         "explanation": "'Het klimaat' = the climate. 'Gematigd' = temperate. Known for mild temperatures and frequent rain."
       },
@@ -185,142 +143,44 @@
       },
       {
         "id": "dutch-b1-011-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'He has lived in Utrecht for five years.'",
-        "options": [
-          "Hij",
-          "woont",
-          "al",
-          "vijf",
-          "jaar",
-          "in",
-          "Utrecht"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "woont",
-          "al",
-          "vijf",
-          "jaar",
-          "in",
-          "Utrecht"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'He has lived in Utrecht for five years.' — Answer: Hij woont al vijf jaar in Utrecht",
+        "correctAnswer": "Hij woont al vijf jaar in Utrecht",
         "explanation": "'Al vijf jaar' = for five years already. Dutch uses present tense with 'al' for ongoing situations."
       },
       {
         "id": "dutch-b1-011-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We are going to the cinema this evening.'",
-        "options": [
-          "Wij",
-          "gaan",
-          "vanavond",
-          "naar",
-          "de",
-          "bioscoop"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "gaan",
-          "vanavond",
-          "naar",
-          "de",
-          "bioscoop"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We are going to the cinema this evening.' — Answer: Wij gaan vanavond naar de bioscoop",
+        "correctAnswer": "Wij gaan vanavond naar de bioscoop",
         "explanation": "'Naar de bioscoop gaan' = to go to the cinema. 'Vanavond' = this evening."
       },
       {
         "id": "dutch-b1-011-ex-22",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'She has to work overtime today.'",
-        "options": [
-          "Zij",
-          "moet",
-          "vandaag",
-          "overwerken"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "moet",
-          "vandaag",
-          "overwerken"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'She has to work overtime today.' — Answer: Zij moet vandaag overwerken",
+        "correctAnswer": "Zij moet vandaag overwerken",
         "explanation": "'Overwerken' = to work overtime. 'Vandaag' = today. Infinitive at end after modal."
       },
       {
         "id": "dutch-b1-011-ex-23",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The children have already done their homework.'",
-        "options": [
-          "De",
-          "kinderen",
-          "hebben",
-          "hun",
-          "huiswerk",
-          "al",
-          "gemaakt"
-        ],
-        "correctAnswer": [
-          "De",
-          "kinderen",
-          "hebben",
-          "hun",
-          "huiswerk",
-          "al",
-          "gemaakt"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The children have already done their homework.' — Answer: De kinderen hebben hun huiswerk al gemaakt",
+        "correctAnswer": "De kinderen hebben hun huiswerk al gemaakt",
         "explanation": "'Huiswerk maken' = to do homework. 'Al' = already. Perfect tense: 'hebben gemaakt'."
       },
       {
         "id": "dutch-b1-011-ex-24",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'Can you tell me where the station is?'",
-        "options": [
-          "Kun",
-          "je",
-          "mij",
-          "vertellen",
-          "waar",
-          "het",
-          "station",
-          "is"
-        ],
-        "correctAnswer": [
-          "Kun",
-          "je",
-          "mij",
-          "vertellen",
-          "waar",
-          "het",
-          "station",
-          "is"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'Can you tell me where the station is?' — Answer: Kun je mij vertellen waar het station is",
+        "correctAnswer": "Kun je mij vertellen waar het station is",
         "explanation": "Indirect question: 'waar het station is' — verb at end. 'Vertellen' = to tell."
       },
       {
         "id": "dutch-b1-011-ex-25",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I would like to order a coffee with milk.'",
-        "options": [
-          "Ik",
-          "wil",
-          "graag",
-          "een",
-          "koffie",
-          "met",
-          "melk",
-          "bestellen"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "wil",
-          "graag",
-          "een",
-          "koffie",
-          "met",
-          "melk",
-          "bestellen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I would like to order a coffee with milk.' — Answer: Ik wil graag een koffie met melk bestellen",
+        "correctAnswer": "Ik wil graag een koffie met melk bestellen",
         "explanation": "'Bestellen' = to order. 'Koffie met melk' = coffee with milk. Polite ordering."
       }
     ],

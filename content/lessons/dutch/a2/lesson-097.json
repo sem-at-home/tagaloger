@@ -10,127 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-097-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'ziekenhuis' in English?",
-        "options": [
-          "School",
-          "Hospital",
-          "Library",
-          "Museum"
-        ],
         "correctAnswer": "Hospital",
         "explanation": "'Ziekenhuis' means hospital. It is a compound word: ziek (sick) + huis (house)."
       },
       {
         "id": "dutch-a2-097-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'huis' mean?",
-        "options": [
-          "House",
-          "Car",
-          "Tree",
-          "Dog"
-        ],
         "correctAnswer": "House",
         "explanation": "'Huis' means house in Dutch. Het huis uses the neuter article het."
       },
       {
         "id": "dutch-a2-097-ex-03",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to eat' in Dutch?",
-        "options": [
-          "drinken",
-          "eten",
-          "slapen",
-          "lopen"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'to eat'?",
         "correctAnswer": "eten",
         "explanation": "'Eten' means to eat. It is a regular verb: ik eet, jij eet, hij eet."
       },
       {
         "id": "dutch-a2-097-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'school' in Dutch?",
-        "options": [
-          "School",
-          "Werk",
-          "Huis",
-          "Winkel"
-        ],
         "correctAnswer": "School",
         "explanation": "'School' is the same in Dutch and English. De school uses the common article de."
       },
       {
         "id": "dutch-a2-097-ex-05",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'big' in Dutch?",
-        "options": [
-          "klein",
-          "groot",
-          "lang",
-          "kort"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'big'?",
         "correctAnswer": "groot",
         "explanation": "'Groot' means big or large. The opposite is klein (small)."
       },
       {
         "id": "dutch-a2-097-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mooi' mean?",
-        "options": [
-          "Ugly",
-          "Small",
-          "Beautiful",
-          "Fast"
-        ],
         "correctAnswer": "Beautiful",
         "explanation": "'Mooi' means beautiful or nice. It is commonly used to describe weather, people, and objects."
       },
       {
         "id": "dutch-a2-097-ex-07",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'water' in Dutch?",
-        "options": [
-          "melk",
-          "sap",
-          "water",
-          "bier"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'water'?",
         "correctAnswer": "water",
         "explanation": "'Water' is the same word in Dutch and English though the pronunciation differs slightly."
       },
       {
         "id": "dutch-a2-097-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'De trein _____ om drie uur' (departs)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De trein _____ om drie uur' (departs)",
         "correctAnswer": "vertrekt",
         "explanation": "'vertrekt' means departs. The full sentence 'De trein vertrekt om drie uur' means 'The train departs at three o'clock'."
       },
       {
         "id": "dutch-a2-097-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Mijn broer _____ in Leiden' (studies)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Mijn broer _____ in Leiden' (studies)",
         "correctAnswer": "studeert",
         "explanation": "'studeert' means studies. The full sentence 'Mijn broer studeert in Leiden' means 'My brother studies in Leiden'."
       },
       {
         "id": "dutch-a2-097-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Wij eten samen in een _____' (restaurant)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij eten samen in een _____' (restaurant)",
         "correctAnswer": "restaurant",
         "explanation": "'restaurant' means restaurant. The full sentence 'Wij eten samen in een restaurant' means 'We eat together in a restaurant'."
       },
       {
         "id": "dutch-a2-097-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Zij spreekt drie _____' (languages)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij spreekt drie _____' (languages)",
         "correctAnswer": "talen",
         "explanation": "'talen' means languages. The full sentence 'Zij spreekt drie talen' means 'She speaks three languages'."
       },
       {
         "id": "dutch-a2-097-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'De _____ zijn heel mooi' (flowers)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De _____ zijn heel mooi' (flowers)",
         "correctAnswer": "bloemen",
         "explanation": "'bloemen' means flowers. The full sentence 'De bloemen zijn heel mooi' means 'The flowers are very beautiful'."
       },
@@ -171,62 +129,23 @@
       },
       {
         "id": "dutch-a2-097-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The cat sleeps on the couch'",
-        "options": [
-          "de",
-          "De",
-          "bank",
-          "slaapt",
-          "op",
-          "kat"
-        ],
-        "correctAnswer": [
-          "De",
-          "kat",
-          "slaapt",
-          "op",
-          "de",
-          "bank"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The cat sleeps on the couch' — Answer: De kat slaapt op de bank",
+        "correctAnswer": "De kat slaapt op de bank",
         "explanation": "'De kat slaapt op de bank' means 'The cat sleeps on the couch'. Remember the Dutch V2 word order rule."
       },
       {
         "id": "dutch-a2-097-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We have a big garden'",
-        "options": [
-          "een",
-          "hebben",
-          "grote",
-          "Wij",
-          "tuin"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "hebben",
-          "een",
-          "grote",
-          "tuin"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We have a big garden' — Answer: Wij hebben een grote tuin",
+        "correctAnswer": "Wij hebben een grote tuin",
         "explanation": "'Wij hebben een grote tuin' means 'We have a big garden'. Remember the Dutch V2 word order rule."
       },
       {
         "id": "dutch-a2-097-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'She buys new shoes'",
-        "options": [
-          "nieuwe",
-          "Zij",
-          "schoenen",
-          "koopt"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "koopt",
-          "nieuwe",
-          "schoenen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'She buys new shoes' — Answer: Zij koopt nieuwe schoenen",
+        "correctAnswer": "Zij koopt nieuwe schoenen",
         "explanation": "'Zij koopt nieuwe schoenen' means 'She buys new shoes'. Remember the Dutch V2 word order rule."
       }
     ]

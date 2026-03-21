@@ -10,107 +10,71 @@
     "exercises": [
       {
         "id": "dutch-b1-079-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to save money'?",
-        "options": [
-          "uitgeven",
-          "sparen",
-          "lenen",
-          "betalen"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'to save money'?",
         "correctAnswer": "sparen",
         "explanation": "'Sparen' means to save money. 'Een spaarrekening' = a savings account. 'Ik spaar voor een vakantie.'"
       },
       {
         "id": "dutch-b1-079-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de belasting' mean?",
-        "options": [
-          "the salary",
-          "the tax",
-          "the fine",
-          "the discount"
-        ],
         "correctAnswer": "the tax",
         "explanation": "'De belasting' means tax. 'Belasting betalen' = to pay tax. 'De Belastingdienst' = the Dutch Tax Authority."
       },
       {
         "id": "dutch-b1-079-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het schilderij' mean?",
-        "options": [
-          "the sculpture",
-          "the painting",
-          "the photograph",
-          "the drawing"
-        ],
         "correctAnswer": "the painting",
         "explanation": "'Het schilderij' means the painting. The Netherlands is famous for paintings by Rembrandt and Vermeer."
       },
       {
         "id": "dutch-b1-079-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'exhibition'?",
-        "options": [
-          "de tentoonstelling",
-          "de voorstelling",
-          "de verzameling",
-          "de galerie"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'exhibition'?",
         "correctAnswer": "de tentoonstelling",
         "explanation": "'De tentoonstelling' means exhibition. 'Een tentoonstelling bezoeken' = to visit an exhibition."
       },
       {
         "id": "dutch-b1-079-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'gezellig' mean?",
-        "options": [
-          "boring",
-          "cosy/convivial",
-          "expensive",
-          "traditional"
-        ],
         "correctAnswer": "cosy/convivial",
         "explanation": "'Gezellig' is a uniquely Dutch concept meaning cosy, convivial, or pleasant. Untranslatable but essential!"
       },
       {
         "id": "dutch-b1-079-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'teleurgesteld' mean?",
-        "options": [
-          "excited",
-          "disappointed",
-          "relieved",
-          "confused"
-        ],
         "correctAnswer": "disappointed",
         "explanation": "'Teleurgesteld' means disappointed. 'Ik ben teleurgesteld in het resultaat' = I am disappointed in the result."
       },
       {
         "id": "dutch-b1-079-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "De _____ begint om negen uur. (The lesson starts at nine o'clock.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ begint om negen uur. (The lesson starts at nine o'clock.)",
         "correctAnswer": "les",
         "explanation": "'De les' = the lesson/class. 'Beginnen om' = to start at. 'Om negen uur' = at nine o'clock."
       },
       {
         "id": "dutch-b1-079-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Ik moet mijn _____ verlengen bij de gemeente. (I have to renew my passport at the municipality.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik moet mijn _____ verlengen bij de gemeente. (I have to renew my passport at the municipality.)",
         "correctAnswer": "paspoort",
         "explanation": "'Het paspoort' = the passport. 'Verlengen' = to renew. 'Bij de gemeente' = at the municipality."
       },
       {
         "id": "dutch-b1-079-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Zij heeft een _____ gestuurd naar haar baas. (She sent an email to her boss.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Zij heeft een _____ gestuurd naar haar baas. (She sent an email to her boss.)",
         "correctAnswer": "e-mail",
         "explanation": "'Een e-mail sturen' = to send an email. 'Naar haar baas' = to her boss. Standard workplace communication."
       },
       {
         "id": "dutch-b1-079-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Het _____ is vandaag erg slecht. (The weather is very bad today.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Het _____ is vandaag erg slecht. (The weather is very bad today.)",
         "correctAnswer": "weer",
         "explanation": "'Het weer' = the weather. 'Erg slecht' = very bad. Discussing weather is a favourite Dutch pastime."
       },
@@ -158,116 +122,37 @@
       },
       {
         "id": "dutch-b1-079-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I need to call the plumber because the tap is leaking.'",
-        "options": [
-          "Ik",
-          "moet",
-          "de",
-          "loodgieter",
-          "bellen",
-          "omdat",
-          "de",
-          "kraan",
-          "lekt"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "moet",
-          "de",
-          "loodgieter",
-          "bellen",
-          "omdat",
-          "de",
-          "kraan",
-          "lekt"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I need to call the plumber because the tap is leaking.' — Answer: Ik moet de loodgieter bellen omdat de kraan lekt",
+        "correctAnswer": "Ik moet de loodgieter bellen omdat de kraan lekt",
         "explanation": "'De loodgieter' = the plumber. 'De kraan' = the tap. 'Lekken' = to leak."
       },
       {
         "id": "dutch-b1-079-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I think that she is coming tomorrow.'",
-        "options": [
-          "Ik",
-          "denk",
-          "dat",
-          "zij",
-          "morgen",
-          "komt"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "denk",
-          "dat",
-          "zij",
-          "morgen",
-          "komt"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I think that she is coming tomorrow.' — Answer: Ik denk dat zij morgen komt",
+        "correctAnswer": "Ik denk dat zij morgen komt",
         "explanation": "Subordinate clause with 'dat': verb 'komt' goes to the end. 'Morgen' = tomorrow."
       },
       {
         "id": "dutch-b1-079-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'He has lived in Utrecht for five years.'",
-        "options": [
-          "Hij",
-          "woont",
-          "al",
-          "vijf",
-          "jaar",
-          "in",
-          "Utrecht"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "woont",
-          "al",
-          "vijf",
-          "jaar",
-          "in",
-          "Utrecht"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'He has lived in Utrecht for five years.' — Answer: Hij woont al vijf jaar in Utrecht",
+        "correctAnswer": "Hij woont al vijf jaar in Utrecht",
         "explanation": "'Al vijf jaar' = for five years already. Dutch uses present tense with 'al' for ongoing situations."
       },
       {
         "id": "dutch-b1-079-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We are going to the cinema this evening.'",
-        "options": [
-          "Wij",
-          "gaan",
-          "vanavond",
-          "naar",
-          "de",
-          "bioscoop"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "gaan",
-          "vanavond",
-          "naar",
-          "de",
-          "bioscoop"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We are going to the cinema this evening.' — Answer: Wij gaan vanavond naar de bioscoop",
+        "correctAnswer": "Wij gaan vanavond naar de bioscoop",
         "explanation": "'Naar de bioscoop gaan' = to go to the cinema. 'Vanavond' = this evening."
       },
       {
         "id": "dutch-b1-079-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'She has to work overtime today.'",
-        "options": [
-          "Zij",
-          "moet",
-          "vandaag",
-          "overwerken"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "moet",
-          "vandaag",
-          "overwerken"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'She has to work overtime today.' — Answer: Zij moet vandaag overwerken",
+        "correctAnswer": "Zij moet vandaag overwerken",
         "explanation": "'Overwerken' = to work overtime. 'Vandaag' = today. Infinitive at end after modal."
       }
     ],

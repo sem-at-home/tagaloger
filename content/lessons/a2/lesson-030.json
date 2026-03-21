@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-030-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'koreo' mean in English?",
         "explanation": "'koreo' means mail/post. from Spanish correo.",
-        "options": [
-          "package",
-          "stamp",
-          "mail/post",
-          "letter"
-        ],
         "correctAnswer": "mail/post"
       },
       {
         "id": "a2-030-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'letter': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'letter': 'Ang _____ ay importante.'",
         "explanation": "'sulat' means letter in Tagalog. native word for letter.",
         "correctAnswer": "sulat"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-030-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'stamp'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'stamp'.' — Answer: selyo ay ito",
         "explanation": "The correct arrangement means 'stamp' in Tagalog. from Spanish sello.",
-        "options": [
-          "selyo",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "selyo",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "selyo ay ito"
       },
       {
         "id": "a2-030-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'sobre' mean in English?",
         "explanation": "'sobre' means envelope. from Spanish sobre.",
-        "options": [
-          "envelope",
-          "mailman",
-          "address",
-          "something sent"
-        ],
         "correctAnswer": "envelope"
       },
       {
         "id": "a2-030-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'something sent': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'something sent': 'Ang _____ ay importante.'",
         "explanation": "'padala' means something sent in Tagalog. magpadala means to send.",
         "correctAnswer": "padala"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-030-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'address'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'address'.' — Answer: address ay ito",
         "explanation": "The correct arrangement means 'address' in Tagalog. borrowed from English.",
-        "options": [
-          "address",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "address",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "address ay ito"
       },
       {
         "id": "a2-030-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'zip code' mean in English?",
         "explanation": "'zip code' means zip code. required for mail delivery.",
-        "options": [
-          "zip code",
-          "form",
-          "to send",
-          "registered"
-        ],
         "correctAnswer": "zip code"
       },
       {
         "id": "a2-030-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'registered': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'registered': 'Ang _____ ay importante.'",
         "explanation": "'rehistrado' means registered in Tagalog. registered mail has tracking.",
         "correctAnswer": "rehistrado"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-030-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'form'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'form'.' — Answer: form ay ito",
         "explanation": "The correct arrangement means 'form' in Tagalog. fill out forms at post office.",
-        "options": [
-          "ito",
-          "ay",
-          "form"
-        ],
-        "correctAnswer": [
-          "form",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "form ay ito"
       },
       {
         "id": "a2-030-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'malinaw' mean in English?",
         "explanation": "'malinaw' means clear. write address clearly.",
-        "options": [
-          "check",
-          "payment",
-          "clear",
-          "will arrive"
-        ],
         "correctAnswer": "clear"
       },
       {
         "id": "a2-030-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'will arrive': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'will arrive': 'Ang _____ ay importante.'",
         "explanation": "'darating' means will arrive in Tagalog. future form of dumating.",
         "correctAnswer": "darating"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-030-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'payment'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'payment'.' — Answer: bayad ay ito",
         "explanation": "The correct arrangement means 'payment' in Tagalog. postage payment.",
-        "options": [
-          "bayad",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "bayad",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "bayad ay ito"
       },
       {
         "id": "a2-030-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'timbang' mean in English?",
         "explanation": "'timbang' means weight. packages are weighed.",
-        "options": [
-          "weight",
-          "fragile",
-          "tracking",
-          "contents"
-        ],
         "correctAnswer": "weight"
       },
       {
         "id": "a2-030-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'contents': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'contents': 'Ang _____ ay importante.'",
         "explanation": "'laman' means contents in Tagalog. declare package contents.",
         "correctAnswer": "laman"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-030-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'tracking'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'tracking'.' — Answer: tracking ay ito",
         "explanation": "The correct arrangement means 'tracking' in Tagalog. track your package online.",
-        "options": [
-          "tracking",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "tracking",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "tracking ay ito"
       }
     ]
   }

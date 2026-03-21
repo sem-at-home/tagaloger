@@ -9,34 +9,22 @@
     "exercises": [
       {
         "id": "a2-004-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which marker is used to indicate the topic (subject) of a sentence?",
-        "options": [
-          "ng",
-          "sa",
-          "ang",
-          "na"
-        ],
+        "type": "translation",
+        "prompt": "What marker is used to indicate the topic (subject) of a sentence?",
         "correctAnswer": "ang",
         "explanation": "'Ang' is the topic marker in Tagalog. The topic is the noun that the verb focuses on. Example: 'Kumain ang bata' means 'The child ate' (the child is the topic)."
       },
       {
         "id": "a2-004-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "In the sentence 'Bumili siya ng tinapay', what does 'ng' mark?",
-        "options": [
-          "The topic",
-          "The location",
-          "The object (non-topic)",
-          "The time"
-        ],
         "correctAnswer": "The object (non-topic)",
         "explanation": "'Ng' marks the non-topic object. In 'Bumili siya ng tinapay' (She bought bread), 'tinapay' (bread) is the object but not the topic of the sentence."
       },
       {
         "id": "a2-004-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct marker: 'Pumunta siya _____ palengke.' (She went to the market.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct marker: 'Pumunta siya _____ palengke.' (She went to the market.)",
         "correctAnswer": "sa",
         "explanation": "'Sa' is used to mark locations and directions. 'Pumunta siya sa palengke' means 'She went to the market.'"
       },
@@ -49,53 +37,29 @@
       },
       {
         "id": "a2-004-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The teacher is in the classroom.'",
-        "options": [
-          "sa",
-          "ang",
-          "silid-aralan",
-          "guro",
-          "Nasa"
-        ],
-        "correctAnswer": [
-          "Nasa",
-          "silid-aralan",
-          "ang",
-          "guro"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The teacher is in the classroom.' — Answer: Nasa silid-aralan ang guro",
+        "correctAnswer": "Nasa silid-aralan ang guro",
         "explanation": "'Nasa silid-aralan ang guro' means 'The teacher is in the classroom.' 'Nasa' is a locative predicate meaning 'is at/in'."
       },
       {
         "id": "a2-004-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly uses 'ang' as the topic marker?",
-        "options": [
-          "Kumain ng bata ang kanin.",
-          "Kumain ang bata ng kanin.",
-          "Kumain sa bata ng kanin.",
-          "Kumain na bata ang kanin."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly uses 'ang' as the topic marker?",
         "correctAnswer": "Kumain ang bata ng kanin.",
         "explanation": "'Kumain ang bata ng kanin' is correct: 'ang bata' (the child) is the topic, 'ng kanin' (rice) is the object. The topic marker 'ang' always precedes the topic noun."
       },
       {
         "id": "a2-004-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Natutulog _____ bata sa kwarto.' (The child is sleeping in the room.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Natutulog _____ bata sa kwarto.' (The child is sleeping in the room.)",
         "correctAnswer": "ang",
         "explanation": "'Ang' marks 'bata' (child) as the topic. 'Sa kwarto' marks the location. Full sentence: 'Natutulog ang bata sa kwarto.'"
       },
       {
         "id": "a2-004-ex-08",
-        "type": "multiple_choice",
-        "prompt": "Which marker indicates possession in 'bahay ng nanay' (mother's house)?",
-        "options": [
-          "ang",
-          "sa",
-          "ng",
-          "na"
-        ],
+        "type": "translation",
+        "prompt": "What marker indicates possession in 'bahay ng nanay' (mother's house)?",
         "correctAnswer": "ng",
         "explanation": "'Ng' also marks possession/genitive. 'Bahay ng nanay' means 'mother's house'. Compare: 'ang bahay' (the house, topic) vs 'ng bahay' (of the house, possessive)."
       },
@@ -108,45 +72,22 @@
       },
       {
         "id": "a2-004-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Naglalaro ang mga bata _____ parke.' (The children are playing in the park.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Naglalaro ang mga bata _____ parke.' (The children are playing in the park.)",
         "correctAnswer": "sa",
         "explanation": "'Sa' marks the location 'parke' (park). 'Naglalaro' means is playing, 'mga bata' means children (mga is the plural marker)."
       },
       {
         "id": "a2-004-ex-11",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She gave the book to her friend.'",
-        "options": [
-          "libro",
-          "Ibinigay",
-          "niya",
-          "ang",
-          "sa",
-          "kaibigan",
-          "niya"
-        ],
-        "correctAnswer": [
-          "Ibinigay",
-          "niya",
-          "ang",
-          "libro",
-          "sa",
-          "kaibigan",
-          "niya"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She gave the book to her friend.' — Answer: Ibinigay niya ang libro sa kaibigan niya",
+        "correctAnswer": "Ibinigay niya ang libro sa kaibigan niya",
         "explanation": "'Ibinigay niya ang libro sa kaibigan niya' means 'She gave the book to her friend.' 'Ibinigay' is object-focus completed form of 'ibigay' (to give)."
       },
       {
         "id": "a2-004-ex-12",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "In 'Nakatira siya sa Maynila', what does 'sa' mark?",
-        "options": [
-          "The topic",
-          "The object",
-          "The location",
-          "The time"
-        ],
         "correctAnswer": "The location",
         "explanation": "'Sa Maynila' marks the location where she lives. 'Nakatira' means lives/resides. 'Sa' is the location/direction marker."
       },
@@ -159,39 +100,22 @@
       },
       {
         "id": "a2-004-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Binili _____ bata ang tinapay.' (The child bought the bread, object focus.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Binili _____ bata ang tinapay.' (The child bought the bread, object focus.)",
         "correctAnswer": "ng",
         "explanation": "In object focus, the actor is marked with 'ng'. 'Binili ng bata ang tinapay' means 'ng bata' marks the actor (child), 'ang tinapay' is the topic (bread)."
       },
       {
         "id": "a2-004-ex-15",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The water is in the glass.'",
-        "options": [
-          "baso",
-          "Nasa",
-          "ang",
-          "tubig"
-        ],
-        "correctAnswer": [
-          "Nasa",
-          "baso",
-          "ang",
-          "tubig"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The water is in the glass.' — Answer: Nasa baso ang tubig",
+        "correctAnswer": "Nasa baso ang tubig",
         "explanation": "'Nasa baso ang tubig' means 'The water is in the glass.' 'Nasa' + location + 'ang' + topic is a common pattern for stating where something is."
       },
       {
         "id": "a2-004-ex-16",
-        "type": "multiple_choice",
-        "prompt": "Which sentence uses 'ng' to show possession?",
-        "options": [
-          "Kumain ang bata.",
-          "Ang kotse ng tatay ko ay pula.",
-          "Pumunta siya sa palengke.",
-          "Natutulog ang aso."
-        ],
+        "type": "translation",
+        "prompt": "Type the Tagalog sentence that uses 'ng' to show possession.",
         "correctAnswer": "Ang kotse ng tatay ko ay pula.",
         "explanation": "'Ng tatay ko' shows possession meaning 'of my father'. 'Kotse' means car. The full sentence means 'My father's car is red.'"
       },
@@ -204,35 +128,16 @@
       },
       {
         "id": "a2-004-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang libro _____ estudyante ay bago.' (The student's book is new.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang libro _____ estudyante ay bago.' (The student's book is new.)",
         "correctAnswer": "ng",
         "explanation": "'Ng estudyante' shows possession meaning 'of the student'. 'Bago' means new. The full sentence: 'Ang libro ng estudyante ay bago.'"
       },
       {
         "id": "a2-004-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'My mother bought vegetables at the market.'",
-        "options": [
-          "gulay",
-          "Bumili",
-          "nanay",
-          "ng",
-          "ko",
-          "sa",
-          "palengke",
-          "ang"
-        ],
-        "correctAnswer": [
-          "Bumili",
-          "ang",
-          "nanay",
-          "ko",
-          "ng",
-          "gulay",
-          "sa",
-          "palengke"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'My mother bought vegetables at the market.' — Answer: Bumili ang nanay ko ng gulay sa palengke",
+        "correctAnswer": "Bumili ang nanay ko ng gulay sa palengke",
         "explanation": "'Bumili ang nanay ko ng gulay sa palengke' uses actor focus: 'ang nanay ko' (my mother) is the topic, 'ng gulay' is the object, 'sa palengke' is the location."
       },
       {

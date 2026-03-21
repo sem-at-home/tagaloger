@@ -10,121 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-050-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'stad' in English?",
-        "options": [
-          "Village",
-          "Country",
-          "City",
-          "Street"
-        ],
         "correctAnswer": "City",
         "explanation": "'Stad' means city. De stad uses the common article de. Amsterdam is the largest stad."
       },
       {
         "id": "dutch-a2-050-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to sleep' in Dutch?",
-        "options": [
-          "eten",
-          "werken",
-          "slapen",
-          "lopen"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'to sleep'?",
         "correctAnswer": "slapen",
         "explanation": "'Slapen' means to sleep. Ik slaap, jij slaapt, hij slaapt."
       },
       {
         "id": "dutch-a2-050-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'nieuw' mean?",
-        "options": [
-          "Old",
-          "New",
-          "Big",
-          "Small"
-        ],
         "correctAnswer": "New",
         "explanation": "'Nieuw' means new. The opposite is oud (old)."
       },
       {
         "id": "dutch-a2-050-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'street' in Dutch?",
-        "options": [
-          "straat",
-          "plein",
-          "brug",
-          "gracht"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'street'?",
         "correctAnswer": "straat",
         "explanation": "'Straat' means street. De straat uses the common article de."
       },
       {
         "id": "dutch-a2-050-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'ziekenhuis' in English?",
-        "options": [
-          "School",
-          "Hospital",
-          "Library",
-          "Museum"
-        ],
         "correctAnswer": "Hospital",
         "explanation": "'Ziekenhuis' means hospital. It is a compound word: ziek (sick) + huis (house)."
       },
       {
         "id": "dutch-a2-050-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'huis' mean?",
-        "options": [
-          "House",
-          "Car",
-          "Tree",
-          "Dog"
-        ],
         "correctAnswer": "House",
         "explanation": "'Huis' means house in Dutch. Het huis uses the neuter article het."
       },
       {
         "id": "dutch-a2-050-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Ik ga naar de _____' (shop)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik ga naar de _____' (shop)",
         "correctAnswer": "winkel",
         "explanation": "The answer is 'winkel' (shop). 'Ik ga naar de winkel' means 'I go to the shop'."
       },
       {
         "id": "dutch-a2-050-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Zij leest een _____' (book)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij leest een _____' (book)",
         "correctAnswer": "boek",
         "explanation": "The answer is 'boek' (book). 'Zij leest een boek' means 'She reads a book'."
       },
       {
         "id": "dutch-a2-050-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Wij _____ in Amsterdam' (live)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij _____ in Amsterdam' (live)",
         "correctAnswer": "wonen",
         "explanation": "The answer is 'wonen' (live). 'Wij wonen in Amsterdam' means 'We live in Amsterdam'."
       },
       {
         "id": "dutch-a2-050-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Hij werkt op _____' (office)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hij werkt op _____' (office)",
         "correctAnswer": "kantoor",
         "explanation": "The answer is 'kantoor' (office). 'Hij werkt op kantoor' means 'He works at the office'."
       },
       {
         "id": "dutch-a2-050-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De kinderen spelen _____' (outside)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De kinderen spelen _____' (outside)",
         "correctAnswer": "buiten",
         "explanation": "The answer is 'buiten' (outside). 'De kinderen spelen buiten' means 'The children play outside'."
       },
       {
         "id": "dutch-a2-050-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Ik drink _____ in de ochtend' (coffee)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik drink _____ in de ochtend' (coffee)",
         "correctAnswer": "koffie",
         "explanation": "The answer is 'koffie' (coffee). 'Ik drink koffie in de ochtend' means 'I drink coffee in the morning'."
       },
@@ -158,80 +122,30 @@
       },
       {
         "id": "dutch-a2-050-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'We have a big garden'",
-        "options": [
-          "grote",
-          "Wij",
-          "een",
-          "hebben",
-          "tuin"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "hebben",
-          "een",
-          "grote",
-          "tuin"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'We have a big garden' — Answer: Wij hebben een grote tuin",
+        "correctAnswer": "Wij hebben een grote tuin",
         "explanation": "'Wij hebben een grote tuin' means 'We have a big garden'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-050-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'She buys new shoes'",
-        "options": [
-          "Zij",
-          "schoenen",
-          "koopt",
-          "nieuwe"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "koopt",
-          "nieuwe",
-          "schoenen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'She buys new shoes' — Answer: Zij koopt nieuwe schoenen",
+        "correctAnswer": "Zij koopt nieuwe schoenen",
         "explanation": "'Zij koopt nieuwe schoenen' means 'She buys new shoes'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-050-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'The museum is open today'",
-        "options": [
-          "vandaag",
-          "Het",
-          "is",
-          "open",
-          "museum"
-        ],
-        "correctAnswer": [
-          "Het",
-          "museum",
-          "is",
-          "open",
-          "vandaag"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'The museum is open today' — Answer: Het museum is open vandaag",
+        "correctAnswer": "Het museum is open vandaag",
         "explanation": "'Het museum is open vandaag' means 'The museum is open today'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-050-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'I learn Dutch at school'",
-        "options": [
-          "leer",
-          "Nederlands",
-          "op",
-          "Ik",
-          "school"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "leer",
-          "Nederlands",
-          "op",
-          "school"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'I learn Dutch at school' — Answer: Ik leer Nederlands op school",
+        "correctAnswer": "Ik leer Nederlands op school",
         "explanation": "'Ik leer Nederlands op school' means 'I learn Dutch at school'. This is a common conversational pattern in Dutch."
       }
     ]

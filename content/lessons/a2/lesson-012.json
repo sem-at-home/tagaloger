@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-012-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'maganda' mean in English?",
         "explanation": "'maganda' means beautiful. from ma- plus ganda (beauty). Describes people places things.",
-        "options": [
-          "small",
-          "tall/high",
-          "beautiful",
-          "big"
-        ],
         "correctAnswer": "beautiful"
       },
       {
         "id": "a2-012-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'big': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'big': 'Ang _____ ay importante.'",
         "explanation": "'malaki' means big in Tagalog. from ma- plus laki (size). Opposite is maliit (small).",
         "correctAnswer": "malaki"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-012-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'tall/high'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'tall/high'.' — Answer: mataas ay ito",
         "explanation": "The correct arrangement means 'tall/high' in Tagalog. from ma- plus taas (height). Opposite is mababa (low).",
-        "options": [
-          "mataas",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "mataas",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "mataas ay ito"
       },
       {
         "id": "a2-012-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mabait' mean in English?",
         "explanation": "'mabait' means kind. from ma- plus bait (goodness). Describes good-natured people.",
-        "options": [
-          "kind",
-          "fast",
-          "cold",
-          "delicious"
-        ],
         "correctAnswer": "kind"
       },
       {
         "id": "a2-012-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'delicious': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'delicious': 'Ang _____ ay importante.'",
         "explanation": "'masarap' means delicious in Tagalog. from ma- plus sarap (deliciousness). For food.",
         "correctAnswer": "masarap"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-012-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'cold'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'cold'.' — Answer: malamig ay ito",
         "explanation": "The correct arrangement means 'cold' in Tagalog. from ma- plus lamig. For weather water temperature.",
-        "options": [
-          "malamig",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "malamig",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "malamig ay ito"
       },
       {
         "id": "a2-012-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mainit' mean in English?",
         "explanation": "'mainit' means hot. from ma- plus init (heat). For weather and temperature.",
-        "options": [
-          "hot",
-          "noisy",
-          "smart",
-          "clean"
-        ],
         "correctAnswer": "hot"
       },
       {
         "id": "a2-012-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'clean': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'clean': 'Ang _____ ay importante.'",
         "explanation": "'malinis' means clean in Tagalog. from ma- plus linis (cleanliness). Opposite is marumi (dirty).",
         "correctAnswer": "malinis"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-012-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'noisy'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'noisy'.' — Answer: maingay ay ito",
         "explanation": "The correct arrangement means 'noisy' in Tagalog. from ma- plus ingay (noise). Opposite is tahimik (quiet).",
-        "options": [
-          "ito",
-          "ay",
-          "maingay"
-        ],
-        "correctAnswer": [
-          "maingay",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "maingay ay ito"
       },
       {
         "id": "a2-012-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'matamis' mean in English?",
         "explanation": "'matamis' means sweet. from ma- plus tamis (sweetness). For taste.",
-        "options": [
-          "hardworking",
-          "long",
-          "sweet",
-          "spicy"
-        ],
         "correctAnswer": "sweet"
       },
       {
         "id": "a2-012-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'spicy': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'spicy': 'Ang _____ ay importante.'",
         "explanation": "'maanghang' means spicy in Tagalog. from ma- plus anghang (spiciness). Filipino food uses sili.",
         "correctAnswer": "maanghang"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-012-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'long'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'long'.' — Answer: mahaba ay ito",
         "explanation": "The correct arrangement means 'long' in Tagalog. from ma- plus haba (length). Opposite is maikli (short).",
-        "options": [
-          "mahaba",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "mahaba",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "mahaba ay ito"
       },
       {
         "id": "a2-012-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'malapad' mean in English?",
         "explanation": "'malapad' means wide. from ma- plus lapad (width). For roads surfaces.",
-        "options": [
-          "wide",
-          "cheap",
-          "dirty",
-          "expensive/love"
-        ],
         "correctAnswer": "wide"
       },
       {
         "id": "a2-012-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'expensive/love': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'expensive/love': 'Ang _____ ay importante.'",
         "explanation": "'mahal' means expensive/love in Tagalog. means both expensive and love depending on context.",
         "correctAnswer": "mahal"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-012-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'dirty'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'dirty'.' — Answer: marumi ay ito",
         "explanation": "The correct arrangement means 'dirty' in Tagalog. from ma- plus dumi (dirt). Opposite of malinis (clean).",
-        "options": [
-          "marumi",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "marumi",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "marumi ay ito"
       }
     ]
   },

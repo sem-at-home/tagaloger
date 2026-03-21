@@ -10,121 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-056-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'big' in Dutch?",
-        "options": [
-          "klein",
-          "groot",
-          "lang",
-          "kort"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'big'?",
         "correctAnswer": "groot",
         "explanation": "'Groot' means big or large. The opposite is klein (small)."
       },
       {
         "id": "dutch-a2-056-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mooi' mean?",
-        "options": [
-          "Ugly",
-          "Small",
-          "Beautiful",
-          "Fast"
-        ],
         "correctAnswer": "Beautiful",
         "explanation": "'Mooi' means beautiful or nice. It is commonly used to describe weather, people, and objects."
       },
       {
         "id": "dutch-a2-056-ex-03",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'water' in Dutch?",
-        "options": [
-          "melk",
-          "sap",
-          "water",
-          "bier"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'water'?",
         "correctAnswer": "water",
         "explanation": "'Water' is the same word in Dutch and English though the pronunciation differs slightly."
       },
       {
         "id": "dutch-a2-056-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'fiets' in English?",
-        "options": [
-          "Car",
-          "Bicycle",
-          "Train",
-          "Bus"
-        ],
         "correctAnswer": "Bicycle",
         "explanation": "'Fiets' means bicycle. The Netherlands has more bicycles than people."
       },
       {
         "id": "dutch-a2-056-ex-05",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'good' in Dutch?",
-        "options": [
-          "slecht",
-          "goed",
-          "mooi",
-          "groot"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'good'?",
         "correctAnswer": "goed",
         "explanation": "'Goed' means good. It is used in many expressions like goedemorgen (good morning)."
       },
       {
         "id": "dutch-a2-056-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'duur' mean?",
-        "options": [
-          "Cheap",
-          "Free",
-          "Expensive",
-          "New"
-        ],
         "correctAnswer": "Expensive",
         "explanation": "'Duur' means expensive. The opposite is goedkoop (cheap)."
       },
       {
         "id": "dutch-a2-056-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'De bus komt over vijf _____' (minutes)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De bus komt over vijf _____' (minutes)",
         "correctAnswer": "minuten",
         "explanation": "The correct answer is 'minuten' which means minutes. De bus komt over vijf minuten means 'The bus comes in five minutes'."
       },
       {
         "id": "dutch-a2-056-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Hij speelt _____ in een band' (guitar)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hij speelt _____ in een band' (guitar)",
         "correctAnswer": "gitaar",
         "explanation": "The correct answer is 'gitaar' which means guitar. Hij speelt gitaar in een band means 'He plays guitar in a band'."
       },
       {
         "id": "dutch-a2-056-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Wij gaan naar het _____' (beach)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij gaan naar het _____' (beach)",
         "correctAnswer": "strand",
         "explanation": "The correct answer is 'strand' which means beach. Wij gaan naar het strand means 'We go to the beach'."
       },
       {
         "id": "dutch-a2-056-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Zij werkt als _____' (nurse)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij werkt als _____' (nurse)",
         "correctAnswer": "verpleegkundige",
         "explanation": "The correct answer is 'verpleegkundige' which means nurse. Zij werkt als verpleegkundige means 'She works as a nurse'."
       },
       {
         "id": "dutch-a2-056-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'De winter is _____ in Nederland' (cold)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De winter is _____ in Nederland' (cold)",
         "correctAnswer": "koud",
         "explanation": "The correct answer is 'koud' which means cold. De winter is koud in Nederland means 'Winter is cold in the Netherlands'."
       },
       {
         "id": "dutch-a2-056-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ik betaal met mijn _____' (debit card)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik betaal met mijn _____' (debit card)",
         "correctAnswer": "pinpas",
         "explanation": "The correct answer is 'pinpas' which means debit card. Ik betaal met mijn pinpas means 'I pay with my debit card'."
       },
@@ -158,74 +122,30 @@
       },
       {
         "id": "dutch-a2-056-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'She reads a book'",
-        "options": [
-          "leest",
-          "Zij",
-          "boek",
-          "een"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "leest",
-          "een",
-          "boek"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'She reads a book' — Answer: Zij leest een boek",
+        "correctAnswer": "Zij leest een boek",
         "explanation": "'Zij leest een boek' means 'She reads a book'. The verb takes the second position in Dutch main clauses."
       },
       {
         "id": "dutch-a2-056-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'We live in Amsterdam'",
-        "options": [
-          "Amsterdam",
-          "wonen",
-          "in",
-          "Wij"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "wonen",
-          "in",
-          "Amsterdam"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'We live in Amsterdam' — Answer: Wij wonen in Amsterdam",
+        "correctAnswer": "Wij wonen in Amsterdam",
         "explanation": "'Wij wonen in Amsterdam' means 'We live in Amsterdam'. The verb takes the second position in Dutch main clauses."
       },
       {
         "id": "dutch-a2-056-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'He works at the office'",
-        "options": [
-          "Hij",
-          "werkt",
-          "op",
-          "kantoor"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "werkt",
-          "op",
-          "kantoor"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'He works at the office' — Answer: Hij werkt op kantoor",
+        "correctAnswer": "Hij werkt op kantoor",
         "explanation": "'Hij werkt op kantoor' means 'He works at the office'. The verb takes the second position in Dutch main clauses."
       },
       {
         "id": "dutch-a2-056-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'The children play outside'",
-        "options": [
-          "buiten",
-          "kinderen",
-          "spelen",
-          "De"
-        ],
-        "correctAnswer": [
-          "De",
-          "kinderen",
-          "spelen",
-          "buiten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'The children play outside' — Answer: De kinderen spelen buiten",
+        "correctAnswer": "De kinderen spelen buiten",
         "explanation": "'De kinderen spelen buiten' means 'The children play outside'. The verb takes the second position in Dutch main clauses."
       }
     ]

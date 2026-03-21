@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-016-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'hindi' mean in English?",
         "explanation": "'hindi' means not. negates adjectives and verbs. Hindi masaya means not happy.",
-        "options": [
-          "do not",
-          "do not want",
-          "not",
-          "none/nothing"
-        ],
         "correctAnswer": "not"
       },
       {
         "id": "a2-016-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'none/nothing': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'none/nothing': 'Ang _____ ay importante.'",
         "explanation": "'wala' means none/nothing in Tagalog. negates existence. Wala akong pera means I have no money.",
         "correctAnswer": "wala"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-016-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'do not want'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'do not want'.' — Answer: ayaw ay ito",
         "explanation": "The correct arrangement means 'do not want' in Tagalog. ayaw ko means I do not want. Opposite of gusto.",
-        "options": [
-          "ayaw",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "ayaw",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "ayaw ay ito"
       },
       {
         "id": "a2-016-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'hindi tama' mean in English?",
         "explanation": "'hindi tama' means not correct. tama means correct. Hindi tama means wrong.",
-        "options": [
-          "not correct",
-          "not happy",
-          "no more/gone",
-          "no water"
-        ],
         "correctAnswer": "not correct"
       },
       {
         "id": "a2-016-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'no water': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'no water': 'Ang _____ ay importante.'",
         "explanation": "'walang tubig' means no water in Tagalog. wala plus -ng linker before nouns.",
         "correctAnswer": "walang tubig"
       },
@@ -79,35 +58,22 @@
       },
       {
         "id": "a2-016-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'no more/gone'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'no more/gone'.' — Answer: wala na",
         "explanation": "The correct arrangement means 'no more/gone' in Tagalog. indicates something no longer exists.",
-        "options": [
-          "wala",
-          "na"
-        ],
-        "correctAnswer": [
-          "wala",
-          "na"
-        ]
+        "correctAnswer": "wala na"
       },
       {
         "id": "a2-016-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'hindi ko alam' mean in English?",
         "explanation": "'hindi ko alam' means I do not know. alam means know. Common expression.",
-        "options": [
-          "I do not know",
-          "not yet any",
-          "not yet",
-          "nobody/no one"
-        ],
         "correctAnswer": "I do not know"
       },
       {
         "id": "a2-016-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'nobody/no one': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'nobody/no one': 'Ang _____ ay importante.'",
         "explanation": "'walang tao' means nobody/no one in Tagalog. tao means person. Walang tao sa bahay means nobody home.",
         "correctAnswer": "walang tao"
       },
@@ -120,35 +86,22 @@
       },
       {
         "id": "a2-016-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'not yet any'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'not yet any'.' — Answer: wala pang",
         "explanation": "The correct arrangement means 'not yet any' in Tagalog. wala pa plus linker. Wala pang pagkain means no food yet.",
-        "options": [
-          "pang",
-          "wala"
-        ],
-        "correctAnswer": [
-          "wala",
-          "pang"
-        ]
+        "correctAnswer": "wala pang"
       },
       {
         "id": "a2-016-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'hindi kailanman' mean in English?",
         "explanation": "'hindi kailanman' means never. kailanman means ever. Strong negation.",
-        "options": [
-          "no problem",
-          "not true",
-          "never",
-          "not really"
-        ],
         "correctAnswer": "never"
       },
       {
         "id": "a2-016-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'not really': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'not really': 'Ang _____ ay importante.'",
         "explanation": "'hindi naman' means not really in Tagalog. naman softens the negation. Polite disagreement.",
         "correctAnswer": "hindi naman"
       },
@@ -161,35 +114,22 @@
       },
       {
         "id": "a2-016-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'not true'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'not true'.' — Answer: hindi totoo",
         "explanation": "The correct arrangement means 'not true' in Tagalog. totoo means true. For denying claims.",
-        "options": [
-          "hindi",
-          "totoo"
-        ],
-        "correctAnswer": [
-          "hindi",
-          "totoo"
-        ]
+        "correctAnswer": "hindi totoo"
       },
       {
         "id": "a2-016-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'wala akong alam' mean in English?",
         "explanation": "'wala akong alam' means I know nothing. stronger than hindi ko alam.",
-        "options": [
-          "I know nothing",
-          "not allowed",
-          "worthless",
-          "do not (you)"
-        ],
         "correctAnswer": "I know nothing"
       },
       {
         "id": "a2-016-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'do not (you)': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'do not (you)': 'Ang _____ ay importante.'",
         "explanation": "'huwag kang' means do not (you) in Tagalog. kang is ka plus linker. For commands.",
         "correctAnswer": "huwag kang"
       },
@@ -202,17 +142,10 @@
       },
       {
         "id": "a2-016-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'worthless'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'worthless'.' — Answer: walang kwenta",
         "explanation": "The correct arrangement means 'worthless' in Tagalog. kwenta means worth. Informal expression.",
-        "options": [
-          "walang",
-          "kwenta"
-        ],
-        "correctAnswer": [
-          "walang",
-          "kwenta"
-        ]
+        "correctAnswer": "walang kwenta"
       }
     ]
   },

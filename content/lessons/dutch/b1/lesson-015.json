@@ -10,107 +10,71 @@
     "exercises": [
       {
         "id": "dutch-b1-015-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het schilderij' mean?",
-        "options": [
-          "the sculpture",
-          "the painting",
-          "the photograph",
-          "the drawing"
-        ],
         "correctAnswer": "the painting",
         "explanation": "'Het schilderij' means the painting. The Netherlands is famous for paintings by Rembrandt and Vermeer."
       },
       {
         "id": "dutch-b1-015-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'exhibition'?",
-        "options": [
-          "de tentoonstelling",
-          "de voorstelling",
-          "de verzameling",
-          "de galerie"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'exhibition'?",
         "correctAnswer": "de tentoonstelling",
         "explanation": "'De tentoonstelling' means exhibition. 'Een tentoonstelling bezoeken' = to visit an exhibition."
       },
       {
         "id": "dutch-b1-015-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'gezellig' mean?",
-        "options": [
-          "boring",
-          "cosy/convivial",
-          "expensive",
-          "traditional"
-        ],
         "correctAnswer": "cosy/convivial",
         "explanation": "'Gezellig' is a uniquely Dutch concept meaning cosy, convivial, or pleasant. Untranslatable but essential!"
       },
       {
         "id": "dutch-b1-015-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'teleurgesteld' mean?",
-        "options": [
-          "excited",
-          "disappointed",
-          "relieved",
-          "confused"
-        ],
         "correctAnswer": "disappointed",
         "explanation": "'Teleurgesteld' means disappointed. 'Ik ben teleurgesteld in het resultaat' = I am disappointed in the result."
       },
       {
         "id": "dutch-b1-015-ex-05",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'proud'?",
-        "options": [
-          "trots",
-          "boos",
-          "bang",
-          "blij"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'proud'?",
         "correctAnswer": "trots",
         "explanation": "'Trots' means proud. 'Ik ben trots op je' = I am proud of you. 'Trots zijn op' = to be proud of."
       },
       {
         "id": "dutch-b1-015-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de vakantiedagen' mean?",
-        "options": [
-          "sick days",
-          "holiday days",
-          "working days",
-          "weekends"
-        ],
         "correctAnswer": "holiday days",
         "explanation": "'De vakantiedagen' means holiday/vacation days. Dutch employees typically get 20-25 vakantiedagen per year."
       },
       {
         "id": "dutch-b1-015-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Wij hebben een _____ gereserveerd in het restaurant. (We reserved a table at the restaurant.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Wij hebben een _____ gereserveerd in het restaurant. (We reserved a table at the restaurant.)",
         "correctAnswer": "tafel",
         "explanation": "'Een tafel reserveren' = to reserve a table. 'In het restaurant' = at the restaurant."
       },
       {
         "id": "dutch-b1-015-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Hij studeert _____ aan de universiteit. (He studies law at the university.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Hij studeert _____ aan de universiteit. (He studies law at the university.)",
         "correctAnswer": "rechten",
         "explanation": "'Rechten studeren' = to study law. 'Aan de universiteit' = at the university. Always plural."
       },
       {
         "id": "dutch-b1-015-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Ik zoek een _____ met twee slaapkamers. (I am looking for an apartment with two bedrooms.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik zoek een _____ met twee slaapkamers. (I am looking for an apartment with two bedrooms.)",
         "correctAnswer": "appartement",
         "explanation": "'Het appartement' = the apartment. 'Zoeken' = to look for. 'Slaapkamers' = bedrooms."
       },
       {
         "id": "dutch-b1-015-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Zij heeft haar _____ gehaald met goede cijfers. (She obtained her diploma with good grades.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Zij heeft haar _____ gehaald met goede cijfers. (She obtained her diploma with good grades.)",
         "correctAnswer": "diploma",
         "explanation": "'Het diploma halen' = to obtain a diploma. 'Goede cijfers' = good grades."
       },
@@ -158,172 +122,51 @@
       },
       {
         "id": "dutch-b1-015-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The weather will be better next week.'",
-        "options": [
-          "Het",
-          "weer",
-          "wordt",
-          "volgende",
-          "week",
-          "beter"
-        ],
-        "correctAnswer": [
-          "Het",
-          "weer",
-          "wordt",
-          "volgende",
-          "week",
-          "beter"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The weather will be better next week.' — Answer: Het weer wordt volgende week beter",
+        "correctAnswer": "Het weer wordt volgende week beter",
         "explanation": "'Worden' = to become. 'Beter' = better. 'Volgende week' = next week."
       },
       {
         "id": "dutch-b1-015-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I have forgotten my keys at home.'",
-        "options": [
-          "Ik",
-          "ben",
-          "mijn",
-          "sleutels",
-          "thuis",
-          "vergeten"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ben",
-          "mijn",
-          "sleutels",
-          "thuis",
-          "vergeten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I have forgotten my keys at home.' — Answer: Ik ben mijn sleutels thuis vergeten",
+        "correctAnswer": "Ik ben mijn sleutels thuis vergeten",
         "explanation": "'Vergeten' = to forget (takes 'zijn'). 'Sleutels' = keys. 'Thuis' = at home."
       },
       {
         "id": "dutch-b1-015-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'She reads the newspaper every morning.'",
-        "options": [
-          "Zij",
-          "leest",
-          "elke",
-          "ochtend",
-          "de",
-          "krant"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "leest",
-          "elke",
-          "ochtend",
-          "de",
-          "krant"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'She reads the newspaper every morning.' — Answer: Zij leest elke ochtend de krant",
+        "correctAnswer": "Zij leest elke ochtend de krant",
         "explanation": "'Lezen' = to read. 'Elke ochtend' = every morning. 'De krant' = the newspaper."
       },
       {
         "id": "dutch-b1-015-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'They decided to move to a bigger house.'",
-        "options": [
-          "Zij",
-          "hebben",
-          "besloten",
-          "om",
-          "naar",
-          "een",
-          "groter",
-          "huis",
-          "te",
-          "verhuizen"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "hebben",
-          "besloten",
-          "om",
-          "naar",
-          "een",
-          "groter",
-          "huis",
-          "te",
-          "verhuizen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'They decided to move to a bigger house.' — Answer: Zij hebben besloten om naar een groter huis te verhuizen",
+        "correctAnswer": "Zij hebben besloten om naar een groter huis te verhuizen",
         "explanation": "'Besluiten om...te' = to decide to. 'Verhuizen' = to move. 'Om...te' construction."
       },
       {
         "id": "dutch-b1-015-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I enjoy cycling along the canals.'",
-        "options": [
-          "Ik",
-          "fiets",
-          "graag",
-          "langs",
-          "de",
-          "grachten"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "fiets",
-          "graag",
-          "langs",
-          "de",
-          "grachten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I enjoy cycling along the canals.' — Answer: Ik fiets graag langs de grachten",
+        "correctAnswer": "Ik fiets graag langs de grachten",
         "explanation": "'Fietsen' = to cycle. 'Graag' = gladly. 'Langs de grachten' = along the canals."
       },
       {
         "id": "dutch-b1-015-ex-22",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The doctor said that I should rest more.'",
-        "options": [
-          "De",
-          "dokter",
-          "zei",
-          "dat",
-          "ik",
-          "meer",
-          "moet",
-          "rusten"
-        ],
-        "correctAnswer": [
-          "De",
-          "dokter",
-          "zei",
-          "dat",
-          "ik",
-          "meer",
-          "moet",
-          "rusten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The doctor said that I should rest more.' — Answer: De dokter zei dat ik meer moet rusten",
+        "correctAnswer": "De dokter zei dat ik meer moet rusten",
         "explanation": "'Zeggen dat' = to say that. 'Meer rusten' = to rest more. Verb at end of subordinate clause."
       },
       {
         "id": "dutch-b1-015-ex-23",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We are looking for a restaurant that serves Indonesian food.'",
-        "options": [
-          "Wij",
-          "zoeken",
-          "een",
-          "restaurant",
-          "dat",
-          "Indonesisch",
-          "eten",
-          "serveert"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "zoeken",
-          "een",
-          "restaurant",
-          "dat",
-          "Indonesisch",
-          "eten",
-          "serveert"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We are looking for a restaurant that serves Indonesian food.' — Answer: Wij zoeken een restaurant dat Indonesisch eten serveert",
+        "correctAnswer": "Wij zoeken een restaurant dat Indonesisch eten serveert",
         "explanation": "Relative clause with 'dat' (het-word). 'Indonesisch eten' = Indonesian food."
       }
     ],

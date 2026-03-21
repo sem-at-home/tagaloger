@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-042-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'grocery' mean in English?",
         "explanation": "'grocery' means grocery. borrowed from English.",
-        "options": [
-          "egg",
-          "milk",
-          "grocery",
-          "uncooked rice"
-        ],
         "correctAnswer": "grocery"
       },
       {
         "id": "a2-042-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'uncooked rice': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'uncooked rice': 'Ang _____ ay importante.'",
         "explanation": "'bigas' means uncooked rice in Tagalog. staple food item.",
         "correctAnswer": "bigas"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-042-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'milk'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'milk'.' — Answer: gatas ay ito",
         "explanation": "The correct arrangement means 'milk' in Tagalog. from Spanish.",
-        "options": [
-          "gatas",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "gatas",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "gatas ay ito"
       },
       {
         "id": "a2-042-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'tinapay' mean in English?",
         "explanation": "'tinapay' means bread. pan de sal is popular.",
-        "options": [
-          "bread",
-          "vegetables",
-          "fruits",
-          "meat"
-        ],
         "correctAnswer": "bread"
       },
       {
         "id": "a2-042-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'meat': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'meat': 'Ang _____ ay importante.'",
         "explanation": "'karne' means meat in Tagalog. from Spanish carne.",
         "correctAnswer": "karne"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-042-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'fruits'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'fruits'.' — Answer: prutas ay ito",
         "explanation": "The correct arrangement means 'fruits' in Tagalog. from Spanish frutas.",
-        "options": [
-          "prutas",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "prutas",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "prutas ay ito"
       },
       {
         "id": "a2-042-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'asukal' mean in English?",
         "explanation": "'asukal' means sugar. from Spanish azucar.",
-        "options": [
-          "sugar",
-          "list",
-          "canned goods",
-          "cooking oil"
-        ],
         "correctAnswer": "sugar"
       },
       {
         "id": "a2-042-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'cooking oil': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'cooking oil': 'Ang _____ ay importante.'",
         "explanation": "'mantika' means cooking oil in Tagalog. from Spanish manteca.",
         "correctAnswer": "mantika"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-042-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'list'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'list'.' — Answer: listahan ay ito",
         "explanation": "The correct arrangement means 'list' in Tagalog. shopping list.",
-        "options": [
-          "ito",
-          "ay",
-          "listahan"
-        ],
-        "correctAnswer": [
-          "listahan",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "listahan ay ito"
       },
       {
         "id": "a2-042-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'presyo' mean in English?",
         "explanation": "'presyo' means price. from Spanish precio.",
-        "options": [
-          "line/queue",
-          "receipt",
-          "price",
-          "change (money)"
-        ],
         "correctAnswer": "price"
       },
       {
         "id": "a2-042-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'change (money)': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'change (money)': 'Ang _____ ay importante.'",
         "explanation": "'sukli' means change (money) in Tagalog. money returned.",
         "correctAnswer": "sukli"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-042-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'receipt'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'receipt'.' — Answer: resibo ay ito",
         "explanation": "The correct arrangement means 'receipt' in Tagalog. proof of purchase.",
-        "options": [
-          "resibo",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "resibo",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "resibo ay ito"
       },
       {
         "id": "a2-042-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'timbang' mean in English?",
         "explanation": "'timbang' means weight. weigh produce.",
-        "options": [
-          "weight",
-          "plastic bag",
-          "cashier",
-          "kilogram"
-        ],
         "correctAnswer": "weight"
       },
       {
         "id": "a2-042-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'kilogram': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'kilogram': 'Ang _____ ay importante.'",
         "explanation": "'kilo' means kilogram in Tagalog. standard weight unit.",
         "correctAnswer": "kilo"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-042-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'cashier'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'cashier'.' — Answer: cashier ay ito",
         "explanation": "The correct arrangement means 'cashier' in Tagalog. checkout counter.",
-        "options": [
-          "cashier",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "cashier",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "cashier ay ito"
       }
     ]
   }

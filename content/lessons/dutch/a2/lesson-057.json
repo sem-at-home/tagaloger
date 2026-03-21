@@ -10,127 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-057-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'friend' in Dutch?",
-        "options": [
-          "vriend",
-          "broer",
-          "buur",
-          "leraar"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'friend'?",
         "correctAnswer": "vriend",
         "explanation": "'Vriend' means friend (male). The female form is vriendin."
       },
       {
         "id": "dutch-a2-057-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'stad' in English?",
-        "options": [
-          "Village",
-          "Country",
-          "City",
-          "Street"
-        ],
         "correctAnswer": "City",
         "explanation": "'Stad' means city. De stad uses the common article de. Amsterdam is the largest stad."
       },
       {
         "id": "dutch-a2-057-ex-03",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to sleep' in Dutch?",
-        "options": [
-          "eten",
-          "werken",
-          "slapen",
-          "lopen"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'to sleep'?",
         "correctAnswer": "slapen",
         "explanation": "'Slapen' means to sleep. Ik slaap, jij slaapt, hij slaapt."
       },
       {
         "id": "dutch-a2-057-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'nieuw' mean?",
-        "options": [
-          "Old",
-          "New",
-          "Big",
-          "Small"
-        ],
         "correctAnswer": "New",
         "explanation": "'Nieuw' means new. The opposite is oud (old)."
       },
       {
         "id": "dutch-a2-057-ex-05",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'street' in Dutch?",
-        "options": [
-          "straat",
-          "plein",
-          "brug",
-          "gracht"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'street'?",
         "correctAnswer": "straat",
         "explanation": "'Straat' means street. De straat uses the common article de."
       },
       {
         "id": "dutch-a2-057-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'ziekenhuis' in English?",
-        "options": [
-          "School",
-          "Hospital",
-          "Library",
-          "Museum"
-        ],
         "correctAnswer": "Hospital",
         "explanation": "'Ziekenhuis' means hospital. It is a compound word: ziek (sick) + huis (house)."
       },
       {
         "id": "dutch-a2-057-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'huis' mean?",
-        "options": [
-          "House",
-          "Car",
-          "Tree",
-          "Dog"
-        ],
         "correctAnswer": "House",
         "explanation": "'Huis' means house in Dutch. Het huis uses the neuter article het."
       },
       {
         "id": "dutch-a2-057-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Ik ga naar de _____' (shop)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik ga naar de _____' (shop)",
         "correctAnswer": "winkel",
         "explanation": "'winkel' means shop. The full sentence 'Ik ga naar de winkel' means 'I go to the shop'."
       },
       {
         "id": "dutch-a2-057-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Zij leest een _____' (book)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij leest een _____' (book)",
         "correctAnswer": "boek",
         "explanation": "'boek' means book. The full sentence 'Zij leest een boek' means 'She reads a book'."
       },
       {
         "id": "dutch-a2-057-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Wij _____ in Amsterdam' (live)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij _____ in Amsterdam' (live)",
         "correctAnswer": "wonen",
         "explanation": "'wonen' means live. The full sentence 'Wij wonen in Amsterdam' means 'We live in Amsterdam'."
       },
       {
         "id": "dutch-a2-057-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Hij werkt op _____' (office)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hij werkt op _____' (office)",
         "correctAnswer": "kantoor",
         "explanation": "'kantoor' means office. The full sentence 'Hij werkt op kantoor' means 'He works at the office'."
       },
       {
         "id": "dutch-a2-057-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'De kinderen spelen _____' (outside)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De kinderen spelen _____' (outside)",
         "correctAnswer": "buiten",
         "explanation": "'buiten' means outside. The full sentence 'De kinderen spelen buiten' means 'The children play outside'."
       },
@@ -171,58 +129,23 @@
       },
       {
         "id": "dutch-a2-057-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We cycle to school'",
-        "options": [
-          "Wij",
-          "naar",
-          "fietsen",
-          "school"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "fietsen",
-          "naar",
-          "school"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We cycle to school' — Answer: Wij fietsen naar school",
+        "correctAnswer": "Wij fietsen naar school",
         "explanation": "'Wij fietsen naar school' means 'We cycle to school'. Remember the Dutch V2 word order rule."
       },
       {
         "id": "dutch-a2-057-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The weather is nice today'",
-        "options": [
-          "weer",
-          "Het",
-          "is",
-          "mooi",
-          "vandaag"
-        ],
-        "correctAnswer": [
-          "Het",
-          "weer",
-          "is",
-          "mooi",
-          "vandaag"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The weather is nice today' — Answer: Het weer is mooi vandaag",
+        "correctAnswer": "Het weer is mooi vandaag",
         "explanation": "'Het weer is mooi vandaag' means 'The weather is nice today'. Remember the Dutch V2 word order rule."
       },
       {
         "id": "dutch-a2-057-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I have two cats'",
-        "options": [
-          "katten",
-          "twee",
-          "heb",
-          "Ik"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "heb",
-          "twee",
-          "katten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I have two cats' — Answer: Ik heb twee katten",
+        "correctAnswer": "Ik heb twee katten",
         "explanation": "'Ik heb twee katten' means 'I have two cats'. Remember the Dutch V2 word order rule."
       }
     ]

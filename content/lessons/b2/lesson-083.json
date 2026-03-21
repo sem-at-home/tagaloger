@@ -55,101 +55,71 @@
     "exercises": [
       {
         "id": "b2-083-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'administrasyon' mean in formal Tagalog?",
-        "options": [
-          "Administration",
-          "Policy",
-          "Bureaucracy",
-          "Public service"
-        ],
         "correctAnswer": "Administration",
         "explanation": "'administrasyon' — Administration or the management and organization of public affairs and government operations at all levels"
       },
       {
         "id": "b2-083-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'patakaran' mean in formal Tagalog?",
-        "options": [
-          "Bureaucracy",
-          "Administration",
-          "Public service",
-          "Policy"
-        ],
         "correctAnswer": "Policy",
         "explanation": "'patakaran' — Policy or a course of action adopted by the government to address specific issues and achieve public goals"
       },
       {
         "id": "b2-083-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'serbisyo publiko' mean in formal Tagalog?",
-        "options": [
-          "Bureaucracy",
-          "Administration",
-          "Public service",
-          "Policy"
-        ],
         "correctAnswer": "Public service",
         "explanation": "'serbisyo publiko' — Public service or government services provided to citizens including healthcare, education, and infrastructure"
       },
       {
         "id": "b2-083-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'burukrasya' mean in formal Tagalog?",
-        "options": [
-          "Public service",
-          "Policy",
-          "Administration",
-          "Bureaucracy"
-        ],
         "correctAnswer": "Bureaucracy",
         "explanation": "'burukrasya' — Bureaucracy or the system of government administration through departments managed by appointed officials"
       },
       {
         "id": "b2-083-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'desentralisasyon' mean in formal Tagalog?",
-        "options": [
-          "Public service",
-          "Decentralization",
-          "Policy",
-          "Administration"
-        ],
         "correctAnswer": "Decentralization",
         "explanation": "'desentralisasyon' — Decentralization or the transfer of authority from central government to local government units for better governance"
       },
       {
         "id": "b2-083-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay naglalayong mapabuti ang serbisyo publiko.' (The administration aims to improve public services.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay naglalayong mapabuti ang serbisyo publiko.' (The administration aims to improve public services.)",
         "correctAnswer": "administrasyon",
         "explanation": "'administrasyon' — Administration or the management and organization of public affairs and governme. The complete sentence is: 'Ang administrasyon ay naglalayong mapabuti ang serbisyo publiko.'"
       },
       {
         "id": "b2-083-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang bagong _____ ay naglalayong bawasan ang burukrasya.' (The new policy aims to reduce bureaucracy.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang bagong _____ ay naglalayong bawasan ang burukrasya.' (The new policy aims to reduce bureaucracy.)",
         "correctAnswer": "patakaran",
         "explanation": "'patakaran' — Policy or a course of action adopted by the government to address specific issue. The complete sentence is: 'Ang bagong patakaran ay naglalayong bawasan ang burukrasya.'"
       },
       {
         "id": "b2-083-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay dapat na maabot ng lahat ng mamamayan.' (Public services should be accessible to all citizens.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay dapat na maabot ng lahat ng mamamayan.' (Public services should be accessible to all citizens.)",
         "correctAnswer": "serbisyo publiko",
         "explanation": "'serbisyo publiko' — Public service or government services provided to citizens including healthcare,. The complete sentence is: 'Ang serbisyo publiko ay dapat na maabot ng lahat ng mamamayan.'"
       },
       {
         "id": "b2-083-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang desentralisasyon ay nagbibigay ng kapangyarihan sa mga lokal na pamahalaan.' (Decentralization gives power to local governments.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang desentralisasyon ay nagbibigay ng kapangyarihan sa mga lokal na pamahalaan.' (Decentralization gives power to local governments.)",
         "correctAnswer": "burukrasya",
         "explanation": "'burukrasya' — Bureaucracy or the system of government administration through departments manag. The complete sentence is: 'Ang desentralisasyon ay nagbibigay ng kapangyarihan sa mga lokal na pamahalaan.'"
       },
       {
         "id": "b2-083-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang burukrasya ay madalas na hadlang sa mabilis na pagbibigay ng serbisyo.' (Bureaucracy is often a barrier to fast service delivery.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang burukrasya ay madalas na hadlang sa mabilis na pagbibigay ng serbisyo.' (Bureaucracy is often a barrier to fast service delivery.)",
         "correctAnswer": "desentralisasyon",
         "explanation": "'desentralisasyon' — Decentralization or the transfer of authority from central government to local g. The complete sentence is: 'Ang burukrasya ay madalas na hadlang sa mabilis na pagbibigay ng serbisyo.'"
       },
@@ -190,177 +160,50 @@
       },
       {
         "id": "b2-083-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The administration aims to improve public services.'",
-        "options": [
-          "ay",
-          "mapabuti",
-          "ang",
-          "administrasyon",
-          "naglalayong",
-          "publiko",
-          "Ang",
-          "serbisyo"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "administrasyon",
-          "ay",
-          "naglalayong",
-          "mapabuti",
-          "ang",
-          "serbisyo",
-          "publiko"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The administration aims to improve public services.' — Answer: Ang administrasyon ay naglalayong mapabuti ang serbisyo publiko",
+        "correctAnswer": "Ang administrasyon ay naglalayong mapabuti ang serbisyo publiko",
         "explanation": "The correct sentence is: 'Ang administrasyon ay naglalayong mapabuti ang serbisyo publiko.' — The administration aims to improve public services.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-083-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The new policy aims to reduce bureaucracy.'",
-        "options": [
-          "bawasan",
-          "burukrasya",
-          "ang",
-          "bagong",
-          "patakaran",
-          "ay",
-          "Ang",
-          "naglalayong"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "bagong",
-          "patakaran",
-          "ay",
-          "naglalayong",
-          "bawasan",
-          "ang",
-          "burukrasya"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The new policy aims to reduce bureaucracy.' — Answer: Ang bagong patakaran ay naglalayong bawasan ang burukrasya",
+        "correctAnswer": "Ang bagong patakaran ay naglalayong bawasan ang burukrasya",
         "explanation": "The correct sentence is: 'Ang bagong patakaran ay naglalayong bawasan ang burukrasya.' — The new policy aims to reduce bureaucracy.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-083-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Public services should be accessible to all citizens.'",
-        "options": [
-          "ng",
-          "publiko",
-          "mamamayan",
-          "lahat",
-          "serbisyo",
-          "maabot",
-          "dapat",
-          "Ang",
-          "na",
-          "ng",
-          "ay"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "serbisyo",
-          "publiko",
-          "ay",
-          "dapat",
-          "na",
-          "maabot",
-          "ng",
-          "lahat",
-          "ng",
-          "mamamayan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Public services should be accessible to all citizens.' — Answer: Ang serbisyo publiko ay dapat na maabot ng lahat ng mamamayan",
+        "correctAnswer": "Ang serbisyo publiko ay dapat na maabot ng lahat ng mamamayan",
         "explanation": "The correct sentence is: 'Ang serbisyo publiko ay dapat na maabot ng lahat ng mamamayan.' — Public services should be accessible to all citizens.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-083-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Decentralization gives power to local governments.'",
-        "options": [
-          "ay",
-          "pamahalaan",
-          "nagbibigay",
-          "sa",
-          "desentralisasyon",
-          "Ang",
-          "mga",
-          "lokal",
-          "ng",
-          "kapangyarihan",
-          "na"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "desentralisasyon",
-          "ay",
-          "nagbibigay",
-          "ng",
-          "kapangyarihan",
-          "sa",
-          "mga",
-          "lokal",
-          "na",
-          "pamahalaan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Decentralization gives power to local governments.' — Answer: Ang desentralisasyon ay nagbibigay ng kapangyarihan sa mga lokal na pamahalaan",
+        "correctAnswer": "Ang desentralisasyon ay nagbibigay ng kapangyarihan sa mga lokal na pamahalaan",
         "explanation": "The correct sentence is: 'Ang desentralisasyon ay nagbibigay ng kapangyarihan sa mga lokal na pamahalaan.' — Decentralization gives power to local governments.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-083-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Bureaucracy is often a barrier to fast service delivery.'",
-        "options": [
-          "burukrasya",
-          "ng",
-          "madalas",
-          "hadlang",
-          "mabilis",
-          "ay",
-          "pagbibigay",
-          "na",
-          "serbisyo",
-          "na",
-          "sa",
-          "Ang"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "burukrasya",
-          "ay",
-          "madalas",
-          "na",
-          "hadlang",
-          "sa",
-          "mabilis",
-          "na",
-          "pagbibigay",
-          "ng",
-          "serbisyo"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Bureaucracy is often a barrier to fast service delivery.' — Answer: Ang burukrasya ay madalas na hadlang sa mabilis na pagbibigay ng serbisyo",
+        "correctAnswer": "Ang burukrasya ay madalas na hadlang sa mabilis na pagbibigay ng serbisyo",
         "explanation": "The correct sentence is: 'Ang burukrasya ay madalas na hadlang sa mabilis na pagbibigay ng serbisyo.' — Bureaucracy is often a barrier to fast service delivery.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-083-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'serbisyo publiko'?",
-        "options": [
-          "patakaran",
-          "gobyerno",
-          "administrasyon",
-          "burukrasya"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'serbisyo publiko'?",
         "correctAnswer": "gobyerno",
         "explanation": "'gobyerno' is related to 'serbisyo publiko'. Public service or government services provided to citizens i. Related words include: gobyerno, tulong, programa."
       },
       {
         "id": "b2-083-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'burukrasya'?",
-        "options": [
-          "patakaran",
-          "serbisyo publiko",
-          "administrasyon",
-          "sistema"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'burukrasya'?",
         "correctAnswer": "sistema",
         "explanation": "'sistema' is related to 'burukrasya'. Bureaucracy or the system of government administration throu. Related words include: sistema, opisina, gobyerno."
       }

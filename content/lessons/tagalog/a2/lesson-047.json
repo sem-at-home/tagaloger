@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-047-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mangga' mean in English?",
         "explanation": "'mangga' means mango. Philippine mangoes are world-famous.",
-        "options": [
-          "papaya",
-          "pineapple",
-          "mango",
-          "banana"
-        ],
         "correctAnswer": "mango"
       },
       {
         "id": "a2-047-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'banana': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'banana': 'Ang _____ ay importante.'",
         "explanation": "'saging' means banana in Tagalog. many varieties in Philippines.",
         "correctAnswer": "saging"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-047-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'pineapple'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'pineapple'.' — Answer: pinya ay ito",
         "explanation": "The correct arrangement means 'pineapple' in Tagalog. from Spanish pina.",
-        "options": [
-          "pinya",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "pinya",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "pinya ay ito"
       },
       {
         "id": "a2-047-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pakwan' mean in English?",
         "explanation": "'pakwan' means watermelon. refreshing fruit.",
-        "options": [
-          "watermelon",
-          "apple",
-          "orange",
-          "grapes"
-        ],
         "correctAnswer": "watermelon"
       },
       {
         "id": "a2-047-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'grapes': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'grapes': 'Ang _____ ay importante.'",
         "explanation": "'ubas' means grapes in Tagalog. from Spanish uvas.",
         "correctAnswer": "ubas"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-047-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'orange'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'orange'.' — Answer: dalandan ay ito",
         "explanation": "The correct arrangement means 'orange' in Tagalog. citrus fruit.",
-        "options": [
-          "dalandan",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "dalandan",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "dalandan ay ito"
       },
       {
         "id": "a2-047-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kalamansi' mean in English?",
         "explanation": "'kalamansi' means calamansi. small citrus unique to Philippines.",
-        "options": [
-          "calamansi",
-          "eggplant",
-          "string beans",
-          "water spinach"
-        ],
         "correctAnswer": "calamansi"
       },
       {
         "id": "a2-047-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'water spinach': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'water spinach': 'Ang _____ ay importante.'",
         "explanation": "'kangkong' means water spinach in Tagalog. common Filipino vegetable.",
         "correctAnswer": "kangkong"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-047-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'eggplant'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'eggplant'.' — Answer: talong ay ito",
         "explanation": "The correct arrangement means 'eggplant' in Tagalog. purple vegetable.",
-        "options": [
-          "ito",
-          "ay",
-          "talong"
-        ],
-        "correctAnswer": [
-          "talong",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "talong ay ito"
       },
       {
         "id": "a2-047-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kamatis' mean in English?",
         "explanation": "'kamatis' means tomato. from Spanish tomate.",
-        "options": [
-          "garlic",
-          "potato",
-          "tomato",
-          "onion"
-        ],
         "correctAnswer": "tomato"
       },
       {
         "id": "a2-047-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'onion': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'onion': 'Ang _____ ay importante.'",
         "explanation": "'sibuyas' means onion in Tagalog. from Spanish cebolla.",
         "correctAnswer": "sibuyas"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-047-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'potato'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'potato'.' — Answer: patatas ay ito",
         "explanation": "The correct arrangement means 'potato' in Tagalog. from Spanish patata.",
-        "options": [
-          "patatas",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "patatas",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "patatas ay ito"
       },
       {
         "id": "a2-047-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kalabasa' mean in English?",
         "explanation": "'kalabasa' means squash. orange vegetable.",
-        "options": [
-          "squash",
-          "corn",
-          "cabbage",
-          "bitter melon"
-        ],
         "correctAnswer": "squash"
       },
       {
         "id": "a2-047-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'bitter melon': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'bitter melon': 'Ang _____ ay importante.'",
         "explanation": "'ampalaya' means bitter melon in Tagalog. bitter but nutritious.",
         "correctAnswer": "ampalaya"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-047-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'cabbage'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'cabbage'.' — Answer: repolyo ay ito",
         "explanation": "The correct arrangement means 'cabbage' in Tagalog. from Spanish repollo.",
-        "options": [
-          "repolyo",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "repolyo",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "repolyo ay ito"
       }
     ],
     "vocabularyNotes": [

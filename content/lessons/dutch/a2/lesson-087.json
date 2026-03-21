@@ -36,127 +36,85 @@
     "exercises": [
       {
         "id": "dutch-a2-087-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Kerstmis' mean in English?",
-        "options": [
-          "King's Day",
-          "Christmas",
-          "Easter",
-          "birthday"
-        ],
         "correctAnswer": "Christmas",
         "explanation": "'Kerstmis' means Christmas in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-087-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Pasen' mean in English?",
-        "options": [
-          "King's Day",
-          "Easter",
-          "Christmas",
-          "birthday"
-        ],
         "correctAnswer": "Easter",
         "explanation": "'Pasen' means Easter in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-087-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'verjaardag' mean in English?",
-        "options": [
-          "King's Day",
-          "Christmas",
-          "Easter",
-          "birthday"
-        ],
         "correctAnswer": "birthday",
         "explanation": "'verjaardag' means birthday in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-087-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Koningsdag' mean in English?",
-        "options": [
-          "Christmas",
-          "birthday",
-          "Easter",
-          "King's Day"
-        ],
         "correctAnswer": "King's Day",
         "explanation": "'Koningsdag' means King's Day in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-087-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Sinterklaas' mean in English?",
-        "options": [
-          "Saint Nicholas",
-          "Christmas",
-          "Easter",
-          "birthday"
-        ],
         "correctAnswer": "Saint Nicholas",
         "explanation": "'Sinterklaas' means Saint Nicholas in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-087-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'Nieuwjaar' mean in English?",
-        "options": [
-          "Easter",
-          "Christmas",
-          "birthday",
-          "New Year"
-        ],
         "correctAnswer": "New Year",
         "explanation": "'Nieuwjaar' means New Year in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-087-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bruiloft' mean in English?",
-        "options": [
-          "Easter",
-          "Christmas",
-          "birthday",
-          "wedding"
-        ],
         "correctAnswer": "wedding",
         "explanation": "'bruiloft' means wedding in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-087-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'King's Day': 'Ik zie de/het _____ daar.' (I see the King's Day there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'King's Day': 'Ik zie de/het _____ daar.' (I see the King's Day there.)",
         "correctAnswer": "Koningsdag",
         "explanation": "'Koningsdag' is the Dutch word for King's Day. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-087-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'Saint Nicholas': 'Ik zie de/het _____ daar.' (I see the Saint Nicholas there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'Saint Nicholas': 'Ik zie de/het _____ daar.' (I see the Saint Nicholas there.)",
         "correctAnswer": "Sinterklaas",
         "explanation": "'Sinterklaas' is the Dutch word for Saint Nicholas. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-087-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'New Year': 'Ik zie de/het _____ daar.' (I see the New Year there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'New Year': 'Ik zie de/het _____ daar.' (I see the New Year there.)",
         "correctAnswer": "Nieuwjaar",
         "explanation": "'Nieuwjaar' is the Dutch word for New Year. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-087-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'wedding': 'Ik zie de/het _____ daar.' (I see the wedding there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'wedding': 'Ik zie de/het _____ daar.' (I see the wedding there.)",
         "correctAnswer": "bruiloft",
         "explanation": "'bruiloft' is the Dutch word for wedding. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-087-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'party': 'Ik zie de/het _____ daar.' (I see the party there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'party': 'Ik zie de/het _____ daar.' (I see the party there.)",
         "correctAnswer": "feest",
         "explanation": "'feest' is the Dutch word for party. It is an important vocabulary word at the A2 level."
       },
@@ -197,66 +155,23 @@
       },
       {
         "id": "dutch-a2-087-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I pay with my debit card'",
-        "options": [
-          "mijn",
-          "Ik",
-          "met",
-          "pinpas",
-          "betaal"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "betaal",
-          "met",
-          "mijn",
-          "pinpas"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I pay with my debit card' — Answer: Ik betaal met mijn pinpas",
+        "correctAnswer": "Ik betaal met mijn pinpas",
         "explanation": "'Ik betaal met mijn pinpas' means 'I pay with my debit card'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-087-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The child plays in the park'",
-        "options": [
-          "het",
-          "Het",
-          "park",
-          "kind",
-          "speelt",
-          "in"
-        ],
-        "correctAnswer": [
-          "Het",
-          "kind",
-          "speelt",
-          "in",
-          "het",
-          "park"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The child plays in the park' — Answer: Het kind speelt in het park",
+        "correctAnswer": "Het kind speelt in het park",
         "explanation": "'Het kind speelt in het park' means 'The child plays in the park'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-087-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'We drink tea after eating'",
-        "options": [
-          "na",
-          "het",
-          "drinken",
-          "eten",
-          "Wij",
-          "thee"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "drinken",
-          "thee",
-          "na",
-          "het",
-          "eten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'We drink tea after eating' — Answer: Wij drinken thee na het eten",
+        "correctAnswer": "Wij drinken thee na het eten",
         "explanation": "'Wij drinken thee na het eten' means 'We drink tea after eating'. Pay attention to Dutch word order in this sentence."
       }
     ]

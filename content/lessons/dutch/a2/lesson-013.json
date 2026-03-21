@@ -10,127 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-013-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to sleep' in Dutch?",
-        "options": [
-          "eten",
-          "werken",
-          "slapen",
-          "lopen"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'to sleep'?",
         "correctAnswer": "slapen",
         "explanation": "'Slapen' means to sleep. Ik slaap, jij slaapt, hij slaapt."
       },
       {
         "id": "dutch-a2-013-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'nieuw' mean?",
-        "options": [
-          "Old",
-          "New",
-          "Big",
-          "Small"
-        ],
         "correctAnswer": "New",
         "explanation": "'Nieuw' means new. The opposite is oud (old)."
       },
       {
         "id": "dutch-a2-013-ex-03",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'street' in Dutch?",
-        "options": [
-          "straat",
-          "plein",
-          "brug",
-          "gracht"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'street'?",
         "correctAnswer": "straat",
         "explanation": "'Straat' means street. De straat uses the common article de."
       },
       {
         "id": "dutch-a2-013-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'ziekenhuis' in English?",
-        "options": [
-          "School",
-          "Hospital",
-          "Library",
-          "Museum"
-        ],
         "correctAnswer": "Hospital",
         "explanation": "'Ziekenhuis' means hospital. It is a compound word: ziek (sick) + huis (house)."
       },
       {
         "id": "dutch-a2-013-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'huis' mean?",
-        "options": [
-          "House",
-          "Car",
-          "Tree",
-          "Dog"
-        ],
         "correctAnswer": "House",
         "explanation": "'Huis' means house in Dutch. Het huis uses the neuter article het."
       },
       {
         "id": "dutch-a2-013-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to eat' in Dutch?",
-        "options": [
-          "drinken",
-          "eten",
-          "slapen",
-          "lopen"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'to eat'?",
         "correctAnswer": "eten",
         "explanation": "'Eten' means to eat. It is a regular verb: ik eet, jij eet, hij eet."
       },
       {
         "id": "dutch-a2-013-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'school' in Dutch?",
-        "options": [
-          "School",
-          "Werk",
-          "Huis",
-          "Winkel"
-        ],
         "correctAnswer": "School",
         "explanation": "'School' is the same in Dutch and English. De school uses the common article de."
       },
       {
         "id": "dutch-a2-013-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Hij _____ elke zaterdag' (swims)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hij _____ elke zaterdag' (swims)",
         "correctAnswer": "zwemt",
         "explanation": "'zwemt' means swims. The full sentence 'Hij zwemt elke zaterdag' means 'He swims every Saturday'."
       },
       {
         "id": "dutch-a2-013-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'De kat _____ op de bank' (sleeps)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De kat _____ op de bank' (sleeps)",
         "correctAnswer": "slaapt",
         "explanation": "'slaapt' means sleeps. The full sentence 'De kat slaapt op de bank' means 'The cat sleeps on the couch'."
       },
       {
         "id": "dutch-a2-013-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Wij hebben een grote _____' (garden)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij hebben een grote _____' (garden)",
         "correctAnswer": "tuin",
         "explanation": "'tuin' means garden. The full sentence 'Wij hebben een grote tuin' means 'We have a big garden'."
       },
       {
         "id": "dutch-a2-013-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Zij koopt nieuwe _____' (shoes)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij koopt nieuwe _____' (shoes)",
         "correctAnswer": "schoenen",
         "explanation": "'schoenen' means shoes. The full sentence 'Zij koopt nieuwe schoenen' means 'She buys new shoes'."
       },
       {
         "id": "dutch-a2-013-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Het _____ is open vandaag' (museum)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Het _____ is open vandaag' (museum)",
         "correctAnswer": "museum",
         "explanation": "'museum' means museum. The full sentence 'Het museum is open vandaag' means 'The museum is open today'."
       },
@@ -171,62 +129,23 @@
       },
       {
         "id": "dutch-a2-013-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'He plays guitar in a band'",
-        "options": [
-          "Hij",
-          "een",
-          "gitaar",
-          "in",
-          "band",
-          "speelt"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "speelt",
-          "gitaar",
-          "in",
-          "een",
-          "band"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'He plays guitar in a band' — Answer: Hij speelt gitaar in een band",
+        "correctAnswer": "Hij speelt gitaar in een band",
         "explanation": "'Hij speelt gitaar in een band' means 'He plays guitar in a band'. Remember the Dutch V2 word order rule."
       },
       {
         "id": "dutch-a2-013-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We go to the beach'",
-        "options": [
-          "gaan",
-          "Wij",
-          "strand",
-          "het",
-          "naar"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "gaan",
-          "naar",
-          "het",
-          "strand"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We go to the beach' — Answer: Wij gaan naar het strand",
+        "correctAnswer": "Wij gaan naar het strand",
         "explanation": "'Wij gaan naar het strand' means 'We go to the beach'. Remember the Dutch V2 word order rule."
       },
       {
         "id": "dutch-a2-013-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'She works as a nurse'",
-        "options": [
-          "verpleegkundige",
-          "Zij",
-          "werkt",
-          "als"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "werkt",
-          "als",
-          "verpleegkundige"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'She works as a nurse' — Answer: Zij werkt als verpleegkundige",
+        "correctAnswer": "Zij werkt als verpleegkundige",
         "explanation": "'Zij werkt als verpleegkundige' means 'She works as a nurse'. Remember the Dutch V2 word order rule."
       }
     ]

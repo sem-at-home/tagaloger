@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-034-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'delivery' mean in English?",
         "explanation": "'delivery' means delivery. borrowed from English.",
-        "options": [
-          "delivery person",
-          "food",
-          "delivery",
-          "order"
-        ],
         "correctAnswer": "delivery"
       },
       {
         "id": "a2-034-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'order': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'order': 'Ang _____ ay importante.'",
         "explanation": "'order' means order in Tagalog. mag-order means to order.",
         "correctAnswer": "order"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-034-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'food'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'food'.' — Answer: pagkain ay ito",
         "explanation": "The correct arrangement means 'food' in Tagalog. food delivery is popular.",
-        "options": [
-          "pagkain",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "pagkain",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "pagkain ay ito"
       },
       {
         "id": "a2-034-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mainit' mean in English?",
         "explanation": "'mainit' means hot. mainit pa means still hot.",
-        "options": [
-          "hot",
-          "receipt",
-          "payment",
-          "cold"
-        ],
         "correctAnswer": "hot"
       },
       {
         "id": "a2-034-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'cold': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'cold': 'Ang _____ ay importante.'",
         "explanation": "'malamig' means cold in Tagalog. dumating na malamig means arrived cold.",
         "correctAnswer": "malamig"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-034-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'payment'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'payment'.' — Answer: bayad ay ito",
         "explanation": "The correct arrangement means 'payment' in Tagalog. bayad pagdating means cash on delivery.",
-        "options": [
-          "bayad",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "bayad",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "bayad ay ito"
       },
       {
         "id": "a2-034-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'voucher' mean in English?",
         "explanation": "'voucher' means discount code. for savings on orders.",
-        "options": [
-          "discount code",
-          "complete",
-          "service",
-          "tip"
-        ],
         "correctAnswer": "discount code"
       },
       {
         "id": "a2-034-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'tip': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'tip': 'Ang _____ ay importante.'",
         "explanation": "'tip' means tip in Tagalog. optional for riders.",
         "correctAnswer": "tip"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-034-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'complete'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'complete'.' — Answer: kumpleto ay ito",
         "explanation": "The correct arrangement means 'complete' in Tagalog. from Spanish completo.",
-        "options": [
-          "ito",
-          "ay",
-          "kumpleto"
-        ],
-        "correctAnswer": [
-          "kumpleto",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "kumpleto ay ito"
       },
       {
         "id": "a2-034-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'maling order' mean in English?",
         "explanation": "'maling order' means wrong order. common delivery complaint.",
-        "options": [
-          "online",
-          "downstairs",
-          "wrong order",
-          "cancel"
-        ],
         "correctAnswer": "wrong order"
       },
       {
         "id": "a2-034-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'cancel': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'cancel': 'Ang _____ ay importante.'",
         "explanation": "'cancel' means cancel in Tagalog. i-cancel ang order means cancel the order.",
         "correctAnswer": "cancel"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-034-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'downstairs'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'downstairs'.' — Answer: baba ay ito",
         "explanation": "The correct arrangement means 'downstairs' in Tagalog. nasa baba na ang rider means rider is downstairs.",
-        "options": [
-          "baba",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "baba",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "baba ay ito"
       },
       {
         "id": "a2-034-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'address' mean in English?",
         "explanation": "'address' means address. delivery address.",
-        "options": [
-          "address",
-          "late",
-          "rate/review",
-          "fast"
-        ],
         "correctAnswer": "address"
       },
       {
         "id": "a2-034-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'fast': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'fast': 'Ang _____ ay importante.'",
         "explanation": "'mabilis' means fast in Tagalog. mabilis na delivery means fast delivery.",
         "correctAnswer": "mabilis"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-034-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'rate/review'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'rate/review'.' — Answer: rate ay ito",
         "explanation": "The correct arrangement means 'rate/review' in Tagalog. rate the service.",
-        "options": [
-          "rate",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "rate",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "rate ay ito"
       }
     ]
   }

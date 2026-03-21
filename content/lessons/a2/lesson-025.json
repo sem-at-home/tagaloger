@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-025-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'dagat' mean in English?",
         "explanation": "'dagat' means sea/ocean. Philippines surrounded by seas.",
-        "options": [
-          "wave",
-          "shell",
-          "sea/ocean",
-          "sand"
-        ],
         "correctAnswer": "sea/ocean"
       },
       {
         "id": "a2-025-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'sand': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'sand': 'Ang _____ ay importante.'",
         "explanation": "'buhangin' means sand in Tagalog. white sand beaches are famous.",
         "correctAnswer": "buhangin"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-025-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'shell'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'shell'.' — Answer: kabibe ay ito",
         "explanation": "The correct arrangement means 'shell' in Tagalog. seashell collecting is popular.",
-        "options": [
-          "kabibe",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "kabibe",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "kabibe ay ito"
       },
       {
         "id": "a2-025-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'isla' mean in English?",
         "explanation": "'isla' means island. from Spanish isla. Over 7600 islands.",
-        "options": [
-          "island",
-          "sunset",
-          "salty",
-          "boat"
-        ],
         "correctAnswer": "island"
       },
       {
         "id": "a2-025-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'boat': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'boat': 'Ang _____ ay importante.'",
         "explanation": "'bangka' means boat in Tagalog. traditional outrigger boat.",
         "correctAnswer": "bangka"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-025-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'salty'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'salty'.' — Answer: maalat ay ito",
         "explanation": "The correct arrangement means 'salty' in Tagalog. sea water is maalat.",
-        "options": [
-          "maalat",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "maalat",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "maalat ay ito"
       },
       {
         "id": "a2-025-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'lumangoy' mean in English?",
         "explanation": "'lumangoy' means to swim. lumalangoy means swimming.",
-        "options": [
-          "to swim",
-          "shore/beach",
-          "sunscreen",
-          "snorkeling"
-        ],
         "correctAnswer": "to swim"
       },
       {
         "id": "a2-025-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'snorkeling': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'snorkeling': 'Ang _____ ay importante.'",
         "explanation": "'snorkeling' means snorkeling in Tagalog. popular beach activity.",
         "correctAnswer": "snorkeling"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-025-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'shore/beach'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'shore/beach'.' — Answer: dalampasigan ay ito",
         "explanation": "The correct arrangement means 'shore/beach' in Tagalog. native word for beach.",
-        "options": [
-          "ito",
-          "ay",
-          "dalampasigan"
-        ],
-        "correctAnswer": [
-          "dalampasigan",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "dalampasigan ay ito"
       },
       {
         "id": "a2-025-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'seafood' mean in English?",
         "explanation": "'seafood' means seafood. fresh seafood at beaches.",
-        "options": [
-          "to return",
-          "vacation",
-          "seafood",
-          "volleyball"
-        ],
         "correctAnswer": "seafood"
       },
       {
         "id": "a2-025-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'volleyball': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'volleyball': 'Ang _____ ay importante.'",
         "explanation": "'volleyball' means volleyball in Tagalog. beach volleyball is popular.",
         "correctAnswer": "volleyball"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-025-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'vacation'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'vacation'.' — Answer: bakasyon ay ito",
         "explanation": "The correct arrangement means 'vacation' in Tagalog. from Spanish vacacion.",
-        "options": [
-          "bakasyon",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "bakasyon",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "bakasyon ay ito"
       },
       {
         "id": "a2-025-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'resort' mean in English?",
         "explanation": "'resort' means resort. beach resorts are popular.",
-        "options": [
-          "resort",
-          "coral",
-          "island (native)",
-          "diving"
-        ],
         "correctAnswer": "resort"
       },
       {
         "id": "a2-025-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'diving': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'diving': 'Ang _____ ay importante.'",
         "explanation": "'pagsisid' means diving in Tagalog. scuba diving in coral reefs.",
         "correctAnswer": "pagsisid"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-025-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'island (native)'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'island (native)'.' — Answer: pulo ay ito",
         "explanation": "The correct arrangement means 'island (native)' in Tagalog. native Tagalog for island.",
-        "options": [
-          "pulo",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "pulo",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "pulo ay ito"
       }
     ]
   }

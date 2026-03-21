@@ -33,19 +33,15 @@ export interface ReadingPassage {
   wordMap: Record<string, WordEntry>; // word -> translation/audio
 }
 
-export type ExerciseType =
-  | 'multiple_choice'
-  | 'fill_in_blank'
-  | 'translation'
-  | 'sentence_reorder';
+export type ExerciseType = 'translation' | 'multiple_choice' | 'fill_in_blank' | 'sentence_reorder';
 
 export interface Exercise {
   id: string;
   type: ExerciseType;
   prompt: string;
-  options?: string[]; // for multiple_choice
-  correctAnswer: string | string[]; // string[] for sentence_reorder
+  correctAnswer: string | string[];
   explanation: string;
+  options?: string[];
 }
 
 export interface VocabularyNote {
@@ -86,7 +82,7 @@ export interface LessonManagerState {
 export interface QuizSession {
   lessonId: string;
   exercises: Exercise[];
-  answers: Record<string, string | string[]>;
+  answers: Record<string, string>;
   score: number | null; // null until submitted
   complete: boolean;
 }
@@ -134,4 +130,19 @@ export interface ProgressState {
   tierCompletion: Record<'A2' | 'B1' | 'B2', number>; // 0-100 percentage
   vocabularyCount: number;
   quizScores: Record<string, number>; // lessonId -> last score
+  quizScoresPerTier?: Record<'A2' | 'B1' | 'B2', number[]>;
+  proficiency?: ProficiencyAssessment;
+}
+
+export interface ProficiencyAssessment {
+  tierScores: Record<'A2' | 'B1' | 'B2', number | null>;
+  currentLevel: 'A2' | 'B1' | 'B2';
+  transitions: LevelTransition[];
+}
+
+export interface LevelTransition {
+  timestamp: string;
+  fromTier: 'A2' | 'B1' | 'B2';
+  toTier: 'A2' | 'B1' | 'B2';
+  reason: 'promotion' | 'review_recommendation';
 }

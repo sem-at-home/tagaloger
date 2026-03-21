@@ -9,108 +9,78 @@
     "exercises": [
       {
         "id": "b2-040-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Habang nagsasalita ang pangulo, nakikinig ang mga mamamayan.'?",
-        "options": [
-          "While the president is speaking, the citizens are listening.",
-          "While the president is speaking, the citizens are listening incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "While the president is speaking, the citizens are listening.",
         "explanation": "'Habang nagsasalita ang pangulo, nakikinig ang mga mamamayan.' correctly translates to 'While the president is speaking, the citizens are listening.'. This demonstrates the aspect and mood in complex sentences pattern in formal Tagalog."
       },
       {
         "id": "b2-040-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Sana ay malutas ang problema sa lalong madaling panahon.'?",
-        "options": [
-          "I hope the problem will be solved as soon as possible.",
-          "I hope the problem will be solved as soon as possible incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "I hope the problem will be solved as soon as possible.",
         "explanation": "'Sana ay malutas ang problema sa lalong madaling panahon.' correctly translates to 'I hope the problem will be solved as soon as possible.'. This demonstrates the aspect and mood in complex sentences pattern in formal Tagalog."
       },
       {
         "id": "b2-040-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Dapat nating pangalagaan ang kalikasan para sa susunod na henerasyon.'?",
-        "options": [
-          "We should protect nature for the next generation.",
-          "We should protect nature for the next generation incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "We should protect nature for the next generation.",
         "explanation": "'Dapat nating pangalagaan ang kalikasan para sa susunod na henerasyon.' correctly translates to 'We should protect nature for the next generation.'. This demonstrates the aspect and mood in complex sentences pattern in formal Tagalog."
       },
       {
         "id": "b2-040-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Maaaring magbago ang patakaran depende sa resulta ng pag-aaral.'?",
-        "options": [
-          "The policy may change depending on the results of the study.",
-          "The policy may change depending on the results of the study incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The policy may change depending on the results of the study.",
         "explanation": "'Maaaring magbago ang patakaran depende sa resulta ng pag-aaral.' correctly translates to 'The policy may change depending on the results of the study.'. This demonstrates the aspect and mood in complex sentences pattern in formal Tagalog."
       },
       {
         "id": "b2-040-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Nakapagdesisyon na ang komite bago dumating ang bagong impormasyon.'?",
-        "options": [
-          "The committee had already decided before the new information arrived.",
-          "The committee had already decided before the new information arrived incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The committee had already decided before the new information arrived.",
         "explanation": "'Nakapagdesisyon na ang komite bago dumating ang bagong impormasyon.' correctly translates to 'The committee had already decided before the new information arrived.'. This demonstrates the aspect and mood in complex sentences pattern in formal Tagalog."
       },
       {
         "id": "b2-040-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: '_____ nagsasalita ang pangulo, nakikinig ang mga mamamayan.' (While the president is speaking, the citizens are listening.)",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ nagsasalita ang pangulo, nakikinig ang mga mamamayan.' (While the president is speaking, the citizens are listening.)",
         "correctAnswer": "Habang",
         "explanation": "The missing word is 'Habang'. The complete sentence 'Habang nagsasalita ang pangulo, nakikinig ang mga mamamayan.' means 'While the president is speaking, the citizens are listening.'. This illustrates aspect and mood in complex sentences."
       },
       {
         "id": "b2-040-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Sana _____ malutas ang problema sa lalong madaling panahon.' (I hope the problem will be solved as soon as possible.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Sana _____ malutas ang problema sa lalong madaling panahon.' (I hope the problem will be solved as soon as possible.)",
         "correctAnswer": "ay",
         "explanation": "The missing word is 'ay'. The complete sentence 'Sana ay malutas ang problema sa lalong madaling panahon.' means 'I hope the problem will be solved as soon as possible.'. This illustrates aspect and mood in complex sentences."
       },
       {
         "id": "b2-040-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Dapat nating _____ ang kalikasan para sa susunod na henerasyon.' (We should protect nature for the next generation.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Dapat nating _____ ang kalikasan para sa susunod na henerasyon.' (We should protect nature for the next generation.)",
         "correctAnswer": "pangalagaan",
         "explanation": "The missing word is 'pangalagaan'. The complete sentence 'Dapat nating pangalagaan ang kalikasan para sa susunod na henerasyon.' means 'We should protect nature for the next generation.'. This illustrates aspect and mood in complex sentences."
       },
       {
         "id": "b2-040-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Maaaring magbago ang _____ depende sa resulta ng pag-aaral.' (The policy may change depending on the results of the study.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Maaaring magbago ang _____ depende sa resulta ng pag-aaral.' (The policy may change depending on the results of the study.)",
         "correctAnswer": "patakaran",
         "explanation": "The missing word is 'patakaran'. The complete sentence 'Maaaring magbago ang patakaran depende sa resulta ng pag-aaral.' means 'The policy may change depending on the results of the study.'. This illustrates aspect and mood in complex sentences."
       },
       {
         "id": "b2-040-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Nakapagdesisyon na ang komite _____ dumating ang bagong impormasyon.' (The committee had already decided before the new information arrived.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Nakapagdesisyon na ang komite _____ dumating ang bagong impormasyon.' (The committee had already decided before the new information arrived.)",
         "correctAnswer": "bago",
         "explanation": "The missing word is 'bago'. The complete sentence 'Nakapagdesisyon na ang komite bago dumating ang bagong impormasyon.' means 'The committee had already decided before the new information arrived.'. This illustrates aspect and mood in complex sentences."
       },
       {
         "id": "b2-040-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Hab_____ nagsasalita ang pangulo, nakikinig ang mga mamamayan.' (While the president is speaking, the citizens are listening.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hab_____ nagsasalita ang pangulo, nakikinig ang mga mamamayan.' (While the president is speaking, the citizens are listening.)",
         "correctAnswer": "ang",
         "explanation": "The missing word is 'ang'. The complete sentence 'Habang nagsasalita ang pangulo, nakikinig ang mga mamamayan.' means 'While the president is speaking, the citizens are listening.'. This illustrates aspect and mood in complex sentences."
       },
@@ -151,154 +121,43 @@
       },
       {
         "id": "b2-040-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'While the president is speaking, the citizens are listening.'",
-        "options": [
-          "ang",
-          "ang",
-          "Habang",
-          "nagsasalita",
-          "nakikinig",
-          "mamamayan",
-          "mga",
-          "pangulo"
-        ],
-        "correctAnswer": [
-          "Habang",
-          "nagsasalita",
-          "ang",
-          "pangulo",
-          "nakikinig",
-          "ang",
-          "mga",
-          "mamamayan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'While the president is speaking, the citizens are listening.' — Answer: Habang nagsasalita ang pangulo nakikinig ang mga mamamayan",
+        "correctAnswer": "Habang nagsasalita ang pangulo nakikinig ang mga mamamayan",
         "explanation": "The correct sentence is: 'Habang nagsasalita ang pangulo, nakikinig ang mga mamamayan.' — 'While the president is speaking, the citizens are listening.'. This demonstrates aspect and mood in complex sentences in Tagalog."
       },
       {
         "id": "b2-040-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'I hope the problem will be solved as soon as possible.'",
-        "options": [
-          "ay",
-          "malutas",
-          "panahon",
-          "lalong",
-          "Sana",
-          "ang",
-          "sa",
-          "problema",
-          "madaling"
-        ],
-        "correctAnswer": [
-          "Sana",
-          "ay",
-          "malutas",
-          "ang",
-          "problema",
-          "sa",
-          "lalong",
-          "madaling",
-          "panahon"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I hope the problem will be solved as soon as possible.' — Answer: Sana ay malutas ang problema sa lalong madaling panahon",
+        "correctAnswer": "Sana ay malutas ang problema sa lalong madaling panahon",
         "explanation": "The correct sentence is: 'Sana ay malutas ang problema sa lalong madaling panahon.' — 'I hope the problem will be solved as soon as possible.'. This demonstrates aspect and mood in complex sentences in Tagalog."
       },
       {
         "id": "b2-040-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'We should protect nature for the next generation.'",
-        "options": [
-          "para",
-          "susunod",
-          "na",
-          "henerasyon",
-          "nating",
-          "Dapat",
-          "ang",
-          "kalikasan",
-          "pangalagaan",
-          "sa"
-        ],
-        "correctAnswer": [
-          "Dapat",
-          "nating",
-          "pangalagaan",
-          "ang",
-          "kalikasan",
-          "para",
-          "sa",
-          "susunod",
-          "na",
-          "henerasyon"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'We should protect nature for the next generation.' — Answer: Dapat nating pangalagaan ang kalikasan para sa susunod na henerasyon",
+        "correctAnswer": "Dapat nating pangalagaan ang kalikasan para sa susunod na henerasyon",
         "explanation": "The correct sentence is: 'Dapat nating pangalagaan ang kalikasan para sa susunod na henerasyon.' — 'We should protect nature for the next generation.'. This demonstrates aspect and mood in complex sentences in Tagalog."
       },
       {
         "id": "b2-040-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The policy may change depending on the results of the study.'",
-        "options": [
-          "depende",
-          "ng",
-          "pag-aaral",
-          "magbago",
-          "Maaaring",
-          "resulta",
-          "sa",
-          "ang",
-          "patakaran"
-        ],
-        "correctAnswer": [
-          "Maaaring",
-          "magbago",
-          "ang",
-          "patakaran",
-          "depende",
-          "sa",
-          "resulta",
-          "ng",
-          "pag-aaral"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The policy may change depending on the results of the study.' — Answer: Maaaring magbago ang patakaran depende sa resulta ng pag-aaral",
+        "correctAnswer": "Maaaring magbago ang patakaran depende sa resulta ng pag-aaral",
         "explanation": "The correct sentence is: 'Maaaring magbago ang patakaran depende sa resulta ng pag-aaral.' — 'The policy may change depending on the results of the study.'. This demonstrates aspect and mood in complex sentences in Tagalog."
       },
       {
         "id": "b2-040-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The committee had already decided before the new information arrived.'",
-        "options": [
-          "ang",
-          "dumating",
-          "Nakapagdesisyon",
-          "bago",
-          "ang",
-          "komite",
-          "bagong",
-          "impormasyon",
-          "na"
-        ],
-        "correctAnswer": [
-          "Nakapagdesisyon",
-          "na",
-          "ang",
-          "komite",
-          "bago",
-          "dumating",
-          "ang",
-          "bagong",
-          "impormasyon"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The committee had already decided before the new information arrived.' — Answer: Nakapagdesisyon na ang komite bago dumating ang bagong impormasyon",
+        "correctAnswer": "Nakapagdesisyon na ang komite bago dumating ang bagong impormasyon",
         "explanation": "The correct sentence is: 'Nakapagdesisyon na ang komite bago dumating ang bagong impormasyon.' — 'The committee had already decided before the new information arrived.'. This demonstrates aspect and mood in complex sentences in Tagalog."
       },
       {
         "id": "b2-040-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following best describes aspect and mood in complex sentences?",
-        "options": [
-          "Tagalog verbs express aspect (completed, ongoing, contemplat...",
-          "A type of Filipino food",
-          "A traditional dance form",
-          "A geographical feature"
-        ],
+        "type": "translation",
+        "prompt": "What of the following best describes aspect and mood in complex sentences?",
         "correctAnswer": "Tagalog verbs express aspect (completed, ongoing, contemplat...",
         "explanation": "Aspect and Mood in Complex Sentences — Tagalog verbs express aspect (completed, ongoing, contemplated) rather than tense. In complex senten. This is a key grammar concept at the B2 level."
       }

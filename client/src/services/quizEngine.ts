@@ -1,37 +1,45 @@
 import type { Exercise, QuizSession, AnswerResult, Lesson } from '../types';
 
 /**
+ * Normalizes a string for answer comparison:
+ * 1. Strip all punctuation (anything not a letter, digit, or whitespace)
+ * 2. Convert to lowercase
+ * 3. Collapse multiple spaces to a single space and trim
+ */
+export function normalize(s: string): string {
+  return s
+    .replace(/[^\p{L}\p{N}\s]/gu, '')
+    .toLowerCase()
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
  * Evaluates a submitted answer against the exercise's correct answer.
- * Handles all four exercise types: multiple_choice, fill_in_blank, translation, sentence_reorder.
+ * Both values are normalized (case-insensitive, punctuation-insensitive,
+ * whitespace-collapsed) before comparison.
  */
 export function evaluateAnswer(
   exercise: Exercise,
   submitted: string | string[]
 ): AnswerResult {
-  const { type, correctAnswer, explanation } = exercise;
+  const { correctAnswer, explanation } = exercise;
 
-  if (type === 'sentence_reorder') {
-    const correct = correctAnswer as string[];
-    const sub = submitted as string[];
-    const isCorrect =
-      Array.isArray(sub) &&
-      sub.length === correct.length &&
-      sub.every((word, i) => word === correct[i]);
+  // Backward-compat: join arrays with spaces if received
+  const submittedStr = Array.isArray(submitted)
+    ? submitted.join(' ')
+    : submitted;
 
-    return {
-      correct: isCorrect,
-      correctAnswer: correct,
-      explanation,
-    };
-  }
+  // Normalize correctAnswer to string for comparison
+  const correctStr = Array.isArray(correctAnswer)
+    ? correctAnswer.join(' ')
+    : correctAnswer;
 
-  // multiple_choice, fill_in_blank, translation — string comparison
-  const correct = (correctAnswer as string).trim().toLowerCase();
-  const sub = (submitted as string).trim().toLowerCase();
+  const correct = normalize(correctStr) === normalize(submittedStr);
 
   return {
-    correct: sub === correct,
-    correctAnswer: correctAnswer as string,
+    correct,
+    correctAnswer,
     explanation,
   };
 }

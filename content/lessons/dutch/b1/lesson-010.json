@@ -10,34 +10,22 @@
     "exercises": [
       {
         "id": "dutch-b1-010-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which phrase means 'In my opinion...'?",
-        "options": [
-          "Naar mijn mening...",
-          "Volgens het nieuws...",
-          "In het algemeen...",
-          "Aan de andere kant..."
-        ],
+        "type": "translation",
+        "prompt": "What phrase means 'In my opinion...'?",
         "correctAnswer": "Naar mijn mening...",
         "explanation": "'Naar mijn mening' = in my opinion. Other opinion phrases: 'Ik vind dat...' (I think that...), 'Ik ben van mening dat...' (I am of the opinion that...), 'Mijns inziens...' (In my view...)."
       },
       {
         "id": "dutch-b1-010-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you politely disagree in Dutch?",
-        "options": [
-          "Dat is helemaal fout!",
-          "Ik ben het daar niet mee eens.",
-          "Dat weet ik niet.",
-          "Dat is onmogelijk."
-        ],
         "correctAnswer": "Ik ben het daar niet mee eens.",
         "explanation": "'Ik ben het daar niet mee eens' = I don't agree with that. This is the standard polite way to disagree. 'Het ergens mee eens zijn' = to agree with something."
       },
       {
         "id": "dutch-b1-010-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct phrase: 'Ik _____ dat meer mensen de fiets zouden moeten gebruiken.' (I think that more people should use the bicycle.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct phrase: 'Ik _____ dat meer mensen de fiets zouden moeten gebruiken.' (I think that more people should use the bicycle.)",
         "correctAnswer": "vind",
         "explanation": "'Ik vind dat...' = I think that... / I find that... This is one of the most common ways to express an opinion in Dutch. 'Vinden' is used for opinions and judgements."
       },
@@ -50,29 +38,22 @@
       },
       {
         "id": "dutch-b1-010-ex-05",
-        "type": "multiple_choice",
-        "prompt": "Which phrase introduces a contrasting point?",
-        "options": [
-          "Bovendien...",
-          "Aan de andere kant...",
-          "Daarom...",
-          "Dus..."
-        ],
+        "type": "translation",
+        "prompt": "What phrase introduces a contrasting point?",
         "correctAnswer": "Aan de andere kant...",
         "explanation": "'Aan de andere kant' = on the other hand. This introduces a contrasting viewpoint. 'Bovendien' = moreover/furthermore, 'Daarom' = therefore, 'Dus' = so/therefore."
       },
       {
         "id": "dutch-b1-010-ex-06",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'That is an interesting point of view.'",
-        "options": ["Dat", "is", "een", "interessant", "standpunt"],
-        "correctAnswer": ["Dat", "is", "een", "interessant", "standpunt"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'That is an interesting point of view.' — Answer: Dat is een interessant standpunt",
+        "correctAnswer": "Dat is een interessant standpunt",
         "explanation": "'Dat is een interessant standpunt.' — 'standpunt' = point of view/standpoint. This is a useful phrase to acknowledge someone's opinion before responding."
       },
       {
         "id": "dutch-b1-010-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Ik snap jouw _____, maar ik denk er anders over.' (I understand your point of view, but I think differently about it.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'Ik snap jouw _____, maar ik denk er anders over.' (I understand your point of view, but I think differently about it.)",
         "correctAnswer": "standpunt",
         "explanation": "'Het standpunt' = the point of view/standpoint. 'Ik snap jouw standpunt' = I understand your point of view. 'Er anders over denken' = to think differently about it."
       },
@@ -85,21 +66,15 @@
       },
       {
         "id": "dutch-b1-010-ex-09",
-        "type": "multiple_choice",
-        "prompt": "Which phrase means 'I think you are right'?",
-        "options": [
-          "Ik denk dat je gelijk hebt.",
-          "Ik denk dat je ongelijk hebt.",
-          "Ik weet het niet zeker.",
-          "Dat is jouw mening."
-        ],
+        "type": "translation",
+        "prompt": "What phrase means 'I think you are right'?",
         "correctAnswer": "Ik denk dat je gelijk hebt.",
         "explanation": "'Gelijk hebben' = to be right. 'Ik denk dat je gelijk hebt' = I think you are right. 'Ongelijk hebben' = to be wrong. 'Gelijk' = right/correct (in the sense of being correct)."
       },
       {
         "id": "dutch-b1-010-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Ik ben het _____ met je eens.' (I partly agree with you.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'Ik ben het _____ met je eens.' (I partly agree with you.)",
         "correctAnswer": "gedeeltelijk",
         "explanation": "'Gedeeltelijk' = partly/partially. 'Ik ben het gedeeltelijk met je eens' = I partly agree with you. Useful for nuanced agreement. 'Helemaal' = completely, 'gedeeltelijk' = partially."
       },
@@ -112,24 +87,22 @@
       },
       {
         "id": "dutch-b1-010-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I understand your point, but I see it differently.'",
-        "options": ["Ik", "begrijp", "jouw", "punt", "maar", "ik", "zie", "het", "anders"],
-        "correctAnswer": ["Ik", "begrijp", "jouw", "punt", "maar", "ik", "zie", "het", "anders"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I understand your point, but I see it differently.' — Answer: Ik begrijp jouw punt maar ik zie het anders",
+        "correctAnswer": "Ik begrijp jouw punt maar ik zie het anders",
         "explanation": "'Ik begrijp jouw punt, maar ik zie het anders.' — 'begrijpen' = to understand, 'jouw punt' = your point, 'het anders zien' = to see it differently. Polite disagreement formula."
       },
       {
         "id": "dutch-b1-010-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bovendien' mean?",
-        "options": ["however", "moreover/furthermore", "therefore", "on the other hand"],
         "correctAnswer": "moreover/furthermore",
         "explanation": "'Bovendien' = moreover or furthermore. It adds an additional supporting point. 'Het is goedkoop, en bovendien is het milieuvriendelijk' = It is cheap, and moreover it is eco-friendly."
       },
       {
         "id": "dutch-b1-010-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Dat is een goed _____, maar er zijn ook nadelen.' (That is a good argument, but there are also disadvantages.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'Dat is een goed _____, maar er zijn ook nadelen.' (That is a good argument, but there are also disadvantages.)",
         "correctAnswer": "argument",
         "explanation": "'Het argument' = the argument. 'Een goed argument' = a good argument. 'Nadelen' = disadvantages (opposite: 'voordelen' = advantages). Used in discussions and debates."
       },
@@ -142,29 +115,22 @@
       },
       {
         "id": "dutch-b1-010-ex-16",
-        "type": "multiple_choice",
-        "prompt": "Which phrase expresses strong disagreement politely?",
-        "options": [
-          "Ik ben het daar absoluut niet mee eens.",
-          "Dat is een goed idee.",
-          "Ik weet het niet.",
-          "Misschien heb je gelijk."
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch phrase for expressing strong disagreement politely?",
         "correctAnswer": "Ik ben het daar absoluut niet mee eens.",
         "explanation": "'Ik ben het daar absoluut niet mee eens' = I absolutely do not agree with that. 'Absoluut' = absolutely. Still polite because it uses the standard disagreement structure rather than aggressive language."
       },
       {
         "id": "dutch-b1-010-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'According to me, we need to act now.'",
-        "options": ["Volgens", "mij", "moeten", "we", "nu", "handelen"],
-        "correctAnswer": ["Volgens", "mij", "moeten", "we", "nu", "handelen"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'According to me, we need to act now.' — Answer: Volgens mij moeten we nu handelen",
+        "correctAnswer": "Volgens mij moeten we nu handelen",
         "explanation": "'Volgens mij moeten we nu handelen.' — 'Volgens mij' = according to me / in my opinion. 'Handelen' = to act. 'Nu' = now. 'Moeten' = must/have to."
       },
       {
         "id": "dutch-b1-010-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Ik ben het _____ met je eens dat dit een probleem is.' (I fully agree with you that this is a problem.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'Ik ben het _____ met je eens dat dit een probleem is.' (I fully agree with you that this is a problem.)",
         "correctAnswer": "volledig",
         "explanation": "'Volledig' = fully/completely. 'Ik ben het volledig met je eens' = I fully agree with you. Similar to 'helemaal'. 'Volledig' is slightly more formal."
       },
@@ -177,18 +143,16 @@
       },
       {
         "id": "dutch-b1-010-ex-20",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het eens zijn met' mean?",
-        "options": ["to disagree with", "to agree with", "to argue with", "to discuss with"],
         "correctAnswer": "to agree with",
         "explanation": "'Het eens zijn met' = to agree with. 'Ik ben het eens met jou' = I agree with you. 'Het oneens zijn met' = to disagree with. 'Eens' = agreed/in agreement."
       },
       {
         "id": "dutch-b1-010-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I think that is a very interesting opinion.'",
-        "options": ["Ik", "vind", "dat", "een", "heel", "interessante", "mening"],
-        "correctAnswer": ["Ik", "vind", "dat", "een", "heel", "interessante", "mening"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I think that is a very interesting opinion.' — Answer: Ik vind dat een heel interessante mening",
+        "correctAnswer": "Ik vind dat een heel interessante mening",
         "explanation": "'Ik vind dat een heel interessante mening.' — 'vinden' = to find/think. 'Heel interessant' = very interesting. 'De mening' = the opinion. Useful for acknowledging others' views."
       },
       {

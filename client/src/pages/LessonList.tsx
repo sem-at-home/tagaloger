@@ -22,7 +22,7 @@ export default function LessonList() {
   const [lessons, setLessons] = useState<Lesson[]>([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [unlockedTiers, setUnlockedTiers] = useState<Tier[]>(['A2']);
+  const [_unlockedTiers] = useState<Tier[]>(['A2', 'B1', 'B2']);
 
   // Load progress and determine current tier
   useEffect(() => {
@@ -32,23 +32,6 @@ export default function LessonList() {
       setActiveTier(saved.learnerProfile.startingLevel);
     }
   }, [activeLanguage]);
-
-  // Compute unlocked tiers whenever progress changes
-  useEffect(() => {
-    if (!progress) return;
-    // We need all lessons to compute unlocked tiers; use a simplified approach
-    // based on tierCompletion: a tier is unlocked if the previous tier is 100%
-    const tierOrder: Tier[] = ['A2', 'B1', 'B2'];
-    const unlocked: Tier[] = ['A2'];
-    for (let i = 0; i < tierOrder.length - 1; i++) {
-      if (progress.tierCompletion[tierOrder[i]] === 100) {
-        unlocked.push(tierOrder[i + 1]);
-      } else {
-        break;
-      }
-    }
-    setUnlockedTiers(unlocked);
-  }, [progress]);
 
   // Fetch lessons for the active tier
   useEffect(() => {
@@ -76,19 +59,16 @@ export default function LessonList() {
       {/* Tier tabs */}
       <div className="tier-tabs" role="tablist" aria-label="CEFR tiers">
         {ALL_TIERS.map((tier) => {
-          const isUnlocked = unlockedTiers.includes(tier);
           return (
             <button
               key={tier}
               role="tab"
               aria-selected={activeTier === tier}
-              className={`tier-tab${activeTier === tier ? ' active' : ''}${!isUnlocked ? ' locked' : ''}`}
-              onClick={() => isUnlocked && setActiveTier(tier)}
-              disabled={!isUnlocked}
-              aria-label={`${tier}${isUnlocked ? '' : ' (locked)'}`}
+              className={`tier-tab${activeTier === tier ? ' active' : ''}`}
+              onClick={() => setActiveTier(tier)}
+              aria-label={tier}
             >
               {tier}
-              {!isUnlocked && <span className="lock-icon" aria-hidden="true"> 🔒</span>}
             </button>
           );
         })}
@@ -102,7 +82,6 @@ export default function LessonList() {
         <ul className="lessons-ul" role="list">
           {lessons.map((lesson) => {
             const status = getStatus(lesson.id);
-            const isCurrentTier = unlockedTiers.includes(activeTier);
             return (
               <li key={lesson.id} className={`lesson-item status-${status}`}>
                 <div className="lesson-info">
@@ -116,17 +95,13 @@ export default function LessonList() {
                   <span className={`status-badge badge-${status}`}>
                     {STATUS_LABELS[status]}
                   </span>
-                  {isCurrentTier ? (
-                    <Link
-                      to={`/lessons/${activeTier}/${lesson.id}`}
-                      className="lesson-link"
-                      aria-label={`Open lesson: ${lesson.title}`}
-                    >
-                      {status === 'complete' ? 'Review' : status === 'in_progress' ? 'Continue' : 'Start'}
-                    </Link>
-                  ) : (
-                    <span className="lesson-locked" aria-label="Lesson locked">🔒</span>
-                  )}
+                  <Link
+                    to={`/lessons/${activeTier}/${lesson.id}`}
+                    className="lesson-link"
+                    aria-label={`Open lesson: ${lesson.title}`}
+                  >
+                    {status === 'complete' ? 'Review' : status === 'in_progress' ? 'Continue' : 'Start'}
+                  </Link>
                 </div>
               </li>
             );

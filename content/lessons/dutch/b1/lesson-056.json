@@ -10,121 +10,85 @@
     "exercises": [
       {
         "id": "dutch-b1-056-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de bestemming' mean?",
-        "options": [
-          "the departure",
-          "the destination",
-          "the connection",
-          "the route"
-        ],
         "correctAnswer": "the destination",
         "explanation": "'De bestemming' means the destination. 'Wat is uw bestemming?' = What is your destination? Used in travel contexts."
       },
       {
         "id": "dutch-b1-056-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de huurder' mean?",
-        "options": [
-          "the landlord",
-          "the tenant",
-          "the agent",
-          "the neighbour"
-        ],
         "correctAnswer": "the tenant",
         "explanation": "'De huurder' means the tenant. 'De verhuurder' = the landlord. 'Huren' = to rent. The huurder pays rent."
       },
       {
         "id": "dutch-b1-056-ex-03",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'furnished'?",
-        "options": [
-          "gemeubileerd",
-          "ongemeubileerd",
-          "gerenoveerd",
-          "beschikbaar"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'furnished'?",
         "correctAnswer": "gemeubileerd",
         "explanation": "'Gemeubileerd' means furnished. 'Een gemeubileerd appartement' = a furnished apartment. 'Ongemeubileerd' = unfurnished."
       },
       {
         "id": "dutch-b1-056-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de verwarming' mean?",
-        "options": [
-          "the air conditioning",
-          "the heating",
-          "the insulation",
-          "the ventilation"
-        ],
         "correctAnswer": "the heating",
         "explanation": "'De verwarming' means the heating. 'De verwarming aanzetten' = to turn on the heating. Essential in Dutch winters."
       },
       {
         "id": "dutch-b1-056-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het diploma' mean?",
-        "options": [
-          "the report card",
-          "the diploma/degree",
-          "the textbook",
-          "the exam"
-        ],
         "correctAnswer": "the diploma/degree",
         "explanation": "'Het diploma' means the diploma or degree. 'Een diploma halen' = to obtain a diploma. Important in Dutch education."
       },
       {
         "id": "dutch-b1-056-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to graduate'?",
-        "options": [
-          "studeren",
-          "afstuderen",
-          "slagen",
-          "leren"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'to graduate'?",
         "correctAnswer": "afstuderen",
         "explanation": "'Afstuderen' means to graduate. 'Zij is vorig jaar afgestudeerd' = She graduated last year. 'Slagen' = to pass an exam."
       },
       {
         "id": "dutch-b1-056-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Ik heb gisteren een nieuwe _____ gekocht. (I bought a new bicycle yesterday.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik heb gisteren een nieuwe _____ gekocht. (I bought a new bicycle yesterday.)",
         "correctAnswer": "fiets",
         "explanation": "'De fiets' = the bicycle. 'Kopen' → 'gekocht'. Cycling is central to Dutch culture and daily life."
       },
       {
         "id": "dutch-b1-056-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "De kinderen spelen in de _____. (The children are playing in the garden.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De kinderen spelen in de _____. (The children are playing in the garden.)",
         "correctAnswer": "tuin",
         "explanation": "'De tuin' = the garden. 'Spelen in' = to play in. Many Dutch homes have a garden."
       },
       {
         "id": "dutch-b1-056-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Zij werkt als _____ op een basisschool. (She works as a teacher at a primary school.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Zij werkt als _____ op een basisschool. (She works as a teacher at a primary school.)",
         "correctAnswer": "lerares",
         "explanation": "'De lerares' = the female teacher. 'De basisschool' = primary school. 'Als' = as (profession)."
       },
       {
         "id": "dutch-b1-056-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Ik moet mijn _____ nog betalen. (I still have to pay my rent.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik moet mijn _____ nog betalen. (I still have to pay my rent.)",
         "correctAnswer": "huur",
         "explanation": "'De huur' = the rent. 'Betalen' = to pay. 'Nog' = still. Important in the Dutch rental market."
       },
       {
         "id": "dutch-b1-056-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "De _____ heeft mij een recept gegeven. (The doctor gave me a prescription.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ heeft mij een recept gegeven. (The doctor gave me a prescription.)",
         "correctAnswer": "dokter",
         "explanation": "'De dokter' = the doctor. 'Een recept geven' = to give a prescription. 'Gegeven' = past participle of 'geven'."
       },
       {
         "id": "dutch-b1-056-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Wij hebben een _____ gereserveerd in het restaurant. (We reserved a table at the restaurant.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Wij hebben een _____ gereserveerd in het restaurant. (We reserved a table at the restaurant.)",
         "correctAnswer": "tafel",
         "explanation": "'Een tafel reserveren' = to reserve a table. 'In het restaurant' = at the restaurant."
       },
@@ -172,98 +136,30 @@
       },
       {
         "id": "dutch-b1-056-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I have forgotten my keys at home.'",
-        "options": [
-          "Ik",
-          "ben",
-          "mijn",
-          "sleutels",
-          "thuis",
-          "vergeten"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ben",
-          "mijn",
-          "sleutels",
-          "thuis",
-          "vergeten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I have forgotten my keys at home.' — Answer: Ik ben mijn sleutels thuis vergeten",
+        "correctAnswer": "Ik ben mijn sleutels thuis vergeten",
         "explanation": "'Vergeten' = to forget (takes 'zijn'). 'Sleutels' = keys. 'Thuis' = at home."
       },
       {
         "id": "dutch-b1-056-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'She reads the newspaper every morning.'",
-        "options": [
-          "Zij",
-          "leest",
-          "elke",
-          "ochtend",
-          "de",
-          "krant"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "leest",
-          "elke",
-          "ochtend",
-          "de",
-          "krant"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'She reads the newspaper every morning.' — Answer: Zij leest elke ochtend de krant",
+        "correctAnswer": "Zij leest elke ochtend de krant",
         "explanation": "'Lezen' = to read. 'Elke ochtend' = every morning. 'De krant' = the newspaper."
       },
       {
         "id": "dutch-b1-056-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'They decided to move to a bigger house.'",
-        "options": [
-          "Zij",
-          "hebben",
-          "besloten",
-          "om",
-          "naar",
-          "een",
-          "groter",
-          "huis",
-          "te",
-          "verhuizen"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "hebben",
-          "besloten",
-          "om",
-          "naar",
-          "een",
-          "groter",
-          "huis",
-          "te",
-          "verhuizen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'They decided to move to a bigger house.' — Answer: Zij hebben besloten om naar een groter huis te verhuizen",
+        "correctAnswer": "Zij hebben besloten om naar een groter huis te verhuizen",
         "explanation": "'Besluiten om...te' = to decide to. 'Verhuizen' = to move. 'Om...te' construction."
       },
       {
         "id": "dutch-b1-056-ex-22",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I enjoy cycling along the canals.'",
-        "options": [
-          "Ik",
-          "fiets",
-          "graag",
-          "langs",
-          "de",
-          "grachten"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "fiets",
-          "graag",
-          "langs",
-          "de",
-          "grachten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I enjoy cycling along the canals.' — Answer: Ik fiets graag langs de grachten",
+        "correctAnswer": "Ik fiets graag langs de grachten",
         "explanation": "'Fietsen' = to cycle. 'Graag' = gladly. 'Langs de grachten' = along the canals."
       }
     ]

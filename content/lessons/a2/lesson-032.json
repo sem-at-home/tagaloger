@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-032-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kakain' mean in English?",
         "explanation": "'kakain' means will eat. future of kumain.",
-        "options": [
-          "will cook",
-          "will sleep",
-          "will eat",
-          "will go"
-        ],
         "correctAnswer": "will eat"
       },
       {
         "id": "a2-032-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'will go': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'will go': 'Ang _____ ay importante.'",
         "explanation": "'pupunta' means will go in Tagalog. future of pumunta.",
         "correctAnswer": "pupunta"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-032-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'will sleep'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'will sleep'.' — Answer: matutulog ay ito",
         "explanation": "The correct arrangement means 'will sleep' in Tagalog. future of matulog.",
-        "options": [
-          "matutulog",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "matutulog",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "matutulog ay ito"
       },
       {
         "id": "a2-032-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bibili' mean in English?",
         "explanation": "'bibili' means will buy. future of bumili.",
-        "options": [
-          "will buy",
-          "will play",
-          "will leave",
-          "will clean"
-        ],
         "correctAnswer": "will buy"
       },
       {
         "id": "a2-032-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'will clean': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'will clean': 'Ang _____ ay importante.'",
         "explanation": "'maglilinis' means will clean in Tagalog. future of maglinis.",
         "correctAnswer": "maglilinis"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-032-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'will leave'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'will leave'.' — Answer: aalis ay ito",
         "explanation": "The correct arrangement means 'will leave' in Tagalog. future of umalis.",
-        "options": [
-          "aalis",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "aalis",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "aalis ay ito"
       },
       {
         "id": "a2-032-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'darating' mean in English?",
         "explanation": "'darating' means will arrive. future of dumating.",
-        "options": [
-          "will arrive",
-          "will run",
-          "will drink",
-          "will write"
-        ],
         "correctAnswer": "will arrive"
       },
       {
         "id": "a2-032-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'will write': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'will write': 'Ang _____ ay importante.'",
         "explanation": "'susulat' means will write in Tagalog. future of sumulat.",
         "correctAnswer": "susulat"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-032-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'will run'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'will run'.' — Answer: tatakbo ay ito",
         "explanation": "The correct arrangement means 'will run' in Tagalog. future of tumakbo.",
-        "options": [
-          "ito",
-          "ay",
-          "tatakbo"
-        ],
-        "correctAnswer": [
-          "tatakbo",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "tatakbo ay ito"
       },
       {
         "id": "a2-032-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mag-aaral' mean in English?",
         "explanation": "'mag-aaral' means will study. future of mag-aral.",
-        "options": [
-          "will walk",
-          "will read",
-          "will study",
-          "will watch"
-        ],
         "correctAnswer": "will study"
       },
       {
         "id": "a2-032-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'will watch': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'will watch': 'Ang _____ ay importante.'",
         "explanation": "'manonood' means will watch in Tagalog. future of manood.",
         "correctAnswer": "manonood"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-032-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'will read'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'will read'.' — Answer: magbabasa ay ito",
         "explanation": "The correct arrangement means 'will read' in Tagalog. future of magbasa.",
-        "options": [
-          "magbabasa",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "magbabasa",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "magbabasa ay ito"
       },
       {
         "id": "a2-032-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'magtatrabaho' mean in English?",
         "explanation": "'magtatrabaho' means will work. future of magtrabaho.",
-        "options": [
-          "will work",
-          "will sing",
-          "will try",
-          "will pay"
-        ],
         "correctAnswer": "will work"
       },
       {
         "id": "a2-032-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'will pay': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'will pay': 'Ang _____ ay importante.'",
         "explanation": "'magbabayad' means will pay in Tagalog. future of magbayad.",
         "correctAnswer": "magbabayad"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-032-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'will try'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'will try'.' — Answer: susubukan ay ito",
         "explanation": "The correct arrangement means 'will try' in Tagalog. future of subukan.",
-        "options": [
-          "susubukan",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "susubukan",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "susubukan ay ito"
       }
     ]
   },

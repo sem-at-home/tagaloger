@@ -10,127 +10,85 @@
     "exercises": [
       {
         "id": "dutch-b1-095-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de verwarming' mean?",
-        "options": [
-          "the air conditioning",
-          "the heating",
-          "the insulation",
-          "the ventilation"
-        ],
         "correctAnswer": "the heating",
         "explanation": "'De verwarming' means the heating. 'De verwarming aanzetten' = to turn on the heating. Essential in Dutch winters."
       },
       {
         "id": "dutch-b1-095-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het diploma' mean?",
-        "options": [
-          "the report card",
-          "the diploma/degree",
-          "the textbook",
-          "the exam"
-        ],
         "correctAnswer": "the diploma/degree",
         "explanation": "'Het diploma' means the diploma or degree. 'Een diploma halen' = to obtain a diploma. Important in Dutch education."
       },
       {
         "id": "dutch-b1-095-ex-03",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to graduate'?",
-        "options": [
-          "studeren",
-          "afstuderen",
-          "slagen",
-          "leren"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'to graduate'?",
         "correctAnswer": "afstuderen",
         "explanation": "'Afstuderen' means to graduate. 'Zij is vorig jaar afgestudeerd' = She graduated last year. 'Slagen' = to pass an exam."
       },
       {
         "id": "dutch-b1-095-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het wachtwoord' mean?",
-        "options": [
-          "the username",
-          "the password",
-          "the website",
-          "the email"
-        ],
         "correctAnswer": "the password",
         "explanation": "'Het wachtwoord' means the password. 'Wacht' = wait/guard, 'woord' = word. 'Uw wachtwoord wijzigen' = to change your password."
       },
       {
         "id": "dutch-b1-095-ex-05",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to download'?",
-        "options": [
-          "uploaden",
-          "downloaden",
-          "opslaan",
-          "verwijderen"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'to download'?",
         "correctAnswer": "downloaden",
         "explanation": "'Downloaden' means to download. 'Een bestand downloaden' = to download a file. 'Uploaden' = to upload."
       },
       {
         "id": "dutch-b1-095-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'hernieuwbare energie' mean?",
-        "options": [
-          "nuclear energy",
-          "renewable energy",
-          "fossil fuel",
-          "solar panel"
-        ],
         "correctAnswer": "renewable energy",
         "explanation": "'Hernieuwbare energie' means renewable energy. 'Hernieuwbaar' = renewable. The Netherlands invests in wind and solar."
       },
       {
         "id": "dutch-b1-095-ex-07",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to recycle'?",
-        "options": [
-          "weggooien",
-          "recyclen",
-          "scheiden",
-          "vervuilen"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'to recycle'?",
         "correctAnswer": "recyclen",
         "explanation": "'Recyclen' means to recycle. Also: 'afval scheiden' = to separate waste. The Netherlands has extensive recycling."
       },
       {
         "id": "dutch-b1-095-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
         "correctAnswer": "architectuur",
         "explanation": "'De architectuur' = the architecture. 'Heel modern' = very modern. The Netherlands has innovative architecture."
       },
       {
         "id": "dutch-b1-095-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "De _____ van het concert begint om acht uur. (The show starts at eight o'clock.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ van het concert begint om acht uur. (The show starts at eight o'clock.)",
         "correctAnswer": "voorstelling",
         "explanation": "'De voorstelling' = the performance/show. 'Beginnen om' = to start at. Used for concerts and theatre."
       },
       {
         "id": "dutch-b1-095-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "De _____ is elke dinsdag en vrijdag. (The market is every Tuesday and Friday.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ is elke dinsdag en vrijdag. (The market is every Tuesday and Friday.)",
         "correctAnswer": "markt",
         "explanation": "'De markt' = the market. Many Dutch cities have weekly outdoor markets for fresh produce."
       },
       {
         "id": "dutch-b1-095-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "De _____ van de vergadering is gewijzigd. (The time of the meeting has been changed.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ van de vergadering is gewijzigd. (The time of the meeting has been changed.)",
         "correctAnswer": "tijd",
         "explanation": "'De tijd' = the time. 'Gewijzigd' = changed. 'De vergadering' = the meeting."
       },
       {
         "id": "dutch-b1-095-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Het _____ in Nederland is gematigd. (The climate in the Netherlands is temperate.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Het _____ in Nederland is gematigd. (The climate in the Netherlands is temperate.)",
         "correctAnswer": "klimaat",
         "explanation": "'Het klimaat' = the climate. 'Gematigd' = temperate. Known for mild temperatures and frequent rain."
       },
@@ -185,160 +143,44 @@
       },
       {
         "id": "dutch-b1-095-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'It is important to speak Dutch at work.'",
-        "options": [
-          "Het",
-          "is",
-          "belangrijk",
-          "om",
-          "op",
-          "het",
-          "werk",
-          "Nederlands",
-          "te",
-          "spreken"
-        ],
-        "correctAnswer": [
-          "Het",
-          "is",
-          "belangrijk",
-          "om",
-          "op",
-          "het",
-          "werk",
-          "Nederlands",
-          "te",
-          "spreken"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'It is important to speak Dutch at work.' — Answer: Het is belangrijk om op het werk Nederlands te spreken",
+        "correctAnswer": "Het is belangrijk om op het werk Nederlands te spreken",
         "explanation": "'Het is belangrijk om...te' = it is important to. 'Nederlands spreken' = to speak Dutch."
       },
       {
         "id": "dutch-b1-095-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'He promised that he would be on time.'",
-        "options": [
-          "Hij",
-          "beloofde",
-          "dat",
-          "hij",
-          "op",
-          "tijd",
-          "zou",
-          "zijn"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "beloofde",
-          "dat",
-          "hij",
-          "op",
-          "tijd",
-          "zou",
-          "zijn"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'He promised that he would be on time.' — Answer: Hij beloofde dat hij op tijd zou zijn",
+        "correctAnswer": "Hij beloofde dat hij op tijd zou zijn",
         "explanation": "'Beloven dat' = to promise that. 'Op tijd zijn' = to be on time. 'Zou zijn' = would be."
       },
       {
         "id": "dutch-b1-095-ex-22",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We have to separate our waste for recycling.'",
-        "options": [
-          "Wij",
-          "moeten",
-          "ons",
-          "afval",
-          "scheiden",
-          "voor",
-          "recycling"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "moeten",
-          "ons",
-          "afval",
-          "scheiden",
-          "voor",
-          "recycling"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We have to separate our waste for recycling.' — Answer: Wij moeten ons afval scheiden voor recycling",
+        "correctAnswer": "Wij moeten ons afval scheiden voor recycling",
         "explanation": "'Afval scheiden' = to separate waste. 'Voor recycling' = for recycling."
       },
       {
         "id": "dutch-b1-095-ex-23",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I go to the gym three times a week.'",
-        "options": [
-          "Ik",
-          "ga",
-          "drie",
-          "keer",
-          "per",
-          "week",
-          "naar",
-          "de",
-          "sportschool"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ga",
-          "drie",
-          "keer",
-          "per",
-          "week",
-          "naar",
-          "de",
-          "sportschool"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I go to the gym three times a week.' — Answer: Ik ga drie keer per week naar de sportschool",
+        "correctAnswer": "Ik ga drie keer per week naar de sportschool",
         "explanation": "'De sportschool' = the gym. 'Drie keer per week' = three times a week."
       },
       {
         "id": "dutch-b1-095-ex-24",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I need to call the plumber because the tap is leaking.'",
-        "options": [
-          "Ik",
-          "moet",
-          "de",
-          "loodgieter",
-          "bellen",
-          "omdat",
-          "de",
-          "kraan",
-          "lekt"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "moet",
-          "de",
-          "loodgieter",
-          "bellen",
-          "omdat",
-          "de",
-          "kraan",
-          "lekt"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I need to call the plumber because the tap is leaking.' — Answer: Ik moet de loodgieter bellen omdat de kraan lekt",
+        "correctAnswer": "Ik moet de loodgieter bellen omdat de kraan lekt",
         "explanation": "'De loodgieter' = the plumber. 'De kraan' = the tap. 'Lekken' = to leak."
       },
       {
         "id": "dutch-b1-095-ex-25",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I think that she is coming tomorrow.'",
-        "options": [
-          "Ik",
-          "denk",
-          "dat",
-          "zij",
-          "morgen",
-          "komt"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "denk",
-          "dat",
-          "zij",
-          "morgen",
-          "komt"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I think that she is coming tomorrow.' — Answer: Ik denk dat zij morgen komt",
+        "correctAnswer": "Ik denk dat zij morgen komt",
         "explanation": "Subordinate clause with 'dat': verb 'komt' goes to the end. 'Morgen' = tomorrow."
       }
     ],

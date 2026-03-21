@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-013-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kapitbahay' mean in English?",
         "explanation": "'kapitbahay' means neighbor. from kapit (hold) and bahay (house). Houses holding together.",
-        "options": [
-          "street",
-          "variety shop",
-          "neighbor",
-          "neighborhood"
-        ],
         "correctAnswer": "neighbor"
       },
       {
         "id": "a2-013-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'neighborhood': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'neighborhood': 'Ang _____ ay importante.'",
         "explanation": "'kapitbahayan' means neighborhood in Tagalog. collective form of kapitbahay. Community area.",
         "correctAnswer": "kapitbahayan"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-013-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'variety shop'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'variety shop'.' — Answer: sari sari store",
         "explanation": "The correct arrangement means 'variety shop' in Tagalog. small neighborhood shop selling assorted items.",
-        "options": [
-          "sari",
-          "sari",
-          "store"
-        ],
-        "correctAnswer": [
-          "sari",
-          "sari",
-          "store"
-        ]
+        "correctAnswer": "sari sari store"
       },
       {
         "id": "a2-013-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'palengke' mean in English?",
         "explanation": "'palengke' means market. from Spanish palenque. Where fresh produce is sold.",
-        "options": [
-          "market",
-          "school",
-          "park",
-          "church"
-        ],
         "correctAnswer": "market"
       },
       {
         "id": "a2-013-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'church': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'church': 'Ang _____ ay importante.'",
         "explanation": "'simbahan' means church in Tagalog. place of worship. Most Filipino neighborhoods have one.",
         "correctAnswer": "simbahan"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-013-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'park'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'park'.' — Answer: parke ay ito",
         "explanation": "The correct arrangement means 'park' in Tagalog. from Spanish parque. Green space for recreation.",
-        "options": [
-          "parke",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "parke",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "parke ay ito"
       },
       {
         "id": "a2-013-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'tahimik' mean in English?",
         "explanation": "'tahimik' means quiet. describes peaceful neighborhoods. Opposite is maingay.",
-        "options": [
-          "quiet",
-          "far",
-          "near",
-          "clean"
-        ],
         "correctAnswer": "quiet"
       },
       {
         "id": "a2-013-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'clean': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'clean': 'Ang _____ ay importante.'",
         "explanation": "'malinis' means clean in Tagalog. describes well-maintained streets and areas.",
         "correctAnswer": "malinis"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-013-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'far'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'far'.' — Answer: malayo ay ito",
         "explanation": "The correct arrangement means 'far' in Tagalog. opposite of malapit (near). Malayo ang palengke means market is far.",
-        "options": [
-          "ito",
-          "ay",
-          "malayo"
-        ],
-        "correctAnswer": [
-          "malayo",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "malayo ay ito"
       },
       {
         "id": "a2-013-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'panaderya' mean in English?",
         "explanation": "'panaderya' means bakery. from Spanish panaderia. Sells pan de sal and other breads.",
-        "options": [
-          "corner",
-          "safe",
-          "bakery",
-          "store/shop"
-        ],
         "correctAnswer": "bakery"
       },
       {
         "id": "a2-013-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'store/shop': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'store/shop': 'Ang _____ ay importante.'",
         "explanation": "'tindahan' means store/shop in Tagalog. from tinda (to sell). General term for any shop.",
         "correctAnswer": "tindahan"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-013-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'safe'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'safe'.' — Answer: ligtas ay ito",
         "explanation": "The correct arrangement means 'safe' in Tagalog. describes secure neighborhoods. Ligtas na lugar means safe place.",
-        "options": [
-          "ligtas",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "ligtas",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "ligtas ay ito"
       },
       {
         "id": "a2-013-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'masaya' mean in English?",
         "explanation": "'masaya' means happy. describes cheerful community atmosphere.",
-        "options": [
-          "happy",
-          "village/district",
-          "road/path",
-          "place/area"
-        ],
         "correctAnswer": "happy"
       },
       {
         "id": "a2-013-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'place/area': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'place/area': 'Ang _____ ay importante.'",
         "explanation": "'lugar' means place/area in Tagalog. general term for location or area.",
         "correctAnswer": "lugar"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-013-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'road/path'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'road/path'.' — Answer: daan ay ito",
         "explanation": "The correct arrangement means 'road/path' in Tagalog. main road. Also means hundred in different context.",
-        "options": [
-          "daan",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "daan",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "daan ay ito"
       }
     ]
   }

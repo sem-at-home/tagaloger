@@ -10,121 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-060-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'huis' mean?",
-        "options": [
-          "House",
-          "Car",
-          "Tree",
-          "Dog"
-        ],
         "correctAnswer": "House",
         "explanation": "'Huis' means house in Dutch. Het huis uses the neuter article het."
       },
       {
         "id": "dutch-a2-060-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to eat' in Dutch?",
-        "options": [
-          "drinken",
-          "eten",
-          "slapen",
-          "lopen"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'to eat'?",
         "correctAnswer": "eten",
         "explanation": "'Eten' means to eat. It is a regular verb: ik eet, jij eet, hij eet."
       },
       {
         "id": "dutch-a2-060-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'school' in Dutch?",
-        "options": [
-          "School",
-          "Werk",
-          "Huis",
-          "Winkel"
-        ],
         "correctAnswer": "School",
         "explanation": "'School' is the same in Dutch and English. De school uses the common article de."
       },
       {
         "id": "dutch-a2-060-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'big' in Dutch?",
-        "options": [
-          "klein",
-          "groot",
-          "lang",
-          "kort"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'big'?",
         "correctAnswer": "groot",
         "explanation": "'Groot' means big or large. The opposite is klein (small)."
       },
       {
         "id": "dutch-a2-060-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mooi' mean?",
-        "options": [
-          "Ugly",
-          "Small",
-          "Beautiful",
-          "Fast"
-        ],
         "correctAnswer": "Beautiful",
         "explanation": "'Mooi' means beautiful or nice. It is commonly used to describe weather, people, and objects."
       },
       {
         "id": "dutch-a2-060-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'water' in Dutch?",
-        "options": [
-          "melk",
-          "sap",
-          "water",
-          "bier"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'water'?",
         "correctAnswer": "water",
         "explanation": "'Water' is the same word in Dutch and English though the pronunciation differs slightly."
       },
       {
         "id": "dutch-a2-060-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ik ga naar de _____' (shop)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik ga naar de _____' (shop)",
         "correctAnswer": "winkel",
         "explanation": "The correct answer is 'winkel' which means shop. Ik ga naar de winkel means 'I go to the shop'."
       },
       {
         "id": "dutch-a2-060-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Zij leest een _____' (book)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij leest een _____' (book)",
         "correctAnswer": "boek",
         "explanation": "The correct answer is 'boek' which means book. Zij leest een boek means 'She reads a book'."
       },
       {
         "id": "dutch-a2-060-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Wij _____ in Amsterdam' (live)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij _____ in Amsterdam' (live)",
         "correctAnswer": "wonen",
         "explanation": "The correct answer is 'wonen' which means live. Wij wonen in Amsterdam means 'We live in Amsterdam'."
       },
       {
         "id": "dutch-a2-060-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Hij werkt op _____' (office)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hij werkt op _____' (office)",
         "correctAnswer": "kantoor",
         "explanation": "The correct answer is 'kantoor' which means office. Hij werkt op kantoor means 'He works at the office'."
       },
       {
         "id": "dutch-a2-060-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'De kinderen spelen _____' (outside)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De kinderen spelen _____' (outside)",
         "correctAnswer": "buiten",
         "explanation": "The correct answer is 'buiten' which means outside. De kinderen spelen buiten means 'The children play outside'."
       },
       {
         "id": "dutch-a2-060-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ik drink _____ in de ochtend' (coffee)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik drink _____ in de ochtend' (coffee)",
         "correctAnswer": "koffie",
         "explanation": "The correct answer is 'koffie' which means coffee. Ik drink koffie in de ochtend means 'I drink coffee in the morning'."
       },
@@ -158,80 +122,30 @@
       },
       {
         "id": "dutch-a2-060-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'I drink coffee in the morning'",
-        "options": [
-          "Ik",
-          "de",
-          "drink",
-          "in",
-          "koffie",
-          "ochtend"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "drink",
-          "koffie",
-          "in",
-          "de",
-          "ochtend"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'I drink coffee in the morning' — Answer: Ik drink koffie in de ochtend",
+        "correctAnswer": "Ik drink koffie in de ochtend",
         "explanation": "'Ik drink koffie in de ochtend' means 'I drink coffee in the morning'. The verb takes the second position in Dutch main clauses."
       },
       {
         "id": "dutch-a2-060-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'She cooks dinner'",
-        "options": [
-          "avondeten",
-          "kookt",
-          "Zij",
-          "het"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "kookt",
-          "het",
-          "avondeten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'She cooks dinner' — Answer: Zij kookt het avondeten",
+        "correctAnswer": "Zij kookt het avondeten",
         "explanation": "'Zij kookt het avondeten' means 'She cooks dinner'. The verb takes the second position in Dutch main clauses."
       },
       {
         "id": "dutch-a2-060-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'We cycle to school'",
-        "options": [
-          "fietsen",
-          "naar",
-          "Wij",
-          "school"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "fietsen",
-          "naar",
-          "school"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'We cycle to school' — Answer: Wij fietsen naar school",
+        "correctAnswer": "Wij fietsen naar school",
         "explanation": "'Wij fietsen naar school' means 'We cycle to school'. The verb takes the second position in Dutch main clauses."
       },
       {
         "id": "dutch-a2-060-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'The weather is nice today'",
-        "options": [
-          "vandaag",
-          "mooi",
-          "weer",
-          "Het",
-          "is"
-        ],
-        "correctAnswer": [
-          "Het",
-          "weer",
-          "is",
-          "mooi",
-          "vandaag"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'The weather is nice today' — Answer: Het weer is mooi vandaag",
+        "correctAnswer": "Het weer is mooi vandaag",
         "explanation": "'Het weer is mooi vandaag' means 'The weather is nice today'. The verb takes the second position in Dutch main clauses."
       }
     ]

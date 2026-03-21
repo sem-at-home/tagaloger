@@ -10,28 +10,10 @@ export async function getLessonsForTier(tier: 'A2' | 'B1' | 'B2', languageCode: 
 }
 
 export function getUnlockedTiers(
-  progress: ProgressState,
-  allLessons: Record<'A2' | 'B1' | 'B2', Lesson[]>
+  _progress: ProgressState,
+  _allLessons: Record<'A2' | 'B1' | 'B2', Lesson[]>
 ): ('A2' | 'B1' | 'B2')[] {
-  const tierOrder: ('A2' | 'B1' | 'B2')[] = ['A2', 'B1', 'B2'];
-  const unlocked: ('A2' | 'B1' | 'B2')[] = ['A2'];
-
-  for (let i = 0; i < tierOrder.length - 1; i++) {
-    const currentTier = tierOrder[i];
-    const lessons = allLessons[currentTier];
-    const allComplete =
-      lessons.length > 0 &&
-      lessons.every(
-        (lesson) => progress.lessonStatuses[lesson.id] === 'complete'
-      );
-    if (allComplete) {
-      unlocked.push(tierOrder[i + 1]);
-    } else {
-      break;
-    }
-  }
-
-  return unlocked;
+  return ['A2', 'B1', 'B2'];
 }
 
 export function getLastAccessedLesson(state: LessonManagerState): {

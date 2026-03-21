@@ -10,121 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-070-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'huis' mean?",
-        "options": [
-          "House",
-          "Car",
-          "Tree",
-          "Dog"
-        ],
         "correctAnswer": "House",
         "explanation": "'Huis' means house in Dutch. Het huis uses the neuter article het."
       },
       {
         "id": "dutch-a2-070-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to eat' in Dutch?",
-        "options": [
-          "drinken",
-          "eten",
-          "slapen",
-          "lopen"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'to eat'?",
         "correctAnswer": "eten",
         "explanation": "'Eten' means to eat. It is a regular verb: ik eet, jij eet, hij eet."
       },
       {
         "id": "dutch-a2-070-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'school' in Dutch?",
-        "options": [
-          "School",
-          "Werk",
-          "Huis",
-          "Winkel"
-        ],
         "correctAnswer": "School",
         "explanation": "'School' is the same in Dutch and English. De school uses the common article de."
       },
       {
         "id": "dutch-a2-070-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'big' in Dutch?",
-        "options": [
-          "klein",
-          "groot",
-          "lang",
-          "kort"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'big'?",
         "correctAnswer": "groot",
         "explanation": "'Groot' means big or large. The opposite is klein (small)."
       },
       {
         "id": "dutch-a2-070-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mooi' mean?",
-        "options": [
-          "Ugly",
-          "Small",
-          "Beautiful",
-          "Fast"
-        ],
         "correctAnswer": "Beautiful",
         "explanation": "'Mooi' means beautiful or nice. It is commonly used to describe weather, people, and objects."
       },
       {
         "id": "dutch-a2-070-ex-06",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'water' in Dutch?",
-        "options": [
-          "melk",
-          "sap",
-          "water",
-          "bier"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'water'?",
         "correctAnswer": "water",
         "explanation": "'Water' is the same word in Dutch and English though the pronunciation differs slightly."
       },
       {
         "id": "dutch-a2-070-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Ik ga naar de _____' (shop)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik ga naar de _____' (shop)",
         "correctAnswer": "winkel",
         "explanation": "The answer is 'winkel' (shop). 'Ik ga naar de winkel' means 'I go to the shop'."
       },
       {
         "id": "dutch-a2-070-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Zij leest een _____' (book)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij leest een _____' (book)",
         "correctAnswer": "boek",
         "explanation": "The answer is 'boek' (book). 'Zij leest een boek' means 'She reads a book'."
       },
       {
         "id": "dutch-a2-070-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Wij _____ in Amsterdam' (live)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij _____ in Amsterdam' (live)",
         "correctAnswer": "wonen",
         "explanation": "The answer is 'wonen' (live). 'Wij wonen in Amsterdam' means 'We live in Amsterdam'."
       },
       {
         "id": "dutch-a2-070-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Hij werkt op _____' (office)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hij werkt op _____' (office)",
         "correctAnswer": "kantoor",
         "explanation": "The answer is 'kantoor' (office). 'Hij werkt op kantoor' means 'He works at the office'."
       },
       {
         "id": "dutch-a2-070-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'De kinderen spelen _____' (outside)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De kinderen spelen _____' (outside)",
         "correctAnswer": "buiten",
         "explanation": "The answer is 'buiten' (outside). 'De kinderen spelen buiten' means 'The children play outside'."
       },
       {
         "id": "dutch-a2-070-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in: 'Ik drink _____ in de ochtend' (coffee)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik drink _____ in de ochtend' (coffee)",
         "correctAnswer": "koffie",
         "explanation": "The answer is 'koffie' (coffee). 'Ik drink koffie in de ochtend' means 'I drink coffee in the morning'."
       },
@@ -158,84 +122,30 @@
       },
       {
         "id": "dutch-a2-070-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'The child plays in the park'",
-        "options": [
-          "het",
-          "speelt",
-          "park",
-          "kind",
-          "Het",
-          "in"
-        ],
-        "correctAnswer": [
-          "Het",
-          "kind",
-          "speelt",
-          "in",
-          "het",
-          "park"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'The child plays in the park' — Answer: Het kind speelt in het park",
+        "correctAnswer": "Het kind speelt in het park",
         "explanation": "'Het kind speelt in het park' means 'The child plays in the park'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-070-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'We drink tea after eating'",
-        "options": [
-          "Wij",
-          "drinken",
-          "na",
-          "thee",
-          "eten",
-          "het"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "drinken",
-          "thee",
-          "na",
-          "het",
-          "eten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'We drink tea after eating' — Answer: Wij drinken thee na het eten",
+        "correctAnswer": "Wij drinken thee na het eten",
         "explanation": "'Wij drinken thee na het eten' means 'We drink tea after eating'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-070-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'I go to the shop'",
-        "options": [
-          "Ik",
-          "winkel",
-          "de",
-          "ga",
-          "naar"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ga",
-          "naar",
-          "de",
-          "winkel"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'I go to the shop' — Answer: Ik ga naar de winkel",
+        "correctAnswer": "Ik ga naar de winkel",
         "explanation": "'Ik ga naar de winkel' means 'I go to the shop'. This is a common conversational pattern in Dutch."
       },
       {
         "id": "dutch-a2-070-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'She reads a book'",
-        "options": [
-          "een",
-          "Zij",
-          "leest",
-          "boek"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "leest",
-          "een",
-          "boek"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'She reads a book' — Answer: Zij leest een boek",
+        "correctAnswer": "Zij leest een boek",
         "explanation": "'Zij leest een boek' means 'She reads a book'. This is a common conversational pattern in Dutch."
       }
     ]

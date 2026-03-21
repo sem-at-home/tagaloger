@@ -10,27 +10,15 @@
     "exercises": [
       {
         "id": "dutch-b2-008-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the emotional tone of the passage?",
-        "options": [
-          "Joyful and celebratory",
-          "Melancholic and reflective",
-          "Angry and confrontational",
-          "Neutral and informative"
-        ],
         "correctAnswer": "Melancholic and reflective",
         "explanation": "The passage is characterised by a melancholic, introspective tone. The narrator reflects on the passage of time, the weight of memory, and the quiet sadness of returning to a familiar place that has changed."
       },
       {
         "id": "dutch-b2-008-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does the narrator notice about the house?",
-        "options": [
-          "It has been renovated and looks new",
-          "It has been demolished",
-          "It is almost unrecognisable but still standing",
-          "It is exactly as he remembered it"
-        ],
         "correctAnswer": "It is almost unrecognisable but still standing",
         "explanation": "The passage states 'het huis stond er nog, maar was bijna onherkenbaar geworden' — the house was still there, but had become almost unrecognisable."
       },
@@ -43,30 +31,23 @@
       },
       {
         "id": "dutch-b2-008-ex-04",
-        "type": "fill_in_blank",
-        "prompt": "According to the passage, what did the narrator feel when he stood in front of the house? (Hint: 'een gevoel van _____')",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: According to the passage, what did the narrator feel when he stood in front of the house? (Hint: 'een gevoel van _____')",
         "correctAnswer": "vergankelijkheid",
         "explanation": "'Vergankelijkheid' = transience, impermanence — the quality of being fleeting or temporary. The narrator feels the weight of time passing and the impermanence of all things."
       },
       {
         "id": "dutch-b2-008-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What literary device is used in 'De stilte had een gewicht dat hij niet had verwacht'?",
-        "options": [
-          "Simile",
-          "Personification / synaesthesia",
-          "Alliteration",
-          "Hyperbole"
-        ],
         "correctAnswer": "Personification / synaesthesia",
         "explanation": "'De stilte had een gewicht' (The silence had a weight) is synaesthesia — attributing a physical sensation (weight) to something non-physical (silence). It is also personification."
       },
       {
         "id": "dutch-b2-008-ex-06",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a sentence about the passage's theme: 'Time changes everything, but memory preserves what was.'",
-        "options": ["De", "tijd", "verandert", "alles", "maar", "de", "herinnering", "bewaart", "wat", "was"],
-        "correctAnswer": ["De", "tijd", "verandert", "alles", "maar", "de", "herinnering", "bewaart", "wat", "was"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a sentence about the passage's theme: 'Time changes everything, but memory preserves what was.' — Answer: De tijd verandert alles maar de herinnering bewaart wat was",
+        "correctAnswer": "De tijd verandert alles maar de herinnering bewaart wat was",
         "explanation": "'De tijd verandert alles, maar de herinnering bewaart wat was.' = Time changes everything, but memory preserves what was. 'Bewaart' = preserves."
       },
       {
@@ -78,34 +59,22 @@
       },
       {
         "id": "dutch-b2-008-ex-08",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'onherkenbaar' mean?",
-        "options": [
-          "unforgettable",
-          "unrecognisable",
-          "unremarkable",
-          "uncomfortable"
-        ],
         "correctAnswer": "unrecognisable",
         "explanation": "'Onherkenbaar' = unrecognisable. 'Herkennen' = to recognise, 'herkenbaar' = recognisable, 'on-' = negative prefix."
       },
       {
         "id": "dutch-b2-008-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the word from the passage: 'Alles wat wij liefhebben verandert uiteindelijk in iets wat wij niet meer _____.' (Everything we love eventually changes into something we no longer _____.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the word from the passage: 'Alles wat wij liefhebben verandert uiteindelijk in iets wat wij niet meer _____.' (Everything we love eventually changes into something we no longer _____.)",
         "correctAnswer": "herkennen",
         "explanation": "'Herkennen' = to recognise. The passage ends with the realisation that everything we love eventually becomes unrecognisable — a meditation on impermanence."
       },
       {
         "id": "dutch-b2-008-ex-10",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de vergankelijkheid' mean?",
-        "options": [
-          "permanence",
-          "transience / impermanence",
-          "forgiveness",
-          "gratitude"
-        ],
         "correctAnswer": "transience / impermanence",
         "explanation": "'Vergankelijkheid' = transience, impermanence. From 'vergankelijk' (transient/perishable). It describes the quality of being temporary and subject to decay or change."
       },
@@ -118,30 +87,23 @@
       },
       {
         "id": "dutch-b2-008-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Een nieuwe voordeur, andere ramen, een tuin die iemand anders had _____ met andere bloemen.' (A new front door, different windows, a garden that someone else had _____ with different flowers.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'Een nieuwe voordeur, andere ramen, een tuin die iemand anders had _____ met andere bloemen.' (A new front door, different windows, a garden that someone else had _____ with different flowers.)",
         "correctAnswer": "aangelegd",
         "explanation": "'Aanleggen' = to lay out/create (a garden). Past participle: 'aangelegd'. 'Een tuin aanleggen' = to create/design a garden. The new garden symbolises how the house has been claimed by others."
       },
       {
         "id": "dutch-b2-008-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does the narrator mean by 'je weet nooit zeker of je je iets herinnert zoals het werkelijk was'?",
-        "options": [
-          "You can never be sure if you remember something as it really was",
-          "You always remember things exactly as they were",
-          "Memory is more reliable than perception",
-          "The past is always better than the present"
-        ],
         "correctAnswer": "You can never be sure if you remember something as it really was",
         "explanation": "The narrator questions the reliability of memory: 'je weet nooit zeker' = you never know for certain. 'Zoals het werkelijk was' = as it really was. This is a central philosophical theme."
       },
       {
         "id": "dutch-b2-008-ex-14",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The houses, the squares, even the trees seemed to have shrunk.'",
-        "options": ["De", "huizen", "de", "pleinen", "zelfs", "de", "bomen", "leken", "te", "zijn", "gekrompen"],
-        "correctAnswer": ["De", "huizen", "de", "pleinen", "zelfs", "de", "bomen", "leken", "te", "zijn", "gekrompen"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The houses, the squares, even the trees seemed to have shrunk.' — Answer: De huizen de pleinen zelfs de bomen leken te zijn gekrompen",
+        "correctAnswer": "De huizen de pleinen zelfs de bomen leken te zijn gekrompen",
         "explanation": "'Leken te zijn gekrompen' = seemed to have shrunk. 'Krimpen' = to shrink (past participle: 'gekrompen'). 'Zelfs' = even. The narrator perceives everything as smaller than in memory."
       },
       {
@@ -153,21 +115,15 @@
       },
       {
         "id": "dutch-b2-008-ex-16",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het besef dat niets blijft' mean?",
-        "options": [
-          "the belief that nothing matters",
-          "the realisation that nothing lasts",
-          "the hope that nothing changes",
-          "the fear that nothing works"
-        ],
         "correctAnswer": "the realisation that nothing lasts",
         "explanation": "'Het besef' = the realisation/awareness. 'Niets blijft' = nothing remains/lasts. 'Blijven' = to stay/remain. This is the narrator's existential insight about impermanence."
       },
       {
         "id": "dutch-b2-008-ex-17",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct word: 'Hij probeerde het beeld voor hem te _____ met het beeld in zijn herinnering.' (He tried to _____ the image before him with the image in his memory.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct word: 'Hij probeerde het beeld voor hem te _____ met het beeld in zijn herinnering.' (He tried to _____ the image before him with the image in his memory.)",
         "correctAnswer": "verzoenen",
         "explanation": "'Verzoenen' = to reconcile. 'Het beeld verzoenen met' = to reconcile the image with. The narrator struggles to match present reality with past memory."
       },
@@ -180,22 +136,15 @@
       },
       {
         "id": "dutch-b2-008-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'He remained standing in front of the gate and tried to remember.'",
-        "options": ["Hij", "bleef", "staan", "voor", "het", "hek", "en", "probeerde", "zich", "te", "herinneren"],
-        "correctAnswer": ["Hij", "bleef", "staan", "voor", "het", "hek", "en", "probeerde", "zich", "te", "herinneren"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'He remained standing in front of the gate and tried to remember.' — Answer: Hij bleef staan voor het hek en probeerde zich te herinneren",
+        "correctAnswer": "Hij bleef staan voor het hek en probeerde zich te herinneren",
         "explanation": "'Bleef staan' = remained standing. 'Het hek' = the gate/fence. 'Zich herinneren' = to remember (reflexive). 'Probeerde zich te herinneren' = tried to remember."
       },
       {
         "id": "dutch-b2-008-ex-20",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the overall theme of the passage?",
-        "options": [
-          "The joy of homecoming",
-          "The unreliability of memory and the impermanence of all things",
-          "The importance of preserving old buildings",
-          "The contrast between city and countryside"
-        ],
         "correctAnswer": "The unreliability of memory and the impermanence of all things",
         "explanation": "The passage meditates on how memory distorts the past, how places change beyond recognition, and how nothing remains as we remember it — a reflection on vergankelijkheid (transience)."
       }

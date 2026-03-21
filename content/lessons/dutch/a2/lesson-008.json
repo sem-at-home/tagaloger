@@ -10,17 +10,15 @@
     "exercises": [
       {
         "id": "dutch-a2-008-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How many children does Emma have?",
-        "options": ["One", "Two", "Three", "Four"],
         "correctAnswer": "Two",
         "explanation": "The passage says 'Emma heeft twee kinderen: een zoon en een dochter.' — Emma has two children: a son and a daughter."
       },
       {
         "id": "dutch-a2-008-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "Where do Emma's parents live?",
-        "options": ["In Amsterdam", "In Utrecht", "In a village near Utrecht", "In Rotterdam"],
         "correctAnswer": "In a village near Utrecht",
         "explanation": "The passage states 'Haar ouders wonen in een dorp bij Utrecht.' — Her parents live in a village near Utrecht."
       },
@@ -33,24 +31,22 @@
       },
       {
         "id": "dutch-a2-008-ex-04",
-        "type": "fill_in_blank",
-        "prompt": "According to the passage, Emma's husband is called _____.",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: According to the passage, Emma's husband is called _____.",
         "correctAnswer": "Thomas",
         "explanation": "The passage says 'Haar man heet Thomas.' — Her husband is called Thomas. 'Man' can mean husband or man depending on context."
       },
       {
         "id": "dutch-a2-008-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a sentence: 'Every Sunday the whole family eats together.'",
-        "options": ["eet", "de", "hele", "familie", "Elke", "zondag", "samen"],
-        "correctAnswer": ["Elke", "zondag", "eet", "de", "hele", "familie", "samen"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a sentence: 'Every Sunday the whole family eats together.' — Answer: Elke zondag eet de hele familie samen",
+        "correctAnswer": "Elke zondag eet de hele familie samen",
         "explanation": "'Elke zondag eet de hele familie samen.' — Time expression first, then verb-second rule applies: 'eet' comes before 'de hele familie'. 'Samen' (together) goes at the end."
       },
       {
         "id": "dutch-a2-008-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'oma' mean in Dutch?",
-        "options": ["Mother", "Aunt", "Grandmother", "Sister"],
         "correctAnswer": "Grandmother",
         "explanation": "'Oma' means grandmother in Dutch. The corresponding word for grandfather is 'opa'. These informal terms are widely used in Dutch families."
       },
@@ -63,25 +59,23 @@
       },
       {
         "id": "dutch-a2-008-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Emma woont in Den _____ met haar man.' (Emma lives in The Hague with her husband.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Emma woont in Den _____ met haar man.' (Emma lives in The Hague with her husband.)",
         "correctAnswer": "Haag",
         "explanation": "'Den Haag' is The Hague, the seat of the Dutch government. 'Emma woont in Den Haag met haar man Thomas.' The passage begins with this information."
       },
       {
         "id": "dutch-a2-008-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How old is Liam according to the passage?",
-        "options": ["Five", "Six", "Eight", "Ten"],
         "correctAnswer": "Eight",
         "explanation": "The passage says 'Liam is acht jaar oud' — Liam is eight years old. His sister Sophie is five years old."
       },
       {
         "id": "dutch-a2-008-ex-10",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Her brother lives in Belgium with his wife.'",
-        "options": ["Haar", "broer", "woont", "in", "Belgie", "met", "zijn", "vrouw"],
-        "correctAnswer": ["Haar", "broer", "woont", "in", "Belgie", "met", "zijn", "vrouw"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Her brother lives in Belgium with his wife.' — Answer: Haar broer woont in Belgie met zijn vrouw",
+        "correctAnswer": "Haar broer woont in Belgie met zijn vrouw",
         "explanation": "'Haar broer woont in Belgie met zijn vrouw.' — 'Haar' = her, 'broer' = brother, 'woont' = lives, 'met zijn vrouw' = with his wife. This comes directly from the passage."
       },
       {
@@ -93,16 +87,15 @@
       },
       {
         "id": "dutch-a2-008-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Emma heeft een _____ en een dochter.' (Emma has a son and a daughter.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Emma heeft een _____ en een dochter.' (Emma has a son and a daughter.)",
         "correctAnswer": "zoon",
         "explanation": "'Zoon' means son. 'Emma heeft een zoon en een dochter' = Emma has a son and a daughter. 'Dochter' means daughter. Both are from the passage."
       },
       {
         "id": "dutch-a2-008-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'dorp' mean in the passage?",
-        "options": ["City", "Street", "Village", "Country"],
         "correctAnswer": "Village",
         "explanation": "'Dorp' means village. 'Haar ouders wonen in een dorp bij Utrecht' = Her parents live in a village near Utrecht. 'Bij' means near or by."
       },
@@ -115,25 +108,23 @@
       },
       {
         "id": "dutch-a2-008-ex-15",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Emma's broer heeft _____ kinderen.' (Emma's brother has three children.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Emma's broer heeft _____ kinderen.' (Emma's brother has three children.)",
         "correctAnswer": "drie",
         "explanation": "The passage says 'hun drie kinderen' — their three children. Emma's brother and his wife have three children. 'Drie' = three."
       },
       {
         "id": "dutch-a2-008-ex-16",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'ouders' mean?",
-        "options": ["Children", "Grandparents", "Parents", "Siblings"],
         "correctAnswer": "Parents",
         "explanation": "'Ouders' means parents. It is the plural of 'ouder'. 'Mijn ouders wonen in een dorp bij Utrecht' = My parents live in a village near Utrecht."
       },
       {
         "id": "dutch-a2-008-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Sophie is five years old and Liam is eight years old.'",
-        "options": ["Sophie", "is", "vijf", "jaar", "oud", "en", "Liam", "is", "acht", "jaar", "oud"],
-        "correctAnswer": ["Sophie", "is", "vijf", "jaar", "oud", "en", "Liam", "is", "acht", "jaar", "oud"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Sophie is five years old and Liam is eight years old.' — Answer: Sophie is vijf jaar oud en Liam is acht jaar oud",
+        "correctAnswer": "Sophie is vijf jaar oud en Liam is acht jaar oud",
         "explanation": "'Sophie is vijf jaar oud en Liam is acht jaar oud.' — Age in Dutch: 'zijn' (to be) + number + 'jaar oud'. Both children are mentioned in the passage."
       },
       {
@@ -145,16 +136,15 @@
       },
       {
         "id": "dutch-a2-008-ex-19",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Haar man _____ Thomas.' (Her husband is called Thomas.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Haar man _____ Thomas.' (Her husband is called Thomas.)",
         "correctAnswer": "heet",
         "explanation": "'Heet' is the third-person singular of 'heten' (to be called). 'Haar man heet Thomas' = Her husband is called Thomas. 'Haar' = her, 'man' = husband."
       },
       {
         "id": "dutch-a2-008-ex-20",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'taart' mean?",
-        "options": ["Bread", "Cake", "Cookie", "Pie"],
         "correctAnswer": "Cake",
         "explanation": "'Taart' means cake or tart. 'Mijn oma bakt altijd een taart voor de kinderen' = My grandmother always bakes a cake for the children. 'De taart' is a de-word."
       }

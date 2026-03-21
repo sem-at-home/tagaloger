@@ -56,101 +56,71 @@
     "exercises": [
       {
         "id": "b2-087-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'edukasyon' mean in formal Tagalog?",
-        "options": [
-          "Literacy",
-          "Curriculum",
-          "Education",
-          "Pedagogy"
-        ],
         "correctAnswer": "Education",
         "explanation": "'edukasyon' — Education or the process of receiving systematic instruction and training in schools and universities"
       },
       {
         "id": "b2-087-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kurikulum' mean in formal Tagalog?",
-        "options": [
-          "Education",
-          "Pedagogy",
-          "Curriculum",
-          "Literacy"
-        ],
         "correctAnswer": "Curriculum",
         "explanation": "'kurikulum' — Curriculum or the subjects and content taught in schools as part of a structured educational program"
       },
       {
         "id": "b2-087-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pedagohiya' mean in formal Tagalog?",
-        "options": [
-          "Pedagogy",
-          "Literacy",
-          "Education",
-          "Curriculum"
-        ],
         "correctAnswer": "Pedagogy",
         "explanation": "'pedagohiya' — Pedagogy or the method and practice of teaching including instructional strategies and learning theories"
       },
       {
         "id": "b2-087-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'literasiya' mean in formal Tagalog?",
-        "options": [
-          "Education",
-          "Pedagogy",
-          "Literacy",
-          "Curriculum"
-        ],
         "correctAnswer": "Literacy",
         "explanation": "'literasiya' — Literacy or the ability to read and write as a fundamental skill for participation in modern society"
       },
       {
         "id": "b2-087-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'iskolar' mean in formal Tagalog?",
-        "options": [
-          "Scholar",
-          "Education",
-          "Curriculum",
-          "Pedagogy"
-        ],
         "correctAnswer": "Scholar",
         "explanation": "'iskolar' — Scholar or a person who has received a scholarship or is distinguished for academic achievement and learning"
       },
       {
         "id": "b2-087-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay susi sa pag-unlad ng bawat indibidwal at ng bansa.' (Education is the key to the development of every individual and the nation.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay susi sa pag-unlad ng bawat indibidwal at ng bansa.' (Education is the key to the development of every individual and the nation.)",
         "correctAnswer": "edukasyon",
         "explanation": "'edukasyon' — Education or the process of receiving systematic instruction and training in sch. The complete sentence is: 'Ang edukasyon ay susi sa pag-unlad ng bawat indibidwal at ng bansa.'"
       },
       {
         "id": "b2-087-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay binago upang tumugon sa mga pangangailangan ng modernong lipunan.' (The curriculum was changed to respond to the needs of modern society.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay binago upang tumugon sa mga pangangailangan ng modernong lipunan.' (The curriculum was changed to respond to the needs of modern society.)",
         "correctAnswer": "kurikulum",
         "explanation": "'kurikulum' — Curriculum or the subjects and content taught in schools as part of a structured. The complete sentence is: 'Ang kurikulum ay binago upang tumugon sa mga pangangailangan ng modernong lipunan.'"
       },
       {
         "id": "b2-087-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay patuloy na umuunlad sa pamamagitan ng pananaliksik.' (Pedagogy continues to develop through research.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay patuloy na umuunlad sa pamamagitan ng pananaliksik.' (Pedagogy continues to develop through research.)",
         "correctAnswer": "pedagohiya",
         "explanation": "'pedagohiya' — Pedagogy or the method and practice of teaching including instructional strategi. The complete sentence is: 'Ang pedagohiya ay patuloy na umuunlad sa pamamagitan ng pananaliksik.'"
       },
       {
         "id": "b2-087-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay pangunahing layunin ng batayang edukasyon.' (Literacy is the primary goal of basic education.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay pangunahing layunin ng batayang edukasyon.' (Literacy is the primary goal of basic education.)",
         "correctAnswer": "literasiya",
         "explanation": "'literasiya' — Literacy or the ability to read and write as a fundamental skill for participati. The complete sentence is: 'Ang literasiya ay pangunahing layunin ng batayang edukasyon.'"
       },
       {
         "id": "b2-087-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay nagsasagawa ng pananaliksik sa larangan ng agham.' (The scholar conducts research in the field of science.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay nagsasagawa ng pananaliksik sa larangan ng agham.' (The scholar conducts research in the field of science.)",
         "correctAnswer": "iskolar",
         "explanation": "'iskolar' — Scholar or a person who has received a scholarship or is distinguished for acade. The complete sentence is: 'Ang iskolar ay nagsasagawa ng pananaliksik sa larangan ng agham.'"
       },
@@ -191,181 +161,50 @@
       },
       {
         "id": "b2-087-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Education is the key to the development of every individual and the nation.'",
-        "options": [
-          "bawat",
-          "at",
-          "susi",
-          "pag-unlad",
-          "Ang",
-          "indibidwal",
-          "sa",
-          "edukasyon",
-          "ng",
-          "bansa",
-          "ng",
-          "ay"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "edukasyon",
-          "ay",
-          "susi",
-          "sa",
-          "pag-unlad",
-          "ng",
-          "bawat",
-          "indibidwal",
-          "at",
-          "ng",
-          "bansa"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Education is the key to the development of every individual and the nation.' — Answer: Ang edukasyon ay susi sa pag-unlad ng bawat indibidwal at ng bansa",
+        "correctAnswer": "Ang edukasyon ay susi sa pag-unlad ng bawat indibidwal at ng bansa",
         "explanation": "The correct sentence is: 'Ang edukasyon ay susi sa pag-unlad ng bawat indibidwal at ng bansa.' — Education is the key to the development of every individual and the nation.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-087-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The curriculum was changed to respond to the needs of modern society.'",
-        "options": [
-          "sa",
-          "Ang",
-          "upang",
-          "mga",
-          "modernong",
-          "kurikulum",
-          "ng",
-          "ay",
-          "lipunan",
-          "tumugon",
-          "pangangailangan",
-          "binago"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "kurikulum",
-          "ay",
-          "binago",
-          "upang",
-          "tumugon",
-          "sa",
-          "mga",
-          "pangangailangan",
-          "ng",
-          "modernong",
-          "lipunan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The curriculum was changed to respond to the needs of modern society.' — Answer: Ang kurikulum ay binago upang tumugon sa mga pangangailangan ng modernong lipunan",
+        "correctAnswer": "Ang kurikulum ay binago upang tumugon sa mga pangangailangan ng modernong lipunan",
         "explanation": "The correct sentence is: 'Ang kurikulum ay binago upang tumugon sa mga pangangailangan ng modernong lipunan.' — The curriculum was changed to respond to the needs of modern society.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-087-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Pedagogy continues to develop through research.'",
-        "options": [
-          "ay",
-          "sa",
-          "pedagohiya",
-          "Ang",
-          "na",
-          "umuunlad",
-          "ng",
-          "pamamagitan",
-          "patuloy",
-          "pananaliksik"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "pedagohiya",
-          "ay",
-          "patuloy",
-          "na",
-          "umuunlad",
-          "sa",
-          "pamamagitan",
-          "ng",
-          "pananaliksik"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Pedagogy continues to develop through research.' — Answer: Ang pedagohiya ay patuloy na umuunlad sa pamamagitan ng pananaliksik",
+        "correctAnswer": "Ang pedagohiya ay patuloy na umuunlad sa pamamagitan ng pananaliksik",
         "explanation": "The correct sentence is: 'Ang pedagohiya ay patuloy na umuunlad sa pamamagitan ng pananaliksik.' — Pedagogy continues to develop through research.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-087-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Literacy is the primary goal of basic education.'",
-        "options": [
-          "Ang",
-          "batayang",
-          "literasiya",
-          "layunin",
-          "pangunahing",
-          "ay",
-          "ng",
-          "edukasyon"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "literasiya",
-          "ay",
-          "pangunahing",
-          "layunin",
-          "ng",
-          "batayang",
-          "edukasyon"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Literacy is the primary goal of basic education.' — Answer: Ang literasiya ay pangunahing layunin ng batayang edukasyon",
+        "correctAnswer": "Ang literasiya ay pangunahing layunin ng batayang edukasyon",
         "explanation": "The correct sentence is: 'Ang literasiya ay pangunahing layunin ng batayang edukasyon.' — Literacy is the primary goal of basic education.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-087-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The scholar conducts research in the field of science.'",
-        "options": [
-          "nagsasagawa",
-          "ay",
-          "larangan",
-          "sa",
-          "pananaliksik",
-          "iskolar",
-          "ng",
-          "Ang",
-          "agham",
-          "ng"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "iskolar",
-          "ay",
-          "nagsasagawa",
-          "ng",
-          "pananaliksik",
-          "sa",
-          "larangan",
-          "ng",
-          "agham"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The scholar conducts research in the field of science.' — Answer: Ang iskolar ay nagsasagawa ng pananaliksik sa larangan ng agham",
+        "correctAnswer": "Ang iskolar ay nagsasagawa ng pananaliksik sa larangan ng agham",
         "explanation": "The correct sentence is: 'Ang iskolar ay nagsasagawa ng pananaliksik sa larangan ng agham.' — The scholar conducts research in the field of science.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-087-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'pedagohiya'?",
-        "options": [
-          "kurikulum",
-          "pagtuturo",
-          "literasiya",
-          "edukasyon"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'pedagohiya'?",
         "correctAnswer": "pagtuturo",
         "explanation": "'pagtuturo' is related to 'pedagohiya'. Pedagogy or the method and practice of teaching including in. Related words include: pagtuturo, pamamaraan, estratehiya."
       },
       {
         "id": "b2-087-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'literasiya'?",
-        "options": [
-          "edukasyon",
-          "pedagohiya",
-          "pagbasa",
-          "kurikulum"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'literasiya'?",
         "correctAnswer": "pagbasa",
         "explanation": "'pagbasa' is related to 'literasiya'. Literacy or the ability to read and write as a fundamental s. Related words include: pagbasa, pagsulat, kaalaman."
       }

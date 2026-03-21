@@ -9,108 +9,78 @@
     "exercises": [
       {
         "id": "b2-028-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Bagaman maraming hadlang, nagpatuloy sila sa kanilang misyon.'?",
-        "options": [
-          "Although there were many obstacles, they continued their mission.",
-          "Although there were many obstacles, they continued their mission incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "Although there were many obstacles, they continued their mission.",
         "explanation": "'Bagaman maraming hadlang, nagpatuloy sila sa kanilang misyon.' correctly translates to 'Although there were many obstacles, they continued their mission.'. This demonstrates the concessive clauses (bagaman, kahit) pattern in formal Tagalog."
       },
       {
         "id": "b2-028-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Kahit mahirap ang sitwasyon, hindi sila sumuko.'?",
-        "options": [
-          "Even though the situation was difficult, they did not give up.",
-          "Even though the situation was difficult, they did not give up incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "Even though the situation was difficult, they did not give up.",
         "explanation": "'Kahit mahirap ang sitwasyon, hindi sila sumuko.' correctly translates to 'Even though the situation was difficult, they did not give up.'. This demonstrates the concessive clauses (bagaman, kahit) pattern in formal Tagalog."
       },
       {
         "id": "b2-028-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Gayunpaman, ang resulta ay hindi inaasahan ng lahat.'?",
-        "options": [
-          "Nevertheless, the result was not expected by everyone.",
-          "Nevertheless, the result was not expected by everyone incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "Nevertheless, the result was not expected by everyone.",
         "explanation": "'Gayunpaman, ang resulta ay hindi inaasahan ng lahat.' correctly translates to 'Nevertheless, the result was not expected by everyone.'. This demonstrates the concessive clauses (bagaman, kahit) pattern in formal Tagalog."
       },
       {
         "id": "b2-028-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Sa kabila ng mga kritisismo, itinuloy niya ang kanyang plano.'?",
-        "options": [
-          "Despite the criticisms, he continued his plan.",
-          "Despite the criticisms, he continued his plan incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "Despite the criticisms, he continued his plan.",
         "explanation": "'Sa kabila ng mga kritisismo, itinuloy niya ang kanyang plano.' correctly translates to 'Despite the criticisms, he continued his plan.'. This demonstrates the concessive clauses (bagaman, kahit) pattern in formal Tagalog."
       },
       {
         "id": "b2-028-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Bagaman malayo ang kanyang pinanggalingan, nakarating siya sa tuktok.'?",
-        "options": [
-          "Although he came from far away, he reached the top.",
-          "Although he came from far away, he reached the top incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "Although he came from far away, he reached the top.",
         "explanation": "'Bagaman malayo ang kanyang pinanggalingan, nakarating siya sa tuktok.' correctly translates to 'Although he came from far away, he reached the top.'. This demonstrates the concessive clauses (bagaman, kahit) pattern in formal Tagalog."
       },
       {
         "id": "b2-028-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: '_____ maraming hadlang, nagpatuloy sila sa kanilang misyon.' (Although there were many obstacles, they continued their mission.)",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ maraming hadlang, nagpatuloy sila sa kanilang misyon.' (Although there were many obstacles, they continued their mission.)",
         "correctAnswer": "Bagaman",
         "explanation": "The missing word is 'Bagaman'. The complete sentence 'Bagaman maraming hadlang, nagpatuloy sila sa kanilang misyon.' means 'Although there were many obstacles, they continued their mission.'. This illustrates concessive clauses (bagaman, kahit)."
       },
       {
         "id": "b2-028-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Kahit _____ ang sitwasyon, hindi sila sumuko.' (Even though the situation was difficult, they did not give up.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Kahit _____ ang sitwasyon, hindi sila sumuko.' (Even though the situation was difficult, they did not give up.)",
         "correctAnswer": "mahirap",
         "explanation": "The missing word is 'mahirap'. The complete sentence 'Kahit mahirap ang sitwasyon, hindi sila sumuko.' means 'Even though the situation was difficult, they did not give up.'. This illustrates concessive clauses (bagaman, kahit)."
       },
       {
         "id": "b2-028-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Gayunpaman, ang _____ ay hindi inaasahan ng lahat.' (Nevertheless, the result was not expected by everyone.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Gayunpaman, ang _____ ay hindi inaasahan ng lahat.' (Nevertheless, the result was not expected by everyone.)",
         "correctAnswer": "resulta",
         "explanation": "The missing word is 'resulta'. The complete sentence 'Gayunpaman, ang resulta ay hindi inaasahan ng lahat.' means 'Nevertheless, the result was not expected by everyone.'. This illustrates concessive clauses (bagaman, kahit)."
       },
       {
         "id": "b2-028-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Sa kabila ng _____ kritisismo, itinuloy niya ang kanyang plano.' (Despite the criticisms, he continued his plan.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Sa kabila ng _____ kritisismo, itinuloy niya ang kanyang plano.' (Despite the criticisms, he continued his plan.)",
         "correctAnswer": "mga",
         "explanation": "The missing word is 'mga'. The complete sentence 'Sa kabila ng mga kritisismo, itinuloy niya ang kanyang plano.' means 'Despite the criticisms, he continued his plan.'. This illustrates concessive clauses (bagaman, kahit)."
       },
       {
         "id": "b2-028-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Bagaman malayo ang kanyang _____ nakarating siya sa tuktok.' (Although he came from far away, he reached the top.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Bagaman malayo ang kanyang _____ nakarating siya sa tuktok.' (Although he came from far away, he reached the top.)",
         "correctAnswer": "pinanggalingan,",
         "explanation": "The missing word is 'pinanggalingan,'. The complete sentence 'Bagaman malayo ang kanyang pinanggalingan, nakarating siya sa tuktok.' means 'Although he came from far away, he reached the top.'. This illustrates concessive clauses (bagaman, kahit)."
       },
       {
         "id": "b2-028-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Bagaman maraming hadlang, nagpatuloy sila _____ kanilang misyon.' (Although there were many obstacles, they continued their mission.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Bagaman maraming hadlang, nagpatuloy sila _____ kanilang misyon.' (Although there were many obstacles, they continued their mission.)",
         "correctAnswer": "sa",
         "explanation": "The missing word is 'sa'. The complete sentence 'Bagaman maraming hadlang, nagpatuloy sila sa kanilang misyon.' means 'Although there were many obstacles, they continued their mission.'. This illustrates concessive clauses (bagaman, kahit)."
       },
@@ -151,148 +121,43 @@
       },
       {
         "id": "b2-028-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Although there were many obstacles, they continued their mission.'",
-        "options": [
-          "kanilang",
-          "Bagaman",
-          "misyon",
-          "hadlang",
-          "sa",
-          "maraming",
-          "sila",
-          "nagpatuloy"
-        ],
-        "correctAnswer": [
-          "Bagaman",
-          "maraming",
-          "hadlang",
-          "nagpatuloy",
-          "sila",
-          "sa",
-          "kanilang",
-          "misyon"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Although there were many obstacles, they continued their mission.' — Answer: Bagaman maraming hadlang nagpatuloy sila sa kanilang misyon",
+        "correctAnswer": "Bagaman maraming hadlang nagpatuloy sila sa kanilang misyon",
         "explanation": "The correct sentence is: 'Bagaman maraming hadlang, nagpatuloy sila sa kanilang misyon.' — 'Although there were many obstacles, they continued their mission.'. This demonstrates concessive clauses (bagaman, kahit) in Tagalog."
       },
       {
         "id": "b2-028-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Even though the situation was difficult, they did not give up.'",
-        "options": [
-          "mahirap",
-          "sumuko",
-          "hindi",
-          "sitwasyon",
-          "Kahit",
-          "ang",
-          "sila"
-        ],
-        "correctAnswer": [
-          "Kahit",
-          "mahirap",
-          "ang",
-          "sitwasyon",
-          "hindi",
-          "sila",
-          "sumuko"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Even though the situation was difficult, they did not give up.' — Answer: Kahit mahirap ang sitwasyon hindi sila sumuko",
+        "correctAnswer": "Kahit mahirap ang sitwasyon hindi sila sumuko",
         "explanation": "The correct sentence is: 'Kahit mahirap ang sitwasyon, hindi sila sumuko.' — 'Even though the situation was difficult, they did not give up.'. This demonstrates concessive clauses (bagaman, kahit) in Tagalog."
       },
       {
         "id": "b2-028-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Nevertheless, the result was not expected by everyone.'",
-        "options": [
-          "resulta",
-          "lahat",
-          "inaasahan",
-          "Gayunpaman",
-          "ng",
-          "hindi",
-          "ay",
-          "ang"
-        ],
-        "correctAnswer": [
-          "Gayunpaman",
-          "ang",
-          "resulta",
-          "ay",
-          "hindi",
-          "inaasahan",
-          "ng",
-          "lahat"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Nevertheless, the result was not expected by everyone.' — Answer: Gayunpaman ang resulta ay hindi inaasahan ng lahat",
+        "correctAnswer": "Gayunpaman ang resulta ay hindi inaasahan ng lahat",
         "explanation": "The correct sentence is: 'Gayunpaman, ang resulta ay hindi inaasahan ng lahat.' — 'Nevertheless, the result was not expected by everyone.'. This demonstrates concessive clauses (bagaman, kahit) in Tagalog."
       },
       {
         "id": "b2-028-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Despite the criticisms, he continued his plan.'",
-        "options": [
-          "kritisismo",
-          "itinuloy",
-          "Sa",
-          "plano",
-          "niya",
-          "ang",
-          "ng",
-          "mga",
-          "kabila",
-          "kanyang"
-        ],
-        "correctAnswer": [
-          "Sa",
-          "kabila",
-          "ng",
-          "mga",
-          "kritisismo",
-          "itinuloy",
-          "niya",
-          "ang",
-          "kanyang",
-          "plano"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Despite the criticisms, he continued his plan.' — Answer: Sa kabila ng mga kritisismo itinuloy niya ang kanyang plano",
+        "correctAnswer": "Sa kabila ng mga kritisismo itinuloy niya ang kanyang plano",
         "explanation": "The correct sentence is: 'Sa kabila ng mga kritisismo, itinuloy niya ang kanyang plano.' — 'Despite the criticisms, he continued his plan.'. This demonstrates concessive clauses (bagaman, kahit) in Tagalog."
       },
       {
         "id": "b2-028-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Although he came from far away, he reached the top.'",
-        "options": [
-          "tuktok",
-          "ang",
-          "siya",
-          "nakarating",
-          "kanyang",
-          "Bagaman",
-          "sa",
-          "malayo",
-          "pinanggalingan"
-        ],
-        "correctAnswer": [
-          "Bagaman",
-          "malayo",
-          "ang",
-          "kanyang",
-          "pinanggalingan",
-          "nakarating",
-          "siya",
-          "sa",
-          "tuktok"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Although he came from far away, he reached the top.' — Answer: Bagaman malayo ang kanyang pinanggalingan nakarating siya sa tuktok",
+        "correctAnswer": "Bagaman malayo ang kanyang pinanggalingan nakarating siya sa tuktok",
         "explanation": "The correct sentence is: 'Bagaman malayo ang kanyang pinanggalingan, nakarating siya sa tuktok.' — 'Although he came from far away, he reached the top.'. This demonstrates concessive clauses (bagaman, kahit) in Tagalog."
       },
       {
         "id": "b2-028-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following best describes concessive clauses (bagaman, kahit)?",
-        "options": [
-          "Concessive clauses in Tagalog express contrast or concession...",
-          "A type of Filipino food",
-          "A traditional dance form",
-          "A geographical feature"
-        ],
+        "type": "translation",
+        "prompt": "What of the following best describes concessive clauses (bagaman, kahit)?",
         "correctAnswer": "Concessive clauses in Tagalog express contrast or concession...",
         "explanation": "Concessive Clauses (Bagaman, Kahit) — Concessive clauses in Tagalog express contrast or concession using 'bagaman' (although, formal), 'ka. This is a key grammar concept at the B2 level."
       }

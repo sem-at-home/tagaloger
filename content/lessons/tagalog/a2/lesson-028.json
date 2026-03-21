@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-028-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kumain' mean in English?",
         "explanation": "'kumain' means ate. completed form of kumain (to eat).",
-        "options": [
-          "cooked",
-          "slept",
-          "ate",
-          "went"
-        ],
         "correctAnswer": "ate"
       },
       {
         "id": "a2-028-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'went': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'went': 'Ang _____ ay importante.'",
         "explanation": "'pumunta' means went in Tagalog. completed form of pumunta (to go).",
         "correctAnswer": "pumunta"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-028-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'slept'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'slept'.' — Answer: natulog ay ito",
         "explanation": "The correct arrangement means 'slept' in Tagalog. completed form of matulog (to sleep).",
-        "options": [
-          "natulog",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "natulog",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "natulog ay ito"
       },
       {
         "id": "a2-028-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bumili' mean in English?",
         "explanation": "'bumili' means bought. completed form of bumili (to buy).",
-        "options": [
-          "bought",
-          "played",
-          "left",
-          "cleaned"
-        ],
         "correctAnswer": "bought"
       },
       {
         "id": "a2-028-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'cleaned': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'cleaned': 'Ang _____ ay importante.'",
         "explanation": "'naglinis' means cleaned in Tagalog. completed form of maglinis (to clean).",
         "correctAnswer": "naglinis"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-028-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'left'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'left'.' — Answer: umalis ay ito",
         "explanation": "The correct arrangement means 'left' in Tagalog. completed form of umalis (to leave).",
-        "options": [
-          "umalis",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "umalis",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "umalis ay ito"
       },
       {
         "id": "a2-028-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'dumating' mean in English?",
         "explanation": "'dumating' means arrived. completed form of dumating (to arrive).",
-        "options": [
-          "arrived",
-          "ran",
-          "drank",
-          "wrote"
-        ],
         "correctAnswer": "arrived"
       },
       {
         "id": "a2-028-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'wrote': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'wrote': 'Ang _____ ay importante.'",
         "explanation": "'sumulat' means wrote in Tagalog. completed form of sumulat (to write).",
         "correctAnswer": "sumulat"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-028-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'ran'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'ran'.' — Answer: tumakbo ay ito",
         "explanation": "The correct arrangement means 'ran' in Tagalog. completed form of tumakbo (to run).",
-        "options": [
-          "ito",
-          "ay",
-          "tumakbo"
-        ],
-        "correctAnswer": [
-          "tumakbo",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "tumakbo ay ito"
       },
       {
         "id": "a2-028-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'nagbigay' mean in English?",
         "explanation": "'nagbigay' means gave. completed form of magbigay (to give).",
-        "options": [
-          "watched",
-          "walked",
-          "gave",
-          "studied"
-        ],
         "correctAnswer": "gave"
       },
       {
         "id": "a2-028-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'studied': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'studied': 'Ang _____ ay importante.'",
         "explanation": "'nag-aral' means studied in Tagalog. completed form of mag-aral (to study).",
         "correctAnswer": "nag-aral"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-028-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'walked'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'walked'.' — Answer: naglakad ay ito",
         "explanation": "The correct arrangement means 'walked' in Tagalog. completed form of maglakad (to walk).",
-        "options": [
-          "naglakad",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "naglakad",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "naglakad ay ito"
       },
       {
         "id": "a2-028-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'nagbasa' mean in English?",
         "explanation": "'nagbasa' means read (past). completed form of magbasa (to read).",
-        "options": [
-          "read (past)",
-          "paid",
-          "sang",
-          "worked"
-        ],
         "correctAnswer": "read (past)"
       },
       {
         "id": "a2-028-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'worked': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'worked': 'Ang _____ ay importante.'",
         "explanation": "'nagtrabaho' means worked in Tagalog. completed form of magtrabaho (to work).",
         "correctAnswer": "nagtrabaho"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-028-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'sang'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'sang'.' — Answer: kumanta ay ito",
         "explanation": "The correct arrangement means 'sang' in Tagalog. completed form of kumanta (to sing).",
-        "options": [
-          "kumanta",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "kumanta",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "kumanta ay ito"
       }
     ]
   },

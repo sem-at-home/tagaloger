@@ -36,127 +36,85 @@
     "exercises": [
       {
         "id": "dutch-a2-067-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'gitaar' mean in English?",
-        "options": [
-          "drums",
-          "guitar",
-          "piano",
-          "violin"
-        ],
         "correctAnswer": "guitar",
         "explanation": "'gitaar' means guitar in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-067-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'piano' mean in English?",
-        "options": [
-          "guitar",
-          "drums",
-          "piano",
-          "violin"
-        ],
         "correctAnswer": "piano",
         "explanation": "'piano' means piano in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-067-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'viool' mean in English?",
-        "options": [
-          "guitar",
-          "drums",
-          "violin",
-          "piano"
-        ],
         "correctAnswer": "violin",
         "explanation": "'viool' means violin in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-067-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'drums' mean in English?",
-        "options": [
-          "drums",
-          "violin",
-          "piano",
-          "guitar"
-        ],
         "correctAnswer": "drums",
         "explanation": "'drums' means drums in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-067-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'fluit' mean in English?",
-        "options": [
-          "guitar",
-          "flute",
-          "piano",
-          "violin"
-        ],
         "correctAnswer": "flute",
         "explanation": "'fluit' means flute in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-067-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'film' mean in English?",
-        "options": [
-          "guitar",
-          "violin",
-          "piano",
-          "film"
-        ],
         "correctAnswer": "film",
         "explanation": "'film' means film in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-067-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'concert' mean in English?",
-        "options": [
-          "guitar",
-          "concert",
-          "violin",
-          "piano"
-        ],
         "correctAnswer": "concert",
         "explanation": "'concert' means concert in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-067-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'drums': 'Ik zie de/het _____ daar.' (I see the drums there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'drums': 'Ik zie de/het _____ daar.' (I see the drums there.)",
         "correctAnswer": "drums",
         "explanation": "'drums' is the Dutch word for drums. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-067-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'flute': 'Ik zie de/het _____ daar.' (I see the flute there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'flute': 'Ik zie de/het _____ daar.' (I see the flute there.)",
         "correctAnswer": "fluit",
         "explanation": "'fluit' is the Dutch word for flute. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-067-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'film': 'Ik zie de/het _____ daar.' (I see the film there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'film': 'Ik zie de/het _____ daar.' (I see the film there.)",
         "correctAnswer": "film",
         "explanation": "'film' is the Dutch word for film. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-067-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'concert': 'Ik zie de/het _____ daar.' (I see the concert there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'concert': 'Ik zie de/het _____ daar.' (I see the concert there.)",
         "correctAnswer": "concert",
         "explanation": "'concert' is the Dutch word for concert. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-067-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'theater': 'Ik zie de/het _____ daar.' (I see the theater there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'theater': 'Ik zie de/het _____ daar.' (I see the theater there.)",
         "correctAnswer": "theater",
         "explanation": "'theater' is the Dutch word for theater. It is an important vocabulary word at the A2 level."
       },
@@ -197,58 +155,23 @@
       },
       {
         "id": "dutch-a2-067-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'We cycle to school'",
-        "options": [
-          "school",
-          "fietsen",
-          "Wij",
-          "naar"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "fietsen",
-          "naar",
-          "school"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'We cycle to school' — Answer: Wij fietsen naar school",
+        "correctAnswer": "Wij fietsen naar school",
         "explanation": "'Wij fietsen naar school' means 'We cycle to school'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-067-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The weather is nice today'",
-        "options": [
-          "Het",
-          "is",
-          "weer",
-          "vandaag",
-          "mooi"
-        ],
-        "correctAnswer": [
-          "Het",
-          "weer",
-          "is",
-          "mooi",
-          "vandaag"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The weather is nice today' — Answer: Het weer is mooi vandaag",
+        "correctAnswer": "Het weer is mooi vandaag",
         "explanation": "'Het weer is mooi vandaag' means 'The weather is nice today'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-067-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I have two cats'",
-        "options": [
-          "Ik",
-          "katten",
-          "heb",
-          "twee"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "heb",
-          "twee",
-          "katten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I have two cats' — Answer: Ik heb twee katten",
+        "correctAnswer": "Ik heb twee katten",
         "explanation": "'Ik heb twee katten' means 'I have two cats'. Pay attention to Dutch word order in this sentence."
       }
     ]

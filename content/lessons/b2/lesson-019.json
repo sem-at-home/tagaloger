@@ -56,101 +56,71 @@
     "exercises": [
       {
         "id": "b2-019-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'sakit' mean in formal Tagalog?",
-        "options": [
-          "Hospital",
-          "Cure",
-          "Disease",
-          "A physician"
-        ],
         "correctAnswer": "Disease",
         "explanation": "'sakit' — Disease or illness; a medical condition that affects the normal functioning of the body or mind"
       },
       {
         "id": "b2-019-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'lunas' mean in formal Tagalog?",
-        "options": [
-          "Cure",
-          "Disease",
-          "A physician",
-          "Hospital"
-        ],
         "correctAnswer": "Cure",
         "explanation": "'lunas' — Cure or remedy for a disease; a treatment that eliminates or alleviates a medical condition"
       },
       {
         "id": "b2-019-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pagamutan' mean in formal Tagalog?",
-        "options": [
-          "Cure",
-          "Disease",
-          "A physician",
-          "Hospital"
-        ],
         "correctAnswer": "Hospital",
         "explanation": "'pagamutan' — Hospital or medical facility where patients receive treatment and care from healthcare professionals"
       },
       {
         "id": "b2-019-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'manggagamot' mean in formal Tagalog?",
-        "options": [
-          "A physician",
-          "Disease",
-          "Hospital",
-          "Cure"
-        ],
         "correctAnswer": "A physician",
         "explanation": "'manggagamot' — A physician or doctor who diagnoses and treats diseases and medical conditions professionally"
       },
       {
         "id": "b2-019-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'sintomas' mean in formal Tagalog?",
-        "options": [
-          "Disease",
-          "Cure",
-          "Symptoms",
-          "Hospital"
-        ],
         "correctAnswer": "Symptoms",
         "explanation": "'sintomas' — Symptoms or signs of a disease that indicate the presence of a medical condition in a patient"
       },
       {
         "id": "b2-019-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang manggagamot ay nagreseta ng gamot para sa malalang _____.' (The doctor prescribed medicine for the serious illness.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang manggagamot ay nagreseta ng gamot para sa malalang _____.' (The doctor prescribed medicine for the serious illness.)",
         "correctAnswer": "sakit",
         "explanation": "'sakit' — Disease or illness; a medical condition that affects the normal functioning of t. The complete sentence is: 'Ang manggagamot ay nagreseta ng gamot para sa malalang sakit.'"
       },
       {
         "id": "b2-019-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang pagamutan ay nagbibigay ng libreng serbisyo sa mga mahihirap.' (The hospital provides free services to the poor.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang pagamutan ay nagbibigay ng libreng serbisyo sa mga mahihirap.' (The hospital provides free services to the poor.)",
         "correctAnswer": "lunas",
         "explanation": "'lunas' — Cure or remedy for a disease; a treatment that eliminates or alleviates a medica. The complete sentence is: 'Ang pagamutan ay nagbibigay ng libreng serbisyo sa mga mahihirap.'"
       },
       {
         "id": "b2-019-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang mga sintomas ng sakit ay kinabibilangan ng lagnat at ubo.' (The symptoms of the disease include fever and cough.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang mga sintomas ng sakit ay kinabibilangan ng lagnat at ubo.' (The symptoms of the disease include fever and cough.)",
         "correctAnswer": "pagamutan",
         "explanation": "'pagamutan' — Hospital or medical facility where patients receive treatment and care from heal. The complete sentence is: 'Ang mga sintomas ng sakit ay kinabibilangan ng lagnat at ubo.'"
       },
       {
         "id": "b2-019-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang mga mananaliksik ay naghahanap ng lunas sa nakamamatay na sakit.' (The researchers are looking for a cure for the deadly disease.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang mga mananaliksik ay naghahanap ng lunas sa nakamamatay na sakit.' (The researchers are looking for a cure for the deadly disease.)",
         "correctAnswer": "manggagamot",
         "explanation": "'manggagamot' — A physician or doctor who diagnoses and treats diseases and medical conditions p. The complete sentence is: 'Ang mga mananaliksik ay naghahanap ng lunas sa nakamamatay na sakit.'"
       },
       {
         "id": "b2-019-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang pasyente ay dinala sa pagamutan dahil sa matinding _____.' (The patient was brought to the hospital due to severe symptoms.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang pasyente ay dinala sa pagamutan dahil sa matinding _____.' (The patient was brought to the hospital due to severe symptoms.)",
         "correctAnswer": "sintomas",
         "explanation": "'sintomas' — Symptoms or signs of a disease that indicate the presence of a medical condition. The complete sentence is: 'Ang pasyente ay dinala sa pagamutan dahil sa matinding sintomas.'"
       },
@@ -191,181 +161,50 @@
       },
       {
         "id": "b2-019-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The doctor prescribed medicine for the serious illness.'",
-        "options": [
-          "sakit",
-          "gamot",
-          "manggagamot",
-          "Ang",
-          "para",
-          "malalang",
-          "ng",
-          "sa",
-          "ay",
-          "nagreseta"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "manggagamot",
-          "ay",
-          "nagreseta",
-          "ng",
-          "gamot",
-          "para",
-          "sa",
-          "malalang",
-          "sakit"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The doctor prescribed medicine for the serious illness.' — Answer: Ang manggagamot ay nagreseta ng gamot para sa malalang sakit",
+        "correctAnswer": "Ang manggagamot ay nagreseta ng gamot para sa malalang sakit",
         "explanation": "The correct sentence is: 'Ang manggagamot ay nagreseta ng gamot para sa malalang sakit.' — The doctor prescribed medicine for the serious illness.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-019-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The hospital provides free services to the poor.'",
-        "options": [
-          "sa",
-          "mahihirap",
-          "mga",
-          "pagamutan",
-          "Ang",
-          "ay",
-          "libreng",
-          "ng",
-          "nagbibigay",
-          "serbisyo"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "pagamutan",
-          "ay",
-          "nagbibigay",
-          "ng",
-          "libreng",
-          "serbisyo",
-          "sa",
-          "mga",
-          "mahihirap"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The hospital provides free services to the poor.' — Answer: Ang pagamutan ay nagbibigay ng libreng serbisyo sa mga mahihirap",
+        "correctAnswer": "Ang pagamutan ay nagbibigay ng libreng serbisyo sa mga mahihirap",
         "explanation": "The correct sentence is: 'Ang pagamutan ay nagbibigay ng libreng serbisyo sa mga mahihirap.' — The hospital provides free services to the poor.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-019-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The symptoms of the disease include fever and cough.'",
-        "options": [
-          "at",
-          "ubo",
-          "ng",
-          "sakit",
-          "ay",
-          "mga",
-          "ng",
-          "lagnat",
-          "sintomas",
-          "kinabibilangan",
-          "Ang"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "mga",
-          "sintomas",
-          "ng",
-          "sakit",
-          "ay",
-          "kinabibilangan",
-          "ng",
-          "lagnat",
-          "at",
-          "ubo"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The symptoms of the disease include fever and cough.' — Answer: Ang mga sintomas ng sakit ay kinabibilangan ng lagnat at ubo",
+        "correctAnswer": "Ang mga sintomas ng sakit ay kinabibilangan ng lagnat at ubo",
         "explanation": "The correct sentence is: 'Ang mga sintomas ng sakit ay kinabibilangan ng lagnat at ubo.' — The symptoms of the disease include fever and cough.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-019-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The researchers are looking for a cure for the deadly disease.'",
-        "options": [
-          "nakamamatay",
-          "mananaliksik",
-          "sa",
-          "mga",
-          "lunas",
-          "ng",
-          "ay",
-          "na",
-          "Ang",
-          "naghahanap",
-          "sakit"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "mga",
-          "mananaliksik",
-          "ay",
-          "naghahanap",
-          "ng",
-          "lunas",
-          "sa",
-          "nakamamatay",
-          "na",
-          "sakit"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The researchers are looking for a cure for the deadly disease.' — Answer: Ang mga mananaliksik ay naghahanap ng lunas sa nakamamatay na sakit",
+        "correctAnswer": "Ang mga mananaliksik ay naghahanap ng lunas sa nakamamatay na sakit",
         "explanation": "The correct sentence is: 'Ang mga mananaliksik ay naghahanap ng lunas sa nakamamatay na sakit.' — The researchers are looking for a cure for the deadly disease.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-019-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The patient was brought to the hospital due to severe symptoms.'",
-        "options": [
-          "Ang",
-          "matinding",
-          "dahil",
-          "sintomas",
-          "dinala",
-          "ay",
-          "sa",
-          "sa",
-          "pagamutan",
-          "pasyente"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "pasyente",
-          "ay",
-          "dinala",
-          "sa",
-          "pagamutan",
-          "dahil",
-          "sa",
-          "matinding",
-          "sintomas"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The patient was brought to the hospital due to severe symptoms.' — Answer: Ang pasyente ay dinala sa pagamutan dahil sa matinding sintomas",
+        "correctAnswer": "Ang pasyente ay dinala sa pagamutan dahil sa matinding sintomas",
         "explanation": "The correct sentence is: 'Ang pasyente ay dinala sa pagamutan dahil sa matinding sintomas.' — The patient was brought to the hospital due to severe symptoms.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-019-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'pagamutan'?",
-        "options": [
-          "sakit",
-          "ospital",
-          "lunas",
-          "manggagamot"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'pagamutan'?",
         "correctAnswer": "ospital",
         "explanation": "'ospital' is related to 'pagamutan'. Hospital or medical facility where patients receive treatmen. Related words include: ospital, klinika, sanatoryo."
       },
       {
         "id": "b2-019-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'manggagamot'?",
-        "options": [
-          "lunas",
-          "sakit",
-          "pagamutan",
-          "doktor"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'manggagamot'?",
         "correctAnswer": "doktor",
         "explanation": "'doktor' is related to 'manggagamot'. A physician or doctor who diagnoses and treats diseases and . Related words include: doktor, siruhano, espesyalista."
       }

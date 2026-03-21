@@ -10,47 +10,29 @@
     "exercises": [
       {
         "id": "dutch-b2-002-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which sentence expresses a real (open) condition about the future?",
-        "options": [
-          "Als ik rijk zou zijn, koop ik een huis.",
-          "Als ik rijk ben, koop ik een huis.",
-          "Als ik rijk was, zou ik een huis kopen.",
-          "Indien ik rijk geweest was, had ik een huis gekocht."
-        ],
+        "type": "translation",
+        "prompt": "What sentence expresses a real (open) condition about the future?",
         "correctAnswer": "Als ik rijk ben, koop ik een huis.",
         "explanation": "A real (open) condition uses the present tense in both clauses: 'Als ik rijk ben, koop ik een huis' = If I am rich, I will buy a house. This expresses a genuine possibility."
       },
       {
         "id": "dutch-b2-002-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which sentence expresses an unreal (hypothetical) condition in the present?",
-        "options": [
-          "Als hij harder werkt, slaagt hij.",
-          "Als hij harder werkte, zou hij slagen.",
-          "Als hij harder heeft gewerkt, slaagt hij.",
-          "Indien hij harder werkt, zal hij slagen."
-        ],
+        "type": "translation",
+        "prompt": "What sentence expresses an unreal (hypothetical) condition in the present?",
         "correctAnswer": "Als hij harder werkte, zou hij slagen.",
         "explanation": "An unreal present condition uses the past tense ('werkte') in the if-clause and 'zou + infinitive' in the main clause: 'Als hij harder werkte, zou hij slagen' = If he worked harder, he would pass."
       },
       {
         "id": "dutch-b2-002-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct form: 'Als ik meer tijd _____, zou ik vaker sporten.' (If I had more time, I would exercise more often.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct form: 'Als ik meer tijd _____, zou ik vaker sporten.' (If I had more time, I would exercise more often.)",
         "correctAnswer": "had",
         "explanation": "For an unreal present condition, use the simple past tense in the 'als'-clause: 'had' (past tense of 'hebben'). 'Als ik meer tijd had, zou ik vaker sporten.'"
       },
       {
         "id": "dutch-b2-002-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which sentence expresses a counterfactual past condition (something that did not happen)?",
-        "options": [
-          "Als zij eerder was gekomen, had zij de trein gehaald.",
-          "Als zij eerder komt, haalt zij de trein.",
-          "Als zij eerder zou komen, haalt zij de trein.",
-          "Als zij eerder kwamen, zouden zij de trein halen."
-        ],
+        "type": "translation",
+        "prompt": "What sentence expresses a counterfactual past condition (something that did not happen)?",
         "correctAnswer": "Als zij eerder was gekomen, had zij de trein gehaald.",
         "explanation": "A counterfactual past condition uses the past perfect ('was gekomen') in the if-clause and 'had + past participle' in the main clause. This describes something that did NOT happen."
       },
@@ -63,29 +45,22 @@
       },
       {
         "id": "dutch-b2-002-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct form: 'Indien de wet _____ worden aangenomen, zou dat grote gevolgen hebben.' (If the law were to be passed, that would have major consequences.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct form: 'Indien de wet _____ worden aangenomen, zou dat grote gevolgen hebben.' (If the law were to be passed, that would have major consequences.)",
         "correctAnswer": "zou",
         "explanation": "'Indien' is the formal equivalent of 'als'. 'Indien de wet zou worden aangenomen' = If the law were to be passed. 'Zou worden aangenomen' = would be passed (passive conditional)."
       },
       {
         "id": "dutch-b2-002-ex-07",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'If I were you, I would not accept that offer.'",
-        "options": ["Als", "ik", "jou", "was", "zou", "ik", "dat", "aanbod", "niet", "accepteren"],
-        "correctAnswer": ["Als", "ik", "jou", "was", "zou", "ik", "dat", "aanbod", "niet", "accepteren"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'If I were you, I would not accept that offer.' — Answer: Als ik jou was zou ik dat aanbod niet accepteren",
+        "correctAnswer": "Als ik jou was zou ik dat aanbod niet accepteren",
         "explanation": "'Als ik jou was, zou ik dat aanbod niet accepteren.' = If I were you, I would not accept that offer. 'Aanbod' = offer, 'accepteren' = to accept."
       },
       {
         "id": "dutch-b2-002-ex-08",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the difference between 'als' and 'indien' in conditional sentences?",
-        "options": [
-          "'Als' is for real conditions; 'indien' is for unreal conditions",
-          "'Indien' is more formal than 'als' but both introduce conditional clauses",
-          "'Als' is only used in spoken Dutch; 'indien' only in written Dutch",
-          "'Indien' requires 'zou' in the main clause; 'als' does not"
-        ],
         "correctAnswer": "'Indien' is more formal than 'als' but both introduce conditional clauses",
         "explanation": "Both 'als' and 'indien' mean 'if' and introduce conditional clauses. 'Indien' is more formal and is typically found in legal, official, or written contexts."
       },
@@ -98,30 +73,23 @@
       },
       {
         "id": "dutch-b2-002-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct form: 'Als het morgen mooi weer _____, gaan we naar het strand.' (If the weather is nice tomorrow, we will go to the beach.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct form: 'Als het morgen mooi weer _____, gaan we naar het strand.' (If the weather is nice tomorrow, we will go to the beach.)",
         "correctAnswer": "is",
         "explanation": "This is a real (open) condition about the future, so both clauses use the present tense: 'Als het mooi weer is, gaan we naar het strand.' Present tense in both clauses signals a genuine possibility."
       },
       {
         "id": "dutch-b2-002-ex-11",
-        "type": "multiple_choice",
-        "prompt": "Which sentence correctly uses a mixed conditional (past condition, present result)?",
-        "options": [
-          "Als ik gisteren had gestudeerd, zou ik nu klaar zijn.",
-          "Als ik gisteren studeerde, ben ik nu klaar.",
-          "Als ik gisteren studeer, zou ik nu klaar zijn.",
-          "Als ik gisteren had gestudeerd, was ik nu klaar."
-        ],
+        "type": "translation",
+        "prompt": "What sentence correctly uses a mixed conditional (past condition, present result)?",
         "correctAnswer": "Als ik gisteren had gestudeerd, zou ik nu klaar zijn.",
         "explanation": "A mixed conditional combines a past condition ('had gestudeerd' — past perfect) with a present result ('zou nu klaar zijn' — conditional). This expresses how a past action would affect the present."
       },
       {
         "id": "dutch-b2-002-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'If circumstances change, we will revise our policy.'",
-        "options": ["Indien", "de", "omstandigheden", "veranderen", "herzien", "wij", "ons", "beleid"],
-        "correctAnswer": ["Indien", "de", "omstandigheden", "veranderen", "herzien", "wij", "ons", "beleid"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'If circumstances change, we will revise our policy.' — Answer: Indien de omstandigheden veranderen herzien wij ons beleid",
+        "correctAnswer": "Indien de omstandigheden veranderen herzien wij ons beleid",
         "explanation": "'Indien de omstandigheden veranderen, herzien wij ons beleid.' — formal register with 'indien'. 'Herzien' = to revise. 'Beleid' = policy. Note the inversion in the main clause."
       },
       {
@@ -133,16 +101,15 @@
       },
       {
         "id": "dutch-b2-002-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct form: 'Als wij eerder _____ vertrokken, hadden wij de file vermeden.' (If we had left earlier, we would have avoided the traffic jam.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct form: 'Als wij eerder _____ vertrokken, hadden wij de file vermeden.' (If we had left earlier, we would have avoided the traffic jam.)",
         "correctAnswer": "waren",
         "explanation": "Counterfactual past with 'zijn' verbs: 'Als wij eerder waren vertrokken' (past perfect with 'zijn'). 'Vertrekken' uses 'zijn' as auxiliary. 'De file' = traffic jam, 'vermijden' = to avoid."
       },
       {
         "id": "dutch-b2-002-ex-15",
-        "type": "multiple_choice",
-        "prompt": "Which word can replace 'als' in formal conditional sentences?",
-        "options": ["wanneer", "indien", "omdat", "hoewel"],
+        "type": "translation",
+        "prompt": "What word can replace 'als' in formal conditional sentences?",
         "correctAnswer": "indien",
         "explanation": "'Indien' is the formal equivalent of 'als' in conditional sentences. 'Wanneer' can also mean 'if/when' but is less formal. 'Omdat' = because, 'hoewel' = although — these are not conditional."
       },
@@ -155,30 +122,23 @@
       },
       {
         "id": "dutch-b2-002-ex-17",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct form: 'Stel dat je de loterij _____, wat zou je dan doen?' (Suppose you won the lottery, what would you do?)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct form: 'Stel dat je de loterij _____, wat zou je dan doen?' (Suppose you won the lottery, what would you do?)",
         "correctAnswer": "won",
         "explanation": "'Stel dat' = suppose that — introduces a hypothetical scenario, similar to 'als'. Uses past tense for unreal conditions: 'Stel dat je de loterij won' = Suppose you won the lottery."
       },
       {
         "id": "dutch-b2-002-ex-18",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mits' mean in a conditional context?",
-        "options": [
-          "unless",
-          "provided that / on condition that",
-          "even if",
-          "as long as"
-        ],
         "correctAnswer": "provided that / on condition that",
         "explanation": "'Mits' = provided that / on condition that. It introduces a strict condition: 'Mits u akkoord gaat, tekenen wij het contract' = Provided you agree, we will sign the contract. More formal than 'als'."
       },
       {
         "id": "dutch-b2-002-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'If she had not helped me, I would never have succeeded.'",
-        "options": ["Als", "zij", "mij", "niet", "had", "geholpen", "zou", "ik", "nooit", "zijn", "geslaagd"],
-        "correctAnswer": ["Als", "zij", "mij", "niet", "had", "geholpen", "zou", "ik", "nooit", "zijn", "geslaagd"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'If she had not helped me, I would never have succeeded.' — Answer: Als zij mij niet had geholpen zou ik nooit zijn geslaagd",
+        "correctAnswer": "Als zij mij niet had geholpen zou ik nooit zijn geslaagd",
         "explanation": "'Als zij mij niet had geholpen, zou ik nooit zijn geslaagd.' — counterfactual past. 'Slagen' uses 'zijn' as auxiliary: 'zou zijn geslaagd' = would have succeeded."
       },
       {
@@ -190,8 +150,8 @@
       },
       {
         "id": "dutch-b2-002-ex-21",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the correct form: 'Tenzij het regent, _____ wij buiten eten.' (Unless it rains, we will eat outside.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the correct form: 'Tenzij het regent, _____ wij buiten eten.' (Unless it rains, we will eat outside.)",
         "correctAnswer": "zullen",
         "explanation": "'Tenzij' = unless — introduces a negative condition. 'Tenzij het regent, zullen wij buiten eten.' The main clause uses future tense 'zullen' for a real condition about the future."
       }

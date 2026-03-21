@@ -10,101 +10,71 @@
     "exercises": [
       {
         "id": "dutch-b1-054-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'teleurgesteld' mean?",
-        "options": [
-          "excited",
-          "disappointed",
-          "relieved",
-          "confused"
-        ],
         "correctAnswer": "disappointed",
         "explanation": "'Teleurgesteld' means disappointed. 'Ik ben teleurgesteld in het resultaat' = I am disappointed in the result."
       },
       {
         "id": "dutch-b1-054-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'proud'?",
-        "options": [
-          "trots",
-          "boos",
-          "bang",
-          "blij"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'proud'?",
         "correctAnswer": "trots",
         "explanation": "'Trots' means proud. 'Ik ben trots op je' = I am proud of you. 'Trots zijn op' = to be proud of."
       },
       {
         "id": "dutch-b1-054-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de vakantiedagen' mean?",
-        "options": [
-          "sick days",
-          "holiday days",
-          "working days",
-          "weekends"
-        ],
         "correctAnswer": "holiday days",
         "explanation": "'De vakantiedagen' means holiday/vacation days. Dutch employees typically get 20-25 vakantiedagen per year."
       },
       {
         "id": "dutch-b1-054-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de magnetron' mean?",
-        "options": [
-          "the oven",
-          "the microwave",
-          "the fridge",
-          "the dishwasher"
-        ],
         "correctAnswer": "the microwave",
         "explanation": "'De magnetron' means the microwave. 'In de magnetron opwarmen' = to heat up in the microwave."
       },
       {
         "id": "dutch-b1-054-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de zoekmachine' mean?",
-        "options": [
-          "the social media",
-          "the search engine",
-          "the website",
-          "the browser"
-        ],
         "correctAnswer": "the search engine",
         "explanation": "'De zoekmachine' means the search engine. 'Zoek' = search, 'machine' = machine. Google is the most used one."
       },
       {
         "id": "dutch-b1-054-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Ik heb een _____ gemaakt bij de tandarts. (I made an appointment with the dentist.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik heb een _____ gemaakt bij de tandarts. (I made an appointment with the dentist.)",
         "correctAnswer": "afspraak",
         "explanation": "'Een afspraak maken' = to make an appointment. 'Bij de tandarts' = with the dentist. Common scheduling phrase."
       },
       {
         "id": "dutch-b1-054-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "De trein heeft twintig minuten _____. (The train has a twenty-minute delay.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De trein heeft twintig minuten _____. (The train has a twenty-minute delay.)",
         "correctAnswer": "vertraging",
         "explanation": "'Vertraging hebben' = to be delayed. 'Twintig minuten vertraging' = a twenty-minute delay."
       },
       {
         "id": "dutch-b1-054-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Wij moeten de _____ voor vrijdag inleveren. (We have to submit the report by Friday.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Wij moeten de _____ voor vrijdag inleveren. (We have to submit the report by Friday.)",
         "correctAnswer": "rapportage",
         "explanation": "'De rapportage' = the report. 'Inleveren' = to submit. 'Voor vrijdag' = by Friday. Professional Dutch."
       },
       {
         "id": "dutch-b1-054-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Hij is _____ geworden na het goede nieuws. (He became happy after the good news.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Hij is _____ geworden na het goede nieuws. (He became happy after the good news.)",
         "correctAnswer": "blij",
         "explanation": "'Blij worden' = to become happy. 'Na het goede nieuws' = after the good news. Common emotion adjective."
       },
       {
         "id": "dutch-b1-054-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Kun je het _____ even opendoen? (Can you open the window?)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Kun je het _____ even opendoen? (Can you open the window?)",
         "correctAnswer": "raam",
         "explanation": "'Het raam' = the window. 'Opendoen' = to open. 'Even' softens the request. Common everyday request."
       },
@@ -145,140 +115,37 @@
       },
       {
         "id": "dutch-b1-054-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'Yesterday I met an old friend in the city centre.'",
-        "options": [
-          "Gisteren",
-          "heb",
-          "ik",
-          "een",
-          "oude",
-          "vriend",
-          "in",
-          "het",
-          "centrum",
-          "ontmoet"
-        ],
-        "correctAnswer": [
-          "Gisteren",
-          "heb",
-          "ik",
-          "een",
-          "oude",
-          "vriend",
-          "in",
-          "het",
-          "centrum",
-          "ontmoet"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'Yesterday I met an old friend in the city centre.' — Answer: Gisteren heb ik een oude vriend in het centrum ontmoet",
+        "correctAnswer": "Gisteren heb ik een oude vriend in het centrum ontmoet",
         "explanation": "Inversion after 'gisteren'. 'Ontmoeten' = to meet. 'Het centrum' = city centre."
       },
       {
         "id": "dutch-b1-054-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'It is important to speak Dutch at work.'",
-        "options": [
-          "Het",
-          "is",
-          "belangrijk",
-          "om",
-          "op",
-          "het",
-          "werk",
-          "Nederlands",
-          "te",
-          "spreken"
-        ],
-        "correctAnswer": [
-          "Het",
-          "is",
-          "belangrijk",
-          "om",
-          "op",
-          "het",
-          "werk",
-          "Nederlands",
-          "te",
-          "spreken"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'It is important to speak Dutch at work.' — Answer: Het is belangrijk om op het werk Nederlands te spreken",
+        "correctAnswer": "Het is belangrijk om op het werk Nederlands te spreken",
         "explanation": "'Het is belangrijk om...te' = it is important to. 'Nederlands spreken' = to speak Dutch."
       },
       {
         "id": "dutch-b1-054-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'He promised that he would be on time.'",
-        "options": [
-          "Hij",
-          "beloofde",
-          "dat",
-          "hij",
-          "op",
-          "tijd",
-          "zou",
-          "zijn"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "beloofde",
-          "dat",
-          "hij",
-          "op",
-          "tijd",
-          "zou",
-          "zijn"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'He promised that he would be on time.' — Answer: Hij beloofde dat hij op tijd zou zijn",
+        "correctAnswer": "Hij beloofde dat hij op tijd zou zijn",
         "explanation": "'Beloven dat' = to promise that. 'Op tijd zijn' = to be on time. 'Zou zijn' = would be."
       },
       {
         "id": "dutch-b1-054-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We have to separate our waste for recycling.'",
-        "options": [
-          "Wij",
-          "moeten",
-          "ons",
-          "afval",
-          "scheiden",
-          "voor",
-          "recycling"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "moeten",
-          "ons",
-          "afval",
-          "scheiden",
-          "voor",
-          "recycling"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We have to separate our waste for recycling.' — Answer: Wij moeten ons afval scheiden voor recycling",
+        "correctAnswer": "Wij moeten ons afval scheiden voor recycling",
         "explanation": "'Afval scheiden' = to separate waste. 'Voor recycling' = for recycling."
       },
       {
         "id": "dutch-b1-054-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I go to the gym three times a week.'",
-        "options": [
-          "Ik",
-          "ga",
-          "drie",
-          "keer",
-          "per",
-          "week",
-          "naar",
-          "de",
-          "sportschool"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ga",
-          "drie",
-          "keer",
-          "per",
-          "week",
-          "naar",
-          "de",
-          "sportschool"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I go to the gym three times a week.' — Answer: Ik ga drie keer per week naar de sportschool",
+        "correctAnswer": "Ik ga drie keer per week naar de sportschool",
         "explanation": "'De sportschool' = the gym. 'Drie keer per week' = three times a week."
       }
     ]

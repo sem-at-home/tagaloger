@@ -10,101 +10,71 @@
     "exercises": [
       {
         "id": "dutch-b1-097-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'proud'?",
-        "options": [
-          "trots",
-          "boos",
-          "bang",
-          "blij"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'proud'?",
         "correctAnswer": "trots",
         "explanation": "'Trots' means proud. 'Ik ben trots op je' = I am proud of you. 'Trots zijn op' = to be proud of."
       },
       {
         "id": "dutch-b1-097-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de vakantiedagen' mean?",
-        "options": [
-          "sick days",
-          "holiday days",
-          "working days",
-          "weekends"
-        ],
         "correctAnswer": "holiday days",
         "explanation": "'De vakantiedagen' means holiday/vacation days. Dutch employees typically get 20-25 vakantiedagen per year."
       },
       {
         "id": "dutch-b1-097-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de magnetron' mean?",
-        "options": [
-          "the oven",
-          "the microwave",
-          "the fridge",
-          "the dishwasher"
-        ],
         "correctAnswer": "the microwave",
         "explanation": "'De magnetron' means the microwave. 'In de magnetron opwarmen' = to heat up in the microwave."
       },
       {
         "id": "dutch-b1-097-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de zoekmachine' mean?",
-        "options": [
-          "the social media",
-          "the search engine",
-          "the website",
-          "the browser"
-        ],
         "correctAnswer": "the search engine",
         "explanation": "'De zoekmachine' means the search engine. 'Zoek' = search, 'machine' = machine. Google is the most used one."
       },
       {
         "id": "dutch-b1-097-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de luchtvervuiling' mean?",
-        "options": [
-          "water pollution",
-          "air pollution",
-          "noise pollution",
-          "light pollution"
-        ],
         "correctAnswer": "air pollution",
         "explanation": "'De luchtvervuiling' means air pollution. 'Lucht' = air, 'vervuiling' = pollution. A concern in Dutch cities."
       },
       {
         "id": "dutch-b1-097-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "De _____ begint om negen uur. (The lesson starts at nine o'clock.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ begint om negen uur. (The lesson starts at nine o'clock.)",
         "correctAnswer": "les",
         "explanation": "'De les' = the lesson/class. 'Beginnen om' = to start at. 'Om negen uur' = at nine o'clock."
       },
       {
         "id": "dutch-b1-097-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Ik moet mijn _____ verlengen bij de gemeente. (I have to renew my passport at the municipality.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik moet mijn _____ verlengen bij de gemeente. (I have to renew my passport at the municipality.)",
         "correctAnswer": "paspoort",
         "explanation": "'Het paspoort' = the passport. 'Verlengen' = to renew. 'Bij de gemeente' = at the municipality."
       },
       {
         "id": "dutch-b1-097-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Zij heeft een _____ gestuurd naar haar baas. (She sent an email to her boss.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Zij heeft een _____ gestuurd naar haar baas. (She sent an email to her boss.)",
         "correctAnswer": "e-mail",
         "explanation": "'Een e-mail sturen' = to send an email. 'Naar haar baas' = to her boss. Standard workplace communication."
       },
       {
         "id": "dutch-b1-097-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Het _____ is vandaag erg slecht. (The weather is very bad today.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Het _____ is vandaag erg slecht. (The weather is very bad today.)",
         "correctAnswer": "weer",
         "explanation": "'Het weer' = the weather. 'Erg slecht' = very bad. Discussing weather is a favourite Dutch pastime."
       },
       {
         "id": "dutch-b1-097-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Wij gaan naar de _____ om boodschappen te doen. (We go to the supermarket to do groceries.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Wij gaan naar de _____ om boodschappen te doen. (We go to the supermarket to do groceries.)",
         "correctAnswer": "supermarkt",
         "explanation": "'De supermarkt' = the supermarket. 'Boodschappen doen' = to do groceries. Common activity."
       },
@@ -145,152 +115,44 @@
       },
       {
         "id": "dutch-b1-097-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'She reads the newspaper every morning.'",
-        "options": [
-          "Zij",
-          "leest",
-          "elke",
-          "ochtend",
-          "de",
-          "krant"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "leest",
-          "elke",
-          "ochtend",
-          "de",
-          "krant"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'She reads the newspaper every morning.' — Answer: Zij leest elke ochtend de krant",
+        "correctAnswer": "Zij leest elke ochtend de krant",
         "explanation": "'Lezen' = to read. 'Elke ochtend' = every morning. 'De krant' = the newspaper."
       },
       {
         "id": "dutch-b1-097-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'They decided to move to a bigger house.'",
-        "options": [
-          "Zij",
-          "hebben",
-          "besloten",
-          "om",
-          "naar",
-          "een",
-          "groter",
-          "huis",
-          "te",
-          "verhuizen"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "hebben",
-          "besloten",
-          "om",
-          "naar",
-          "een",
-          "groter",
-          "huis",
-          "te",
-          "verhuizen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'They decided to move to a bigger house.' — Answer: Zij hebben besloten om naar een groter huis te verhuizen",
+        "correctAnswer": "Zij hebben besloten om naar een groter huis te verhuizen",
         "explanation": "'Besluiten om...te' = to decide to. 'Verhuizen' = to move. 'Om...te' construction."
       },
       {
         "id": "dutch-b1-097-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I enjoy cycling along the canals.'",
-        "options": [
-          "Ik",
-          "fiets",
-          "graag",
-          "langs",
-          "de",
-          "grachten"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "fiets",
-          "graag",
-          "langs",
-          "de",
-          "grachten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I enjoy cycling along the canals.' — Answer: Ik fiets graag langs de grachten",
+        "correctAnswer": "Ik fiets graag langs de grachten",
         "explanation": "'Fietsen' = to cycle. 'Graag' = gladly. 'Langs de grachten' = along the canals."
       },
       {
         "id": "dutch-b1-097-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The doctor said that I should rest more.'",
-        "options": [
-          "De",
-          "dokter",
-          "zei",
-          "dat",
-          "ik",
-          "meer",
-          "moet",
-          "rusten"
-        ],
-        "correctAnswer": [
-          "De",
-          "dokter",
-          "zei",
-          "dat",
-          "ik",
-          "meer",
-          "moet",
-          "rusten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The doctor said that I should rest more.' — Answer: De dokter zei dat ik meer moet rusten",
+        "correctAnswer": "De dokter zei dat ik meer moet rusten",
         "explanation": "'Zeggen dat' = to say that. 'Meer rusten' = to rest more. Verb at end of subordinate clause."
       },
       {
         "id": "dutch-b1-097-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We are looking for a restaurant that serves Indonesian food.'",
-        "options": [
-          "Wij",
-          "zoeken",
-          "een",
-          "restaurant",
-          "dat",
-          "Indonesisch",
-          "eten",
-          "serveert"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "zoeken",
-          "een",
-          "restaurant",
-          "dat",
-          "Indonesisch",
-          "eten",
-          "serveert"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We are looking for a restaurant that serves Indonesian food.' — Answer: Wij zoeken een restaurant dat Indonesisch eten serveert",
+        "correctAnswer": "Wij zoeken een restaurant dat Indonesisch eten serveert",
         "explanation": "Relative clause with 'dat' (het-word). 'Indonesisch eten' = Indonesian food."
       },
       {
         "id": "dutch-b1-097-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'Because of the rain, the match has been cancelled.'",
-        "options": [
-          "Vanwege",
-          "de",
-          "regen",
-          "is",
-          "de",
-          "wedstrijd",
-          "afgelast"
-        ],
-        "correctAnswer": [
-          "Vanwege",
-          "de",
-          "regen",
-          "is",
-          "de",
-          "wedstrijd",
-          "afgelast"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'Because of the rain, the match has been cancelled.' — Answer: Vanwege de regen is de wedstrijd afgelast",
+        "correctAnswer": "Vanwege de regen is de wedstrijd afgelast",
         "explanation": "'Vanwege' = because of. 'Afgelasten' = to cancel (event). Passive: 'is afgelast'."
       }
     ]

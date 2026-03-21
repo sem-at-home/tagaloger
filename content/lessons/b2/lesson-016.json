@@ -9,108 +9,78 @@
     "exercises": [
       {
         "id": "b2-016-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Nagtulungan ang mga kapit-bahay sa paglilinis ng komunidad.'?",
-        "options": [
-          "The neighbors helped each other in cleaning the community.",
-          "The neighbors helped each other in cleaning the community incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The neighbors helped each other in cleaning the community.",
         "explanation": "'Nagtulungan ang mga kapit-bahay sa paglilinis ng komunidad.' correctly translates to 'The neighbors helped each other in cleaning the community.'. This demonstrates the reciprocal actions (mag- -an) pattern in formal Tagalog."
       },
       {
         "id": "b2-016-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Nagkasunduan ang dalawang partido sa usapin ng kapayapaan.'?",
-        "options": [
-          "The two parties agreed with each other on the peace issue.",
-          "The two parties agreed with each other on the peace issue incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The two parties agreed with each other on the peace issue.",
         "explanation": "'Nagkasunduan ang dalawang partido sa usapin ng kapayapaan.' correctly translates to 'The two parties agreed with each other on the peace issue.'. This demonstrates the reciprocal actions (mag- -an) pattern in formal Tagalog."
       },
       {
         "id": "b2-016-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Nagpalitan sila ng ideya sa pulong.'?",
-        "options": [
-          "They exchanged ideas with each other at the meeting.",
-          "They exchanged ideas with each other at the meeting incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "They exchanged ideas with each other at the meeting.",
         "explanation": "'Nagpalitan sila ng ideya sa pulong.' correctly translates to 'They exchanged ideas with each other at the meeting.'. This demonstrates the reciprocal actions (mag- -an) pattern in formal Tagalog."
       },
       {
         "id": "b2-016-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Nagmahalan ang dalawang pamilya sa kabila ng pagkakaiba.'?",
-        "options": [
-          "The two families loved each other despite their differences.",
-          "The two families loved each other despite their differences incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The two families loved each other despite their differences.",
         "explanation": "'Nagmahalan ang dalawang pamilya sa kabila ng pagkakaiba.' correctly translates to 'The two families loved each other despite their differences.'. This demonstrates the reciprocal actions (mag- -an) pattern in formal Tagalog."
       },
       {
         "id": "b2-016-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Mag-usapan natin ang mga detalye ng kasunduan.'?",
-        "options": [
-          "Let us discuss the details of the agreement with each other.",
-          "Let us discuss the details of the agreement with each other incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "Let us discuss the details of the agreement with each other.",
         "explanation": "'Mag-usapan natin ang mga detalye ng kasunduan.' correctly translates to 'Let us discuss the details of the agreement with each other.'. This demonstrates the reciprocal actions (mag- -an) pattern in formal Tagalog."
       },
       {
         "id": "b2-016-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: '_____ ang mga kapit-bahay sa paglilinis ng komunidad.' (The neighbors helped each other in cleaning the community.)",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ ang mga kapit-bahay sa paglilinis ng komunidad.' (The neighbors helped each other in cleaning the community.)",
         "correctAnswer": "Nagtulungan",
         "explanation": "The missing word is 'Nagtulungan'. The complete sentence 'Nagtulungan ang mga kapit-bahay sa paglilinis ng komunidad.' means 'The neighbors helped each other in cleaning the community.'. This illustrates reciprocal actions (mag- -an)."
       },
       {
         "id": "b2-016-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Nagkasunduan _____ dalawang partido sa usapin ng kapayapaan.' (The two parties agreed with each other on the peace issue.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Nagkasunduan _____ dalawang partido sa usapin ng kapayapaan.' (The two parties agreed with each other on the peace issue.)",
         "correctAnswer": "ang",
         "explanation": "The missing word is 'ang'. The complete sentence 'Nagkasunduan ang dalawang partido sa usapin ng kapayapaan.' means 'The two parties agreed with each other on the peace issue.'. This illustrates reciprocal actions (mag- -an)."
       },
       {
         "id": "b2-016-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Nagpalitan sila _____ ideya sa pulong.' (They exchanged ideas with each other at the meeting.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Nagpalitan sila _____ ideya sa pulong.' (They exchanged ideas with each other at the meeting.)",
         "correctAnswer": "ng",
         "explanation": "The missing word is 'ng'. The complete sentence 'Nagpalitan sila ng ideya sa pulong.' means 'They exchanged ideas with each other at the meeting.'. This illustrates reciprocal actions (mag- -an)."
       },
       {
         "id": "b2-016-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Nagmahalan ang dalawang _____ sa kabila ng pagkakaiba.' (The two families loved each other despite their differences.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Nagmahalan ang dalawang _____ sa kabila ng pagkakaiba.' (The two families loved each other despite their differences.)",
         "correctAnswer": "pamilya",
         "explanation": "The missing word is 'pamilya'. The complete sentence 'Nagmahalan ang dalawang pamilya sa kabila ng pagkakaiba.' means 'The two families loved each other despite their differences.'. This illustrates reciprocal actions (mag- -an)."
       },
       {
         "id": "b2-016-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Mag-usapan natin ang mga _____ ng kasunduan.' (Let us discuss the details of the agreement with each other.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Mag-usapan natin ang mga _____ ng kasunduan.' (Let us discuss the details of the agreement with each other.)",
         "correctAnswer": "detalye",
         "explanation": "The missing word is 'detalye'. The complete sentence 'Mag-usapan natin ang mga detalye ng kasunduan.' means 'Let us discuss the details of the agreement with each other.'. This illustrates reciprocal actions (mag- -an)."
       },
       {
         "id": "b2-016-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Nagtulungan ang mga kapit-bahay sa _____ ng komunidad.' (The neighbors helped each other in cleaning the community.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Nagtulungan ang mga kapit-bahay sa _____ ng komunidad.' (The neighbors helped each other in cleaning the community.)",
         "correctAnswer": "paglilinis",
         "explanation": "The missing word is 'paglilinis'. The complete sentence 'Nagtulungan ang mga kapit-bahay sa paglilinis ng komunidad.' means 'The neighbors helped each other in cleaning the community.'. This illustrates reciprocal actions (mag- -an)."
       },
@@ -151,138 +121,43 @@
       },
       {
         "id": "b2-016-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The neighbors helped each other in cleaning the community.'",
-        "options": [
-          "komunidad",
-          "paglilinis",
-          "mga",
-          "kapit-bahay",
-          "ng",
-          "Nagtulungan",
-          "ang",
-          "sa"
-        ],
-        "correctAnswer": [
-          "Nagtulungan",
-          "ang",
-          "mga",
-          "kapit-bahay",
-          "sa",
-          "paglilinis",
-          "ng",
-          "komunidad"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The neighbors helped each other in cleaning the community.' — Answer: Nagtulungan ang mga kapit-bahay sa paglilinis ng komunidad",
+        "correctAnswer": "Nagtulungan ang mga kapit-bahay sa paglilinis ng komunidad",
         "explanation": "The correct sentence is: 'Nagtulungan ang mga kapit-bahay sa paglilinis ng komunidad.' — 'The neighbors helped each other in cleaning the community.'. This demonstrates reciprocal actions (mag- -an) in Tagalog."
       },
       {
         "id": "b2-016-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The two parties agreed with each other on the peace issue.'",
-        "options": [
-          "usapin",
-          "kapayapaan",
-          "Nagkasunduan",
-          "dalawang",
-          "sa",
-          "ang",
-          "ng",
-          "partido"
-        ],
-        "correctAnswer": [
-          "Nagkasunduan",
-          "ang",
-          "dalawang",
-          "partido",
-          "sa",
-          "usapin",
-          "ng",
-          "kapayapaan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The two parties agreed with each other on the peace issue.' — Answer: Nagkasunduan ang dalawang partido sa usapin ng kapayapaan",
+        "correctAnswer": "Nagkasunduan ang dalawang partido sa usapin ng kapayapaan",
         "explanation": "The correct sentence is: 'Nagkasunduan ang dalawang partido sa usapin ng kapayapaan.' — 'The two parties agreed with each other on the peace issue.'. This demonstrates reciprocal actions (mag- -an) in Tagalog."
       },
       {
         "id": "b2-016-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'They exchanged ideas with each other at the meeting.'",
-        "options": [
-          "pulong",
-          "ideya",
-          "sa",
-          "Nagpalitan",
-          "sila",
-          "ng"
-        ],
-        "correctAnswer": [
-          "Nagpalitan",
-          "sila",
-          "ng",
-          "ideya",
-          "sa",
-          "pulong"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'They exchanged ideas with each other at the meeting.' — Answer: Nagpalitan sila ng ideya sa pulong",
+        "correctAnswer": "Nagpalitan sila ng ideya sa pulong",
         "explanation": "The correct sentence is: 'Nagpalitan sila ng ideya sa pulong.' — 'They exchanged ideas with each other at the meeting.'. This demonstrates reciprocal actions (mag- -an) in Tagalog."
       },
       {
         "id": "b2-016-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The two families loved each other despite their differences.'",
-        "options": [
-          "pagkakaiba",
-          "Nagmahalan",
-          "ang",
-          "kabila",
-          "ng",
-          "pamilya",
-          "dalawang",
-          "sa"
-        ],
-        "correctAnswer": [
-          "Nagmahalan",
-          "ang",
-          "dalawang",
-          "pamilya",
-          "sa",
-          "kabila",
-          "ng",
-          "pagkakaiba"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The two families loved each other despite their differences.' — Answer: Nagmahalan ang dalawang pamilya sa kabila ng pagkakaiba",
+        "correctAnswer": "Nagmahalan ang dalawang pamilya sa kabila ng pagkakaiba",
         "explanation": "The correct sentence is: 'Nagmahalan ang dalawang pamilya sa kabila ng pagkakaiba.' — 'The two families loved each other despite their differences.'. This demonstrates reciprocal actions (mag- -an) in Tagalog."
       },
       {
         "id": "b2-016-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Let us discuss the details of the agreement with each other.'",
-        "options": [
-          "kasunduan",
-          "ang",
-          "detalye",
-          "natin",
-          "Mag-usapan",
-          "ng",
-          "mga"
-        ],
-        "correctAnswer": [
-          "Mag-usapan",
-          "natin",
-          "ang",
-          "mga",
-          "detalye",
-          "ng",
-          "kasunduan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Let us discuss the details of the agreement with each other.' — Answer: Mag-usapan natin ang mga detalye ng kasunduan",
+        "correctAnswer": "Mag-usapan natin ang mga detalye ng kasunduan",
         "explanation": "The correct sentence is: 'Mag-usapan natin ang mga detalye ng kasunduan.' — 'Let us discuss the details of the agreement with each other.'. This demonstrates reciprocal actions (mag- -an) in Tagalog."
       },
       {
         "id": "b2-016-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following best describes reciprocal actions (mag- -an)?",
-        "options": [
-          "Reciprocal verb forms in Tagalog use the circumfix 'mag- -an...",
-          "A type of Filipino food",
-          "A traditional dance form",
-          "A geographical feature"
-        ],
+        "type": "translation",
+        "prompt": "What of the following best describes reciprocal actions (mag- -an)?",
         "correctAnswer": "Reciprocal verb forms in Tagalog use the circumfix 'mag- -an...",
         "explanation": "Reciprocal Actions (Mag- -an) — Reciprocal verb forms in Tagalog use the circumfix 'mag- -an' to express mutual or reciprocal action. This is a key grammar concept at the B2 level."
       }

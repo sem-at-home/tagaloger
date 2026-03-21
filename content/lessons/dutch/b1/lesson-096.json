@@ -10,121 +10,85 @@
     "exercises": [
       {
         "id": "dutch-b1-096-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de rekening' mean?",
-        "options": [
-          "the receipt",
-          "the bill/account",
-          "the salary",
-          "the tax"
-        ],
         "correctAnswer": "the bill/account",
         "explanation": "'De rekening' can mean the bill or a bank account. 'De rekening betalen' = to pay the bill."
       },
       {
         "id": "dutch-b1-096-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to save money'?",
-        "options": [
-          "uitgeven",
-          "sparen",
-          "lenen",
-          "betalen"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'to save money'?",
         "correctAnswer": "sparen",
         "explanation": "'Sparen' means to save money. 'Een spaarrekening' = a savings account. 'Ik spaar voor een vakantie.'"
       },
       {
         "id": "dutch-b1-096-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de belasting' mean?",
-        "options": [
-          "the salary",
-          "the tax",
-          "the fine",
-          "the discount"
-        ],
         "correctAnswer": "the tax",
         "explanation": "'De belasting' means tax. 'Belasting betalen' = to pay tax. 'De Belastingdienst' = the Dutch Tax Authority."
       },
       {
         "id": "dutch-b1-096-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het schilderij' mean?",
-        "options": [
-          "the sculpture",
-          "the painting",
-          "the photograph",
-          "the drawing"
-        ],
         "correctAnswer": "the painting",
         "explanation": "'Het schilderij' means the painting. The Netherlands is famous for paintings by Rembrandt and Vermeer."
       },
       {
         "id": "dutch-b1-096-ex-05",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'exhibition'?",
-        "options": [
-          "de tentoonstelling",
-          "de voorstelling",
-          "de verzameling",
-          "de galerie"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'exhibition'?",
         "correctAnswer": "de tentoonstelling",
         "explanation": "'De tentoonstelling' means exhibition. 'Een tentoonstelling bezoeken' = to visit an exhibition."
       },
       {
         "id": "dutch-b1-096-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'gezellig' mean?",
-        "options": [
-          "boring",
-          "cosy/convivial",
-          "expensive",
-          "traditional"
-        ],
         "correctAnswer": "cosy/convivial",
         "explanation": "'Gezellig' is a uniquely Dutch concept meaning cosy, convivial, or pleasant. Untranslatable but essential!"
       },
       {
         "id": "dutch-b1-096-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Ik heb een _____ gemaakt bij de tandarts. (I made an appointment with the dentist.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik heb een _____ gemaakt bij de tandarts. (I made an appointment with the dentist.)",
         "correctAnswer": "afspraak",
         "explanation": "'Een afspraak maken' = to make an appointment. 'Bij de tandarts' = with the dentist. Common scheduling phrase."
       },
       {
         "id": "dutch-b1-096-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "De trein heeft twintig minuten _____. (The train has a twenty-minute delay.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De trein heeft twintig minuten _____. (The train has a twenty-minute delay.)",
         "correctAnswer": "vertraging",
         "explanation": "'Vertraging hebben' = to be delayed. 'Twintig minuten vertraging' = a twenty-minute delay."
       },
       {
         "id": "dutch-b1-096-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Wij moeten de _____ voor vrijdag inleveren. (We have to submit the report by Friday.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Wij moeten de _____ voor vrijdag inleveren. (We have to submit the report by Friday.)",
         "correctAnswer": "rapportage",
         "explanation": "'De rapportage' = the report. 'Inleveren' = to submit. 'Voor vrijdag' = by Friday. Professional Dutch."
       },
       {
         "id": "dutch-b1-096-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Hij is _____ geworden na het goede nieuws. (He became happy after the good news.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Hij is _____ geworden na het goede nieuws. (He became happy after the good news.)",
         "correctAnswer": "blij",
         "explanation": "'Blij worden' = to become happy. 'Na het goede nieuws' = after the good news. Common emotion adjective."
       },
       {
         "id": "dutch-b1-096-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Kun je het _____ even opendoen? (Can you open the window?)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Kun je het _____ even opendoen? (Can you open the window?)",
         "correctAnswer": "raam",
         "explanation": "'Het raam' = the window. 'Opendoen' = to open. 'Even' softens the request. Common everyday request."
       },
       {
         "id": "dutch-b1-096-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "De _____ begint om negen uur. (The lesson starts at nine o'clock.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ begint om negen uur. (The lesson starts at nine o'clock.)",
         "correctAnswer": "les",
         "explanation": "'De les' = the lesson/class. 'Beginnen om' = to start at. 'Om negen uur' = at nine o'clock."
       },
@@ -158,100 +122,30 @@
       },
       {
         "id": "dutch-b1-096-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I would like to order a coffee with milk.'",
-        "options": [
-          "Ik",
-          "wil",
-          "graag",
-          "een",
-          "koffie",
-          "met",
-          "melk",
-          "bestellen"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "wil",
-          "graag",
-          "een",
-          "koffie",
-          "met",
-          "melk",
-          "bestellen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I would like to order a coffee with milk.' — Answer: Ik wil graag een koffie met melk bestellen",
+        "correctAnswer": "Ik wil graag een koffie met melk bestellen",
         "explanation": "'Bestellen' = to order. 'Koffie met melk' = coffee with milk. Polite ordering."
       },
       {
         "id": "dutch-b1-096-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'Although it is raining, we go for a walk.'",
-        "options": [
-          "Hoewel",
-          "het",
-          "regent",
-          "gaan",
-          "we",
-          "wandelen"
-        ],
-        "correctAnswer": [
-          "Hoewel",
-          "het",
-          "regent",
-          "gaan",
-          "we",
-          "wandelen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'Although it is raining, we go for a walk.' — Answer: Hoewel het regent gaan we wandelen",
+        "correctAnswer": "Hoewel het regent gaan we wandelen",
         "explanation": "'Hoewel' = although. After subordinate clause, main clause starts with verb: 'gaan we'."
       },
       {
         "id": "dutch-b1-096-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'He asked whether I wanted to come along.'",
-        "options": [
-          "Hij",
-          "vroeg",
-          "of",
-          "ik",
-          "mee",
-          "wilde",
-          "komen"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "vroeg",
-          "of",
-          "ik",
-          "mee",
-          "wilde",
-          "komen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'He asked whether I wanted to come along.' — Answer: Hij vroeg of ik mee wilde komen",
+        "correctAnswer": "Hij vroeg of ik mee wilde komen",
         "explanation": "'Vragen of' = to ask whether. 'Meekomen' = to come along. Subordinate clause word order."
       },
       {
         "id": "dutch-b1-096-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The museum is open from Tuesday to Sunday.'",
-        "options": [
-          "Het",
-          "museum",
-          "is",
-          "open",
-          "van",
-          "dinsdag",
-          "tot",
-          "zondag"
-        ],
-        "correctAnswer": [
-          "Het",
-          "museum",
-          "is",
-          "open",
-          "van",
-          "dinsdag",
-          "tot",
-          "zondag"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The museum is open from Tuesday to Sunday.' — Answer: Het museum is open van dinsdag tot zondag",
+        "correctAnswer": "Het museum is open van dinsdag tot zondag",
         "explanation": "'Van...tot' = from...to. 'Open' = open. Common opening hours format."
       }
     ]

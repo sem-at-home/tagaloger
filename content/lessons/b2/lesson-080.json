@@ -9,108 +9,78 @@
     "exercises": [
       {
         "id": "b2-080-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Ang pangunahing layunin ng programa ay mapabuti ang kabuhayan.'?",
-        "options": [
-          "The primary goal of the program is to improve livelihood.",
-          "The primary goal of the program is to improve livelihood incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The primary goal of the program is to improve livelihood.",
         "explanation": "'Ang pangunahing layunin ng programa ay mapabuti ang kabuhayan.' correctly translates to 'The primary goal of the program is to improve livelihood.'. This demonstrates the cleft sentences and topicalization pattern in formal Tagalog."
       },
       {
         "id": "b2-080-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Ang ginawa ng pamahalaan ay magpatupad ng bagong batas.'?",
-        "options": [
-          "What the government did was implement a new law.",
-          "What the government did was implement a new law incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "What the government did was implement a new law.",
         "explanation": "'Ang ginawa ng pamahalaan ay magpatupad ng bagong batas.' correctly translates to 'What the government did was implement a new law.'. This demonstrates the cleft sentences and topicalization pattern in formal Tagalog."
       },
       {
         "id": "b2-080-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Ang mga mamamayan ang dapat na makinabang sa pag-unlad.'?",
-        "options": [
-          "It is the citizens who should benefit from development.",
-          "It is the citizens who should benefit from development incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "It is the citizens who should benefit from development.",
         "explanation": "'Ang mga mamamayan ang dapat na makinabang sa pag-unlad.' correctly translates to 'It is the citizens who should benefit from development.'. This demonstrates the cleft sentences and topicalization pattern in formal Tagalog."
       },
       {
         "id": "b2-080-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Ang kailangan ng bansa ay tunay na pagbabago.'?",
-        "options": [
-          "What the country needs is real change.",
-          "What the country needs is real change incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "What the country needs is real change.",
         "explanation": "'Ang kailangan ng bansa ay tunay na pagbabago.' correctly translates to 'What the country needs is real change.'. This demonstrates the cleft sentences and topicalization pattern in formal Tagalog."
       },
       {
         "id": "b2-080-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Ang sanhi ng krisis ay ang kawalan ng maayos na pagpaplano.'?",
-        "options": [
-          "The cause of the crisis is the lack of proper planning.",
-          "The cause of the crisis is the lack of proper planning incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The cause of the crisis is the lack of proper planning.",
         "explanation": "'Ang sanhi ng krisis ay ang kawalan ng maayos na pagpaplano.' correctly translates to 'The cause of the crisis is the lack of proper planning.'. This demonstrates the cleft sentences and topicalization pattern in formal Tagalog."
       },
       {
         "id": "b2-080-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: '_____ pangunahing layunin ng programa ay mapabuti ang kabuhayan.' (The primary goal of the program is to improve livelihood.)",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ pangunahing layunin ng programa ay mapabuti ang kabuhayan.' (The primary goal of the program is to improve livelihood.)",
         "correctAnswer": "Ang",
         "explanation": "The missing word is 'Ang'. The complete sentence 'Ang pangunahing layunin ng programa ay mapabuti ang kabuhayan.' means 'The primary goal of the program is to improve livelihood.'. This illustrates cleft sentences and topicalization."
       },
       {
         "id": "b2-080-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ang _____ ng pamahalaan ay magpatupad ng bagong batas.' (What the government did was implement a new law.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng pamahalaan ay magpatupad ng bagong batas.' (What the government did was implement a new law.)",
         "correctAnswer": "ginawa",
         "explanation": "The missing word is 'ginawa'. The complete sentence 'Ang ginawa ng pamahalaan ay magpatupad ng bagong batas.' means 'What the government did was implement a new law.'. This illustrates cleft sentences and topicalization."
       },
       {
         "id": "b2-080-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ang mga _____ ang dapat na makinabang sa pag-unlad.' (It is the citizens who should benefit from development.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang mga _____ ang dapat na makinabang sa pag-unlad.' (It is the citizens who should benefit from development.)",
         "correctAnswer": "mamamayan",
         "explanation": "The missing word is 'mamamayan'. The complete sentence 'Ang mga mamamayan ang dapat na makinabang sa pag-unlad.' means 'It is the citizens who should benefit from development.'. This illustrates cleft sentences and topicalization."
       },
       {
         "id": "b2-080-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ang kailangan ng _____ ay tunay na pagbabago.' (What the country needs is real change.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang kailangan ng _____ ay tunay na pagbabago.' (What the country needs is real change.)",
         "correctAnswer": "bansa",
         "explanation": "The missing word is 'bansa'. The complete sentence 'Ang kailangan ng bansa ay tunay na pagbabago.' means 'What the country needs is real change.'. This illustrates cleft sentences and topicalization."
       },
       {
         "id": "b2-080-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ang sanhi ng krisis _____ ang kawalan ng maayos na pagpaplano.' (The cause of the crisis is the lack of proper planning.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang sanhi ng krisis _____ ang kawalan ng maayos na pagpaplano.' (The cause of the crisis is the lack of proper planning.)",
         "correctAnswer": "ay",
         "explanation": "The missing word is 'ay'. The complete sentence 'Ang sanhi ng krisis ay ang kawalan ng maayos na pagpaplano.' means 'The cause of the crisis is the lack of proper planning.'. This illustrates cleft sentences and topicalization."
       },
       {
         "id": "b2-080-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ang pangunahing l_____unin ng programa ay mapabuti ang kabuhayan.' (The primary goal of the program is to improve livelihood.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang pangunahing l_____unin ng programa ay mapabuti ang kabuhayan.' (The primary goal of the program is to improve livelihood.)",
         "correctAnswer": "ay",
         "explanation": "The missing word is 'ay'. The complete sentence 'Ang pangunahing layunin ng programa ay mapabuti ang kabuhayan.' means 'The primary goal of the program is to improve livelihood.'. This illustrates cleft sentences and topicalization."
       },
@@ -151,156 +121,43 @@
       },
       {
         "id": "b2-080-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The primary goal of the program is to improve livelihood.'",
-        "options": [
-          "ay",
-          "ng",
-          "ang",
-          "programa",
-          "Ang",
-          "mapabuti",
-          "kabuhayan",
-          "layunin",
-          "pangunahing"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "pangunahing",
-          "layunin",
-          "ng",
-          "programa",
-          "ay",
-          "mapabuti",
-          "ang",
-          "kabuhayan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The primary goal of the program is to improve livelihood.' — Answer: Ang pangunahing layunin ng programa ay mapabuti ang kabuhayan",
+        "correctAnswer": "Ang pangunahing layunin ng programa ay mapabuti ang kabuhayan",
         "explanation": "The correct sentence is: 'Ang pangunahing layunin ng programa ay mapabuti ang kabuhayan.' — 'The primary goal of the program is to improve livelihood.'. This demonstrates cleft sentences and topicalization in Tagalog."
       },
       {
         "id": "b2-080-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'What the government did was implement a new law.'",
-        "options": [
-          "pamahalaan",
-          "ginawa",
-          "ng",
-          "batas",
-          "ay",
-          "Ang",
-          "ng",
-          "magpatupad",
-          "bagong"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "ginawa",
-          "ng",
-          "pamahalaan",
-          "ay",
-          "magpatupad",
-          "ng",
-          "bagong",
-          "batas"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'What the government did was implement a new law.' — Answer: Ang ginawa ng pamahalaan ay magpatupad ng bagong batas",
+        "correctAnswer": "Ang ginawa ng pamahalaan ay magpatupad ng bagong batas",
         "explanation": "The correct sentence is: 'Ang ginawa ng pamahalaan ay magpatupad ng bagong batas.' — 'What the government did was implement a new law.'. This demonstrates cleft sentences and topicalization in Tagalog."
       },
       {
         "id": "b2-080-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'It is the citizens who should benefit from development.'",
-        "options": [
-          "pag-unlad",
-          "makinabang",
-          "sa",
-          "mga",
-          "Ang",
-          "dapat",
-          "na",
-          "mamamayan",
-          "ang"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "mga",
-          "mamamayan",
-          "ang",
-          "dapat",
-          "na",
-          "makinabang",
-          "sa",
-          "pag-unlad"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'It is the citizens who should benefit from development.' — Answer: Ang mga mamamayan ang dapat na makinabang sa pag-unlad",
+        "correctAnswer": "Ang mga mamamayan ang dapat na makinabang sa pag-unlad",
         "explanation": "The correct sentence is: 'Ang mga mamamayan ang dapat na makinabang sa pag-unlad.' — 'It is the citizens who should benefit from development.'. This demonstrates cleft sentences and topicalization in Tagalog."
       },
       {
         "id": "b2-080-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'What the country needs is real change.'",
-        "options": [
-          "kailangan",
-          "na",
-          "pagbabago",
-          "Ang",
-          "ay",
-          "bansa",
-          "ng",
-          "tunay"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "kailangan",
-          "ng",
-          "bansa",
-          "ay",
-          "tunay",
-          "na",
-          "pagbabago"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'What the country needs is real change.' — Answer: Ang kailangan ng bansa ay tunay na pagbabago",
+        "correctAnswer": "Ang kailangan ng bansa ay tunay na pagbabago",
         "explanation": "The correct sentence is: 'Ang kailangan ng bansa ay tunay na pagbabago.' — 'What the country needs is real change.'. This demonstrates cleft sentences and topicalization in Tagalog."
       },
       {
         "id": "b2-080-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The cause of the crisis is the lack of proper planning.'",
-        "options": [
-          "ay",
-          "ng",
-          "maayos",
-          "Ang",
-          "na",
-          "ng",
-          "ang",
-          "sanhi",
-          "kawalan",
-          "krisis",
-          "pagpaplano"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "sanhi",
-          "ng",
-          "krisis",
-          "ay",
-          "ang",
-          "kawalan",
-          "ng",
-          "maayos",
-          "na",
-          "pagpaplano"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The cause of the crisis is the lack of proper planning.' — Answer: Ang sanhi ng krisis ay ang kawalan ng maayos na pagpaplano",
+        "correctAnswer": "Ang sanhi ng krisis ay ang kawalan ng maayos na pagpaplano",
         "explanation": "The correct sentence is: 'Ang sanhi ng krisis ay ang kawalan ng maayos na pagpaplano.' — 'The cause of the crisis is the lack of proper planning.'. This demonstrates cleft sentences and topicalization in Tagalog."
       },
       {
         "id": "b2-080-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following best describes cleft sentences and topicalization?",
-        "options": [
-          "Cleft sentences in Tagalog use the 'Ang... ay...' constructi...",
-          "A type of Filipino food",
-          "A traditional dance form",
-          "A geographical feature"
-        ],
+        "type": "translation",
+        "prompt": "What of the following best describes cleft sentences and topicalization?",
         "correctAnswer": "Cleft sentences in Tagalog use the 'Ang... ay...' constructi...",
         "explanation": "Cleft Sentences and Topicalization — Cleft sentences in Tagalog use the 'Ang... ay...' construction to topicalize or emphasize a particul. This is a key grammar concept at the B2 level."
       }

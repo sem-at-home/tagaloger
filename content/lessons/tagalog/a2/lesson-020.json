@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-020-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'sino' mean in English?",
         "explanation": "'sino' means who. sino ka means who are you.",
-        "options": [
-          "where",
-          "when",
-          "who",
-          "what"
-        ],
         "correctAnswer": "who"
       },
       {
         "id": "a2-020-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'what': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'what': 'Ang _____ ay importante.'",
         "explanation": "'ano' means what in Tagalog. ano ito means what is this.",
         "correctAnswer": "ano"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-020-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'when'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'when'.' — Answer: kailan ay ito",
         "explanation": "The correct arrangement means 'when' in Tagalog. kailan ang kaarawan mo means when is your birthday.",
-        "options": [
-          "kailan",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "kailan",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "kailan ay ito"
       },
       {
         "id": "a2-020-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bakit' mean in English?",
         "explanation": "'bakit' means why. bakit ka malungkot means why are you sad.",
-        "options": [
-          "why",
-          "how many",
-          "how much",
-          "how"
-        ],
         "correctAnswer": "why"
       },
       {
         "id": "a2-020-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'how': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'how': 'Ang _____ ay importante.'",
         "explanation": "'paano' means how in Tagalog. paano pumunta means how to get there.",
         "correctAnswer": "paano"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-020-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'how much'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'how much'.' — Answer: magkano ay ito",
         "explanation": "The correct arrangement means 'how much' in Tagalog. for price. Magkano ito means how much is this.",
-        "options": [
-          "magkano",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "magkano",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "magkano ay ito"
       },
       {
         "id": "a2-020-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'alin' mean in English?",
         "explanation": "'alin' means which. alin ang gusto mo means which do you want.",
-        "options": [
-          "which",
-          "where is",
-          "how are you",
-          "whose"
-        ],
         "correctAnswer": "which"
       },
       {
         "id": "a2-020-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'whose': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'whose': 'Ang _____ ay importante.'",
         "explanation": "'kanino' means whose in Tagalog. kanino ito means whose is this.",
         "correctAnswer": "kanino"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-020-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'where is'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'where is'.' — Answer: nasaan ay ito",
         "explanation": "The correct arrangement means 'where is' in Tagalog. nasaan ang banyo means where is the bathroom.",
-        "options": [
-          "ito",
-          "ay",
-          "nasaan"
-        ],
-        "correctAnswer": [
-          "nasaan",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "nasaan ay ito"
       },
       {
         "id": "a2-020-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'gaano' mean in English?",
         "explanation": "'gaano' means how (degree). gaano kalayo means how far.",
-        "options": [
-          "until when",
-          "for whom",
-          "how (degree)",
-          "what time"
-        ],
         "correctAnswer": "how (degree)"
       },
       {
         "id": "a2-020-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'what time': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'what time': 'Ang _____ ay importante.'",
         "explanation": "'anong oras' means what time in Tagalog. anong oras na means what time is it.",
         "correctAnswer": "anong oras"
       },
@@ -165,35 +114,22 @@
       },
       {
         "id": "a2-020-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'for whom'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'for whom'.' — Answer: para kanino",
         "explanation": "The correct arrangement means 'for whom' in Tagalog. para kanino ito means for whom is this.",
-        "options": [
-          "para",
-          "kanino"
-        ],
-        "correctAnswer": [
-          "para",
-          "kanino"
-        ]
+        "correctAnswer": "para kanino"
       },
       {
         "id": "a2-020-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'mula saan' mean in English?",
         "explanation": "'mula saan' means from where. mula saan ka means where are you from.",
-        "options": [
-          "from where",
-          "how far",
-          "how long",
-          "about what"
-        ],
         "correctAnswer": "from where"
       },
       {
         "id": "a2-020-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'about what': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'about what': 'Ang _____ ay importante.'",
         "explanation": "'tungkol saan' means about what in Tagalog. tungkol saan ang libro means what is the book about.",
         "correctAnswer": "tungkol saan"
       },
@@ -206,17 +142,10 @@
       },
       {
         "id": "a2-020-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'how long'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'how long'.' — Answer: gaano katagal",
         "explanation": "The correct arrangement means 'how long' in Tagalog. gaano katagal ang byahe means how long is the trip.",
-        "options": [
-          "gaano",
-          "katagal"
-        ],
-        "correctAnswer": [
-          "gaano",
-          "katagal"
-        ]
+        "correctAnswer": "gaano katagal"
       }
     ]
   },

@@ -56,101 +56,71 @@
     "exercises": [
       {
         "id": "b2-043-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pag-uugali' mean in formal Tagalog?",
-        "options": [
-          "Mindset",
-          "Personality",
-          "Behavior",
-          "Emotion"
-        ],
         "correctAnswer": "Behavior",
         "explanation": "'pag-uugali' — Behavior or the way a person acts and conducts themselves in various social and personal situations"
       },
       {
         "id": "b2-043-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'damdamin' mean in formal Tagalog?",
-        "options": [
-          "Behavior",
-          "Personality",
-          "Emotion",
-          "Mindset"
-        ],
         "correctAnswer": "Emotion",
         "explanation": "'damdamin' — Emotion or feeling; the complex psychological state that influences thoughts and behavior patterns"
       },
       {
         "id": "b2-043-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kaisipan' mean in formal Tagalog?",
-        "options": [
-          "Personality",
-          "Behavior",
-          "Mindset",
-          "Emotion"
-        ],
         "correctAnswer": "Mindset",
         "explanation": "'kaisipan' — Mindset or way of thinking; the mental framework that shapes perception and decision-making processes"
       },
       {
         "id": "b2-043-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pagkatao' mean in formal Tagalog?",
-        "options": [
-          "Mindset",
-          "Personality",
-          "Emotion",
-          "Behavior"
-        ],
         "correctAnswer": "Personality",
         "explanation": "'pagkatao' — Personality or the combination of characteristics and qualities that form an individual's distinctive character"
       },
       {
         "id": "b2-043-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'trauma' mean in formal Tagalog?",
-        "options": [
-          "Behavior",
-          "Mindset",
-          "Emotion",
-          "Trauma"
-        ],
         "correctAnswer": "Trauma",
         "explanation": "'trauma' — Trauma or a deeply distressing experience that causes lasting psychological damage and emotional suffering"
       },
       {
         "id": "b2-043-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng tao ay naiimpluwensiyahan ng kanyang kapaligiran.' (A person's behavior is influenced by their environment.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng tao ay naiimpluwensiyahan ng kanyang kapaligiran.' (A person's behavior is influenced by their environment.)",
         "correctAnswer": "pag-uugali",
         "explanation": "'pag-uugali' — Behavior or the way a person acts and conducts themselves in various social and . The complete sentence is: 'Ang pag-uugali ng tao ay naiimpluwensiyahan ng kanyang kapaligiran.'"
       },
       {
         "id": "b2-043-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay may malaking papel sa paggawa ng desisyon.' (Emotions play a big role in decision-making.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay may malaking papel sa paggawa ng desisyon.' (Emotions play a big role in decision-making.)",
         "correctAnswer": "damdamin",
         "explanation": "'damdamin' — Emotion or feeling; the complex psychological state that influences thoughts and. The complete sentence is: 'Ang damdamin ay may malaking papel sa paggawa ng desisyon.'"
       },
       {
         "id": "b2-043-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng isang tao ay hinuhubog ng kanyang mga karanasan.' (A person's mindset is shaped by their experiences.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng isang tao ay hinuhubog ng kanyang mga karanasan.' (A person's mindset is shaped by their experiences.)",
         "correctAnswer": "kaisipan",
         "explanation": "'kaisipan' — Mindset or way of thinking; the mental framework that shapes perception and deci. The complete sentence is: 'Ang kaisipan ng isang tao ay hinuhubog ng kanyang mga karanasan.'"
       },
       {
         "id": "b2-043-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay nabubuo sa mga unang taon ng buhay.' (Personality is formed in the early years of life.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay nabubuo sa mga unang taon ng buhay.' (Personality is formed in the early years of life.)",
         "correctAnswer": "pagkatao",
         "explanation": "'pagkatao' — Personality or the combination of characteristics and qualities that form an ind. The complete sentence is: 'Ang pagkatao ay nabubuo sa mga unang taon ng buhay.'"
       },
       {
         "id": "b2-043-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay maaaring magdulot ng pangmatagalang epekto sa kalusugang pangkaisipan.' (Trauma can cause long-term effects on mental health.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay maaaring magdulot ng pangmatagalang epekto sa kalusugang pangkaisipan.' (Trauma can cause long-term effects on mental health.)",
         "correctAnswer": "trauma",
         "explanation": "'trauma' — Trauma or a deeply distressing experience that causes lasting psychological dama. The complete sentence is: 'Ang trauma ay maaaring magdulot ng pangmatagalang epekto sa kalusugang pangkaisipan.'"
       },
@@ -191,179 +161,50 @@
       },
       {
         "id": "b2-043-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'A person's behavior is influenced by their environment.'",
-        "options": [
-          "kanyang",
-          "naiimpluwensiyahan",
-          "tao",
-          "Ang",
-          "ng",
-          "ay",
-          "ng",
-          "kapaligiran",
-          "pag-uugali"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "pag-uugali",
-          "ng",
-          "tao",
-          "ay",
-          "naiimpluwensiyahan",
-          "ng",
-          "kanyang",
-          "kapaligiran"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'A person's behavior is influenced by their environment.' — Answer: Ang pag-uugali ng tao ay naiimpluwensiyahan ng kanyang kapaligiran",
+        "correctAnswer": "Ang pag-uugali ng tao ay naiimpluwensiyahan ng kanyang kapaligiran",
         "explanation": "The correct sentence is: 'Ang pag-uugali ng tao ay naiimpluwensiyahan ng kanyang kapaligiran.' — A person's behavior is influenced by their environment.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-043-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Emotions play a big role in decision-making.'",
-        "options": [
-          "damdamin",
-          "may",
-          "paggawa",
-          "ay",
-          "papel",
-          "sa",
-          "ng",
-          "malaking",
-          "Ang",
-          "desisyon"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "damdamin",
-          "ay",
-          "may",
-          "malaking",
-          "papel",
-          "sa",
-          "paggawa",
-          "ng",
-          "desisyon"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Emotions play a big role in decision-making.' — Answer: Ang damdamin ay may malaking papel sa paggawa ng desisyon",
+        "correctAnswer": "Ang damdamin ay may malaking papel sa paggawa ng desisyon",
         "explanation": "The correct sentence is: 'Ang damdamin ay may malaking papel sa paggawa ng desisyon.' — Emotions play a big role in decision-making.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-043-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'A person's mindset is shaped by their experiences.'",
-        "options": [
-          "tao",
-          "kaisipan",
-          "kanyang",
-          "isang",
-          "mga",
-          "ay",
-          "ng",
-          "hinuhubog",
-          "karanasan",
-          "ng",
-          "Ang"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "kaisipan",
-          "ng",
-          "isang",
-          "tao",
-          "ay",
-          "hinuhubog",
-          "ng",
-          "kanyang",
-          "mga",
-          "karanasan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'A person's mindset is shaped by their experiences.' — Answer: Ang kaisipan ng isang tao ay hinuhubog ng kanyang mga karanasan",
+        "correctAnswer": "Ang kaisipan ng isang tao ay hinuhubog ng kanyang mga karanasan",
         "explanation": "The correct sentence is: 'Ang kaisipan ng isang tao ay hinuhubog ng kanyang mga karanasan.' — A person's mindset is shaped by their experiences.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-043-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Personality is formed in the early years of life.'",
-        "options": [
-          "unang",
-          "nabubuo",
-          "buhay",
-          "Ang",
-          "ng",
-          "sa",
-          "taon",
-          "pagkatao",
-          "ay",
-          "mga"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "pagkatao",
-          "ay",
-          "nabubuo",
-          "sa",
-          "mga",
-          "unang",
-          "taon",
-          "ng",
-          "buhay"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Personality is formed in the early years of life.' — Answer: Ang pagkatao ay nabubuo sa mga unang taon ng buhay",
+        "correctAnswer": "Ang pagkatao ay nabubuo sa mga unang taon ng buhay",
         "explanation": "The correct sentence is: 'Ang pagkatao ay nabubuo sa mga unang taon ng buhay.' — Personality is formed in the early years of life.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-043-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Trauma can cause long-term effects on mental health.'",
-        "options": [
-          "maaaring",
-          "Ang",
-          "pangkaisipan",
-          "sa",
-          "epekto",
-          "magdulot",
-          "ay",
-          "pangmatagalang",
-          "kalusugang",
-          "ng",
-          "trauma"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "trauma",
-          "ay",
-          "maaaring",
-          "magdulot",
-          "ng",
-          "pangmatagalang",
-          "epekto",
-          "sa",
-          "kalusugang",
-          "pangkaisipan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Trauma can cause long-term effects on mental health.' — Answer: Ang trauma ay maaaring magdulot ng pangmatagalang epekto sa kalusugang pangkaisipan",
+        "correctAnswer": "Ang trauma ay maaaring magdulot ng pangmatagalang epekto sa kalusugang pangkaisipan",
         "explanation": "The correct sentence is: 'Ang trauma ay maaaring magdulot ng pangmatagalang epekto sa kalusugang pangkaisipan.' — Trauma can cause long-term effects on mental health.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-043-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'kaisipan'?",
-        "options": [
-          "damdamin",
-          "pagkatao",
-          "pag-uugali",
-          "pag-iisip"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'kaisipan'?",
         "correctAnswer": "pag-iisip",
         "explanation": "'pag-iisip' is related to 'kaisipan'. Mindset or way of thinking; the mental framework that shapes. Related words include: pag-iisip, isip, mentalidad."
       },
       {
         "id": "b2-043-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'pagkatao'?",
-        "options": [
-          "personalidad",
-          "kaisipan",
-          "damdamin",
-          "pag-uugali"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'pagkatao'?",
         "correctAnswer": "personalidad",
         "explanation": "'personalidad' is related to 'pagkatao'. Personality or the combination of characteristics and qualit. Related words include: personalidad, karakter, ugali."
       }

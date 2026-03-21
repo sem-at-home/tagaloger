@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-065-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'umuulan' mean in English?",
         "explanation": "'umuulan' means it is raining. progressive form of ulan (rain) with um- infix.",
-        "options": [
-          "cold",
-          "windy",
-          "it is raining",
-          "hot"
-        ],
         "correctAnswer": "it is raining"
       },
       {
         "id": "a2-065-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'hot': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'hot': 'Ang _____ ay importante.'",
         "explanation": "'mainit' means hot in Tagalog. from ma- plus init (heat). Describes weather and temperature.",
         "correctAnswer": "mainit"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-065-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'windy'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'windy'.' — Answer: mahangin ay ito",
         "explanation": "The correct arrangement means 'windy' in Tagalog. from ma- plus hangin (wind). Describes breezy weather.",
-        "options": [
-          "mahangin",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "mahangin",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "mahangin ay ito"
       },
       {
         "id": "a2-065-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'maulap' mean in English?",
         "explanation": "'maulap' means cloudy. from ma- plus ulap (cloud). Langit means sky.",
-        "options": [
-          "cloudy",
-          "summer/dry season",
-          "typhoon",
-          "rainy season"
-        ],
         "correctAnswer": "cloudy"
       },
       {
         "id": "a2-065-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'rainy season': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'rainy season': 'Ang _____ ay importante.'",
         "explanation": "'tag-ulan' means rainy season in Tagalog. tag- prefix means season of. Runs June to November.",
         "correctAnswer": "tag-ulan"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-065-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'typhoon'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'typhoon'.' — Answer: bagyo ay ito",
         "explanation": "The correct arrangement means 'typhoon' in Tagalog. Philippines gets about 20 typhoons per year.",
-        "options": [
-          "bagyo",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "bagyo",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "bagyo ay ito"
       },
       {
         "id": "a2-065-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kidlat' mean in English?",
         "explanation": "'kidlat' means lightning. kulog means thunder. They appear together in storms.",
-        "options": [
-          "lightning",
-          "dew",
-          "flood",
-          "rainbow"
-        ],
         "correctAnswer": "lightning"
       },
       {
         "id": "a2-065-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'rainbow': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'rainbow': 'Ang _____ ay importante.'",
         "explanation": "'bahaghari' means rainbow in Tagalog. from bahag (loincloth) and hari (king).",
         "correctAnswer": "bahaghari"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-065-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'dew'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'dew'.' — Answer: hamog ay ito",
         "explanation": "The correct arrangement means 'dew' in Tagalog. common in early morning in cooler mountain areas.",
-        "options": [
-          "ito",
-          "ay",
-          "hamog"
-        ],
-        "correctAnswer": [
-          "hamog",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "hamog ay ito"
       },
       {
         "id": "a2-065-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'payong' mean in English?",
         "explanation": "'payong' means umbrella. essential during rainy season. Magdala ng payong means bring umbrella.",
-        "options": [
-          "temperature",
-          "weather/season",
-          "umbrella",
-          "wind"
-        ],
         "correctAnswer": "umbrella"
       },
       {
         "id": "a2-065-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'wind': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'wind': 'Ang _____ ay importante.'",
         "explanation": "'hangin' means wind in Tagalog. malakas ang hangin means the wind is strong.",
         "correctAnswer": "hangin"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-065-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'weather/season'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'weather/season'.' — Answer: panahon ay ito",
         "explanation": "The correct arrangement means 'weather/season' in Tagalog. can mean weather, season, or time depending on context.",
-        "options": [
-          "panahon",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "panahon",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "panahon ay ito"
       },
       {
         "id": "a2-065-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'langit' mean in English?",
         "explanation": "'langit' means sky. also means heaven. Maulap ang langit means the sky is cloudy.",
-        "options": [
-          "sky",
-          "drizzle",
-          "raincoat",
-          "thunder"
-        ],
         "correctAnswer": "sky"
       },
       {
         "id": "a2-065-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'thunder': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'thunder': 'Ang _____ ay importante.'",
         "explanation": "'kulog' means thunder in Tagalog. loud sound during storms. Malakas ang kulog means loud thunder.",
         "correctAnswer": "kulog"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-065-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'raincoat'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'raincoat'.' — Answer: kapote ay ito",
         "explanation": "The correct arrangement means 'raincoat' in Tagalog. from Spanish capote. Essential during rainy season.",
-        "options": [
-          "kapote",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "kapote",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "kapote ay ito"
       }
     ]
   }

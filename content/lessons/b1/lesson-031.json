@@ -16,40 +16,23 @@
       },
       {
         "id": "b1-031-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'nagagalit' mean?",
-        "options": [
-          "Happy",
-          "Angry",
-          "Sad",
-          "Tired"
-        ],
         "correctAnswer": "Angry",
         "explanation": "'Nagagalit' means angry or getting angry, from root 'galit'. The nag- prefix with reduplication shows ongoing state."
       },
       {
         "id": "b1-031-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Kailangan niyang mag-_____ ng maaga.' (She needs to wake up early.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Kailangan niyang mag-_____ ng maaga.' (She needs to wake up early.)",
         "correctAnswer": "gising",
         "explanation": "'Mag-gising' means to wake up. 'Maaga' means early. This is a common expression for daily routines."
       },
       {
         "id": "b1-031-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'They helped each other with the project.'",
-        "options": [
-          "sa",
-          "Nagtulungan",
-          "proyekto",
-          "sila"
-        ],
-        "correctAnswer": [
-          "Nagtulungan",
-          "sila",
-          "sa",
-          "proyekto"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'They helped each other with the project.' — Answer: Nagtulungan sila sa proyekto",
+        "correctAnswer": "Nagtulungan sila sa proyekto",
         "explanation": "'Nagtulungan sila sa proyekto' — 'nagtulungan' is reciprocal completed form of 'magtulungan' (to help each other)."
       },
       {
@@ -61,44 +44,23 @@
       },
       {
         "id": "b1-031-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'baka' express?",
-        "options": [
-          "Certainty",
-          "Possibility",
-          "Obligation",
-          "Desire"
-        ],
         "correctAnswer": "Possibility",
         "explanation": "'Baka' expresses possibility or uncertainty, similar to 'maybe' or 'might' in English, often with a cautionary tone."
       },
       {
         "id": "b1-031-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Nagdadala siya ng _____ tuwing umuulan.' (She brings an umbrella whenever it rains.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Nagdadala siya ng _____ tuwing umuulan.' (She brings an umbrella whenever it rains.)",
         "correctAnswer": "payong",
         "explanation": "'Payong' means umbrella. 'Nagdadala' is ongoing aspect of 'magdala' (to bring). 'Tuwing umuulan' means whenever it rains."
       },
       {
         "id": "b1-031-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'Before she left, she ate breakfast.'",
-        "options": [
-          "nag-almusal",
-          "siya",
-          "Bago",
-          "umalis",
-          "muna",
-          "siya"
-        ],
-        "correctAnswer": [
-          "Bago",
-          "siya",
-          "umalis",
-          "nag-almusal",
-          "muna",
-          "siya"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Before she left, she ate breakfast.' — Answer: Bago siya umalis nag-almusal muna siya",
+        "correctAnswer": "Bago siya umalis nag-almusal muna siya",
         "explanation": "'Bago siya umalis, nag-almusal muna siya' — 'bago' means before. 'Muna' means first."
       },
       {
@@ -110,50 +72,23 @@
       },
       {
         "id": "b1-031-ex-10",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the contemplated aspect of 'magluto'?",
-        "options": [
-          "Nagluto",
-          "Nagluluto",
-          "Magluluto",
-          "Niluto"
-        ],
         "correctAnswer": "Magluluto",
         "explanation": "'Magluluto' is the contemplated aspect showing future action. Completed: nagluto, Ongoing: nagluluto."
       },
       {
         "id": "b1-031-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Ang _____ ng jeepney ay labinlimang piso.' (The jeepney fare is fifteen pesos.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng jeepney ay labinlimang piso.' (The jeepney fare is fifteen pesos.)",
         "correctAnswer": "pamasahe",
         "explanation": "'Pamasahe' means fare or transportation cost. 'Labinlimang piso' means fifteen pesos. Jeepney fares are regulated."
       },
       {
         "id": "b1-031-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'She sent money to her family in the province.'",
-        "options": [
-          "sa",
-          "ng",
-          "Nagpadala",
-          "pamilya",
-          "pera",
-          "niya",
-          "probinsya",
-          "kanyang",
-          "sa"
-        ],
-        "correctAnswer": [
-          "Nagpadala",
-          "siya",
-          "ng",
-          "pera",
-          "sa",
-          "kanyang",
-          "pamilya",
-          "sa",
-          "probinsya"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She sent money to her family in the province.' — Answer: Nagpadala siya ng pera sa kanyang pamilya sa probinsya",
+        "correctAnswer": "Nagpadala siya ng pera sa kanyang pamilya sa probinsya",
         "explanation": "'Nagpadala siya ng pera sa kanyang pamilya sa probinsya' — 'nagpadala' is completed causative form."
       },
       {
@@ -165,42 +100,23 @@
       },
       {
         "id": "b1-031-ex-14",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'ospital' mean?",
-        "options": [
-          "Office",
-          "School",
-          "Hospital",
-          "Market"
-        ],
         "correctAnswer": "Hospital",
         "explanation": "'Ospital' comes from Spanish 'hospital'. 'Opisina' is office, 'eskwela' is school, 'palengke' is market."
       },
       {
         "id": "b1-031-ex-15",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Ang _____ ng Pilipinas ay tropical.' (The climate of the Philippines is tropical.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng Pilipinas ay tropical.' (The climate of the Philippines is tropical.)",
         "correctAnswer": "klima",
         "explanation": "'Klima' means climate, from Spanish 'clima'. The Philippines has a tropical maritime climate with wet and dry seasons."
       },
       {
         "id": "b1-031-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'She will go to the market tomorrow.'",
-        "options": [
-          "sa",
-          "bukas",
-          "Pupunta",
-          "palengke",
-          "siya"
-        ],
-        "correctAnswer": [
-          "Pupunta",
-          "siya",
-          "sa",
-          "palengke",
-          "bukas"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She will go to the market tomorrow.' — Answer: Pupunta siya sa palengke bukas",
+        "correctAnswer": "Pupunta siya sa palengke bukas",
         "explanation": "'Pupunta siya sa palengke bukas' — 'pupunta' is contemplated aspect of 'pumunta' (to go). 'Bukas' means tomorrow."
       },
       {
@@ -212,45 +128,23 @@
       },
       {
         "id": "b1-031-ex-18",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'good morning' respectfully?",
-        "options": [
-          "Magandang umaga.",
-          "Magandang umaga po.",
-          "Umaga na.",
-          "Maganda ang umaga."
-        ],
         "correctAnswer": "Magandang umaga po.",
         "explanation": "Adding 'po' makes the greeting respectful. 'Po' is used when speaking to elders or people of authority."
       },
       {
         "id": "b1-031-ex-19",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Nag-_____ siya ng Tagalog sa language school.' (She studied Tagalog at a language school.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Nag-_____ siya ng Tagalog sa language school.' (She studied Tagalog at a language school.)",
         "correctAnswer": "aral",
         "explanation": "'Nag-aral' means studied (completed aspect of mag-aral). 'Language school' is used as a loanword in Filipino."
       },
       {
         "id": "b1-031-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange to say: 'The house near the church is big.'",
-        "options": [
-          "sa",
-          "Malaki",
-          "bahay",
-          "simbahan",
-          "malapit",
-          "ang"
-        ],
-        "correctAnswer": [
-          "Malaki",
-          "ang",
-          "bahay",
-          "na",
-          "malapit",
-          "sa",
-          "simbahan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The house near the church is big.' — Answer: Malaki ang bahay na malapit sa simbahan",
+        "correctAnswer": "Malaki ang bahay na malapit sa simbahan",
         "explanation": "'Malaki ang bahay na malapit sa simbahan' — 'malaki' means big. 'Malapit sa' means near."
       },
       {

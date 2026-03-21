@@ -9,108 +9,78 @@
     "exercises": [
       {
         "id": "b2-060-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Hindi kailanman dapat isantabi ang karapatan ng mga mamamayan.'?",
-        "options": [
-          "The rights of citizens should never be set aside.",
-          "The rights of citizens should never be set aside incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The rights of citizens should never be set aside.",
         "explanation": "'Hindi kailanman dapat isantabi ang karapatan ng mga mamamayan.' correctly translates to 'The rights of citizens should never be set aside.'. This demonstrates the complex negation patterns pattern in formal Tagalog."
       },
       {
         "id": "b2-060-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Wala ni isang bansa ang hindi apektado ng pagbabago ng klima.'?",
-        "options": [
-          "Not even one country is unaffected by climate change.",
-          "Not even one country is unaffected by climate change incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "Not even one country is unaffected by climate change.",
         "explanation": "'Wala ni isang bansa ang hindi apektado ng pagbabago ng klima.' correctly translates to 'Not even one country is unaffected by climate change.'. This demonstrates the complex negation patterns pattern in formal Tagalog."
       },
       {
         "id": "b2-060-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Hindi man lamang isinaalang-alang ang opinyon ng publiko.'?",
-        "options": [
-          "The public's opinion was not even considered.",
-          "The public's opinion was not even considered incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The public's opinion was not even considered.",
         "explanation": "'Hindi man lamang isinaalang-alang ang opinyon ng publiko.' correctly translates to 'The public's opinion was not even considered.'. This demonstrates the complex negation patterns pattern in formal Tagalog."
       },
       {
         "id": "b2-060-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Huwag nating hayaang maulit ang mga pagkakamali ng nakaraan.'?",
-        "options": [
-          "Let us not allow the mistakes of the past to be repeated.",
-          "Let us not allow the mistakes of the past to be repeated incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "Let us not allow the mistakes of the past to be repeated.",
         "explanation": "'Huwag nating hayaang maulit ang mga pagkakamali ng nakaraan.' correctly translates to 'Let us not allow the mistakes of the past to be repeated.'. This demonstrates the complex negation patterns pattern in formal Tagalog."
       },
       {
         "id": "b2-060-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Hindi imposible ang pagbabago kung may pagkakaisa.'?",
-        "options": [
-          "Change is not impossible if there is unity.",
-          "Change is not impossible if there is unity incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "Change is not impossible if there is unity.",
         "explanation": "'Hindi imposible ang pagbabago kung may pagkakaisa.' correctly translates to 'Change is not impossible if there is unity.'. This demonstrates the complex negation patterns pattern in formal Tagalog."
       },
       {
         "id": "b2-060-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: '_____ kailanman dapat isantabi ang karapatan ng mga mamamayan.' (The rights of citizens should never be set aside.)",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ kailanman dapat isantabi ang karapatan ng mga mamamayan.' (The rights of citizens should never be set aside.)",
         "correctAnswer": "Hindi",
         "explanation": "The missing word is 'Hindi'. The complete sentence 'Hindi kailanman dapat isantabi ang karapatan ng mga mamamayan.' means 'The rights of citizens should never be set aside.'. This illustrates complex negation patterns."
       },
       {
         "id": "b2-060-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Wala _____ isang bansa ang hindi apektado ng pagbabago ng klima.' (Not even one country is unaffected by climate change.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wala _____ isang bansa ang hindi apektado ng pagbabago ng klima.' (Not even one country is unaffected by climate change.)",
         "correctAnswer": "ni",
         "explanation": "The missing word is 'ni'. The complete sentence 'Wala ni isang bansa ang hindi apektado ng pagbabago ng klima.' means 'Not even one country is unaffected by climate change.'. This illustrates complex negation patterns."
       },
       {
         "id": "b2-060-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Hindi man _____ isinaalang-alang ang opinyon ng publiko.' (The public's opinion was not even considered.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hindi man _____ isinaalang-alang ang opinyon ng publiko.' (The public's opinion was not even considered.)",
         "correctAnswer": "lamang",
         "explanation": "The missing word is 'lamang'. The complete sentence 'Hindi man lamang isinaalang-alang ang opinyon ng publiko.' means 'The public's opinion was not even considered.'. This illustrates complex negation patterns."
       },
       {
         "id": "b2-060-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Huwag nating hayaang _____ ang mga pagkakamali ng nakaraan.' (Let us not allow the mistakes of the past to be repeated.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Huwag nating hayaang _____ ang mga pagkakamali ng nakaraan.' (Let us not allow the mistakes of the past to be repeated.)",
         "correctAnswer": "maulit",
         "explanation": "The missing word is 'maulit'. The complete sentence 'Huwag nating hayaang maulit ang mga pagkakamali ng nakaraan.' means 'Let us not allow the mistakes of the past to be repeated.'. This illustrates complex negation patterns."
       },
       {
         "id": "b2-060-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Hindi imposible ang pagbabago _____ may pagkakaisa.' (Change is not impossible if there is unity.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hindi imposible ang pagbabago _____ may pagkakaisa.' (Change is not impossible if there is unity.)",
         "correctAnswer": "kung",
         "explanation": "The missing word is 'kung'. The complete sentence 'Hindi imposible ang pagbabago kung may pagkakaisa.' means 'Change is not impossible if there is unity.'. This illustrates complex negation patterns."
       },
       {
         "id": "b2-060-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Hindi kailanman dapat isantabi ang _____ ng mga mamamayan.' (The rights of citizens should never be set aside.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hindi kailanman dapat isantabi ang _____ ng mga mamamayan.' (The rights of citizens should never be set aside.)",
         "correctAnswer": "karapatan",
         "explanation": "The missing word is 'karapatan'. The complete sentence 'Hindi kailanman dapat isantabi ang karapatan ng mga mamamayan.' means 'The rights of citizens should never be set aside.'. This illustrates complex negation patterns."
       },
@@ -151,152 +121,43 @@
       },
       {
         "id": "b2-060-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The rights of citizens should never be set aside.'",
-        "options": [
-          "ang",
-          "kailanman",
-          "dapat",
-          "karapatan",
-          "Hindi",
-          "ng",
-          "isantabi",
-          "mamamayan",
-          "mga"
-        ],
-        "correctAnswer": [
-          "Hindi",
-          "kailanman",
-          "dapat",
-          "isantabi",
-          "ang",
-          "karapatan",
-          "ng",
-          "mga",
-          "mamamayan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The rights of citizens should never be set aside.' — Answer: Hindi kailanman dapat isantabi ang karapatan ng mga mamamayan",
+        "correctAnswer": "Hindi kailanman dapat isantabi ang karapatan ng mga mamamayan",
         "explanation": "The correct sentence is: 'Hindi kailanman dapat isantabi ang karapatan ng mga mamamayan.' — 'The rights of citizens should never be set aside.'. This demonstrates complex negation patterns in Tagalog."
       },
       {
         "id": "b2-060-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Not even one country is unaffected by climate change.'",
-        "options": [
-          "pagbabago",
-          "ng",
-          "klima",
-          "ni",
-          "isang",
-          "hindi",
-          "ng",
-          "bansa",
-          "apektado",
-          "ang",
-          "Wala"
-        ],
-        "correctAnswer": [
-          "Wala",
-          "ni",
-          "isang",
-          "bansa",
-          "ang",
-          "hindi",
-          "apektado",
-          "ng",
-          "pagbabago",
-          "ng",
-          "klima"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Not even one country is unaffected by climate change.' — Answer: Wala ni isang bansa ang hindi apektado ng pagbabago ng klima",
+        "correctAnswer": "Wala ni isang bansa ang hindi apektado ng pagbabago ng klima",
         "explanation": "The correct sentence is: 'Wala ni isang bansa ang hindi apektado ng pagbabago ng klima.' — 'Not even one country is unaffected by climate change.'. This demonstrates complex negation patterns in Tagalog."
       },
       {
         "id": "b2-060-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The public's opinion was not even considered.'",
-        "options": [
-          "isinaalang-alang",
-          "Hindi",
-          "publiko",
-          "ang",
-          "man",
-          "lamang",
-          "ng",
-          "opinyon"
-        ],
-        "correctAnswer": [
-          "Hindi",
-          "man",
-          "lamang",
-          "isinaalang-alang",
-          "ang",
-          "opinyon",
-          "ng",
-          "publiko"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The public's opinion was not even considered.' — Answer: Hindi man lamang isinaalang-alang ang opinyon ng publiko",
+        "correctAnswer": "Hindi man lamang isinaalang-alang ang opinyon ng publiko",
         "explanation": "The correct sentence is: 'Hindi man lamang isinaalang-alang ang opinyon ng publiko.' — 'The public's opinion was not even considered.'. This demonstrates complex negation patterns in Tagalog."
       },
       {
         "id": "b2-060-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Let us not allow the mistakes of the past to be repeated.'",
-        "options": [
-          "pagkakamali",
-          "ng",
-          "ang",
-          "maulit",
-          "nakaraan",
-          "mga",
-          "Huwag",
-          "nating",
-          "hayaang"
-        ],
-        "correctAnswer": [
-          "Huwag",
-          "nating",
-          "hayaang",
-          "maulit",
-          "ang",
-          "mga",
-          "pagkakamali",
-          "ng",
-          "nakaraan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Let us not allow the mistakes of the past to be repeated.' — Answer: Huwag nating hayaang maulit ang mga pagkakamali ng nakaraan",
+        "correctAnswer": "Huwag nating hayaang maulit ang mga pagkakamali ng nakaraan",
         "explanation": "The correct sentence is: 'Huwag nating hayaang maulit ang mga pagkakamali ng nakaraan.' — 'Let us not allow the mistakes of the past to be repeated.'. This demonstrates complex negation patterns in Tagalog."
       },
       {
         "id": "b2-060-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Change is not impossible if there is unity.'",
-        "options": [
-          "imposible",
-          "pagkakaisa",
-          "pagbabago",
-          "may",
-          "kung",
-          "Hindi",
-          "ang"
-        ],
-        "correctAnswer": [
-          "Hindi",
-          "imposible",
-          "ang",
-          "pagbabago",
-          "kung",
-          "may",
-          "pagkakaisa"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Change is not impossible if there is unity.' — Answer: Hindi imposible ang pagbabago kung may pagkakaisa",
+        "correctAnswer": "Hindi imposible ang pagbabago kung may pagkakaisa",
         "explanation": "The correct sentence is: 'Hindi imposible ang pagbabago kung may pagkakaisa.' — 'Change is not impossible if there is unity.'. This demonstrates complex negation patterns in Tagalog."
       },
       {
         "id": "b2-060-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following best describes complex negation patterns?",
-        "options": [
-          "Tagalog negation goes beyond simple 'hindi' (not). Complex p...",
-          "A type of Filipino food",
-          "A traditional dance form",
-          "A geographical feature"
-        ],
+        "type": "translation",
+        "prompt": "What of the following best describes complex negation patterns?",
         "correctAnswer": "Tagalog negation goes beyond simple 'hindi' (not). Complex p...",
         "explanation": "Complex Negation Patterns — Tagalog negation goes beyond simple 'hindi' (not). Complex patterns include 'hindi kailanman' (never. This is a key grammar concept at the B2 level."
       }

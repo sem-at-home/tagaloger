@@ -9,108 +9,78 @@
     "exercises": [
       {
         "id": "b2-092-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Mayroon tayong responsibilidad na pangalagaan ang kalikasan.'?",
-        "options": [
-          "We have a responsibility to protect nature.",
-          "We have a responsibility to protect nature incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "We have a responsibility to protect nature.",
         "explanation": "'Mayroon tayong responsibilidad na pangalagaan ang kalikasan.' correctly translates to 'We have a responsibility to protect nature.'. This demonstrates the existential and locative constructions pattern in formal Tagalog."
       },
       {
         "id": "b2-092-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Wala pang pinal na desisyon ang hukuman sa kaso.'?",
-        "options": [
-          "The court has no final decision on the case yet.",
-          "The court has no final decision on the case yet incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The court has no final decision on the case yet.",
         "explanation": "'Wala pang pinal na desisyon ang hukuman sa kaso.' correctly translates to 'The court has no final decision on the case yet.'. This demonstrates the existential and locative constructions pattern in formal Tagalog."
       },
       {
         "id": "b2-092-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Nasa kamay ng mga mamamayan ang kapangyarihang magbago.'?",
-        "options": [
-          "The power to change is in the hands of the citizens.",
-          "The power to change is in the hands of the citizens incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The power to change is in the hands of the citizens.",
         "explanation": "'Nasa kamay ng mga mamamayan ang kapangyarihang magbago.' correctly translates to 'The power to change is in the hands of the citizens.'. This demonstrates the existential and locative constructions pattern in formal Tagalog."
       },
       {
         "id": "b2-092-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Naroon sa ulat ang mga detalye ng pananaliksik.'?",
-        "options": [
-          "The details of the research are there in the report.",
-          "The details of the research are there in the report incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The details of the research are there in the report.",
         "explanation": "'Naroon sa ulat ang mga detalye ng pananaliksik.' correctly translates to 'The details of the research are there in the report.'. This demonstrates the existential and locative constructions pattern in formal Tagalog."
       },
       {
         "id": "b2-092-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'May mga pagkakataon pa para sa pagpapabuti.'?",
-        "options": [
-          "There are still opportunities for improvement.",
-          "There are still opportunities for improvement incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "There are still opportunities for improvement.",
         "explanation": "'May mga pagkakataon pa para sa pagpapabuti.' correctly translates to 'There are still opportunities for improvement.'. This demonstrates the existential and locative constructions pattern in formal Tagalog."
       },
       {
         "id": "b2-092-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: '_____ tayong responsibilidad na pangalagaan ang kalikasan.' (We have a responsibility to protect nature.)",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ tayong responsibilidad na pangalagaan ang kalikasan.' (We have a responsibility to protect nature.)",
         "correctAnswer": "Mayroon",
         "explanation": "The missing word is 'Mayroon'. The complete sentence 'Mayroon tayong responsibilidad na pangalagaan ang kalikasan.' means 'We have a responsibility to protect nature.'. This illustrates existential and locative constructions."
       },
       {
         "id": "b2-092-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Wala _____ pinal na desisyon ang hukuman sa kaso.' (The court has no final decision on the case yet.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wala _____ pinal na desisyon ang hukuman sa kaso.' (The court has no final decision on the case yet.)",
         "correctAnswer": "pang",
         "explanation": "The missing word is 'pang'. The complete sentence 'Wala pang pinal na desisyon ang hukuman sa kaso.' means 'The court has no final decision on the case yet.'. This illustrates existential and locative constructions."
       },
       {
         "id": "b2-092-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Nasa kamay _____ mga mamamayan ang kapangyarihang magbago.' (The power to change is in the hands of the citizens.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Nasa kamay _____ mga mamamayan ang kapangyarihang magbago.' (The power to change is in the hands of the citizens.)",
         "correctAnswer": "ng",
         "explanation": "The missing word is 'ng'. The complete sentence 'Nasa kamay ng mga mamamayan ang kapangyarihang magbago.' means 'The power to change is in the hands of the citizens.'. This illustrates existential and locative constructions."
       },
       {
         "id": "b2-092-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Naroon sa ulat _____ mga detalye ng pananaliksik.' (The details of the research are there in the report.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Naroon sa ulat _____ mga detalye ng pananaliksik.' (The details of the research are there in the report.)",
         "correctAnswer": "ang",
         "explanation": "The missing word is 'ang'. The complete sentence 'Naroon sa ulat ang mga detalye ng pananaliksik.' means 'The details of the research are there in the report.'. This illustrates existential and locative constructions."
       },
       {
         "id": "b2-092-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'May mga pagkakataon pa _____ sa pagpapabuti.' (There are still opportunities for improvement.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'May mga pagkakataon pa _____ sa pagpapabuti.' (There are still opportunities for improvement.)",
         "correctAnswer": "para",
         "explanation": "The missing word is 'para'. The complete sentence 'May mga pagkakataon pa para sa pagpapabuti.' means 'There are still opportunities for improvement.'. This illustrates existential and locative constructions."
       },
       {
         "id": "b2-092-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Mayroon tayong responsibilidad na p_____alagaan ang kalikasan.' (We have a responsibility to protect nature.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Mayroon tayong responsibilidad na p_____alagaan ang kalikasan.' (We have a responsibility to protect nature.)",
         "correctAnswer": "ang",
         "explanation": "The missing word is 'ang'. The complete sentence 'Mayroon tayong responsibilidad na pangalagaan ang kalikasan.' means 'We have a responsibility to protect nature.'. This illustrates existential and locative constructions."
       },
@@ -151,142 +121,43 @@
       },
       {
         "id": "b2-092-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'We have a responsibility to protect nature.'",
-        "options": [
-          "tayong",
-          "responsibilidad",
-          "Mayroon",
-          "na",
-          "pangalagaan",
-          "ang",
-          "kalikasan"
-        ],
-        "correctAnswer": [
-          "Mayroon",
-          "tayong",
-          "responsibilidad",
-          "na",
-          "pangalagaan",
-          "ang",
-          "kalikasan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'We have a responsibility to protect nature.' — Answer: Mayroon tayong responsibilidad na pangalagaan ang kalikasan",
+        "correctAnswer": "Mayroon tayong responsibilidad na pangalagaan ang kalikasan",
         "explanation": "The correct sentence is: 'Mayroon tayong responsibilidad na pangalagaan ang kalikasan.' — 'We have a responsibility to protect nature.'. This demonstrates existential and locative constructions in Tagalog."
       },
       {
         "id": "b2-092-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The court has no final decision on the case yet.'",
-        "options": [
-          "na",
-          "ang",
-          "Wala",
-          "pang",
-          "desisyon",
-          "kaso",
-          "hukuman",
-          "sa",
-          "pinal"
-        ],
-        "correctAnswer": [
-          "Wala",
-          "pang",
-          "pinal",
-          "na",
-          "desisyon",
-          "ang",
-          "hukuman",
-          "sa",
-          "kaso"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The court has no final decision on the case yet.' — Answer: Wala pang pinal na desisyon ang hukuman sa kaso",
+        "correctAnswer": "Wala pang pinal na desisyon ang hukuman sa kaso",
         "explanation": "The correct sentence is: 'Wala pang pinal na desisyon ang hukuman sa kaso.' — 'The court has no final decision on the case yet.'. This demonstrates existential and locative constructions in Tagalog."
       },
       {
         "id": "b2-092-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The power to change is in the hands of the citizens.'",
-        "options": [
-          "kapangyarihang",
-          "kamay",
-          "magbago",
-          "ng",
-          "mga",
-          "ang",
-          "Nasa",
-          "mamamayan"
-        ],
-        "correctAnswer": [
-          "Nasa",
-          "kamay",
-          "ng",
-          "mga",
-          "mamamayan",
-          "ang",
-          "kapangyarihang",
-          "magbago"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The power to change is in the hands of the citizens.' — Answer: Nasa kamay ng mga mamamayan ang kapangyarihang magbago",
+        "correctAnswer": "Nasa kamay ng mga mamamayan ang kapangyarihang magbago",
         "explanation": "The correct sentence is: 'Nasa kamay ng mga mamamayan ang kapangyarihang magbago.' — 'The power to change is in the hands of the citizens.'. This demonstrates existential and locative constructions in Tagalog."
       },
       {
         "id": "b2-092-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The details of the research are there in the report.'",
-        "options": [
-          "detalye",
-          "sa",
-          "mga",
-          "ulat",
-          "ang",
-          "pananaliksik",
-          "Naroon",
-          "ng"
-        ],
-        "correctAnswer": [
-          "Naroon",
-          "sa",
-          "ulat",
-          "ang",
-          "mga",
-          "detalye",
-          "ng",
-          "pananaliksik"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The details of the research are there in the report.' — Answer: Naroon sa ulat ang mga detalye ng pananaliksik",
+        "correctAnswer": "Naroon sa ulat ang mga detalye ng pananaliksik",
         "explanation": "The correct sentence is: 'Naroon sa ulat ang mga detalye ng pananaliksik.' — 'The details of the research are there in the report.'. This demonstrates existential and locative constructions in Tagalog."
       },
       {
         "id": "b2-092-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'There are still opportunities for improvement.'",
-        "options": [
-          "pa",
-          "sa",
-          "para",
-          "mga",
-          "pagpapabuti",
-          "pagkakataon",
-          "May"
-        ],
-        "correctAnswer": [
-          "May",
-          "mga",
-          "pagkakataon",
-          "pa",
-          "para",
-          "sa",
-          "pagpapabuti"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'There are still opportunities for improvement.' — Answer: May mga pagkakataon pa para sa pagpapabuti",
+        "correctAnswer": "May mga pagkakataon pa para sa pagpapabuti",
         "explanation": "The correct sentence is: 'May mga pagkakataon pa para sa pagpapabuti.' — 'There are still opportunities for improvement.'. This demonstrates existential and locative constructions in Tagalog."
       },
       {
         "id": "b2-092-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following best describes existential and locative constructions?",
-        "options": [
-          "Existential constructions in Tagalog use 'may/mayroon' (ther...",
-          "A type of Filipino food",
-          "A traditional dance form",
-          "A geographical feature"
-        ],
+        "type": "translation",
+        "prompt": "What of the following best describes existential and locative constructions?",
         "correctAnswer": "Existential constructions in Tagalog use 'may/mayroon' (ther...",
         "explanation": "Existential and Locative Constructions — Existential constructions in Tagalog use 'may/mayroon' (there is/there are) and 'wala' (there is not. This is a key grammar concept at the B2 level."
       }

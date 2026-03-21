@@ -55,101 +55,71 @@
     "exercises": [
       {
         "id": "b2-039-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'ekonomiya' mean in formal Tagalog?",
-        "options": [
-          "Market",
-          "Tax",
-          "Inflation",
-          "Economy"
-        ],
         "correctAnswer": "Economy",
         "explanation": "'ekonomiya' — Economy or the system of production, distribution, and consumption of goods and services in a country"
       },
       {
         "id": "b2-039-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'implasyon' mean in formal Tagalog?",
-        "options": [
-          "Tax",
-          "Inflation",
-          "Economy",
-          "Market"
-        ],
         "correctAnswer": "Inflation",
         "explanation": "'implasyon' — Inflation or the general increase in prices and fall in the purchasing value of money over time"
       },
       {
         "id": "b2-039-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pamilihan' mean in formal Tagalog?",
-        "options": [
-          "Economy",
-          "Tax",
-          "Market",
-          "Inflation"
-        ],
         "correctAnswer": "Market",
         "explanation": "'pamilihan' — Market or the arena where buyers and sellers interact to exchange goods, services, and capital"
       },
       {
         "id": "b2-039-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'buwis' mean in formal Tagalog?",
-        "options": [
-          "Tax",
-          "Market",
-          "Economy",
-          "Inflation"
-        ],
         "correctAnswer": "Tax",
         "explanation": "'buwis' — Tax or a compulsory financial charge imposed by the government on income, goods, and transactions"
       },
       {
         "id": "b2-039-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'utang' mean in formal Tagalog?",
-        "options": [
-          "Economy",
-          "Market",
-          "Debt",
-          "Inflation"
-        ],
         "correctAnswer": "Debt",
         "explanation": "'utang' — Debt or money owed by one party to another, including national debt and personal financial obligations"
       },
       {
         "id": "b2-039-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng Pilipinas ay patuloy na lumalago sa kabila ng mga hamon.' (The Philippine economy continues to grow despite challenges.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng Pilipinas ay patuloy na lumalago sa kabila ng mga hamon.' (The Philippine economy continues to grow despite challenges.)",
         "correctAnswer": "ekonomiya",
         "explanation": "'ekonomiya' — Economy or the system of production, distribution, and consumption of goods and . The complete sentence is: 'Ang ekonomiya ng Pilipinas ay patuloy na lumalago sa kabila ng mga hamon.'"
       },
       {
         "id": "b2-039-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay nakakaapekto sa kapangyarihan ng pagbili ng mga mamamayan.' (Inflation affects the purchasing power of citizens.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay nakakaapekto sa kapangyarihan ng pagbili ng mga mamamayan.' (Inflation affects the purchasing power of citizens.)",
         "correctAnswer": "implasyon",
         "explanation": "'implasyon' — Inflation or the general increase in prices and fall in the purchasing value of . The complete sentence is: 'Ang implasyon ay nakakaapekto sa kapangyarihan ng pagbili ng mga mamamayan.'"
       },
       {
         "id": "b2-039-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ng sasakyan ay lumaki dahil sa bagong patakaran.' (The automobile market grew due to new policies.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ng sasakyan ay lumaki dahil sa bagong patakaran.' (The automobile market grew due to new policies.)",
         "correctAnswer": "pamilihan",
         "explanation": "'pamilihan' — Market or the arena where buyers and sellers interact to exchange goods, service. The complete sentence is: 'Ang pamilihan ng sasakyan ay lumaki dahil sa bagong patakaran.'"
       },
       {
         "id": "b2-039-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang _____ ay ginagamit ng pamahalaan upang pondohan ang mga serbisyo publiko.' (Taxes are used by the government to fund public services.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang _____ ay ginagamit ng pamahalaan upang pondohan ang mga serbisyo publiko.' (Taxes are used by the government to fund public services.)",
         "correctAnswer": "buwis",
         "explanation": "'buwis' — Tax or a compulsory financial charge imposed by the government on income, goods,. The complete sentence is: 'Ang buwis ay ginagamit ng pamahalaan upang pondohan ang mga serbisyo publiko.'"
       },
       {
         "id": "b2-039-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the blank: 'Ang pambansang _____ ay isang malaking isyu sa ekonomiya.' (National debt is a major issue in the economy.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ang pambansang _____ ay isang malaking isyu sa ekonomiya.' (National debt is a major issue in the economy.)",
         "correctAnswer": "utang",
         "explanation": "'utang' — Debt or money owed by one party to another, including national debt and personal. The complete sentence is: 'Ang pambansang utang ay isang malaking isyu sa ekonomiya.'"
       },
@@ -190,187 +160,50 @@
       },
       {
         "id": "b2-039-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The Philippine economy continues to grow despite challenges.'",
-        "options": [
-          "ekonomiya",
-          "kabila",
-          "hamon",
-          "sa",
-          "ng",
-          "Pilipinas",
-          "Ang",
-          "mga",
-          "lumalago",
-          "patuloy",
-          "ng",
-          "ay",
-          "na"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "ekonomiya",
-          "ng",
-          "Pilipinas",
-          "ay",
-          "patuloy",
-          "na",
-          "lumalago",
-          "sa",
-          "kabila",
-          "ng",
-          "mga",
-          "hamon"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The Philippine economy continues to grow despite challenges.' — Answer: Ang ekonomiya ng Pilipinas ay patuloy na lumalago sa kabila ng mga hamon",
+        "correctAnswer": "Ang ekonomiya ng Pilipinas ay patuloy na lumalago sa kabila ng mga hamon",
         "explanation": "The correct sentence is: 'Ang ekonomiya ng Pilipinas ay patuloy na lumalago sa kabila ng mga hamon.' — The Philippine economy continues to grow despite challenges.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-039-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Inflation affects the purchasing power of citizens.'",
-        "options": [
-          "nakakaapekto",
-          "pagbili",
-          "Ang",
-          "ay",
-          "ng",
-          "mamamayan",
-          "implasyon",
-          "sa",
-          "mga",
-          "ng",
-          "kapangyarihan"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "implasyon",
-          "ay",
-          "nakakaapekto",
-          "sa",
-          "kapangyarihan",
-          "ng",
-          "pagbili",
-          "ng",
-          "mga",
-          "mamamayan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Inflation affects the purchasing power of citizens.' — Answer: Ang implasyon ay nakakaapekto sa kapangyarihan ng pagbili ng mga mamamayan",
+        "correctAnswer": "Ang implasyon ay nakakaapekto sa kapangyarihan ng pagbili ng mga mamamayan",
         "explanation": "The correct sentence is: 'Ang implasyon ay nakakaapekto sa kapangyarihan ng pagbili ng mga mamamayan.' — Inflation affects the purchasing power of citizens.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-039-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The automobile market grew due to new policies.'",
-        "options": [
-          "ay",
-          "sa",
-          "bagong",
-          "sasakyan",
-          "patakaran",
-          "pamilihan",
-          "dahil",
-          "ng",
-          "Ang",
-          "lumaki"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "pamilihan",
-          "ng",
-          "sasakyan",
-          "ay",
-          "lumaki",
-          "dahil",
-          "sa",
-          "bagong",
-          "patakaran"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The automobile market grew due to new policies.' — Answer: Ang pamilihan ng sasakyan ay lumaki dahil sa bagong patakaran",
+        "correctAnswer": "Ang pamilihan ng sasakyan ay lumaki dahil sa bagong patakaran",
         "explanation": "The correct sentence is: 'Ang pamilihan ng sasakyan ay lumaki dahil sa bagong patakaran.' — The automobile market grew due to new policies.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-039-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Taxes are used by the government to fund public services.'",
-        "options": [
-          "mga",
-          "Ang",
-          "serbisyo",
-          "pondohan",
-          "upang",
-          "ay",
-          "publiko",
-          "ginagamit",
-          "ng",
-          "ang",
-          "pamahalaan",
-          "buwis"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "buwis",
-          "ay",
-          "ginagamit",
-          "ng",
-          "pamahalaan",
-          "upang",
-          "pondohan",
-          "ang",
-          "mga",
-          "serbisyo",
-          "publiko"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Taxes are used by the government to fund public services.' — Answer: Ang buwis ay ginagamit ng pamahalaan upang pondohan ang mga serbisyo publiko",
+        "correctAnswer": "Ang buwis ay ginagamit ng pamahalaan upang pondohan ang mga serbisyo publiko",
         "explanation": "The correct sentence is: 'Ang buwis ay ginagamit ng pamahalaan upang pondohan ang mga serbisyo publiko.' — Taxes are used by the government to fund public services.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-039-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'National debt is a major issue in the economy.'",
-        "options": [
-          "isang",
-          "ay",
-          "pambansang",
-          "utang",
-          "sa",
-          "malaking",
-          "Ang",
-          "isyu",
-          "ekonomiya"
-        ],
-        "correctAnswer": [
-          "Ang",
-          "pambansang",
-          "utang",
-          "ay",
-          "isang",
-          "malaking",
-          "isyu",
-          "sa",
-          "ekonomiya"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'National debt is a major issue in the economy.' — Answer: Ang pambansang utang ay isang malaking isyu sa ekonomiya",
+        "correctAnswer": "Ang pambansang utang ay isang malaking isyu sa ekonomiya",
         "explanation": "The correct sentence is: 'Ang pambansang utang ay isang malaking isyu sa ekonomiya.' — National debt is a major issue in the economy.. This uses formal B2-level Tagalog sentence structure."
       },
       {
         "id": "b2-039-ex-21",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'pamilihan'?",
-        "options": [
-          "merkado",
-          "ekonomiya",
-          "buwis",
-          "implasyon"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'pamilihan'?",
         "correctAnswer": "merkado",
         "explanation": "'merkado' is related to 'pamilihan'. Market or the arena where buyers and sellers interact to exc. Related words include: merkado, palengke, kalakalan."
       },
       {
         "id": "b2-039-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following is related to 'buwis'?",
-        "options": [
-          "ekonomiya",
-          "implasyon",
-          "pamilihan",
-          "kontribusyon"
-        ],
+        "type": "translation",
+        "prompt": "What of the following is related to 'buwis'?",
         "correctAnswer": "kontribusyon",
         "explanation": "'kontribusyon' is related to 'buwis'. Tax or a compulsory financial charge imposed by the governme. Related words include: kontribusyon, bayad, singil."
       }

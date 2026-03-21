@@ -36,127 +36,85 @@
     "exercises": [
       {
         "id": "dutch-a2-091-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'koffie' mean in English?",
-        "options": [
-          "coffee",
-          "wine",
-          "beer",
-          "tea"
-        ],
         "correctAnswer": "coffee",
         "explanation": "'koffie' means coffee in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-091-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'thee' mean in English?",
-        "options": [
-          "tea",
-          "coffee",
-          "wine",
-          "beer"
-        ],
         "correctAnswer": "tea",
         "explanation": "'thee' means tea in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-091-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bier' mean in English?",
-        "options": [
-          "wine",
-          "coffee",
-          "beer",
-          "tea"
-        ],
         "correctAnswer": "beer",
         "explanation": "'bier' means beer in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-091-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'wijn' mean in English?",
-        "options": [
-          "coffee",
-          "wine",
-          "beer",
-          "tea"
-        ],
         "correctAnswer": "wine",
         "explanation": "'wijn' means wine in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-091-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'sap' mean in English?",
-        "options": [
-          "beer",
-          "juice",
-          "coffee",
-          "tea"
-        ],
         "correctAnswer": "juice",
         "explanation": "'sap' means juice in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-091-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'water' mean in English?",
-        "options": [
-          "water",
-          "beer",
-          "coffee",
-          "tea"
-        ],
         "correctAnswer": "water",
         "explanation": "'water' means water in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-091-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'frisdrank' mean in English?",
-        "options": [
-          "coffee",
-          "soft drink",
-          "tea",
-          "beer"
-        ],
         "correctAnswer": "soft drink",
         "explanation": "'frisdrank' means soft drink in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-091-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'wine': 'Ik zie de/het _____ daar.' (I see the wine there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'wine': 'Ik zie de/het _____ daar.' (I see the wine there.)",
         "correctAnswer": "wijn",
         "explanation": "'wijn' is the Dutch word for wine. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-091-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'juice': 'Ik zie de/het _____ daar.' (I see the juice there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'juice': 'Ik zie de/het _____ daar.' (I see the juice there.)",
         "correctAnswer": "sap",
         "explanation": "'sap' is the Dutch word for juice. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-091-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'water': 'Ik zie de/het _____ daar.' (I see the water there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'water': 'Ik zie de/het _____ daar.' (I see the water there.)",
         "correctAnswer": "water",
         "explanation": "'water' is the Dutch word for water. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-091-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'soft drink': 'Ik zie de/het _____ daar.' (I see the soft drink there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'soft drink': 'Ik zie de/het _____ daar.' (I see the soft drink there.)",
         "correctAnswer": "frisdrank",
         "explanation": "'frisdrank' is the Dutch word for soft drink. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-091-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'chocolate milk': 'Ik zie de/het _____ daar.' (I see the chocolate milk there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'chocolate milk': 'Ik zie de/het _____ daar.' (I see the chocolate milk there.)",
         "correctAnswer": "chocolademelk",
         "explanation": "'chocolademelk' is the Dutch word for chocolate milk. It is an important vocabulary word at the A2 level."
       },
@@ -197,56 +155,23 @@
       },
       {
         "id": "dutch-a2-091-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She reads a book'",
-        "options": [
-          "leest",
-          "Zij",
-          "boek",
-          "een"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "leest",
-          "een",
-          "boek"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She reads a book' — Answer: Zij leest een boek",
+        "correctAnswer": "Zij leest een boek",
         "explanation": "'Zij leest een boek' means 'She reads a book'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-091-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'We live in Amsterdam'",
-        "options": [
-          "Wij",
-          "Amsterdam",
-          "in",
-          "wonen"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "wonen",
-          "in",
-          "Amsterdam"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'We live in Amsterdam' — Answer: Wij wonen in Amsterdam",
+        "correctAnswer": "Wij wonen in Amsterdam",
         "explanation": "'Wij wonen in Amsterdam' means 'We live in Amsterdam'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-091-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'He works at the office'",
-        "options": [
-          "werkt",
-          "kantoor",
-          "Hij",
-          "op"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "werkt",
-          "op",
-          "kantoor"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'He works at the office' — Answer: Hij werkt op kantoor",
+        "correctAnswer": "Hij werkt op kantoor",
         "explanation": "'Hij werkt op kantoor' means 'He works at the office'. Pay attention to Dutch word order in this sentence."
       }
     ]

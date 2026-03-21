@@ -10,101 +10,71 @@
     "exercises": [
       {
         "id": "dutch-b1-042-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'zich zorgen maken' mean?",
-        "options": [
-          "to be happy",
-          "to worry",
-          "to be angry",
-          "to relax"
-        ],
         "correctAnswer": "to worry",
         "explanation": "'Zich zorgen maken' means to worry. 'Ik maak me zorgen over mijn examen' = I worry about my exam."
       },
       {
         "id": "dutch-b1-042-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'meeting' in a professional context?",
-        "options": [
-          "de vergadering",
-          "de afspraak",
-          "het gesprek",
-          "de bijeenkomst"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'meeting' in a professional context?",
         "correctAnswer": "de vergadering",
         "explanation": "'De vergadering' means a formal meeting. 'Een vergadering bijwonen' = to attend a meeting."
       },
       {
         "id": "dutch-b1-042-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het ziekteverzuim' mean?",
-        "options": [
-          "health insurance",
-          "sick leave/absenteeism",
-          "disability",
-          "retirement"
-        ],
         "correctAnswer": "sick leave/absenteeism",
         "explanation": "'Het ziekteverzuim' means sick leave or absenteeism. 'Ziekte' = illness, 'verzuim' = absence."
       },
       {
         "id": "dutch-b1-042-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'recipe'?",
-        "options": [
-          "het menu",
-          "het recept",
-          "de bestelling",
-          "het gerecht"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'recipe'?",
         "correctAnswer": "het recept",
         "explanation": "'Het recept' means recipe (cooking) or prescription (medical). 'Een recept volgen' = to follow a recipe."
       },
       {
         "id": "dutch-b1-042-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'veganistisch' mean?",
-        "options": [
-          "vegetarian",
-          "vegan",
-          "organic",
-          "gluten-free"
-        ],
         "correctAnswer": "vegan",
         "explanation": "'Veganistisch' means vegan. 'Vegetarisch' = vegetarian. 'Biologisch' = organic. Dietary vocabulary."
       },
       {
         "id": "dutch-b1-042-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Ik heb een _____ gemaakt bij de tandarts. (I made an appointment with the dentist.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik heb een _____ gemaakt bij de tandarts. (I made an appointment with the dentist.)",
         "correctAnswer": "afspraak",
         "explanation": "'Een afspraak maken' = to make an appointment. 'Bij de tandarts' = with the dentist. Common scheduling phrase."
       },
       {
         "id": "dutch-b1-042-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "De trein heeft twintig minuten _____. (The train has a twenty-minute delay.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De trein heeft twintig minuten _____. (The train has a twenty-minute delay.)",
         "correctAnswer": "vertraging",
         "explanation": "'Vertraging hebben' = to be delayed. 'Twintig minuten vertraging' = a twenty-minute delay."
       },
       {
         "id": "dutch-b1-042-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Wij moeten de _____ voor vrijdag inleveren. (We have to submit the report by Friday.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Wij moeten de _____ voor vrijdag inleveren. (We have to submit the report by Friday.)",
         "correctAnswer": "rapportage",
         "explanation": "'De rapportage' = the report. 'Inleveren' = to submit. 'Voor vrijdag' = by Friday. Professional Dutch."
       },
       {
         "id": "dutch-b1-042-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Hij is _____ geworden na het goede nieuws. (He became happy after the good news.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Hij is _____ geworden na het goede nieuws. (He became happy after the good news.)",
         "correctAnswer": "blij",
         "explanation": "'Blij worden' = to become happy. 'Na het goede nieuws' = after the good news. Common emotion adjective."
       },
       {
         "id": "dutch-b1-042-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Kun je het _____ even opendoen? (Can you open the window?)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Kun je het _____ even opendoen? (Can you open the window?)",
         "correctAnswer": "raam",
         "explanation": "'Het raam' = the window. 'Opendoen' = to open. 'Even' softens the request. Common everyday request."
       },
@@ -145,126 +115,37 @@
       },
       {
         "id": "dutch-b1-042-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'Tomorrow I have an important meeting at work.'",
-        "options": [
-          "Morgen",
-          "heb",
-          "ik",
-          "een",
-          "belangrijke",
-          "vergadering",
-          "op",
-          "het",
-          "werk"
-        ],
-        "correctAnswer": [
-          "Morgen",
-          "heb",
-          "ik",
-          "een",
-          "belangrijke",
-          "vergadering",
-          "op",
-          "het",
-          "werk"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'Tomorrow I have an important meeting at work.' — Answer: Morgen heb ik een belangrijke vergadering op het werk",
+        "correctAnswer": "Morgen heb ik een belangrijke vergadering op het werk",
         "explanation": "Inversion after 'morgen': 'heb ik'. 'Belangrijke vergadering' = important meeting."
       },
       {
         "id": "dutch-b1-042-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We have been waiting for the bus for half an hour.'",
-        "options": [
-          "Wij",
-          "wachten",
-          "al",
-          "een",
-          "half",
-          "uur",
-          "op",
-          "de",
-          "bus"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "wachten",
-          "al",
-          "een",
-          "half",
-          "uur",
-          "op",
-          "de",
-          "bus"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We have been waiting for the bus for half an hour.' — Answer: Wij wachten al een half uur op de bus",
+        "correctAnswer": "Wij wachten al een half uur op de bus",
         "explanation": "'Wachten op' = to wait for. 'Al een half uur' = for half an hour already."
       },
       {
         "id": "dutch-b1-042-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'He does not know whether he can come.'",
-        "options": [
-          "Hij",
-          "weet",
-          "niet",
-          "of",
-          "hij",
-          "kan",
-          "komen"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "weet",
-          "niet",
-          "of",
-          "hij",
-          "kan",
-          "komen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'He does not know whether he can come.' — Answer: Hij weet niet of hij kan komen",
+        "correctAnswer": "Hij weet niet of hij kan komen",
         "explanation": "'Weten' = to know. 'Of hij kan komen' = whether he can come. Subordinate clause."
       },
       {
         "id": "dutch-b1-042-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The weather will be better next week.'",
-        "options": [
-          "Het",
-          "weer",
-          "wordt",
-          "volgende",
-          "week",
-          "beter"
-        ],
-        "correctAnswer": [
-          "Het",
-          "weer",
-          "wordt",
-          "volgende",
-          "week",
-          "beter"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The weather will be better next week.' — Answer: Het weer wordt volgende week beter",
+        "correctAnswer": "Het weer wordt volgende week beter",
         "explanation": "'Worden' = to become. 'Beter' = better. 'Volgende week' = next week."
       },
       {
         "id": "dutch-b1-042-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I have forgotten my keys at home.'",
-        "options": [
-          "Ik",
-          "ben",
-          "mijn",
-          "sleutels",
-          "thuis",
-          "vergeten"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ben",
-          "mijn",
-          "sleutels",
-          "thuis",
-          "vergeten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I have forgotten my keys at home.' — Answer: Ik ben mijn sleutels thuis vergeten",
+        "correctAnswer": "Ik ben mijn sleutels thuis vergeten",
         "explanation": "'Vergeten' = to forget (takes 'zijn'). 'Sleutels' = keys. 'Thuis' = at home."
       }
     ]

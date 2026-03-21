@@ -10,101 +10,71 @@
     "exercises": [
       {
         "id": "dutch-b1-038-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'het ziekteverzuim' mean?",
-        "options": [
-          "health insurance",
-          "sick leave/absenteeism",
-          "disability",
-          "retirement"
-        ],
         "correctAnswer": "sick leave/absenteeism",
         "explanation": "'Het ziekteverzuim' means sick leave or absenteeism. 'Ziekte' = illness, 'verzuim' = absence."
       },
       {
         "id": "dutch-b1-038-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'recipe'?",
-        "options": [
-          "het menu",
-          "het recept",
-          "de bestelling",
-          "het gerecht"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'recipe'?",
         "correctAnswer": "het recept",
         "explanation": "'Het recept' means recipe (cooking) or prescription (medical). 'Een recept volgen' = to follow a recipe."
       },
       {
         "id": "dutch-b1-038-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'veganistisch' mean?",
-        "options": [
-          "vegetarian",
-          "vegan",
-          "organic",
-          "gluten-free"
-        ],
         "correctAnswer": "vegan",
         "explanation": "'Veganistisch' means vegan. 'Vegetarisch' = vegetarian. 'Biologisch' = organic. Dietary vocabulary."
       },
       {
         "id": "dutch-b1-038-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de korting' mean?",
-        "options": [
-          "the price",
-          "the discount",
-          "the receipt",
-          "the change"
-        ],
         "correctAnswer": "the discount",
         "explanation": "'De korting' means the discount. 'Twintig procent korting' = twenty percent discount. Common in Dutch shops."
       },
       {
         "id": "dutch-b1-038-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de vertrektijd' mean?",
-        "options": [
-          "the arrival time",
-          "the departure time",
-          "the delay",
-          "the platform"
-        ],
         "correctAnswer": "the departure time",
         "explanation": "'De vertrektijd' means the departure time. 'Vertrek' = departure, 'tijd' = time. Check the vertrektijd on the departure board."
       },
       {
         "id": "dutch-b1-038-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Ik heb gisteren een nieuwe _____ gekocht. (I bought a new bicycle yesterday.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik heb gisteren een nieuwe _____ gekocht. (I bought a new bicycle yesterday.)",
         "correctAnswer": "fiets",
         "explanation": "'De fiets' = the bicycle. 'Kopen' → 'gekocht'. Cycling is central to Dutch culture and daily life."
       },
       {
         "id": "dutch-b1-038-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "De kinderen spelen in de _____. (The children are playing in the garden.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De kinderen spelen in de _____. (The children are playing in the garden.)",
         "correctAnswer": "tuin",
         "explanation": "'De tuin' = the garden. 'Spelen in' = to play in. Many Dutch homes have a garden."
       },
       {
         "id": "dutch-b1-038-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Zij werkt als _____ op een basisschool. (She works as a teacher at a primary school.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Zij werkt als _____ op een basisschool. (She works as a teacher at a primary school.)",
         "correctAnswer": "lerares",
         "explanation": "'De lerares' = the female teacher. 'De basisschool' = primary school. 'Als' = as (profession)."
       },
       {
         "id": "dutch-b1-038-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Ik moet mijn _____ nog betalen. (I still have to pay my rent.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik moet mijn _____ nog betalen. (I still have to pay my rent.)",
         "correctAnswer": "huur",
         "explanation": "'De huur' = the rent. 'Betalen' = to pay. 'Nog' = still. Important in the Dutch rental market."
       },
       {
         "id": "dutch-b1-038-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "De _____ heeft mij een recept gegeven. (The doctor gave me a prescription.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ heeft mij een recept gegeven. (The doctor gave me a prescription.)",
         "correctAnswer": "dokter",
         "explanation": "'De dokter' = the doctor. 'Een recept geven' = to give a prescription. 'Gegeven' = past participle of 'geven'."
       },
@@ -145,168 +115,51 @@
       },
       {
         "id": "dutch-b1-038-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I go to the gym three times a week.'",
-        "options": [
-          "Ik",
-          "ga",
-          "drie",
-          "keer",
-          "per",
-          "week",
-          "naar",
-          "de",
-          "sportschool"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ga",
-          "drie",
-          "keer",
-          "per",
-          "week",
-          "naar",
-          "de",
-          "sportschool"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I go to the gym three times a week.' — Answer: Ik ga drie keer per week naar de sportschool",
+        "correctAnswer": "Ik ga drie keer per week naar de sportschool",
         "explanation": "'De sportschool' = the gym. 'Drie keer per week' = three times a week."
       },
       {
         "id": "dutch-b1-038-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I need to call the plumber because the tap is leaking.'",
-        "options": [
-          "Ik",
-          "moet",
-          "de",
-          "loodgieter",
-          "bellen",
-          "omdat",
-          "de",
-          "kraan",
-          "lekt"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "moet",
-          "de",
-          "loodgieter",
-          "bellen",
-          "omdat",
-          "de",
-          "kraan",
-          "lekt"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I need to call the plumber because the tap is leaking.' — Answer: Ik moet de loodgieter bellen omdat de kraan lekt",
+        "correctAnswer": "Ik moet de loodgieter bellen omdat de kraan lekt",
         "explanation": "'De loodgieter' = the plumber. 'De kraan' = the tap. 'Lekken' = to leak."
       },
       {
         "id": "dutch-b1-038-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I think that she is coming tomorrow.'",
-        "options": [
-          "Ik",
-          "denk",
-          "dat",
-          "zij",
-          "morgen",
-          "komt"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "denk",
-          "dat",
-          "zij",
-          "morgen",
-          "komt"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I think that she is coming tomorrow.' — Answer: Ik denk dat zij morgen komt",
+        "correctAnswer": "Ik denk dat zij morgen komt",
         "explanation": "Subordinate clause with 'dat': verb 'komt' goes to the end. 'Morgen' = tomorrow."
       },
       {
         "id": "dutch-b1-038-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'He has lived in Utrecht for five years.'",
-        "options": [
-          "Hij",
-          "woont",
-          "al",
-          "vijf",
-          "jaar",
-          "in",
-          "Utrecht"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "woont",
-          "al",
-          "vijf",
-          "jaar",
-          "in",
-          "Utrecht"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'He has lived in Utrecht for five years.' — Answer: Hij woont al vijf jaar in Utrecht",
+        "correctAnswer": "Hij woont al vijf jaar in Utrecht",
         "explanation": "'Al vijf jaar' = for five years already. Dutch uses present tense with 'al' for ongoing situations."
       },
       {
         "id": "dutch-b1-038-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'We are going to the cinema this evening.'",
-        "options": [
-          "Wij",
-          "gaan",
-          "vanavond",
-          "naar",
-          "de",
-          "bioscoop"
-        ],
-        "correctAnswer": [
-          "Wij",
-          "gaan",
-          "vanavond",
-          "naar",
-          "de",
-          "bioscoop"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'We are going to the cinema this evening.' — Answer: Wij gaan vanavond naar de bioscoop",
+        "correctAnswer": "Wij gaan vanavond naar de bioscoop",
         "explanation": "'Naar de bioscoop gaan' = to go to the cinema. 'Vanavond' = this evening."
       },
       {
         "id": "dutch-b1-038-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'She has to work overtime today.'",
-        "options": [
-          "Zij",
-          "moet",
-          "vandaag",
-          "overwerken"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "moet",
-          "vandaag",
-          "overwerken"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'She has to work overtime today.' — Answer: Zij moet vandaag overwerken",
+        "correctAnswer": "Zij moet vandaag overwerken",
         "explanation": "'Overwerken' = to work overtime. 'Vandaag' = today. Infinitive at end after modal."
       },
       {
         "id": "dutch-b1-038-ex-22",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The children have already done their homework.'",
-        "options": [
-          "De",
-          "kinderen",
-          "hebben",
-          "hun",
-          "huiswerk",
-          "al",
-          "gemaakt"
-        ],
-        "correctAnswer": [
-          "De",
-          "kinderen",
-          "hebben",
-          "hun",
-          "huiswerk",
-          "al",
-          "gemaakt"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The children have already done their homework.' — Answer: De kinderen hebben hun huiswerk al gemaakt",
+        "correctAnswer": "De kinderen hebben hun huiswerk al gemaakt",
         "explanation": "'Huiswerk maken' = to do homework. 'Al' = already. Perfect tense: 'hebben gemaakt'."
       }
     ]

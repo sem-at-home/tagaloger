@@ -9,34 +9,22 @@
     "exercises": [
       {
         "id": "b1-010-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you suggest 'Let's go to the movies' in Tagalog?",
-        "options": [
-          "Pumunta tayo sa sine.",
-          "Pumunta kayo sa sine.",
-          "Pumunta sila sa sine.",
-          "Pumunta kami sa sine."
-        ],
         "correctAnswer": "Pumunta tayo sa sine.",
         "explanation": "'Tayo' is the inclusive 'we' (includes the person you're speaking to). 'Kayo' is plural 'you', 'sila' is 'they', 'kami' is exclusive 'we' (excludes the listener). 'Sine' means cinema/movies."
       },
       {
         "id": "b1-010-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'Are you free this Saturday?' in Tagalog?",
-        "options": [
-          "Libre ka ba ngayong Sabado?",
-          "Libre ka ba noong Sabado?",
-          "Libre ka ba sa nakaraang Sabado?",
-          "Libre ka ba sa susunod na linggo?"
-        ],
         "correctAnswer": "Libre ka ba ngayong Sabado?",
         "explanation": "'Libre' means free (available). 'Ka ba' is 'are you?' (question form). 'Ngayong Sabado' means this Saturday. 'Noong' refers to past time, 'susunod na linggo' means next week."
       },
       {
         "id": "b1-010-ex-03",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Sige, _____ tayo sa Jollibee nang alas-dose.' (Okay, let's meet at Jollibee at twelve o'clock.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Sige, _____ tayo sa Jollibee nang alas-dose.' (Okay, let's meet at Jollibee at twelve o'clock.)",
         "correctAnswer": "magkita",
         "explanation": "'Magkita' means to meet (each other). 'Sige' means okay/alright. 'Alas-dose' means twelve o'clock (from Spanish 'a las doce'). Jollibee is a popular Filipino fast food chain."
       },
@@ -49,29 +37,22 @@
       },
       {
         "id": "b1-010-ex-05",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'What time will you arrive tomorrow?'",
-        "options": ["darating", "Anong", "ka", "bukas", "oras"],
-        "correctAnswer": ["Anong", "oras", "ka", "darating", "bukas"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'What time will you arrive tomorrow?' — Answer: Anong oras ka darating bukas",
+        "correctAnswer": "Anong oras ka darating bukas",
         "explanation": "'Anong oras ka darating bukas?' means 'What time will you arrive tomorrow?' 'Anong oras' means what time, 'darating' is contemplated aspect of 'dumating' (to arrive)."
       },
       {
         "id": "b1-010-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you say 'I'll be there at 3 PM' in Tagalog?",
-        "options": [
-          "Nandoon ako ng alas-tres ng hapon.",
-          "Nandito ako ng alas-tres ng hapon.",
-          "Naroroon ako ng alas-tres ng hapon.",
-          "Nandoon na ako ng alas-tres ng hapon."
-        ],
         "correctAnswer": "Nandoon na ako ng alas-tres ng hapon.",
         "explanation": "'Nandoon na ako' means 'I will already be there'. 'Alas-tres ng hapon' means 3 PM (from Spanish 'a las tres de la tarde'). 'Na' here indicates a future state that will be completed."
       },
       {
         "id": "b1-010-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Pwede ba tayong _____ ang ating plano?' (Can we change our plan?)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Pwede ba tayong _____ ang ating plano?' (Can we change our plan?)",
         "correctAnswer": "baguhin",
         "explanation": "'Baguhin' means to change (object-focus form of 'bago'). 'Pwede ba' means can/may. 'Tayong' is 'we' (inclusive) in genitive form. 'Plano' means plan (from Spanish 'plan')."
       },
@@ -84,24 +65,22 @@
       },
       {
         "id": "b1-010-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'sige' mean in conversation?",
-        "options": ["No", "Maybe", "Okay/Alright", "Wait"],
         "correctAnswer": "Okay/Alright",
         "explanation": "'Sige' means okay, alright, or go ahead. It is one of the most common conversational words in Filipino. It can also mean 'keep going' or 'continue' depending on context."
       },
       {
         "id": "b1-010-ex-10",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'Let's eat dinner together this weekend.'",
-        "options": ["tayo", "Kumain", "ng", "hapunan", "ngayong", "sabay", "weekend"],
-        "correctAnswer": ["Kumain", "tayo", "ng", "hapunan", "sabay", "ngayong", "weekend"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Let's eat dinner together this weekend.' — Answer: Kumain tayo ng hapunan sabay ngayong weekend",
+        "correctAnswer": "Kumain tayo ng hapunan sabay ngayong weekend",
         "explanation": "'Kumain tayo ng hapunan sabay ngayong weekend' means 'Let's eat dinner together this weekend.' 'Sabay' means together/at the same time. 'Hapunan' means dinner. 'Weekend' is used as a loanword."
       },
       {
         "id": "b1-010-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Paumanhin, hindi ako _____ pumunta.' (Sorry, I cannot go.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Paumanhin, hindi ako _____ pumunta.' (Sorry, I cannot go.)",
         "correctAnswer": "makakapunta",
         "explanation": "'Makakapunta' is the contemplated ability form of 'pumunta' (to go). 'Paumanhin' means sorry/excuse me. 'Hindi ako makakapunta' means 'I cannot go.'"
       },
@@ -114,30 +93,23 @@
       },
       {
         "id": "b1-010-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "How do you politely decline an invitation in Tagalog?",
-        "options": [
-          "Ayaw ko.",
-          "Hindi ko gusto.",
-          "Pasensya na, hindi ako makakapunta.",
-          "Wag na."
-        ],
         "correctAnswer": "Pasensya na, hindi ako makakapunta.",
         "explanation": "'Pasensya na' means sorry/please forgive me (from Spanish 'paciencia'). 'Hindi ako makakapunta' means I cannot go. This is the most polite way to decline. 'Ayaw ko' and 'wag na' are too blunt."
       },
       {
         "id": "b1-010-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Tara na, _____ na tayo!' (Come on, let's go already!)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Tara na, _____ na tayo!' (Come on, let's go already!)",
         "correctAnswer": "alis",
         "explanation": "'Alis na tayo' means 'let's leave already'. 'Tara na' is a casual way to say 'come on/let's go'. 'Alis' means to leave/depart. 'Na' adds urgency meaning 'already'."
       },
       {
         "id": "b1-010-ex-15",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I will call you when I arrive.'",
-        "options": ["tawagan", "Tatawagan", "kita", "dumating", "nang", "ako"],
-        "correctAnswer": ["Tatawagan", "kita", "nang", "dumating", "na", "ako"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I will call you when I arrive.' — Answer: Tatawagan kita nang dumating na ako",
+        "correctAnswer": "Tatawagan kita nang dumating na ako",
         "explanation": "'Tatawagan kita nang dumating na ako' means 'I will call you when I arrive.' 'Tatawagan' is contemplated aspect of 'tawagan' (to call someone). 'Nang dumating na ako' means when I arrive."
       },
       {
@@ -149,25 +121,23 @@
       },
       {
         "id": "b1-010-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'tara na' mean?",
-        "options": ["Wait for me", "Come on, let's go", "See you later", "I'm ready"],
         "correctAnswer": "Come on, let's go",
         "explanation": "'Tara na' is a casual, colloquial expression meaning 'come on, let's go' or 'let's get going'. It is very commonly used among friends and family to urge someone to leave or start moving."
       },
       {
         "id": "b1-010-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Hintayin mo ako sa _____ ng mall.' (Wait for me at the entrance of the mall.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Hintayin mo ako sa _____ ng mall.' (Wait for me at the entrance of the mall.)",
         "correctAnswer": "pasukan",
         "explanation": "'Pasukan' means entrance or entry point (from 'pasok' meaning to enter). 'Hintayin mo ako' means wait for me. 'Ng mall' means of the mall. 'Mall' is used as a loanword."
       },
       {
         "id": "b1-010-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She confirmed that she will attend the party.'",
-        "options": ["na", "Kinumpirma", "darating", "siya", "sa", "niya", "party"],
-        "correctAnswer": ["Kinumpirma", "niya", "na", "darating", "siya", "sa", "party"],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She confirmed that she will attend the party.' — Answer: Kinumpirma niya na darating siya sa party",
+        "correctAnswer": "Kinumpirma niya na darating siya sa party",
         "explanation": "'Kinumpirma niya na darating siya sa party' means 'She confirmed that she will attend the party.' 'Kinumpirma' uses English loanword 'confirm' with Tagalog completed object-focus prefix 'ki-'. 'Darating' is contemplated aspect."
       },
       {

@@ -36,127 +36,85 @@
     "exercises": [
       {
         "id": "dutch-a2-043-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'voetbal' mean in English?",
-        "options": [
-          "football",
-          "cycling",
-          "tennis",
-          "swimming"
-        ],
         "correctAnswer": "football",
         "explanation": "'voetbal' means football in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-043-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'fietsen' mean in English?",
-        "options": [
-          "tennis",
-          "cycling",
-          "swimming",
-          "football"
-        ],
         "correctAnswer": "cycling",
         "explanation": "'fietsen' means cycling in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-043-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'zwemmen' mean in English?",
-        "options": [
-          "football",
-          "tennis",
-          "cycling",
-          "swimming"
-        ],
         "correctAnswer": "swimming",
         "explanation": "'zwemmen' means swimming in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-043-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'tennis' mean in English?",
-        "options": [
-          "football",
-          "tennis",
-          "cycling",
-          "swimming"
-        ],
         "correctAnswer": "tennis",
         "explanation": "'tennis' means tennis in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-043-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'hardlopen' mean in English?",
-        "options": [
-          "swimming",
-          "running",
-          "football",
-          "cycling"
-        ],
         "correctAnswer": "running",
         "explanation": "'hardlopen' means running in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-043-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'schaatsen' mean in English?",
-        "options": [
-          "football",
-          "ice skating",
-          "cycling",
-          "swimming"
-        ],
         "correctAnswer": "ice skating",
         "explanation": "'schaatsen' means ice skating in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-043-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'lezen' mean in English?",
-        "options": [
-          "reading",
-          "football",
-          "swimming",
-          "cycling"
-        ],
         "correctAnswer": "reading",
         "explanation": "'lezen' means reading in Dutch. This is a common A2-level vocabulary word used in everyday conversations."
       },
       {
         "id": "dutch-a2-043-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'tennis': 'Ik zie de/het _____ daar.' (I see the tennis there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'tennis': 'Ik zie de/het _____ daar.' (I see the tennis there.)",
         "correctAnswer": "tennis",
         "explanation": "'tennis' is the Dutch word for tennis. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-043-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'running': 'Ik zie de/het _____ daar.' (I see the running there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'running': 'Ik zie de/het _____ daar.' (I see the running there.)",
         "correctAnswer": "hardlopen",
         "explanation": "'hardlopen' is the Dutch word for running. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-043-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'ice skating': 'Ik zie de/het _____ daar.' (I see the ice skating there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'ice skating': 'Ik zie de/het _____ daar.' (I see the ice skating there.)",
         "correctAnswer": "schaatsen",
         "explanation": "'schaatsen' is the Dutch word for ice skating. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-043-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'reading': 'Ik zie de/het _____ daar.' (I see the reading there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'reading': 'Ik zie de/het _____ daar.' (I see the reading there.)",
         "correctAnswer": "lezen",
         "explanation": "'lezen' is the Dutch word for reading. It is an important vocabulary word at the A2 level."
       },
       {
         "id": "dutch-a2-043-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Fill in the Dutch word for 'cooking': 'Ik zie de/het _____ daar.' (I see the cooking there.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Fill in the Dutch word for 'cooking': 'Ik zie de/het _____ daar.' (I see the cooking there.)",
         "correctAnswer": "koken",
         "explanation": "'koken' is the Dutch word for cooking. It is an important vocabulary word at the A2 level."
       },
@@ -197,62 +155,23 @@
       },
       {
         "id": "dutch-a2-043-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'She speaks three languages'",
-        "options": [
-          "talen",
-          "Zij",
-          "drie",
-          "spreekt"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "spreekt",
-          "drie",
-          "talen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'She speaks three languages' — Answer: Zij spreekt drie talen",
+        "correctAnswer": "Zij spreekt drie talen",
         "explanation": "'Zij spreekt drie talen' means 'She speaks three languages'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-043-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'The flowers are very beautiful'",
-        "options": [
-          "zijn",
-          "heel",
-          "mooi",
-          "bloemen",
-          "De"
-        ],
-        "correctAnswer": [
-          "De",
-          "bloemen",
-          "zijn",
-          "heel",
-          "mooi"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The flowers are very beautiful' — Answer: De bloemen zijn heel mooi",
+        "correctAnswer": "De bloemen zijn heel mooi",
         "explanation": "'De bloemen zijn heel mooi' means 'The flowers are very beautiful'. Pay attention to Dutch word order in this sentence."
       },
       {
         "id": "dutch-a2-043-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to say: 'I go to the market tomorrow'",
-        "options": [
-          "Ik",
-          "ga",
-          "de",
-          "morgen",
-          "markt",
-          "naar"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ga",
-          "morgen",
-          "naar",
-          "de",
-          "markt"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'I go to the market tomorrow' — Answer: Ik ga morgen naar de markt",
+        "correctAnswer": "Ik ga morgen naar de markt",
         "explanation": "'Ik ga morgen naar de markt' means 'I go to the market tomorrow'. Pay attention to Dutch word order in this sentence."
       }
     ]

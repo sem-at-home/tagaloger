@@ -6,6 +6,7 @@ import {
   initProgressState,
   getDashboardData,
 } from '../services/progressTracker';
+import { assessProficiency } from '../services/proficiencyTracker';
 import { getLessonsForTier } from '../services/lessonManager';
 import { useLanguage } from '../context/LanguageContext';
 import type { ProgressState } from '../types';
@@ -98,6 +99,8 @@ export default function Dashboard() {
   }
 
   const { currentTier, lastLessonAccessed, vocabularyCount } = getDashboardData(progress);
+  const assessment = assessProficiency(progress, progress.proficiency ?? null);
+  const displayLevel = assessment?.currentLevel ?? currentTier;
 
   return (
     <div className="dashboard">
@@ -105,8 +108,13 @@ export default function Dashboard() {
       <div className="dashboard-cards">
         <div className="dashboard-card">
           <span className="card-label">Current Level</span>
-          <span className="card-value">{currentTier}</span>
-          <span className="card-sub">{TIER_LABELS[currentTier]}</span>
+          <span className="card-value">{displayLevel}</span>
+          <span className="card-sub">{TIER_LABELS[displayLevel]}</span>
+          {displayLevel !== currentTier && (
+            <span className="card-sub" style={{ fontStyle: 'italic', fontSize: '0.75rem' }}>
+              Proficiency-assessed
+            </span>
+          )}
         </div>
 
         <div className="dashboard-card">

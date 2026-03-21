@@ -9,108 +9,78 @@
     "exercises": [
       {
         "id": "b2-096-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Iba-iba ang pamamaraan na ginagamit sa pananaliksik.'?",
-        "options": [
-          "Various methods are used in research.",
-          "Various methods are used in research incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "Various methods are used in research.",
         "explanation": "'Iba-iba ang pamamaraan na ginagamit sa pananaliksik.' correctly translates to 'Various methods are used in research.'. This demonstrates the reduplication for emphasis pattern in formal Tagalog."
       },
       {
         "id": "b2-096-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Unti-unting naipapatupad ang mga reporma sa gobyerno.'?",
-        "options": [
-          "The government reforms are being gradually implemented.",
-          "The government reforms are being gradually implemented incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The government reforms are being gradually implemented.",
         "explanation": "'Unti-unting naipapatupad ang mga reporma sa gobyerno.' correctly translates to 'The government reforms are being gradually implemented.'. This demonstrates the reduplication for emphasis pattern in formal Tagalog."
       },
       {
         "id": "b2-096-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Araw-araw na lumalaki ang bilang ng mga apektado.'?",
-        "options": [
-          "The number of those affected grows every day.",
-          "The number of those affected grows every day incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The number of those affected grows every day.",
         "explanation": "'Araw-araw na lumalaki ang bilang ng mga apektado.' correctly translates to 'The number of those affected grows every day.'. This demonstrates the reduplication for emphasis pattern in formal Tagalog."
       },
       {
         "id": "b2-096-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Isa-isang sinuri ng komite ang mga aplikasyon.'?",
-        "options": [
-          "The committee reviewed the applications one by one.",
-          "The committee reviewed the applications one by one incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The committee reviewed the applications one by one.",
         "explanation": "'Isa-isang sinuri ng komite ang mga aplikasyon.' correctly translates to 'The committee reviewed the applications one by one.'. This demonstrates the reduplication for emphasis pattern in formal Tagalog."
       },
       {
         "id": "b2-096-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Palala nang palala ang epekto ng polusyon sa kalusugan.'?",
-        "options": [
-          "The effect of pollution on health is getting worse and worse.",
-          "The effect of pollution on health is getting worse and worse incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The effect of pollution on health is getting worse and worse.",
         "explanation": "'Palala nang palala ang epekto ng polusyon sa kalusugan.' correctly translates to 'The effect of pollution on health is getting worse and worse.'. This demonstrates the reduplication for emphasis pattern in formal Tagalog."
       },
       {
         "id": "b2-096-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: '_____ ang pamamaraan na ginagamit sa pananaliksik.' (Various methods are used in research.)",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ ang pamamaraan na ginagamit sa pananaliksik.' (Various methods are used in research.)",
         "correctAnswer": "Iba-iba",
         "explanation": "The missing word is 'Iba-iba'. The complete sentence 'Iba-iba ang pamamaraan na ginagamit sa pananaliksik.' means 'Various methods are used in research.'. This illustrates reduplication for emphasis."
       },
       {
         "id": "b2-096-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Unti-unting _____ ang mga reporma sa gobyerno.' (The government reforms are being gradually implemented.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Unti-unting _____ ang mga reporma sa gobyerno.' (The government reforms are being gradually implemented.)",
         "correctAnswer": "naipapatupad",
         "explanation": "The missing word is 'naipapatupad'. The complete sentence 'Unti-unting naipapatupad ang mga reporma sa gobyerno.' means 'The government reforms are being gradually implemented.'. This illustrates reduplication for emphasis."
       },
       {
         "id": "b2-096-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Araw-araw na _____ ang bilang ng mga apektado.' (The number of those affected grows every day.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Araw-araw na _____ ang bilang ng mga apektado.' (The number of those affected grows every day.)",
         "correctAnswer": "lumalaki",
         "explanation": "The missing word is 'lumalaki'. The complete sentence 'Araw-araw na lumalaki ang bilang ng mga apektado.' means 'The number of those affected grows every day.'. This illustrates reduplication for emphasis."
       },
       {
         "id": "b2-096-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Isa-isang sinuri ng _____ ang mga aplikasyon.' (The committee reviewed the applications one by one.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Isa-isang sinuri ng _____ ang mga aplikasyon.' (The committee reviewed the applications one by one.)",
         "correctAnswer": "komite",
         "explanation": "The missing word is 'komite'. The complete sentence 'Isa-isang sinuri ng komite ang mga aplikasyon.' means 'The committee reviewed the applications one by one.'. This illustrates reduplication for emphasis."
       },
       {
         "id": "b2-096-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Palala nang palala ang _____ ng polusyon sa kalusugan.' (The effect of pollution on health is getting worse and worse.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Palala nang palala ang _____ ng polusyon sa kalusugan.' (The effect of pollution on health is getting worse and worse.)",
         "correctAnswer": "epekto",
         "explanation": "The missing word is 'epekto'. The complete sentence 'Palala nang palala ang epekto ng polusyon sa kalusugan.' means 'The effect of pollution on health is getting worse and worse.'. This illustrates reduplication for emphasis."
       },
       {
         "id": "b2-096-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Iba-iba ang pamamaraan na ginagamit _____ pananaliksik.' (Various methods are used in research.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Iba-iba ang pamamaraan na ginagamit _____ pananaliksik.' (Various methods are used in research.)",
         "correctAnswer": "sa",
         "explanation": "The missing word is 'sa'. The complete sentence 'Iba-iba ang pamamaraan na ginagamit sa pananaliksik.' means 'Various methods are used in research.'. This illustrates reduplication for emphasis."
       },
@@ -151,140 +121,43 @@
       },
       {
         "id": "b2-096-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'Various methods are used in research.'",
-        "options": [
-          "Iba-iba",
-          "ang",
-          "pamamaraan",
-          "sa",
-          "pananaliksik",
-          "ginagamit",
-          "na"
-        ],
-        "correctAnswer": [
-          "Iba-iba",
-          "ang",
-          "pamamaraan",
-          "na",
-          "ginagamit",
-          "sa",
-          "pananaliksik"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'Various methods are used in research.' — Answer: Iba-iba ang pamamaraan na ginagamit sa pananaliksik",
+        "correctAnswer": "Iba-iba ang pamamaraan na ginagamit sa pananaliksik",
         "explanation": "The correct sentence is: 'Iba-iba ang pamamaraan na ginagamit sa pananaliksik.' — 'Various methods are used in research.'. This demonstrates reduplication for emphasis in Tagalog."
       },
       {
         "id": "b2-096-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The government reforms are being gradually implemented.'",
-        "options": [
-          "gobyerno",
-          "mga",
-          "Unti-unting",
-          "reporma",
-          "ang",
-          "sa",
-          "naipapatupad"
-        ],
-        "correctAnswer": [
-          "Unti-unting",
-          "naipapatupad",
-          "ang",
-          "mga",
-          "reporma",
-          "sa",
-          "gobyerno"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The government reforms are being gradually implemented.' — Answer: Unti-unting naipapatupad ang mga reporma sa gobyerno",
+        "correctAnswer": "Unti-unting naipapatupad ang mga reporma sa gobyerno",
         "explanation": "The correct sentence is: 'Unti-unting naipapatupad ang mga reporma sa gobyerno.' — 'The government reforms are being gradually implemented.'. This demonstrates reduplication for emphasis in Tagalog."
       },
       {
         "id": "b2-096-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The number of those affected grows every day.'",
-        "options": [
-          "ng",
-          "lumalaki",
-          "apektado",
-          "Araw-araw",
-          "bilang",
-          "mga",
-          "na",
-          "ang"
-        ],
-        "correctAnswer": [
-          "Araw-araw",
-          "na",
-          "lumalaki",
-          "ang",
-          "bilang",
-          "ng",
-          "mga",
-          "apektado"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The number of those affected grows every day.' — Answer: Araw-araw na lumalaki ang bilang ng mga apektado",
+        "correctAnswer": "Araw-araw na lumalaki ang bilang ng mga apektado",
         "explanation": "The correct sentence is: 'Araw-araw na lumalaki ang bilang ng mga apektado.' — 'The number of those affected grows every day.'. This demonstrates reduplication for emphasis in Tagalog."
       },
       {
         "id": "b2-096-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The committee reviewed the applications one by one.'",
-        "options": [
-          "ng",
-          "komite",
-          "ang",
-          "sinuri",
-          "Isa-isang",
-          "mga",
-          "aplikasyon"
-        ],
-        "correctAnswer": [
-          "Isa-isang",
-          "sinuri",
-          "ng",
-          "komite",
-          "ang",
-          "mga",
-          "aplikasyon"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The committee reviewed the applications one by one.' — Answer: Isa-isang sinuri ng komite ang mga aplikasyon",
+        "correctAnswer": "Isa-isang sinuri ng komite ang mga aplikasyon",
         "explanation": "The correct sentence is: 'Isa-isang sinuri ng komite ang mga aplikasyon.' — 'The committee reviewed the applications one by one.'. This demonstrates reduplication for emphasis in Tagalog."
       },
       {
         "id": "b2-096-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The effect of pollution on health is getting worse and worse.'",
-        "options": [
-          "Palala",
-          "polusyon",
-          "ang",
-          "palala",
-          "sa",
-          "nang",
-          "kalusugan",
-          "epekto",
-          "ng"
-        ],
-        "correctAnswer": [
-          "Palala",
-          "nang",
-          "palala",
-          "ang",
-          "epekto",
-          "ng",
-          "polusyon",
-          "sa",
-          "kalusugan"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The effect of pollution on health is getting worse and worse.' — Answer: Palala nang palala ang epekto ng polusyon sa kalusugan",
+        "correctAnswer": "Palala nang palala ang epekto ng polusyon sa kalusugan",
         "explanation": "The correct sentence is: 'Palala nang palala ang epekto ng polusyon sa kalusugan.' — 'The effect of pollution on health is getting worse and worse.'. This demonstrates reduplication for emphasis in Tagalog."
       },
       {
         "id": "b2-096-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following best describes reduplication for emphasis?",
-        "options": [
-          "Reduplication in Tagalog serves multiple functions: full red...",
-          "A type of Filipino food",
-          "A traditional dance form",
-          "A geographical feature"
-        ],
+        "type": "translation",
+        "prompt": "What of the following best describes reduplication for emphasis?",
         "correctAnswer": "Reduplication in Tagalog serves multiple functions: full red...",
         "explanation": "Reduplication for Emphasis — Reduplication in Tagalog serves multiple functions: full reduplication of adjectives intensifies mea. This is a key grammar concept at the B2 level."
       }

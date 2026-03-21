@@ -10,141 +10,99 @@
     "exercises": [
       {
         "id": "dutch-b1-088-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'exhibition'?",
-        "options": [
-          "de tentoonstelling",
-          "de voorstelling",
-          "de verzameling",
-          "de galerie"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'exhibition'?",
         "correctAnswer": "de tentoonstelling",
         "explanation": "'De tentoonstelling' means exhibition. 'Een tentoonstelling bezoeken' = to visit an exhibition."
       },
       {
         "id": "dutch-b1-088-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'gezellig' mean?",
-        "options": [
-          "boring",
-          "cosy/convivial",
-          "expensive",
-          "traditional"
-        ],
         "correctAnswer": "cosy/convivial",
         "explanation": "'Gezellig' is a uniquely Dutch concept meaning cosy, convivial, or pleasant. Untranslatable but essential!"
       },
       {
         "id": "dutch-b1-088-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'teleurgesteld' mean?",
-        "options": [
-          "excited",
-          "disappointed",
-          "relieved",
-          "confused"
-        ],
         "correctAnswer": "disappointed",
         "explanation": "'Teleurgesteld' means disappointed. 'Ik ben teleurgesteld in het resultaat' = I am disappointed in the result."
       },
       {
         "id": "dutch-b1-088-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'proud'?",
-        "options": [
-          "trots",
-          "boos",
-          "bang",
-          "blij"
-        ],
+        "type": "translation",
+        "prompt": "What word means 'proud'?",
         "correctAnswer": "trots",
         "explanation": "'Trots' means proud. 'Ik ben trots op je' = I am proud of you. 'Trots zijn op' = to be proud of."
       },
       {
         "id": "dutch-b1-088-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de vakantiedagen' mean?",
-        "options": [
-          "sick days",
-          "holiday days",
-          "working days",
-          "weekends"
-        ],
         "correctAnswer": "holiday days",
         "explanation": "'De vakantiedagen' means holiday/vacation days. Dutch employees typically get 20-25 vakantiedagen per year."
       },
       {
         "id": "dutch-b1-088-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de magnetron' mean?",
-        "options": [
-          "the oven",
-          "the microwave",
-          "the fridge",
-          "the dishwasher"
-        ],
         "correctAnswer": "the microwave",
         "explanation": "'De magnetron' means the microwave. 'In de magnetron opwarmen' = to heat up in the microwave."
       },
       {
         "id": "dutch-b1-088-ex-07",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'de zoekmachine' mean?",
-        "options": [
-          "the social media",
-          "the search engine",
-          "the website",
-          "the browser"
-        ],
         "correctAnswer": "the search engine",
         "explanation": "'De zoekmachine' means the search engine. 'Zoek' = search, 'machine' = machine. Google is the most used one."
       },
       {
         "id": "dutch-b1-088-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Ik heb een _____ nodig voor mijn computer. (I need a charger for my computer.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik heb een _____ nodig voor mijn computer. (I need a charger for my computer.)",
         "correctAnswer": "oplader",
         "explanation": "'De oplader' = the charger. 'Nodig hebben' = to need. 'Opladen' = to charge."
       },
       {
         "id": "dutch-b1-088-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Wij hebben een nieuwe _____ in ons team. (We have a new colleague in our team.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Wij hebben een nieuwe _____ in ons team. (We have a new colleague in our team.)",
         "correctAnswer": "collega",
         "explanation": "'De collega' = the colleague. 'In ons team' = in our team. Used for both genders."
       },
       {
         "id": "dutch-b1-088-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "De _____ is heel druk in de ochtendspits. (The highway is very busy during rush hour.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ is heel druk in de ochtendspits. (The highway is very busy during rush hour.)",
         "correctAnswer": "snelweg",
         "explanation": "'De snelweg' = the highway. 'De ochtendspits' = the morning rush hour. Traffic jams are common."
       },
       {
         "id": "dutch-b1-088-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Ik wil graag een _____ openen bij deze bank. (I would like to open an account at this bank.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Ik wil graag een _____ openen bij deze bank. (I would like to open an account at this bank.)",
         "correctAnswer": "rekening",
         "explanation": "'Een rekening openen' = to open an account. 'Bij deze bank' = at this bank."
       },
       {
         "id": "dutch-b1-088-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Het _____ van de film was heel spannend. (The ending of the film was very exciting.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Het _____ van de film was heel spannend. (The ending of the film was very exciting.)",
         "correctAnswer": "einde",
         "explanation": "'Het einde' = the ending. 'Spannend' = exciting. 'Van de film' = of the film."
       },
       {
         "id": "dutch-b1-088-ex-13",
-        "type": "fill_in_blank",
-        "prompt": "De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ van het gebouw is heel modern. (The architecture of the building is very modern.)",
         "correctAnswer": "architectuur",
         "explanation": "'De architectuur' = the architecture. 'Heel modern' = very modern. The Netherlands has innovative architecture."
       },
       {
         "id": "dutch-b1-088-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "De _____ van het concert begint om acht uur. (The show starts at eight o'clock.)",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: De _____ van het concert begint om acht uur. (The show starts at eight o'clock.)",
         "correctAnswer": "voorstelling",
         "explanation": "'De voorstelling' = the performance/show. 'Beginnen om' = to start at. Used for concerts and theatre."
       },
@@ -192,104 +150,30 @@
       },
       {
         "id": "dutch-b1-088-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'He asked whether I wanted to come along.'",
-        "options": [
-          "Hij",
-          "vroeg",
-          "of",
-          "ik",
-          "mee",
-          "wilde",
-          "komen"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "vroeg",
-          "of",
-          "ik",
-          "mee",
-          "wilde",
-          "komen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'He asked whether I wanted to come along.' — Answer: Hij vroeg of ik mee wilde komen",
+        "correctAnswer": "Hij vroeg of ik mee wilde komen",
         "explanation": "'Vragen of' = to ask whether. 'Meekomen' = to come along. Subordinate clause word order."
       },
       {
         "id": "dutch-b1-088-ex-22",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The museum is open from Tuesday to Sunday.'",
-        "options": [
-          "Het",
-          "museum",
-          "is",
-          "open",
-          "van",
-          "dinsdag",
-          "tot",
-          "zondag"
-        ],
-        "correctAnswer": [
-          "Het",
-          "museum",
-          "is",
-          "open",
-          "van",
-          "dinsdag",
-          "tot",
-          "zondag"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The museum is open from Tuesday to Sunday.' — Answer: Het museum is open van dinsdag tot zondag",
+        "correctAnswer": "Het museum is open van dinsdag tot zondag",
         "explanation": "'Van...tot' = from...to. 'Open' = open. Common opening hours format."
       },
       {
         "id": "dutch-b1-088-ex-23",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I am saving money to buy a new car.'",
-        "options": [
-          "Ik",
-          "spaar",
-          "geld",
-          "om",
-          "een",
-          "nieuwe",
-          "auto",
-          "te",
-          "kopen"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "spaar",
-          "geld",
-          "om",
-          "een",
-          "nieuwe",
-          "auto",
-          "te",
-          "kopen"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I am saving money to buy a new car.' — Answer: Ik spaar geld om een nieuwe auto te kopen",
+        "correctAnswer": "Ik spaar geld om een nieuwe auto te kopen",
         "explanation": "'Sparen' = to save. 'Om...te kopen' = in order to buy. Purpose construction."
       },
       {
         "id": "dutch-b1-088-ex-24",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'She works at a hospital in Amsterdam.'",
-        "options": [
-          "Zij",
-          "werkt",
-          "in",
-          "een",
-          "ziekenhuis",
-          "in",
-          "Amsterdam"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "werkt",
-          "in",
-          "een",
-          "ziekenhuis",
-          "in",
-          "Amsterdam"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'She works at a hospital in Amsterdam.' — Answer: Zij werkt in een ziekenhuis in Amsterdam",
+        "correctAnswer": "Zij werkt in een ziekenhuis in Amsterdam",
         "explanation": "'Werken in' = to work in/at. 'Een ziekenhuis' = a hospital."
       }
     ]

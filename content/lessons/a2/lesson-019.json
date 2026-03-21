@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-019-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'damit' mean in English?",
         "explanation": "'damit' means clothes. general term for clothing.",
-        "options": [
-          "hat",
-          "skirt",
-          "clothes",
-          "shoes"
-        ],
         "correctAnswer": "clothes"
       },
       {
         "id": "a2-019-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'shoes': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'shoes': 'Ang _____ ay importante.'",
         "explanation": "'sapatos' means shoes in Tagalog. from Spanish zapatos.",
         "correctAnswer": "sapatos"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-019-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'skirt'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'skirt'.' — Answer: palda ay ito",
         "explanation": "The correct arrangement means 'skirt' in Tagalog. from Spanish falda.",
-        "options": [
-          "palda",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "palda",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "palda ay ito"
       },
       {
         "id": "a2-019-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'polo' mean in English?",
         "explanation": "'polo' means shirt. collared or formal shirt.",
-        "options": [
-          "shirt",
-          "socks",
-          "belt",
-          "blouse"
-        ],
         "correctAnswer": "shirt"
       },
       {
         "id": "a2-019-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'blouse': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'blouse': 'Ang _____ ay importante.'",
         "explanation": "'blusa' means blouse in Tagalog. from Spanish blusa.",
         "correctAnswer": "blusa"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-019-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'belt'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'belt'.' — Answer: sinturon ay ito",
         "explanation": "The correct arrangement means 'belt' in Tagalog. from Spanish cinturon.",
-        "options": [
-          "sinturon",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "sinturon",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "sinturon ay ito"
       },
       {
         "id": "a2-019-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'hikaw' mean in English?",
         "explanation": "'hikaw' means earrings. jewelry for ears.",
-        "options": [
-          "earrings",
-          "watch",
-          "necklace",
-          "ring"
-        ],
         "correctAnswer": "earrings"
       },
       {
         "id": "a2-019-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'ring': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'ring': 'Ang _____ ay importante.'",
         "explanation": "'singsing' means ring in Tagalog. finger jewelry.",
         "correctAnswer": "singsing"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-019-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'watch'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'watch'.' — Answer: relo ay ito",
         "explanation": "The correct arrangement means 'watch' in Tagalog. from Spanish reloj.",
-        "options": [
-          "ito",
-          "ay",
-          "relo"
-        ],
-        "correctAnswer": [
-          "relo",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "relo ay ito"
       },
       {
         "id": "a2-019-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'bag' mean in English?",
         "explanation": "'bag' means bag. borrowed from English.",
-        "options": [
-          "slippers",
-          "gloves",
-          "bag",
-          "raincoat"
-        ],
         "correctAnswer": "bag"
       },
       {
         "id": "a2-019-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'raincoat': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'raincoat': 'Ang _____ ay importante.'",
         "explanation": "'kapote' means raincoat in Tagalog. from Spanish capote.",
         "correctAnswer": "kapote"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-019-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'gloves'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'gloves'.' — Answer: guwantes ay ito",
         "explanation": "The correct arrangement means 'gloves' in Tagalog. from Spanish guantes.",
-        "options": [
-          "guwantes",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "guwantes",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "guwantes ay ito"
       },
       {
         "id": "a2-019-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kurbata' mean in English?",
         "explanation": "'kurbata' means necktie. from Spanish corbata.",
-        "options": [
-          "necktie",
-          "pants",
-          "jacket",
-          "dress"
-        ],
         "correctAnswer": "necktie"
       },
       {
         "id": "a2-019-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'dress': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'dress': 'Ang _____ ay importante.'",
         "explanation": "'bestida' means dress in Tagalog. from Spanish vestida.",
         "correctAnswer": "bestida"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-019-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'jacket'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'jacket'.' — Answer: jacket ay ito",
         "explanation": "The correct arrangement means 'jacket' in Tagalog. borrowed from English.",
-        "options": [
-          "jacket",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "jacket",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "jacket ay ito"
       }
     ],
     "vocabularyNotes": [

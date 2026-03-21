@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-036-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kumakain' mean in English?",
         "explanation": "'kumakain' means is eating. progressive of kumain.",
-        "options": [
-          "is sleeping",
-          "is reading",
-          "is eating",
-          "is cooking"
-        ],
         "correctAnswer": "is eating"
       },
       {
         "id": "a2-036-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'is cooking': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'is cooking': 'Ang _____ ay importante.'",
         "explanation": "'nagluluto' means is cooking in Tagalog. progressive of magluto.",
         "correctAnswer": "nagluluto"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-036-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'is reading'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'is reading'.' — Answer: bumabasa ay ito",
         "explanation": "The correct arrangement means 'is reading' in Tagalog. progressive of bumasa.",
-        "options": [
-          "bumabasa",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "bumabasa",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "bumabasa ay ito"
       },
       {
         "id": "a2-036-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'naglalaro' mean in English?",
         "explanation": "'naglalaro' means is playing. progressive of maglaro.",
-        "options": [
-          "is playing",
-          "is drinking",
-          "is running",
-          "is writing"
-        ],
         "correctAnswer": "is playing"
       },
       {
         "id": "a2-036-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'is writing': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'is writing': 'Ang _____ ay importante.'",
         "explanation": "'sumusulat' means is writing in Tagalog. progressive of sumulat.",
         "correctAnswer": "sumusulat"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-036-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'is running'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'is running'.' — Answer: tumatakbo ay ito",
         "explanation": "The correct arrangement means 'is running' in Tagalog. progressive of tumakbo.",
-        "options": [
-          "tumatakbo",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "tumatakbo",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "tumatakbo ay ito"
       },
       {
         "id": "a2-036-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'naglalakad' mean in English?",
         "explanation": "'naglalakad' means is walking. progressive of maglakad.",
-        "options": [
-          "is walking",
-          "is studying",
-          "is watching",
-          "is singing"
-        ],
         "correctAnswer": "is walking"
       },
       {
         "id": "a2-036-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'is singing': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'is singing': 'Ang _____ ay importante.'",
         "explanation": "'kumakanta' means is singing in Tagalog. progressive of kumanta.",
         "correctAnswer": "kumakanta"
       },
@@ -122,35 +86,22 @@
       },
       {
         "id": "a2-036-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'is studying'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'is studying'.' — Answer: nag aaral",
         "explanation": "The correct arrangement means 'is studying' in Tagalog. progressive of mag-aral.",
-        "options": [
-          "aaral",
-          "nag"
-        ],
-        "correctAnswer": [
-          "nag",
-          "aaral"
-        ]
+        "correctAnswer": "nag aaral"
       },
       {
         "id": "a2-036-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'nagtatrabaho' mean in English?",
         "explanation": "'nagtatrabaho' means is working. progressive of magtrabaho.",
-        "options": [
-          "is crying",
-          "is ringing",
-          "is working",
-          "is waiting"
-        ],
         "correctAnswer": "is working"
       },
       {
         "id": "a2-036-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'is waiting': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'is waiting': 'Ang _____ ay importante.'",
         "explanation": "'naghihintay' means is waiting in Tagalog. progressive of maghintay.",
         "correctAnswer": "naghihintay"
       },
@@ -163,37 +114,22 @@
       },
       {
         "id": "a2-036-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'is ringing'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'is ringing'.' — Answer: tumutunog ay ito",
         "explanation": "The correct arrangement means 'is ringing' in Tagalog. progressive of tumunog.",
-        "options": [
-          "tumutunog",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "tumutunog",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "tumutunog ay ito"
       },
       {
         "id": "a2-036-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'nagbabayad' mean in English?",
         "explanation": "'nagbabayad' means is paying. progressive of magbayad.",
-        "options": [
-          "is paying",
-          "is raining",
-          "is doing",
-          "is listening"
-        ],
         "correctAnswer": "is paying"
       },
       {
         "id": "a2-036-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'is listening': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'is listening': 'Ang _____ ay importante.'",
         "explanation": "'nakikinig' means is listening in Tagalog. progressive of makinig.",
         "correctAnswer": "nakikinig"
       },
@@ -206,19 +142,10 @@
       },
       {
         "id": "a2-036-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'is doing'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'is doing'.' — Answer: ginagawa ay ito",
         "explanation": "The correct arrangement means 'is doing' in Tagalog. progressive object-focus of gawin.",
-        "options": [
-          "ginagawa",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "ginagawa",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "ginagawa ay ito"
       }
     ]
   },

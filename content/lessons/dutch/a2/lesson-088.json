@@ -10,121 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-088-ex-01",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'friend' in Dutch?",
-        "options": [
-          "vriend",
-          "broer",
-          "buur",
-          "leraar"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'friend'?",
         "correctAnswer": "vriend",
         "explanation": "'Vriend' means friend (male). The female form is vriendin."
       },
       {
         "id": "dutch-a2-088-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'stad' in English?",
-        "options": [
-          "Village",
-          "Country",
-          "City",
-          "Street"
-        ],
         "correctAnswer": "City",
         "explanation": "'Stad' means city. De stad uses the common article de. Amsterdam is the largest stad."
       },
       {
         "id": "dutch-a2-088-ex-03",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to sleep' in Dutch?",
-        "options": [
-          "eten",
-          "werken",
-          "slapen",
-          "lopen"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'to sleep'?",
         "correctAnswer": "slapen",
         "explanation": "'Slapen' means to sleep. Ik slaap, jij slaapt, hij slaapt."
       },
       {
         "id": "dutch-a2-088-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'nieuw' mean?",
-        "options": [
-          "Old",
-          "New",
-          "Big",
-          "Small"
-        ],
         "correctAnswer": "New",
         "explanation": "'Nieuw' means new. The opposite is oud (old)."
       },
       {
         "id": "dutch-a2-088-ex-05",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'street' in Dutch?",
-        "options": [
-          "straat",
-          "plein",
-          "brug",
-          "gracht"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'street'?",
         "correctAnswer": "straat",
         "explanation": "'Straat' means street. De straat uses the common article de."
       },
       {
         "id": "dutch-a2-088-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'ziekenhuis' in English?",
-        "options": [
-          "School",
-          "Hospital",
-          "Library",
-          "Museum"
-        ],
         "correctAnswer": "Hospital",
         "explanation": "'Ziekenhuis' means hospital. It is a compound word: ziek (sick) + huis (house)."
       },
       {
         "id": "dutch-a2-088-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'De winter is _____ in Nederland' (cold)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De winter is _____ in Nederland' (cold)",
         "correctAnswer": "koud",
         "explanation": "The correct answer is 'koud' which means cold. De winter is koud in Nederland means 'Winter is cold in the Netherlands'."
       },
       {
         "id": "dutch-a2-088-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ik betaal met mijn _____' (debit card)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik betaal met mijn _____' (debit card)",
         "correctAnswer": "pinpas",
         "explanation": "The correct answer is 'pinpas' which means debit card. Ik betaal met mijn pinpas means 'I pay with my debit card'."
       },
       {
         "id": "dutch-a2-088-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Het kind speelt in het _____' (park)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Het kind speelt in het _____' (park)",
         "correctAnswer": "park",
         "explanation": "The correct answer is 'park' which means park. Het kind speelt in het park means 'The child plays in the park'."
       },
       {
         "id": "dutch-a2-088-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Wij drinken _____ na het eten' (tea)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij drinken _____ na het eten' (tea)",
         "correctAnswer": "thee",
         "explanation": "The correct answer is 'thee' which means tea. Wij drinken thee na het eten means 'We drink tea after eating'."
       },
       {
         "id": "dutch-a2-088-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ik ga naar de _____' (shop)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik ga naar de _____' (shop)",
         "correctAnswer": "winkel",
         "explanation": "The correct answer is 'winkel' which means shop. Ik ga naar de winkel means 'I go to the shop'."
       },
       {
         "id": "dutch-a2-088-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Zij leest een _____' (book)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Zij leest een _____' (book)",
         "correctAnswer": "boek",
         "explanation": "The correct answer is 'boek' which means book. Zij leest een boek means 'She reads a book'."
       },
@@ -158,78 +122,30 @@
       },
       {
         "id": "dutch-a2-088-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'He works at the office'",
-        "options": [
-          "op",
-          "werkt",
-          "kantoor",
-          "Hij"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "werkt",
-          "op",
-          "kantoor"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'He works at the office' — Answer: Hij werkt op kantoor",
+        "correctAnswer": "Hij werkt op kantoor",
         "explanation": "'Hij werkt op kantoor' means 'He works at the office'. The verb takes the second position in Dutch main clauses."
       },
       {
         "id": "dutch-a2-088-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'The children play outside'",
-        "options": [
-          "spelen",
-          "kinderen",
-          "buiten",
-          "De"
-        ],
-        "correctAnswer": [
-          "De",
-          "kinderen",
-          "spelen",
-          "buiten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'The children play outside' — Answer: De kinderen spelen buiten",
+        "correctAnswer": "De kinderen spelen buiten",
         "explanation": "'De kinderen spelen buiten' means 'The children play outside'. The verb takes the second position in Dutch main clauses."
       },
       {
         "id": "dutch-a2-088-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'I drink coffee in the morning'",
-        "options": [
-          "in",
-          "drink",
-          "de",
-          "Ik",
-          "ochtend",
-          "koffie"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "drink",
-          "koffie",
-          "in",
-          "de",
-          "ochtend"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'I drink coffee in the morning' — Answer: Ik drink koffie in de ochtend",
+        "correctAnswer": "Ik drink koffie in de ochtend",
         "explanation": "'Ik drink koffie in de ochtend' means 'I drink coffee in the morning'. The verb takes the second position in Dutch main clauses."
       },
       {
         "id": "dutch-a2-088-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words: 'She cooks dinner'",
-        "options": [
-          "Zij",
-          "avondeten",
-          "het",
-          "kookt"
-        ],
-        "correctAnswer": [
-          "Zij",
-          "kookt",
-          "het",
-          "avondeten"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: the words: 'She cooks dinner' — Answer: Zij kookt het avondeten",
+        "correctAnswer": "Zij kookt het avondeten",
         "explanation": "'Zij kookt het avondeten' means 'She cooks dinner'. The verb takes the second position in Dutch main clauses."
       }
     ]

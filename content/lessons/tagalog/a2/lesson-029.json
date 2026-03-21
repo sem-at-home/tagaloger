@@ -9,21 +9,15 @@
     "exercises": [
       {
         "id": "a2-029-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'pista' mean in English?",
         "explanation": "'pista' means festival. from Spanish fiesta. Annual town celebration.",
-        "options": [
-          "Ati-Atihan",
-          "Pahiyas",
-          "festival",
-          "Sinulog"
-        ],
         "correctAnswer": "festival"
       },
       {
         "id": "a2-029-ex-02",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'Sinulog': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'Sinulog': 'Ang _____ ay importante.'",
         "explanation": "'Sinulog' means Sinulog in Tagalog. famous festival in Cebu every January.",
         "correctAnswer": "Sinulog"
       },
@@ -36,37 +30,22 @@
       },
       {
         "id": "a2-029-ex-04",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'Pahiyas'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'Pahiyas'.' — Answer: Pahiyas ay ito",
         "explanation": "The correct arrangement means 'Pahiyas' in Tagalog. harvest festival in Lucban Quezon.",
-        "options": [
-          "Pahiyas",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "Pahiyas",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "Pahiyas ay ito"
       },
       {
         "id": "a2-029-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'prusisyon' mean in English?",
         "explanation": "'prusisyon' means procession. from Spanish procesion.",
-        "options": [
-          "procession",
-          "costume",
-          "parade",
-          "dancer"
-        ],
         "correctAnswer": "procession"
       },
       {
         "id": "a2-029-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'dancer': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'dancer': 'Ang _____ ay importante.'",
         "explanation": "'mananayaw' means dancer in Tagalog. from sayaw (dance).",
         "correctAnswer": "mananayaw"
       },
@@ -79,37 +58,22 @@
       },
       {
         "id": "a2-029-ex-08",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'parade'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'parade'.' — Answer: parada ay ito",
         "explanation": "The correct arrangement means 'parade' in Tagalog. from Spanish parada.",
-        "options": [
-          "parada",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "parada",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "parada ay ito"
       },
       {
         "id": "a2-029-ex-09",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'paputok' mean in English?",
         "explanation": "'paputok' means fireworks. used at celebrations.",
-        "options": [
-          "fireworks",
-          "stage",
-          "culture",
-          "tradition"
-        ],
         "correctAnswer": "fireworks"
       },
       {
         "id": "a2-029-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'tradition': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'tradition': 'Ang _____ ay importante.'",
         "explanation": "'tradisyon' means tradition in Tagalog. from Spanish tradicion.",
         "correctAnswer": "tradisyon"
       },
@@ -122,37 +86,22 @@
       },
       {
         "id": "a2-029-ex-12",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'stage'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'stage'.' — Answer: entablado ay ito",
         "explanation": "The correct arrangement means 'stage' in Tagalog. from Spanish entablado.",
-        "options": [
-          "ito",
-          "ay",
-          "entablado"
-        ],
-        "correctAnswer": [
-          "entablado",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "entablado ay ito"
       },
       {
         "id": "a2-029-ex-13",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'tugtog' mean in English?",
         "explanation": "'tugtog' means music/performance. live music at festivals.",
-        "options": [
-          "food",
-          "celebration",
-          "music/performance",
-          "dance"
-        ],
         "correctAnswer": "music/performance"
       },
       {
         "id": "a2-029-ex-14",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'dance': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'dance': 'Ang _____ ay importante.'",
         "explanation": "'sayaw' means dance in Tagalog. sumasayaw means dancing.",
         "correctAnswer": "sayaw"
       },
@@ -165,37 +114,22 @@
       },
       {
         "id": "a2-029-ex-16",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'celebration'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'celebration'.' — Answer: selebrasyon ay ito",
         "explanation": "The correct arrangement means 'celebration' in Tagalog. from Spanish celebracion.",
-        "options": [
-          "selebrasyon",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "selebrasyon",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "selebrasyon ay ito"
       },
       {
         "id": "a2-029-ex-17",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'kiping' mean in English?",
         "explanation": "'kiping' means rice wafers. colorful decorations at Pahiyas.",
-        "options": [
-          "rice wafers",
-          "patron saint",
-          "fiesta",
-          "Holy Child"
-        ],
         "correctAnswer": "rice wafers"
       },
       {
         "id": "a2-029-ex-18",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence with the correct Tagalog word for 'Holy Child': 'Ang _____ ay importante.'",
+        "type": "translation",
+        "prompt": "What word or phrase completes this: Complete the sentence with the correct Tagalog word for 'Holy Child': 'Ang _____ ay importante.'",
         "explanation": "'Santo Nino' means Holy Child in Tagalog. patron of Sinulog festival.",
         "correctAnswer": "Santo Nino"
       },
@@ -208,19 +142,10 @@
       },
       {
         "id": "a2-029-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form a phrase related to 'fiesta'.",
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'a phrase related to 'fiesta'.' — Answer: fiesta ay ito",
         "explanation": "The correct arrangement means 'fiesta' in Tagalog. Spanish word commonly used in Tagalog.",
-        "options": [
-          "fiesta",
-          "ay",
-          "ito"
-        ],
-        "correctAnswer": [
-          "fiesta",
-          "ay",
-          "ito"
-        ]
+        "correctAnswer": "fiesta ay ito"
       }
     ]
   }

@@ -10,127 +10,85 @@
     "exercises": [
       {
         "id": "dutch-a2-065-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'stad' in English?",
-        "options": [
-          "Village",
-          "Country",
-          "City",
-          "Street"
-        ],
         "correctAnswer": "City",
         "explanation": "'Stad' means city. De stad uses the common article de. Amsterdam is the largest stad."
       },
       {
         "id": "dutch-a2-065-ex-02",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to sleep' in Dutch?",
-        "options": [
-          "eten",
-          "werken",
-          "slapen",
-          "lopen"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'to sleep'?",
         "correctAnswer": "slapen",
         "explanation": "'Slapen' means to sleep. Ik slaap, jij slaapt, hij slaapt."
       },
       {
         "id": "dutch-a2-065-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'nieuw' mean?",
-        "options": [
-          "Old",
-          "New",
-          "Big",
-          "Small"
-        ],
         "correctAnswer": "New",
         "explanation": "'Nieuw' means new. The opposite is oud (old)."
       },
       {
         "id": "dutch-a2-065-ex-04",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'street' in Dutch?",
-        "options": [
-          "straat",
-          "plein",
-          "brug",
-          "gracht"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'street'?",
         "correctAnswer": "straat",
         "explanation": "'Straat' means street. De straat uses the common article de."
       },
       {
         "id": "dutch-a2-065-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is 'ziekenhuis' in English?",
-        "options": [
-          "School",
-          "Hospital",
-          "Library",
-          "Museum"
-        ],
         "correctAnswer": "Hospital",
         "explanation": "'Ziekenhuis' means hospital. It is a compound word: ziek (sick) + huis (house)."
       },
       {
         "id": "dutch-a2-065-ex-06",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What does 'huis' mean?",
-        "options": [
-          "House",
-          "Car",
-          "Tree",
-          "Dog"
-        ],
         "correctAnswer": "House",
         "explanation": "'Huis' means house in Dutch. Het huis uses the neuter article het."
       },
       {
         "id": "dutch-a2-065-ex-07",
-        "type": "multiple_choice",
-        "prompt": "Which word means 'to eat' in Dutch?",
-        "options": [
-          "drinken",
-          "eten",
-          "slapen",
-          "lopen"
-        ],
+        "type": "translation",
+        "prompt": "What is the Dutch word for 'to eat'?",
         "correctAnswer": "eten",
         "explanation": "'Eten' means to eat. It is a regular verb: ik eet, jij eet, hij eet."
       },
       {
         "id": "dutch-a2-065-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Het weer is _____ vandaag' (nice)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Het weer is _____ vandaag' (nice)",
         "correctAnswer": "mooi",
         "explanation": "'mooi' means nice. The full sentence 'Het weer is mooi vandaag' means 'The weather is nice today'."
       },
       {
         "id": "dutch-a2-065-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Ik heb twee _____' (cats)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ik heb twee _____' (cats)",
         "correctAnswer": "katten",
         "explanation": "'katten' means cats. The full sentence 'Ik heb twee katten' means 'I have two cats'."
       },
       {
         "id": "dutch-a2-065-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'De trein _____ om drie uur' (departs)",
+        "type": "translation",
+        "prompt": "What word completes this: 'De trein _____ om drie uur' (departs)",
         "correctAnswer": "vertrekt",
         "explanation": "'vertrekt' means departs. The full sentence 'De trein vertrekt om drie uur' means 'The train departs at three o'clock'."
       },
       {
         "id": "dutch-a2-065-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Mijn broer _____ in Leiden' (studies)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Mijn broer _____ in Leiden' (studies)",
         "correctAnswer": "studeert",
         "explanation": "'studeert' means studies. The full sentence 'Mijn broer studeert in Leiden' means 'My brother studies in Leiden'."
       },
       {
         "id": "dutch-a2-065-ex-12",
-        "type": "fill_in_blank",
-        "prompt": "Complete: 'Wij eten samen in een _____' (restaurant)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Wij eten samen in een _____' (restaurant)",
         "correctAnswer": "restaurant",
         "explanation": "'restaurant' means restaurant. The full sentence 'Wij eten samen in een restaurant' means 'We eat together in a restaurant'."
       },
@@ -171,64 +129,23 @@
       },
       {
         "id": "dutch-a2-065-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'I go to the market tomorrow'",
-        "options": [
-          "markt",
-          "ga",
-          "de",
-          "morgen",
-          "Ik",
-          "naar"
-        ],
-        "correctAnswer": [
-          "Ik",
-          "ga",
-          "morgen",
-          "naar",
-          "de",
-          "markt"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'I go to the market tomorrow' — Answer: Ik ga morgen naar de markt",
+        "correctAnswer": "Ik ga morgen naar de markt",
         "explanation": "'Ik ga morgen naar de markt' means 'I go to the market tomorrow'. Remember the Dutch V2 word order rule."
       },
       {
         "id": "dutch-a2-065-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'He swims every Saturday'",
-        "options": [
-          "Hij",
-          "zaterdag",
-          "elke",
-          "zwemt"
-        ],
-        "correctAnswer": [
-          "Hij",
-          "zwemt",
-          "elke",
-          "zaterdag"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'He swims every Saturday' — Answer: Hij zwemt elke zaterdag",
+        "correctAnswer": "Hij zwemt elke zaterdag",
         "explanation": "'Hij zwemt elke zaterdag' means 'He swims every Saturday'. Remember the Dutch V2 word order rule."
       },
       {
         "id": "dutch-a2-065-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange: 'The cat sleeps on the couch'",
-        "options": [
-          "De",
-          "op",
-          "bank",
-          "de",
-          "slaapt",
-          "kat"
-        ],
-        "correctAnswer": [
-          "De",
-          "kat",
-          "slaapt",
-          "op",
-          "de",
-          "bank"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence: 'The cat sleeps on the couch' — Answer: De kat slaapt op de bank",
+        "correctAnswer": "De kat slaapt op de bank",
         "explanation": "'De kat slaapt op de bank' means 'The cat sleeps on the couch'. Remember the Dutch V2 word order rule."
       }
     ]

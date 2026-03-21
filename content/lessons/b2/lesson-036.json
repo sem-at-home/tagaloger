@@ -9,108 +9,78 @@
     "exercises": [
       {
         "id": "b2-036-ex-01",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Ibinigay ng pamahalaan ang tulong sa mga nasalanta.'?",
-        "options": [
-          "The government gave aid to the disaster victims.",
-          "The government gave aid to the disaster victims incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The government gave aid to the disaster victims.",
         "explanation": "'Ibinigay ng pamahalaan ang tulong sa mga nasalanta.' correctly translates to 'The government gave aid to the disaster victims.'. This demonstrates the passive voice variations (i-, -in, -an) pattern in formal Tagalog."
       },
       {
         "id": "b2-036-ex-02",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Binasa ng mga estudyante ang aklat na itinalaga ng guro.'?",
-        "options": [
-          "The students read the book assigned by the teacher.",
-          "The students read the book assigned by the teacher incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The students read the book assigned by the teacher.",
         "explanation": "'Binasa ng mga estudyante ang aklat na itinalaga ng guro.' correctly translates to 'The students read the book assigned by the teacher.'. This demonstrates the passive voice variations (i-, -in, -an) pattern in formal Tagalog."
       },
       {
         "id": "b2-036-ex-03",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Binilhan ng ina ang anak ng bagong damit.'?",
-        "options": [
-          "The mother bought new clothes for the child.",
-          "The mother bought new clothes for the child incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The mother bought new clothes for the child.",
         "explanation": "'Binilhan ng ina ang anak ng bagong damit.' correctly translates to 'The mother bought new clothes for the child.'. This demonstrates the passive voice variations (i-, -in, -an) pattern in formal Tagalog."
       },
       {
         "id": "b2-036-ex-04",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Isinulat ng manunulat ang kanyang karanasan sa aklat.'?",
-        "options": [
-          "The writer wrote his experiences in a book.",
-          "The writer wrote his experiences in a book incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The writer wrote his experiences in a book.",
         "explanation": "'Isinulat ng manunulat ang kanyang karanasan sa aklat.' correctly translates to 'The writer wrote his experiences in a book.'. This demonstrates the passive voice variations (i-, -in, -an) pattern in formal Tagalog."
       },
       {
         "id": "b2-036-ex-05",
-        "type": "multiple_choice",
+        "type": "translation",
         "prompt": "What is the correct translation of: 'Tinulungan ng organisasyon ang mga komunidad na apektado ng bagyo.'?",
-        "options": [
-          "The organization helped the communities affected by the typhoon.",
-          "The organization helped the communities affected by the typhoon incorrectly.",
-          "This sentence has no meaning.",
-          "The translation cannot be determined."
-        ],
         "correctAnswer": "The organization helped the communities affected by the typhoon.",
         "explanation": "'Tinulungan ng organisasyon ang mga komunidad na apektado ng bagyo.' correctly translates to 'The organization helped the communities affected by the typhoon.'. This demonstrates the passive voice variations (i-, -in, -an) pattern in formal Tagalog."
       },
       {
         "id": "b2-036-ex-06",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: '_____ ng pamahalaan ang tulong sa mga nasalanta.' (The government gave aid to the disaster victims.)",
+        "type": "translation",
+        "prompt": "What word completes this: '_____ ng pamahalaan ang tulong sa mga nasalanta.' (The government gave aid to the disaster victims.)",
         "correctAnswer": "Ibinigay",
         "explanation": "The missing word is 'Ibinigay'. The complete sentence 'Ibinigay ng pamahalaan ang tulong sa mga nasalanta.' means 'The government gave aid to the disaster victims.'. This illustrates passive voice variations (i-, -in, -an)."
       },
       {
         "id": "b2-036-ex-07",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Binasa _____ mga estudyante ang aklat na itinalaga ng guro.' (The students read the book assigned by the teacher.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Binasa _____ mga estudyante ang aklat na itinalaga ng guro.' (The students read the book assigned by the teacher.)",
         "correctAnswer": "ng",
         "explanation": "The missing word is 'ng'. The complete sentence 'Binasa ng mga estudyante ang aklat na itinalaga ng guro.' means 'The students read the book assigned by the teacher.'. This illustrates passive voice variations (i-, -in, -an)."
       },
       {
         "id": "b2-036-ex-08",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Binilhan ng _____ ang anak ng bagong damit.' (The mother bought new clothes for the child.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Binilhan ng _____ ang anak ng bagong damit.' (The mother bought new clothes for the child.)",
         "correctAnswer": "ina",
         "explanation": "The missing word is 'ina'. The complete sentence 'Binilhan ng ina ang anak ng bagong damit.' means 'The mother bought new clothes for the child.'. This illustrates passive voice variations (i-, -in, -an)."
       },
       {
         "id": "b2-036-ex-09",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Isinulat ng manunulat _____ kanyang karanasan sa aklat.' (The writer wrote his experiences in a book.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Isinulat ng manunulat _____ kanyang karanasan sa aklat.' (The writer wrote his experiences in a book.)",
         "correctAnswer": "ang",
         "explanation": "The missing word is 'ang'. The complete sentence 'Isinulat ng manunulat ang kanyang karanasan sa aklat.' means 'The writer wrote his experiences in a book.'. This illustrates passive voice variations (i-, -in, -an)."
       },
       {
         "id": "b2-036-ex-10",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Tinulungan ng organisasyon ang _____ komunidad na apektado ng bagyo.' (The organization helped the communities affected by the typhoon.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Tinulungan ng organisasyon ang _____ komunidad na apektado ng bagyo.' (The organization helped the communities affected by the typhoon.)",
         "correctAnswer": "mga",
         "explanation": "The missing word is 'mga'. The complete sentence 'Tinulungan ng organisasyon ang mga komunidad na apektado ng bagyo.' means 'The organization helped the communities affected by the typhoon.'. This illustrates passive voice variations (i-, -in, -an)."
       },
       {
         "id": "b2-036-ex-11",
-        "type": "fill_in_blank",
-        "prompt": "Complete the sentence: 'Ibinigay ng pamahalaan ang tulong _____ mga nasalanta.' (The government gave aid to the disaster victims.)",
+        "type": "translation",
+        "prompt": "What word completes this: 'Ibinigay ng pamahalaan ang tulong _____ mga nasalanta.' (The government gave aid to the disaster victims.)",
         "correctAnswer": "sa",
         "explanation": "The missing word is 'sa'. The complete sentence 'Ibinigay ng pamahalaan ang tulong sa mga nasalanta.' means 'The government gave aid to the disaster victims.'. This illustrates passive voice variations (i-, -in, -an)."
       },
@@ -151,152 +121,43 @@
       },
       {
         "id": "b2-036-ex-17",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The government gave aid to the disaster victims.'",
-        "options": [
-          "nasalanta",
-          "Ibinigay",
-          "pamahalaan",
-          "ang",
-          "sa",
-          "tulong",
-          "ng",
-          "mga"
-        ],
-        "correctAnswer": [
-          "Ibinigay",
-          "ng",
-          "pamahalaan",
-          "ang",
-          "tulong",
-          "sa",
-          "mga",
-          "nasalanta"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The government gave aid to the disaster victims.' — Answer: Ibinigay ng pamahalaan ang tulong sa mga nasalanta",
+        "correctAnswer": "Ibinigay ng pamahalaan ang tulong sa mga nasalanta",
         "explanation": "The correct sentence is: 'Ibinigay ng pamahalaan ang tulong sa mga nasalanta.' — 'The government gave aid to the disaster victims.'. This demonstrates passive voice variations (i-, -in, -an) in Tagalog."
       },
       {
         "id": "b2-036-ex-18",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The students read the book assigned by the teacher.'",
-        "options": [
-          "estudyante",
-          "na",
-          "guro",
-          "ng",
-          "aklat",
-          "Binasa",
-          "ng",
-          "ang",
-          "mga",
-          "itinalaga"
-        ],
-        "correctAnswer": [
-          "Binasa",
-          "ng",
-          "mga",
-          "estudyante",
-          "ang",
-          "aklat",
-          "na",
-          "itinalaga",
-          "ng",
-          "guro"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The students read the book assigned by the teacher.' — Answer: Binasa ng mga estudyante ang aklat na itinalaga ng guro",
+        "correctAnswer": "Binasa ng mga estudyante ang aklat na itinalaga ng guro",
         "explanation": "The correct sentence is: 'Binasa ng mga estudyante ang aklat na itinalaga ng guro.' — 'The students read the book assigned by the teacher.'. This demonstrates passive voice variations (i-, -in, -an) in Tagalog."
       },
       {
         "id": "b2-036-ex-19",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The mother bought new clothes for the child.'",
-        "options": [
-          "damit",
-          "anak",
-          "ina",
-          "ng",
-          "Binilhan",
-          "ng",
-          "bagong",
-          "ang"
-        ],
-        "correctAnswer": [
-          "Binilhan",
-          "ng",
-          "ina",
-          "ang",
-          "anak",
-          "ng",
-          "bagong",
-          "damit"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The mother bought new clothes for the child.' — Answer: Binilhan ng ina ang anak ng bagong damit",
+        "correctAnswer": "Binilhan ng ina ang anak ng bagong damit",
         "explanation": "The correct sentence is: 'Binilhan ng ina ang anak ng bagong damit.' — 'The mother bought new clothes for the child.'. This demonstrates passive voice variations (i-, -in, -an) in Tagalog."
       },
       {
         "id": "b2-036-ex-20",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The writer wrote his experiences in a book.'",
-        "options": [
-          "ng",
-          "manunulat",
-          "Isinulat",
-          "aklat",
-          "ang",
-          "karanasan",
-          "sa",
-          "kanyang"
-        ],
-        "correctAnswer": [
-          "Isinulat",
-          "ng",
-          "manunulat",
-          "ang",
-          "kanyang",
-          "karanasan",
-          "sa",
-          "aklat"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The writer wrote his experiences in a book.' — Answer: Isinulat ng manunulat ang kanyang karanasan sa aklat",
+        "correctAnswer": "Isinulat ng manunulat ang kanyang karanasan sa aklat",
         "explanation": "The correct sentence is: 'Isinulat ng manunulat ang kanyang karanasan sa aklat.' — 'The writer wrote his experiences in a book.'. This demonstrates passive voice variations (i-, -in, -an) in Tagalog."
       },
       {
         "id": "b2-036-ex-21",
-        "type": "sentence_reorder",
-        "prompt": "Arrange the words to form: 'The organization helped the communities affected by the typhoon.'",
-        "options": [
-          "na",
-          "ng",
-          "bagyo",
-          "organisasyon",
-          "apektado",
-          "Tinulungan",
-          "mga",
-          "ng",
-          "ang",
-          "komunidad"
-        ],
-        "correctAnswer": [
-          "Tinulungan",
-          "ng",
-          "organisasyon",
-          "ang",
-          "mga",
-          "komunidad",
-          "na",
-          "apektado",
-          "ng",
-          "bagyo"
-        ],
+        "type": "translation",
+        "prompt": "Type the complete sentence meaning: 'The organization helped the communities affected by the typhoon.' — Answer: Tinulungan ng organisasyon ang mga komunidad na apektado ng bagyo",
+        "correctAnswer": "Tinulungan ng organisasyon ang mga komunidad na apektado ng bagyo",
         "explanation": "The correct sentence is: 'Tinulungan ng organisasyon ang mga komunidad na apektado ng bagyo.' — 'The organization helped the communities affected by the typhoon.'. This demonstrates passive voice variations (i-, -in, -an) in Tagalog."
       },
       {
         "id": "b2-036-ex-22",
-        "type": "multiple_choice",
-        "prompt": "Which of the following best describes passive voice variations (i-, -in, -an)?",
-        "options": [
-          "Tagalog has three main passive voice constructions: 'i-' foc...",
-          "A type of Filipino food",
-          "A traditional dance form",
-          "A geographical feature"
-        ],
+        "type": "translation",
+        "prompt": "What of the following best describes passive voice variations (i-, -in, -an)?",
         "correctAnswer": "Tagalog has three main passive voice constructions: 'i-' foc...",
         "explanation": "Passive Voice Variations (i-, -in, -an) — Tagalog has three main passive voice constructions: 'i-' focus (benefactive/directional), '-in' focu. This is a key grammar concept at the B2 level."
       }
