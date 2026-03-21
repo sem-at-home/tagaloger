@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect, KeyboardEvent } from 'react';
 import { LanguageProfile } from '../types/index';
+import './LanguageSelector.css';
 
 interface LanguageSelectorProps {
   languages: LanguageProfile[];
@@ -80,17 +81,19 @@ export default function LanguageSelector({ languages, activeLanguage, onSelect }
   }
 
   return (
-    <div className="language-selector" style={{ position: 'relative', display: 'inline-block' }}>
+    <div className="language-selector">
       <button
         ref={buttonRef}
+        className="language-selector-btn"
         aria-label="Select language"
         aria-haspopup="listbox"
         aria-expanded={open}
         onClick={() => setOpen(prev => !prev)}
         onKeyDown={handleButtonKeyDown}
       >
-        {activeLanguage.flag && <span aria-hidden="true">{activeLanguage.flag} </span>}
+        {activeLanguage.flag && <span aria-hidden="true">{activeLanguage.flag}</span>}
         {activeLanguage.displayName}
+        <span className="language-selector-chevron" aria-hidden="true">▼</span>
       </button>
 
       {open && (
@@ -98,19 +101,23 @@ export default function LanguageSelector({ languages, activeLanguage, onSelect }
           ref={listRef}
           role="listbox"
           aria-label="Languages"
-          style={{ position: 'absolute', listStyle: 'none', margin: 0, padding: 0 }}
+          className="language-selector-dropdown"
         >
           {languages.map((lang, index) => (
             <li
               key={lang.code}
               role="option"
+              className="language-selector-option"
               aria-selected={lang.code === activeLanguage.code}
               tabIndex={-1}
               onClick={() => handleSelect(lang.code)}
               onKeyDown={(e) => handleOptionKeyDown(e, index)}
             >
-              {lang.flag && <span aria-hidden="true">{lang.flag} </span>}
+              {lang.flag && <span aria-hidden="true">{lang.flag}</span>}
               {lang.displayName}
+              {lang.code === activeLanguage.code && (
+                <span className="language-selector-option-check" aria-hidden="true">✓</span>
+              )}
             </li>
           ))}
         </ul>

@@ -1,0 +1,101 @@
+.language-selector {
+  position: relative;
+  display: inline-block;
+}
+
+.language-selector-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.75rem;
+  border: 1.5px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #1f2937;
+  cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
+}
+
+.language-selector-btn:hover {
+  border-color: #2563eb;
+  background: #f0f5ff;
+}
+
+.language-selector-btn:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.language-selector-btn[aria-expanded="true"] {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+.language-selector-chevron {
+  font-size: 0.6rem;
+  margin-left: 0.15rem;
+  transition: transform 0.15s;
+}
+
+.language-selector-btn[aria-expanded="true"] .language-selector-chevron {
+  transform: rotate(180deg);
+}
+
+.language-selector-dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  min-width: 160px;
+  list-style: none;
+  margin: 0;
+  padding: 0.3rem;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+  animation: lang-dropdown-in 0.12s ease-out;
+}
+
+@keyframes lang-dropdown-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.language-selector-option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.65rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  color: #374151;
+  cursor: pointer;
+  transition: background 0.1s;
+}
+
+.language-selector-option:hover,
+.language-selector-option:focus {
+  background: #f0f5ff;
+  outline: none;
+}
+
+.language-selector-option[aria-selected="true"] {
+  font-weight: 600;
+  color: #2563eb;
+  background: #eff6ff;
+}
+
+.language-selector-option-check {
+  margin-left: auto;
+  font-size: 0.75rem;
+  color: #2563eb;
+}
